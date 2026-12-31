@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-hlatyping",
+  "catalogNumber": "SOMA-SK-0755",
+  "sourceId": "nfcore-hlatyping",
+  "sourcePackage": "16 免疫组学",
+  "group": "免疫组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "16 免疫组学",
+  "sourceHash": "0d54b80e90f2760898cc439fa3ded589a741f578e398e0ce02621c4ff38852c7"
+}

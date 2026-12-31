@@ -1,0 +1,11 @@
+{
+  "skillId": "09-metagenomics-host-microbiome-interaction",
+  "catalogNumber": "SOMA-SK-0731",
+  "sourceId": "09-metagenomics-host-microbiome-interaction",
+  "sourcePackage": "09 宏基因组与微生物组",
+  "group": "宏基因组与微生物组",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "09 宏基因组与微生物组",
+  "sourceHash": "1c58e102c8cec1e42ef4be9fff4acd1bf38542a511e1c15e2a381ea2c865ef8c"
+}

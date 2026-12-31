@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "slug": "bio-chemo-scaffold-analysis",
+  "upstreamRepo": "GPTomics/bioSkills",
+  "upstreamRepoUrl": "https://github.com/GPTomics/bioSkills",
+  "upstreamCommit": "d91ed3d563019e649dc854c56ccd62551359488a",
+  "sourcePath": "bioSkills-d91ed3d563019e649dc854c56ccd62551359488a/chemoinformatics/scaffold-analysis",
+  "license": "MIT",
+  "sourceLicenseDeclared": "",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": true,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T00:00:00.000Z",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "bio-scaffold-analysis",
+    "descriptionSha256": "5424be2d938211bd3680511aa0dc1e7fa08bd5a2bc022f4246f9820013778d1a",
+    "descriptionLength": 456
+  },
+  "dependencies": {
+    "files": [],
+    "requirements": [],
+    "pythonImports": [
+      "pandas",
+      "rdkit"
+    ]
+  },
+  "sourceArchive": {
+    "url": "https://codeload.github.com/GPTomics/bioSkills/zip/d91ed3d563019e649dc854c56ccd62551359488a",
+    "sha256": "e5bd378770f3738c12260a286a3474bd97c41e4dfab0790eee21631e7818016f",
+    "bytes": 7944515,
+    "repositoryLicenseFile": {
+      "path": "LICENSE",
+      "sha256": "b6438355ac356d6b2dad8a3a0fafa76d5b8d371ee5fb457d97811132899b986f",
+      "bytes": 1065
+    }
+  },
+  "g9": {
+    "focusGroup": "药理与毒理",
+    "curation": "high-value medical/life-science workflow; writing, presentation, job-search, fake-data and generic-assistant skills excluded",
+    "fileCounts": {
+      "python": 1,
+      "r": 0,
+      "shell": 0
+    },
+    "totalBytes": 22815
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "06e009c2ddefdb6c85cb123a5fa58d22ef604b619b4aa76c1553dd3e86a1d879",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "06e009c2ddefdb6c85cb123a5fa58d22ef604b619b4aa76c1553dd3e86a1d879",
+        "bytes": 16515
+      }
+    ]
+  },
+  "verification": {
+    "asOf": "2026-10-22",
+    "level": "dependency-blocked",
+    "evidenceKind": "cli-help-only",
+    "workflowPassed": false,
+    "pythonFileCount": 1,
+    "compileFailureCount": 0,
+    "helpStatus": "dependency-blocked",
+    "note": "Static import, Python syntax and CLI help smoke only; end-to-end scientific workflow execution was not verified."
+  }
+}

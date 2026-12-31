@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-ribomsqc",
+  "catalogNumber": "SOMA-SK-0573",
+  "sourceId": "nfcore-ribomsqc",
+  "sourcePackage": "08 代谢组学",
+  "group": "代谢组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "08 代谢组学",
+  "sourceHash": "4c6d5c44506bb00d72425e09382fdf97d22ba9074587614c32e2b575c7dae896"
+}

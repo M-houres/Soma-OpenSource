@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "slug": "biomedical-search-strategy-builder",
+  "upstreamRepo": "aipoch/skills",
+  "upstreamRepoUrl": "https://github.com/aipoch/skills",
+  "upstreamCommit": "686e09dfdb45d9fa1a08664f06bb93769b3c9d91",
+  "sourcePath": "medical-research-skills-686e09dfdb45d9fa1a08664f06bb93769b3c9d91/awesome-med-research-skills/Evidence Insight/biomedical-search-strategy-builder",
+  "license": "MIT",
+  "sourceLicenseDeclared": "MIT",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T00:00:00Z",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "biomedical-search-strategy-builder",
+    "descriptionSha256": "730324ad894a37e44c9391cd64a7d2ad324ce49bbfc6ae7dfc72ca8f72576ecb",
+    "descriptionLength": 476
+  },
+  "dependencies": {
+    "files": [
+      "requirements.txt"
+    ],
+    "requirements": [
+      "dataclasses",
+      "requests"
+    ],
+    "pythonImports": []
+  },
+  "sourceArchive": {
+    "url": "https://codeload.github.com/aipoch/skills/zip/686e09dfdb45d9fa1a08664f06bb93769b3c9d91",
+    "sha256": "847db735adb10b05a16fdfd9490dbd2e0216621ba8616b1ce6569095707c21f5",
+    "bytes": 296229686,
+    "repositoryLicenseFile": {
+      "path": "LICENSE",
+      "sha256": "92cd32f3b4857f97a3ad6bf276c42dea2e93fd2bb714b08d75a558c9f215f596",
+      "bytes": 1063
+    }
+  },
+  "g9": {
+    "focusGroup": "文献与证据",
+    "curation": "high-value medical/life-science workflow; writing, presentation, job-search, fake-data and generic-assistant skills excluded",
+    "fileCounts": {
+      "python": 1,
+      "r": 0,
+      "shell": 0
+    },
+    "totalBytes": 42858
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "ddb825c5ba1cf79b37ae97f0df368b244df766e19ca660c52daccb058c3063b3",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "ddb825c5ba1cf79b37ae97f0df368b244df766e19ca660c52daccb058c3063b3",
+        "bytes": 8259
+      }
+    ]
+  },
+  "verification": {
+    "recordedAt": "2026-10-22T00:00:00Z",
+    "workflowPassed": false,
+    "executionStatus": "syntax-ok",
+    "python": {
+      "fileCount": 1,
+      "runtimeAvailable": true,
+      "smokeStatus": "syntax-ok",
+      "reportedSmokeStatus": "syntax-ok",
+      "helpStatus": "help-ok",
+      "evidenceKind": "cli-help-only"
+    },
+    "r": {
+      "fileCount": 0,
+      "runtimeAvailable": false,
+      "executed": false,
+      "note": null
+    },
+    "shell": {
+      "fileCount": 0,
+      "executed": false
+    },
+    "note": "A successful help or syntax check is not a passed scientific workflow."
+  },
+  "somaAudit": {
+    "upstreamEvalReportDisposition": "moved-to-audit-evidence",
+    "reason": "Upstream report claimed Production Ready/deployable=true while PROVENANCE.workflowPassed=false",
+    "movedTo": "resources/skill-audit-evidence/upstream-eval-reports/biomedical-search-strategy-builder/eval_report_biomedical-search-strategy-builder_result.json",
+    "movedAt": "2026-10-22"
+  }
+}

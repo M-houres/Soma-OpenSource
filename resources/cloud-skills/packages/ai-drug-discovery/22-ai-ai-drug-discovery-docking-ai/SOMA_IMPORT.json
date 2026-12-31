@@ -1,0 +1,11 @@
+{
+  "skillId": "22-ai-ai-drug-discovery-docking-ai",
+  "catalogNumber": "SOMA-SK-0662",
+  "sourceId": "22-ai-ai-drug-discovery-docking-ai",
+  "sourcePackage": "22 AI药物发现",
+  "group": "AI 药物发现",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "22 AI药物发现",
+  "sourceHash": "44a5c9e9a517ee0e758dc536022ff22153a9d77a7eaa091905ca1f5561214c35"
+}

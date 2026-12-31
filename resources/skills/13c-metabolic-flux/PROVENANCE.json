@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "13c-metabolic-flux",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/13c-metabolic-flux",
+  "license": "MIT",
+  "sourceLicenseDeclared": "MIT",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "13c-metabolic-flux",
+    "descriptionSha256": "4527f58161b1e393c528cc3ba9d1bc7593cfba327eaa963f0677150f260f9ab4",
+    "descriptionLength": 528
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "0e8f3471553e4d41306b16c670ff1b111ba045b6d1657e84a29cc1a1b699a934",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "0e8f3471553e4d41306b16c670ff1b111ba045b6d1657e84a29cc1a1b699a934",
+        "bytes": 13397
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false
+}

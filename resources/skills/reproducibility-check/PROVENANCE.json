@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "slug": "reproducibility-check",
+  "provenanceKind": "soma-original",
+  "upstreamRepo": "M-houres/Soma",
+  "upstreamRepoUrl": "https://github.com/M-houres/Soma",
+  "upstreamCommit": "36c92688066f695cc4b17a0e4b3934c25674fd14",
+  "sourcePath": "resources/skills/reproducibility-check",
+  "license": "Apache-2.0",
+  "sourceLicenseDeclared": "Apache-2.0",
+  "rootRepositoryLicense": "Apache-2.0",
+  "licenseFallback": false,
+  "licenseFiles": [
+    "LICENSE"
+  ],
+  "importedAt": "2026-11-14T00:00:00+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "reproducibility-check",
+    "descriptionSha256": "088238c4671e5a860bcbe19c44be1a559c693245a1c2a5cc59f5e565ed64ee9b",
+    "descriptionLength": 48
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "ee7defd4de12ddebe84ebd836c2cc01b5d493745a4832da822f4e1840fa821c3",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "ee7defd4de12ddebe84ebd836c2cc01b5d493745a4832da822f4e1840fa821c3",
+        "bytes": 4514
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false,
+  "references": [],
+  "verification": {
+    "asOf": "2026-11-14",
+    "level": "workflow-verified",
+    "evidenceKind": "windows-real-workflow",
+    "workflowPassed": true,
+    "checksPassed": 11,
+    "checksFailed": 0,
+    "environment": "Windows 10.0.22631; Python 3.10.11; standard library only",
+    "evidencePath": "docs/evidence/Soma_Reproducibility_Check_20261114.md",
+    "machineReadableEvidencePath": "resources/skill-audit-evidence/workflows/2026-11-14/reproducibility-check/reproducibility-check.json",
+    "workflowSmoke": "python scripts/reproducibility_check.py --help",
+    "note": "Two isolated runs of the bundled deterministic example produced identical declared outputs; verifies execution and output identity, not scientific correctness."
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "skillId": "04-transcriptomics-tf-activity-inference",
+  "catalogNumber": "SOMA-SK-0367",
+  "sourceId": "04-transcriptomics-tf-activity-inference",
+  "sourcePackage": "04 转录组学",
+  "group": "转录组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "04 转录组学",
+  "sourceHash": "ff7a334301b540b3269a7912f6137df45ee5d22d473ce821b1779436ff456d8c"
+}

@@ -1,0 +1,12 @@
+{
+  "skillId": "microbiology-edna-metabarcoding",
+  "catalogNumber": "SOMA-SK-0738",
+  "sourceId": "microbiology-edna-metabarcoding",
+  "legacyId": "codar-metagenomics-microbiome-skill-710fd81db85a",
+  "sourcePackage": "09 宏基因组与微生物组",
+  "group": "宏基因组与微生物组",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "09 宏基因组与微生物组",
+  "sourceHash": "a5bad3883913bcf45db1a62758ba8d5e693c19057938a6da9f20db8f22e72624"
+}

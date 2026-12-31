@@ -1,0 +1,11 @@
+{
+  "skillId": "01-genome-reads-trimming",
+  "catalogNumber": "SOMA-SK-0136",
+  "sourceId": "01-genome-reads-trimming",
+  "sourcePackage": "01 基因组学",
+  "group": "测序质控",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "01 基因组学",
+  "sourceHash": "40367b54a84254c441d6743ff67d907ef847c6aadf657817ef6c235ce869323c"
+}

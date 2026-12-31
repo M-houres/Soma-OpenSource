@@ -1,0 +1,11 @@
+{
+  "skillId": "02-population-genetics-phylogenetic-analysis",
+  "catalogNumber": "SOMA-SK-0287",
+  "sourceId": "02-population-genetics-phylogenetic-analysis",
+  "sourcePackage": "02 群体遗传学",
+  "group": "比较基因组与进化",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "02 群体遗传学",
+  "sourceHash": "3ab8713edda7c0c298e9251acfc3ffa68f460ace6e6c4109ff170f54b330e6b4"
+}

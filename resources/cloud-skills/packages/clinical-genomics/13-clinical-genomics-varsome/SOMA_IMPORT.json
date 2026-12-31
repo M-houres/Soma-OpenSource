@@ -1,0 +1,11 @@
+{
+  "skillId": "13-clinical-genomics-varsome",
+  "catalogNumber": "SOMA-SK-0931",
+  "sourceId": "13-clinical-genomics-varsome",
+  "sourcePackage": "13 临床基因组学",
+  "group": "临床基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "13 临床基因组学",
+  "sourceHash": "2cec89ed7fba1809a4038056791c7f98b14459546a968233debbb10520b2e071"
+}

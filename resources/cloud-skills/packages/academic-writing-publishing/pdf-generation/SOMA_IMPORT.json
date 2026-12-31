@@ -1,0 +1,11 @@
+{
+  "skillId": "pdf-generation",
+  "catalogNumber": "SOMA-SK-1059",
+  "sourceId": "pdf-generation",
+  "sourcePackage": "OpenScience",
+  "group": "学术写作与投稿",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "OpenScience",
+  "sourceHash": "e0a5fd7030a813d3e3625a761a343716f9aa735a6f78c35a82abdd6b1a04145b"
+}

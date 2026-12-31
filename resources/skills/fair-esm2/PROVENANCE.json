@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "slug": "fair-esm2",
+  "provenanceKind": "bundled-inherited",
+  "upstreamRepo": "M-houres/Soma",
+  "upstreamRepoUrl": "https://github.com/M-houres/Soma",
+  "upstreamCommit": "36c92688066f695cc4b17a0e4b3934c25674fd14",
+  "sourcePath": "bundled/fair-esm2",
+  "license": "Apache-2.0",
+  "sourceLicenseDeclared": "Apache-2.0",
+  "rootRepositoryLicense": null,
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T09:40:00+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "fair-esm2",
+    "descriptionSha256": "6ba914ef36ec10c8ebac50b9859a007aaab2514d80388cefe274db1a55895c53",
+    "descriptionLength": 25
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "8e135828ee23d8968290836d3eab95257c89d812a493a3c17245238b1af4d29a",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "8e135828ee23d8968290836d3eab95257c89d812a493a3c17245238b1af4d29a",
+        "bytes": 6455
+      }
+    ]
+  },
+  "verification": {
+    "asOf": "2026-10-22",
+    "level": "reference-only",
+    "evidenceKind": "bundled-inherited",
+    "workflowPassed": false,
+    "note": "Inherited from the Soma/Open-Science bundled skill set. No upstream commit binding or end-to-end workflow was recorded in this workspace."
+  },
+  "originalUpstreamRepo": "aipoch/open-science",
+  "upstreamKind": "soma-bundled"
+}

@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-genomicrelatedness",
+  "catalogNumber": "SOMA-SK-0228",
+  "sourceId": "nfcore-genomicrelatedness",
+  "sourcePackage": "02 群体遗传学",
+  "group": "群体遗传学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "02 群体遗传学",
+  "sourceHash": "1328b64a0a31ecf2a0ddaaa683cf8183ccfbc137c0c8c68f21a14243616ef19d"
+}

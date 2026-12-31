@@ -1,0 +1,11 @@
+{
+  "skillId": "15-liquid-biopsy-cancer-origin-prediction",
+  "catalogNumber": "SOMA-SK-0959",
+  "sourceId": "15-liquid-biopsy-cancer-origin-prediction",
+  "sourcePackage": "15 液体活检",
+  "group": "液体活检",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "15 液体活检",
+  "sourceHash": "d76977f95fdb65ecd4d58658e001245cc35be3e79f17cc9f323d62e325dd1289"
+}

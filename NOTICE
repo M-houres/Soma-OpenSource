@@ -1,0 +1,20 @@
+Soma
+Copyright 2026 AIPOCH
+
+This distribution is based on AIPOCH Open-Science
+(https://github.com/aipoch/open-science), which is licensed under the Apache License,
+Version 2.0, and includes modifications and additional original work by the Soma project.
+
+Soma's own source code, documentation, and Soma-owned Skill content are provided under the
+Apache License, Version 2.0. The historical owner declaration for Soma-owned Skills and the
+open-source relicense decision are recorded in:
+
+  docs/open-source/skill-license-decisions-20261231.csv
+
+Third-party software, third-party Skill content, and other bundled third-party works remain
+under their own licenses. See:
+
+  THIRD_PARTY_NOTICES.md
+  docs/open-source/LICENSE_SCOPE.md
+
+The Soma name, logo, and other brand identifiers are not licensed under Apache-2.0.

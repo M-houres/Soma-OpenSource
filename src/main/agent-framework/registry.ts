@@ -1,0 +1,29 @@
+import { SOMA_RELEASE_AGENT_FRAMEWORKS, type AgentFrameworkId } from '../../shared/settings'
+import { claudeCodeFramework } from './claude-code'
+import { codeBuddyFramework } from './codebuddy'
+import { codexFramework } from './codex'
+import { opencodeFramework } from './opencode'
+import { somaAgentFramework } from './soma-agent'
+import type { AgentFramework } from './types'
+
+const FRAMEWORKS: Record<AgentFrameworkId, AgentFramework> = {
+  'claude-code': claudeCodeFramework,
+  opencode: opencodeFramework,
+  codex: codexFramework,
+  codebuddy: codeBuddyFramework,
+  'soma-agent': somaAgentFramework
+}
+
+// Fallback for settings documents created before framework selection was persisted.
+export const DEFAULT_AGENT_FRAMEWORK_ID: AgentFrameworkId = 'claude-code'
+
+// Resolves a framework by id for the runtime/settings; ids come from a fixed union so this is total.
+export const getAgentFramework = (id: AgentFrameworkId): AgentFramework => FRAMEWORKS[id]
+
+// Lists every registered framework for Settings and runtime capability projection.
+export const listAgentFrameworks = (): AgentFramework[] => Object.values(FRAMEWORKS)
+
+// The release surface. Internal frameworks remain registered above for development and support
+// diagnostics, but callers that project Settings or route sessions use this narrower list.
+export const listReleasedAgentFrameworks = (): AgentFramework[] =>
+  SOMA_RELEASE_AGENT_FRAMEWORKS.map((id) => FRAMEWORKS[id])

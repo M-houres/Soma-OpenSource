@@ -1,0 +1,11 @@
+{
+  "skillId": "base-editing-design-scaffold-replace",
+  "catalogNumber": "SOMA-SK-0684",
+  "sourceId": "base-editing-design-scaffold-replace",
+  "sourcePackage": "26 合成生物学",
+  "group": "合成生物学与基因编辑",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "26 合成生物学",
+  "sourceHash": "6e47741bc56daed83ffc229fc0a742311ee4c081230cb7a9102ec17f8b06069e"
+}

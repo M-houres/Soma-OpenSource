@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "slug": "network-meta-analysis",
+  "provenanceKind": "soma-original",
+  "upstreamRepo": "M-houres/Soma",
+  "upstreamRepoUrl": "https://github.com/M-houres/Soma",
+  "upstreamCommit": "36c92688066f695cc4b17a0e4b3934c25674fd14",
+  "sourcePath": "resources/skills/network-meta-analysis",
+  "license": "Apache-2.0",
+  "sourceLicenseDeclared": "Apache-2.0",
+  "rootRepositoryLicense": "Apache-2.0",
+  "licenseFallback": false,
+  "licenseFiles": [
+    "LICENSE"
+  ],
+  "importedAt": "2026-11-14T00:00:00+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "network-meta-analysis",
+    "descriptionSha256": "60491a749640a22e469d1f9dab4279a425d54d89275e702837821bad6078d80e",
+    "descriptionLength": 37
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "d47709b39be46d209956d93e63df3b3adb1a4dad48d5ee1411a732afa42d84e3",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "d47709b39be46d209956d93e63df3b3adb1a4dad48d5ee1411a732afa42d84e3",
+        "bytes": 2577
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false,
+  "references": [
+    {
+      "name": "netmeta",
+      "url": "https://github.com/guido-s/netmeta",
+      "license": "GPL-2.0"
+    },
+    {
+      "name": "metafor",
+      "url": "https://github.com/wviechtb/metafor",
+      "license": "GPL-2.0"
+    }
+  ],
+  "verification": {
+    "asOf": "2026-11-14",
+    "level": "syntax-ok",
+    "evidenceKind": "soma-original",
+    "workflowPassed": false,
+    "note": "Soma-authored first-batch Skill. Structure and frontmatter validated; end-to-end workflow not yet executed."
+  }
+}

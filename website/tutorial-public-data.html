@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>公共数据挖掘：从问题到可复核结论 · Soma 教程</title>
+  <meta name="description" content="以 GEO、NHANES、ClinicalTrials.gov 和 PubMed 为例，学习公共数据来源选择、版本、质控、分析与结论边界。" />
+  <meta name="author" content="Soma" />
+  <meta name="theme-color" content="#fbfbf9" />
+  <meta name="soma:catalog" content="canonical=1072;userSelectable=1068;preinstalled=25;local=590;cloud=482;installable=1047;groups=37" />
+  <link rel="canonical" href="https://soma.restin.top/tutorial-public-data.html" />
+  <link rel="alternate" type="text/plain" href="https://soma.restin.top/llms.txt" title="Soma LLM index" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="assets/site.css?v=20261212al" />
+  <link rel="stylesheet" href="assets/site-v4.css?v=20261212al" />
+  <link rel="stylesheet" href="assets/site-v7.css?v=20261212al" />
+  <link rel="stylesheet" href="assets/aipoch-shared.css?v=20261212al" />
+  <link rel="stylesheet" href="assets/editorial-aipoch.css?v=20261212al" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Soma" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:title" content="公共数据挖掘：从问题到可复核结论 · Soma 教程" />
+  <meta property="og:description" content="以 GEO、NHANES、ClinicalTrials.gov 和 PubMed 为例，学习公共数据来源选择、版本、质控、分析与结论边界。" />
+  <meta property="og:url" content="https://soma.restin.top/tutorial-public-data.html" />
+  <meta property="og:image" content="https://soma.restin.top/assets/screenshots/new-research-1440.webp?v=20261119j" />
+  <meta property="og:image:alt" content="Soma 本地科研工作台界面" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="公共数据挖掘：从问题到可复核结论 · Soma 教程" />
+  <meta name="twitter:description" content="以 GEO、NHANES、ClinicalTrials.gov 和 PubMed 为例，学习公共数据来源选择、版本、质控、分析与结论边界。" />
+  <meta name="twitter:image" content="https://soma.restin.top/assets/screenshots/new-research-1440.webp?v=20261119j" />
+  <meta name="twitter:image:alt" content="Soma 本地科研工作台界面" />
+  <meta property="article:modified_time" content="2026-12-27T17:59:05.701Z" />
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://soma.restin.top/#organization",
+      "name": "Soma",
+      "legalName": "西安市高新区格物致知广告部（个体工商户）",
+      "url": "https://soma.restin.top/",
+      "logo": "https://soma.restin.top/assets/logo-mark.svg",
+      "email": "mailto:1036395054@qq.com",
+      "description": "Soma 是面向生命医学研究的本地 AI 科研工作台，帮助研究者从问题、文献和公共数据出发，完成分析、核对结果并保留可复现过程。",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "CN",
+        "addressRegion": "陕西省",
+        "addressLocality": "西安市",
+        "streetAddress": "高新区丈八街办枫林路2号创新数码时空A211室"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "mailto:1036395054@qq.com",
+        "availableLanguage": [
+          "zh-CN"
+        ]
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://soma.restin.top/#website",
+      "url": "https://soma.restin.top/",
+      "name": "Soma",
+      "inLanguage": "zh-CN",
+      "publisher": {
+        "@id": "https://soma.restin.top/#organization"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://soma.restin.top/#software",
+      "name": "Soma",
+      "alternateName": "Soma AI for Science Workbench",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "Biomedical research",
+      "operatingSystem": "Windows 10, Windows 11",
+      "softwareVersion": "4.6.20",
+      "url": "https://soma.restin.top/",
+      "downloadUrl": "https://soma.restin.top/app/stable/releases/4.6.20/90ae3c29592c6c65/Soma-4.6.20-win-x64-setup.exe",
+      "image": "https://soma.restin.top/assets/screenshots/new-research-1440.webp?v=20261119j",
+      "inLanguage": "zh-CN",
+      "description": "面向生物医学研究的本地科研工作台，支持文献与公共数据检索、研究设计、生信分析、结果核对和可复现记录。",
+      "featureList": [
+        "公共数据检索与版本核对",
+        "单细胞与空间转录组分析",
+        "生存分析与统计复核",
+        "文献综述与证据整理",
+        "本机执行与运行记录"
+      ],
+      "publisher": {
+        "@id": "https://soma.restin.top/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://soma.restin.top/tutorial-public-data.html#webpage",
+      "url": "https://soma.restin.top/tutorial-public-data.html",
+      "name": "公共数据挖掘：从问题到可复核结论 · Soma 教程",
+      "description": "以 GEO、NHANES、ClinicalTrials.gov 和 PubMed 为例，学习公共数据来源选择、版本、质控、分析与结论边界。",
+      "inLanguage": "zh-CN",
+      "isPartOf": {
+        "@id": "https://soma.restin.top/#website"
+      },
+      "about": {
+        "@id": "https://soma.restin.top/#software"
+      },
+      "publisher": {
+        "@id": "https://soma.restin.top/#organization"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://soma.restin.top/assets/screenshots/new-research-1440.webp?v=20261119j",
+        "caption": "Soma 本地科研工作台界面"
+      },
+      "dateModified": "2026-12-27T17:59:05.701Z",
+      "mainEntity": {
+        "@id": "https://soma.restin.top/tutorial-public-data.html#article"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://soma.restin.top/tutorial-public-data.html#article",
+      "headline": "公共数据挖掘：从问题到可复核结论",
+      "description": "以 GEO、NHANES、ClinicalTrials.gov 和 PubMed 为例，学习公共数据来源选择、版本、质控、分析与结论边界。",
+      "image": "https://soma.restin.top/assets/screenshots/new-research-1440.webp?v=20261119j",
+      "inLanguage": "zh-CN",
+      "isPartOf": {
+        "@id": "https://soma.restin.top/#website"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://soma.restin.top/tutorial-public-data.html#webpage"
+      },
+      "author": {
+        "@id": "https://soma.restin.top/#organization"
+      },
+      "publisher": {
+        "@id": "https://soma.restin.top/#organization"
+      },
+      "dateModified": "2026-12-27T17:59:05.701Z"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://soma.restin.top/tutorial-public-data.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首页",
+          "item": "https://soma.restin.top/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "教程",
+          "item": "https://soma.restin.top/tutorials.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "公共数据挖掘：从问题到可复核结论",
+          "item": "https://soma.restin.top/tutorial-public-data.html"
+        }
+      ]
+    }
+  ]
+}</script>
+</head>
+<body class="tutorial-detail-page editorial-aipoch aipoch-site">
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="index.html" aria-label="Soma 首页">
+        <img src="assets/logo-mark.svg" alt="" width="30" height="30" />
+        <span>Soma</span>
+      </a>
+      <nav class="nav" aria-label="主导航"><a class="nav-link" href="index.html">产品</a><a class="nav-link" href="research-cases.html">案例</a><a class="nav-link" href="skills.html">技能库</a><a class="nav-link" href="databases.html">科研数据</a><a class="nav-link" href="docs.html">指南</a></nav>
+      <div class="topbar-actions">
+        <a class="btn btn-ink btn-sm nav-download" href="https://soma.restin.top/app/stable/releases/4.6.20/90ae3c29592c6c65/Soma-4.6.20-win-x64-setup.exe?src=website" data-soma-installer-link="win-x64">下载 Soma</a>
+        <button class="icon-btn menu-btn" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="打开菜单"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" data-menu-panel aria-label="移动端导航">
+      <a href="index.html">产品</a><a href="research-cases.html">案例</a><a href="skills.html">技能库</a><a href="databases.html">科研数据</a><a href="docs.html">指南</a>
+    </nav>
+  </header>
+  <main id="main">
+<section class="tutorial-detail-hero"><div class="wrap tutorial-detail-hero-grid"><div class="tutorial-detail-copy"><a class="tutorial-back" href="tutorials.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg> 返回教程中心</a><span class="kicker">路径 02 / 公共数据挖掘</span><h1>公开数据很多<br>能回答问题的没有那么多。</h1><p>公共数据挖掘先要证明这份数据能回答当前问题，再把版本、质控、缺失和分析步骤完整留下。下载速度放在后面。</p></div><div class="tutorial-detail-meta"><div><span>预计用时</span><b>35 分钟</b></div><div><span>难度</span><b>入门</b></div><div><span>课程形式</span><b>步骤 + 图示 + 检查表</b></div></div></div></section>
+<div class="wrap tutorial-detail-layout"><aside class="tutorial-toc" aria-label="课程目录"><span>本页目录</span><a href="#question"><span>01</span>先把问题变成可检验的句子</a><a href="#source"><span>02</span>按问题选来源</a><a href="#version"><span>03</span>固定数据版本与获取范围</a><a href="#quality"><span>04</span>质控通过，分析才能继续</a><a href="#analysis"><span>05</span>把分析和问题一一对应</a><a href="#conclusion"><span>06</span>把结论留在证据允许的范围内</a></aside><article class="tutorial-article"><div class="doc-table"><div><b>本课目标</b><span>把一句模糊的公共数据想法，改写成有来源、有变量、有边界、可被检查的研究问题。</span></div><div><b>开始前准备</b><span>已完成第一次 Soma 研究；知道目标数据库的名称或数据集编号；准备好记录版本、纳排标准和缺失处理规则</span></div><div><b>完成后交付</b><span>一份问题定义、数据来源与版本、样本纳排、质控结果、分析记录和证据边界说明。</span></div><div><b>失败时先检查</b><span>关键变量是否真的存在；样本量与时间范围是否足够；权重、批次或平台信息是否遗漏；结论是否超过观察性数据能支持的范围</span></div></div>
+<div class="tutorial-prompt"><span>本课第一个可复制提示词</span><code>在 [人群/样本] 中，[暴露或分组] 与 [主要结局] 是否相关？控制 [关键混杂]；数据来源限定为 [数据库/数据集编号]；输出效应量、置信区间、样本量、纳排标准和运行记录。</code></div><section class="tutorial-section" id="question"><span class="tutorial-section-index">01</span><h2>先把问题变成可检验的句子</h2><p>把“研究某个病”改写为“在某个人群或样本中，比较暴露/分组与某个结局的关系，并说明时间范围和混杂因素”。问题越具体，越容易判断数据是否够用。</p>
+<div class="tutorial-prompt"><span>问题模板</span><code>在 [人群/样本] 中，[暴露或分组] 与 [主要结局] 是否相关？需要控制 [关键混杂]；数据来源限定为 [数据库/数据集编号]；输出关联估计、置信区间、样本量和分析记录。</code></div>
+<div class="callout warning"><b>先排除不可能</b><p>如果数据没有关键变量、样本量不足、随访时间不够，或者结局定义与你的问题不一致，再复杂的模型也不能补救。此时先停下来，换问题或换数据。</p></div></section><section class="tutorial-section" id="source"><span class="tutorial-section-index">02</span><h2>按问题选来源</h2><p>Soma 已接入文献、临床试验、基因组、组学、结构和通用研究来源。能选到某个数据库，不代表你已有访问权限，也不代表它适合当前研究设计。</p>
+<div class="doc-table"><div><b>PubMed</b><span>适合文献检索、背景问题和方法线索；不直接提供患者级分析数据。</span></div><div><b>ClinicalTrials.gov</b><span>适合查注册试验、设计、终点、状态和结果；注册记录不等于完整原始数据。</span></div><div><b>GEO</b><span>适合公开表达数据与部分组学数据；必须核对样本分组、平台、批次和版本。</span></div><div><b>NHANES</b><span>适合横断面调查与复杂抽样分析；要按周期、权重和变量定义处理。</span></div></div>
+<div class="doc-table"><div><b>选来源</b><span>按研究问题选择 GEO、TCGA、NHANES 等来源；访问要求由来源方决定。</span></div><div><b>看权限</b><span>公开直取、需要账号、申请后使用和订阅付费会分开提示。</span></div><div><b>留记录</b><span>数据集编号、检索条件、下载时间和文件位置进入研究记录。</span></div></div>
+<div class="doc-table"><div><b>选方法</b><span>从技能市场选择与设计匹配的分析技能。</span></div><div><b>依赖技能</b><span>安装技能时，依赖项随包准备，本地状态变为已下载。</span></div><div><b>数据边界</b><span>技能只说明怎么做；真实数据仍来自数据库、公开下载或本地文件。</span></div></div></section><section class="tutorial-section" id="version"><span class="tutorial-section-index">03</span><h2>固定数据版本与获取范围</h2><p>同一数据集可能有多个版本、补充文件和修订记录。记录数据集编号、版本日期、下载文件、样本或记录范围，以及任何筛选条件。不要让“最新版”成为一个无法复现的模糊描述。</p>
+<ul class="check-list"><li>数据集编号和来源链接写清楚。</li><li>版本、下载日期和文件大小可回查。</li><li>纳排标准与最终样本量一致。</li><li>分析只使用声明过的变量和分组。</li><li>第三方许可或访问限制已经确认。</li></ul></section><section class="tutorial-section" id="quality"><span class="tutorial-section-index">04</span><h2>质控通过，分析才能继续</h2><p>先看缺失、异常、批次、重复样本和分组不平衡，再看分布和敏感性。对于调查数据，还要确认权重、分层和设计变量；对于组学数据，还要检查平台、注释版本和样本对应关系。</p>
+<div class="doc-table"><div><b>缺失</b><span>缺失比例、缺失机制和是否影响关键结局</span></div><div><b>异常</b><span>超出范围、单位错误、重复记录和不可能值</span></div><div><b>批次</b><span>处理时间、平台、中心或测序批次是否与分组混杂</span></div><div><b>敏感性</b><span>排除异常或改变合理假设后，主要结果是否还成立</span></div></div></section><section class="tutorial-section" id="analysis"><span class="tutorial-section-index">05</span><h2>把分析和问题一一对应</h2><p>描述性统计回答样本是什么，关联分析回答变量之间是否一起变化，预测模型回答能否用于新样本，因果方法还要求识别假设。不要用同一种回归替代所有问题。</p>
+<ol class="doc-steps"><li><b>先描述样本。</b><span>分组、基线特征、缺失和主要结局分布。</span></li><li><b>再估关联。</b><span>同时报告效应量、置信区间、样本量和 p 值。</span></li><li><b>做敏感性分析。</b><span>换合理定义、排除异常或调整关键混杂后复核。</span></li><li><b>保留运行记录。</b><span>参数、版本、失败尝试和最终结果都能回到原处。</span></li></ol></section><section class="tutorial-section" id="conclusion"><span class="tutorial-section-index">06</span><h2>把结论留在证据允许的范围内</h2><p>公开数据往往只能支持关联、描述或假设生成。要写因果结论，必须额外满足设计、时间和混杂控制等条件。数据库中的字段定义、模型预测和统计关联，都要与临床事实分开。</p>
+<div class="callout"><b>一个可复核的结尾</b><p>“在本次纳入的 X 个样本中，A 与 B 呈正相关（效应量与置信区间），调整列出的混杂后方向一致；由于数据为观察性来源，不能据此推断因果，也不能直接用于临床决策。”</p></div></section><div class="tutorial-next"><span class="kicker">继续学习</span><h2>把方法放进一次真实研究。</h2><p>读完不等于跑通。回到 Soma 新建一个只读小任务，按本页检查表确认数据、步骤和结果都能回看。</p><div class="cta-actions"><a class="btn btn-ink" href="https://soma.restin.top/app/stable/releases/4.6.20/90ae3c29592c6c65/Soma-4.6.20-win-x64-setup.exe?src=website" data-soma-installer-link="win-x64">获取 Soma <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="text-link" href="tutorials.html">查看其他课程 <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div></article></div></main>
+  <footer class="footer aipoch-footer">
+  <div class="af-wrap">
+    <div class="af-main">
+      <div class="af-brand-column">
+        <a class="af-brand" href="index.html" aria-label="Soma 首页">
+          <img src="assets/logo-mark.svg" alt="" width="34" height="34" />
+          <span>Soma</span>
+        </a>
+        <p class="af-brand-copy">面向生命医学研究的本地 AI 科研工作台。研究问题、技能、数据与结果记录放在同一条可复核路径里。</p>
+        <a class="af-contact" href="mailto:1036395054@qq.com">支持与反馈 · 1036395054@qq.com</a>
+      </div>
+      <nav class="af-column" aria-label="产品">
+        <span class="af-column-label">产品</span>
+        <a href="index.html">Soma 工作台</a>
+        <a href="skills.html">科研技能</a>
+        <a href="databases.html">科研数据</a>
+      </nav>
+      <nav class="af-column" aria-label="资源">
+        <span class="af-column-label">资源</span>
+        <a href="research-cases.html">研究案例</a>
+        <a href="docs.html">使用指南</a>
+        <a href="tutorials.html">教程</a>
+      </nav>
+      <nav class="af-column" aria-label="支持">
+        <span class="af-column-label">支持</span>
+        <a href="docs-install.html">安装说明</a>
+        <a href="docs-troubleshooting.html">故障处理</a>
+        <a href="integrity.html">版本与校验</a>
+        <a href="about.html">关于 Soma</a>
+      </nav>
+      <nav class="af-column" aria-label="协议">
+        <span class="af-column-label">协议</span>
+        <a href="terms.html">使用条款</a>
+        <a href="privacy.html">隐私说明</a>
+        <a href="refund.html">退款与取消</a>
+        <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">备案信息</a>
+      </nav>
+    </div>
+    <div class="af-bottom">
+      <span>© 2026 Soma · 陕ICP备2026008254号-1</span>
+      <span class="af-bottom-meta"><span>AI FOR LIFE SCIENCE RESEARCH</span><span>BUILT FOR TRACEABLE WORK</span></span>
+    </div>
+  </div>
+</footer>
+  <dialog class="compatibility-dialog" data-soma-compatibility-dialog aria-labelledby="compatibility-dialog-title">
+    <form method="dialog" class="compatibility-dialog-card">
+      <span class="kicker">系统要求</span>
+      <h2 id="compatibility-dialog-title">这台电脑无法运行当前安装包。</h2>
+      <p data-soma-compatibility-detail>当前安装包需要 Windows 10 build 19041 或更高版本、Windows 11 x64，或 Windows 11 ARM64 的 x64 模拟环境。</p>
+      <div class="compatibility-dialog-requirement"><b>支持范围</b><span>Windows 10 19041+ / Windows 11 x64 / Windows 11 ARM64 模拟运行</span></div>
+      <p class="compatibility-dialog-help">可在 Windows 的“设置 > 系统 > 关于”中核对 Windows 版本、系统类型和处理器架构。安装尚未开始，不会留下未完成的 Soma 文件。</p>
+      <button class="btn btn-ink" type="submit" data-soma-compatibility-close>知道了</button>
+    </form>
+  </dialog>
+  <script src="assets/site.js?v=20261212al" defer></script>
+  <script type="module" src="assets/windows-compatibility.js?v=20261212al"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "caseId": "egfr-protein-evidence-001",
+  "generatedAt": "2026-11-15T13:36:46.150Z",
+  "status": "passed",
+  "variables": {
+    "plddt-threshold": 70,
+    "min-resolved-fraction": 0.5
+  },
+  "grid": {
+    "plddtThresholds": [
+      50,
+      70,
+      90
+    ],
+    "coverageThresholds": [
+      0.25,
+      0.5,
+      0.75
+    ],
+    "minimumStructuresForGradeA": 2
+  },
+  "scenarioCount": 9,
+  "baseline": {
+    "scenario_id": "plddt-70-coverage-0-5",
+    "plddt_threshold": 70,
+    "minimum_coverage": 0.5,
+    "grade_a_domains": "kinase",
+    "grade_b_domains": "extracellular",
+    "grade_c_domains": "transmembrane;juxtamembrane",
+    "grade_d_domains": "signal-peptide;disordered-ctd",
+    "grade_a_count": 1,
+    "grade_b_count": 1,
+    "grade_c_count": 2,
+    "grade_d_count": 2,
+    "baseline": true
+  },
+  "gradeACountRange": {
+    "min": 0,
+    "max": 1
+  },
+  "alwaysGradeAAcrossScenarios": [],
+  "neverGradeAAcrossScenarios": [
+    "signal-peptide",
+    "extracellular",
+    "transmembrane",
+    "juxtamembrane",
+    "disordered-ctd"
+  ],
+  "maximumGradeChangesAcrossGrid": 1,
+  "interpretation": "This is a structural-evidence threshold sensitivity analysis only. It does not reclassify variants, establish pathogenicity or support clinical, treatment or target-priority conclusions."
+}

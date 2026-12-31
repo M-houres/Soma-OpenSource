@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-bacass",
+  "catalogNumber": "SOMA-SK-0715",
+  "sourceId": "nfcore-bacass",
+  "sourcePackage": "09 宏基因组与微生物组",
+  "group": "宏基因组与微生物组",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "09 宏基因组与微生物组",
+  "sourceHash": "1046533d4e824f46766707c592c00f003d5f1a3b23b776d020a098ddbf9ced59"
+}

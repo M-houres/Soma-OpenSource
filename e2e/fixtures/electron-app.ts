@@ -1,0 +1,2535 @@
+import { expect, test as base, type TestInfo } from '@playwright/test'
+import { execFile, spawn } from 'node:child_process'
+import {
+  appendFile,
+  chmod,
+  copyFile,
+  cp,
+  link,
+  mkdir,
+  mkdtemp,
+  readFile,
+  readdir,
+  rm,
+  writeFile
+} from 'node:fs/promises'
+import { tmpdir } from 'node:os'
+import { createInterface } from 'node:readline'
+import { delimiter, dirname, isAbsolute, join, relative, resolve, sep } from 'node:path'
+import { promisify } from 'node:util'
+import {
+  _electron as electron,
+  type ElectronApplication,
+  type JSHandle,
+  type Page
+} from 'playwright'
+import {
+  RuntimeResourceProfiler,
+  type RuntimeProfileResult,
+  type RuntimeResourceProfilerOptions
+} from '../../scripts/performance/runtime-resource-profiler'
+import {
+  startElectronContentTrace,
+  stopElectronContentTrace,
+  type ElectronContentTraceArtifact
+} from '../../scripts/performance/electron-content-trace'
+import { terminateProcessTree } from '../../src/main/process-tree'
+import {
+  readProcessTable,
+  readProcessTree,
+  selectProcessTree
+} from '../../scripts/performance/process-snapshot'
+import { createProjectDbClient } from '../../src/main/projects/prisma-client'
+import { NotebookRunRepository } from '../../src/main/notebook/repository'
+import { createRootNotebookLane } from '../../src/main/notebook/lane-identity'
+import type { NotebookRunRecord } from '../../src/shared/notebook'
+import { RendererFailureGate } from './renderer-failure-gate'
+import type { ConversationSkillImportApprovalRequest } from '../../src/shared/settings'
+import type { UpdateStatus } from '../../src/shared/update'
+import { prepareBrandStorageFixture } from './brand-storage-data'
+import { captureNativeQuitDialog } from './native-quit-dialog'
+import type { PackageOperationSnapshot } from '../../src/shared/session-package'
+import { createSessionFile, type PersistedChatSession } from '../../src/shared/session-persistence'
+
+const execFileAsync = promisify(execFile)
+
+const APP_ROOT = resolve(process.cwd())
+const FAKE_AGENT_PATH = resolve(APP_ROOT, 'e2e', 'fixtures', 'fake-opencode.mjs')
+const FAKE_REMOTEIT_PATH = resolve(APP_ROOT, 'e2e', 'fixtures', 'fake-remoteit.cjs')
+const FAKE_PROVIDER_NAME = 'Electron E2E provider'
+type E2eWindowMode = 'hidden' | 'normal'
+type E2eCaseNetworkAccess = 'allowed' | 'denied'
+
+const normalizeExecutablePath = (value: string): string => {
+  const absolute = resolve(value)
+  return process.platform === 'win32' ? absolute.toLowerCase() : absolute
+}
+
+type MainWindowBounds = { x: number; y: number; width: number; height: number }
+
+type MainWindowDisplay = {
+  id: number
+  label: string
+  bounds: MainWindowBounds
+  workArea: MainWindowBounds
+  scaleFactor: number
+}
+
+const electronLaunchTarget = (
+  userDataRoot: string,
+  environment: NodeJS.ProcessEnv = process.env,
+  platform: NodeJS.Platform = process.platform
+): { args: string[]; executablePath?: string } => {
+  const executablePath = environment.OPEN_SCIENCE_E2E_EXECUTABLE
+  return {
+    args: [
+      `--user-data-dir=${userDataRoot}`,
+      ...(platform === 'linux' ? ['--password-store=gnome-libsecret'] : []),
+      ...(platform === 'darwin' && !executablePath
+        ? [
+            '--use-mock-keychain',
+            '--require',
+            resolve(APP_ROOT, 'e2e/fixtures/mock-credential-identity.cjs')
+          ]
+        : []),
+      ...(executablePath
+        ? []
+        : ['--require', resolve(APP_ROOT, 'e2e/fixtures/node-runtime-preload.cjs'), APP_ROOT])
+    ],
+    ...(executablePath ? { executablePath } : {})
+  }
+}
+
+type LaunchRoots = {
+  fakeAgentBinRoot: string
+  fakeRemoteItRoot: string
+  fakeRemoteItState: string
+  storageRoot: string
+  userDataRoot: string
+  marketplaceSource?: E2eMarketplaceSource
+}
+
+type E2eMarketplaceSource = Readonly<{
+  baseUrl: string
+  keyId: string
+  publicKey: string
+}>
+
+type ShortcutModifier = 'alt' | 'control' | 'meta' | 'shift'
+
+const observeElectronFlushDiagnostics = async (
+  application: Pick<ElectronApplication, 'process' | 'evaluate'>,
+  page: Pick<Page, 'evaluate'>,
+  record: (line: string) => void
+): Promise<() => void> => {
+  const prefix = 'E2E_FLUSH '
+  const unavailable = (status: string): void =>
+    record(JSON.stringify({ timestamp: Date.now(), requestId: '', status }))
+  const stdout = application.process().stdout
+  if (!stdout) {
+    unavailable('stdout-unavailable')
+    return () => undefined
+  }
+  const reader = createInterface({ input: stdout })
+  reader.on('line', (line) => {
+    if (line.startsWith(prefix)) record(line.slice(prefix.length))
+  })
+  reader.on('error', () => unavailable('stdout-error'))
+  try {
+    // Native stdout remains observable after Playwright disconnects the main inspector.
+    await application.evaluate(({ BrowserWindow, ipcMain }, prefix) => {
+      // The test-owned pipe can close while Electron is still stopping.
+      process.stdout.on('error', () => undefined)
+      const write = (line: string): void => {
+        try {
+          process.stdout.write(line + '\n')
+        } catch {
+          /* Diagnostics must not interrupt IPC. */
+        }
+      }
+      ipcMain.on('sessions:flush-response', (_event, response) => {
+        const { requestId, status } = response ?? {}
+        if (typeof requestId === 'string' && ['completed', 'conflict', 'failed'].includes(status)) {
+          write(prefix + JSON.stringify({ timestamp: Date.now(), requestId, status }))
+        }
+      })
+      for (const window of BrowserWindow.getAllWindows()) {
+        window.webContents.on('console-message', ({ message }) => {
+          if (message.startsWith(prefix)) write(message)
+        })
+      }
+    }, prefix)
+    await page.evaluate((prefix) => {
+      window.api.sessions.onFlushRequest?.(({ requestId }) => {
+        console.info(
+          prefix + JSON.stringify({ timestamp: Date.now(), requestId, status: 'renderer-received' })
+        )
+      })
+    }, prefix)
+  } catch {
+    unavailable('observer-installation-failed')
+  }
+  return () => {
+    reader.close()
+    // readline pauses its input on close; preserve other consumers of Playwright's shared pipe.
+    if (stdout.listenerCount('data') > 0) stdout.resume()
+  }
+}
+
+// Test-owned restart recovery: choose the existing Retry action once, and only
+// after the exact flush that cancelled shutdown has acknowledged a successful save.
+const installRestartPersistenceRetry = async (
+  application: Pick<ElectronApplication, 'evaluate'>,
+  windowId: number,
+  timeoutMs: number
+): Promise<void> => {
+  await application.evaluate(
+    ({ app, BrowserWindow, ipcMain }, { windowId, timeoutMs }) => {
+      const window = BrowserWindow.fromId(windowId)
+      if (!window) throw new Error('Electron E2E restart window is unavailable.')
+      const contents = window.webContents
+      const originalSend = contents.send
+      const sendDescriptor = Object.getOwnPropertyDescriptor(contents, 'send')
+      let requestId: string | undefined
+      let status: string | undefined
+      let recovering = false
+      let settle: ((status: string) => void) | undefined
+      const responseChannel = 'sessions:flush-response'
+      const onResponse = (
+        event: Electron.IpcMainEvent,
+        response: { requestId?: string; status?: string }
+      ): void => {
+        if (event.sender !== contents || !requestId || response?.requestId !== requestId) return
+        if (!['completed', 'conflict', 'failed'].includes(response.status ?? '')) return
+        status = response.status
+        settle?.(status!)
+      }
+      const restore = (): void => {
+        if (sendDescriptor) Object.defineProperty(contents, 'send', sendDescriptor)
+        else Reflect.deleteProperty(contents, 'send')
+        ipcMain.removeListener(responseChannel, onResponse)
+        app.removeListener('will-quit', restore)
+      }
+      ipcMain.on(responseChannel, onResponse)
+      app.once('will-quit', restore)
+      Object.defineProperty(contents, 'send', {
+        configurable: true,
+        value: (channel: string, ...args: unknown[]) => {
+          const payload = args[0] as { requestId?: string; variant?: string } | undefined
+          if (channel === 'sessions:flush-request' && !recovering) {
+            requestId = payload?.requestId
+            status = undefined
+          }
+          if (
+            channel === 'window:close-confirm-request' &&
+            payload?.variant === 'persistence-failed' &&
+            payload.requestId &&
+            requestId &&
+            !recovering
+          ) {
+            recovering = true
+            const confirmationId = payload.requestId
+            const answer = (response: { ack: true } | { choice: 'retry' | 'cancel' }): void => {
+              ipcMain.emit(
+                'window:close-confirm-response',
+                { sender: contents },
+                {
+                  requestId: confirmationId,
+                  ...response
+                }
+              )
+            }
+            // Act as the test user through the existing confirmation protocol. Never forge a
+            // successful flush or a force-quit choice; the retry runs both production gates again.
+            answer({ ack: true })
+            void (async () => {
+              const result =
+                status ??
+                (await new Promise<string>((resolve) => {
+                  const timer = setTimeout(() => resolve('timeout'), timeoutMs)
+                  settle = (value) => {
+                    clearTimeout(timer)
+                    resolve(value)
+                  }
+                }))
+              settle = undefined
+              restore()
+              answer({ choice: result === 'completed' ? 'retry' : 'cancel' })
+            })()
+            return
+          }
+          return originalSend.call(contents, channel, ...args)
+        }
+      })
+    },
+    { windowId, timeoutMs }
+  )
+}
+
+type ElectronCleanupTarget = {
+  close: () => Promise<void>
+  forceClose: () => Promise<void>
+  isStopped?: () => Promise<boolean>
+}
+
+type ElectronCleanupOptions = {
+  forcedTimeoutMs: number
+  gracefulTimeoutMs: number
+  requireGraceful?: boolean
+}
+
+const settlesWithin = async (promise: Promise<void>, timeoutMs: number): Promise<boolean> =>
+  new Promise<boolean>((resolve, reject) => {
+    const timer = setTimeout(() => resolve(false), timeoutMs)
+    promise.then(
+      () => {
+        clearTimeout(timer)
+        resolve(true)
+      },
+      (error: unknown) => {
+        clearTimeout(timer)
+        reject(error)
+      }
+    )
+  })
+
+// Allow platform-specific shutdown latency while keeping each cleanup phase bounded.
+const CLEANUP_GRACEFUL_TIMEOUT_MS =
+  process.platform === 'win32' ? 30_000 : process.platform === 'darwin' ? 20_000 : 10_000
+const CLEANUP_FORCED_TIMEOUT_MS =
+  process.platform === 'win32' ? 30_000 : process.platform === 'darwin' ? 20_000 : 10_000
+// Post-shutdown filesystem work is independent of the process tree. Give every phase its own
+// bound and share one budget so a single stuck directory cannot consume the whole fixture timeout.
+const CLEANUP_PHASE_TIMEOUT_MS =
+  process.platform === 'win32' ? 45_000 : process.platform === 'darwin' ? 25_000 : 15_000
+const CLEANUP_FILESYSTEM_BUDGET_MS =
+  process.platform === 'win32' ? 120_000 : process.platform === 'darwin' ? 75_000 : 45_000
+
+const runCleanupPhase = async (
+  label: string,
+  budgetMs: number,
+  run: () => Promise<void>
+): Promise<void> => {
+  const started = performance.now()
+  let timer: NodeJS.Timeout | undefined
+  try {
+    await Promise.race([
+      run(),
+      new Promise<never>((_resolve, reject) => {
+        timer = setTimeout(
+          () => reject(new Error(`Electron E2E cleanup phase "${label}" exceeded ${budgetMs}ms.`)),
+          budgetMs
+        )
+      })
+    ])
+  } finally {
+    if (timer !== undefined) clearTimeout(timer)
+    const elapsed = Math.round(performance.now() - started)
+    if (elapsed > 5_000) process.stderr.write(`[e2e-cleanup] ${label} took ${elapsed}ms\n`)
+  }
+}
+
+const closeElectronApplicationForCleanup = async (
+  target: ElectronCleanupTarget,
+  { gracefulTimeoutMs, forcedTimeoutMs, requireGraceful = false }: ElectronCleanupOptions
+): Promise<void> => {
+  const forceCloseWithinBudget = async (): Promise<void> => {
+    if (await settlesWithin(target.forceClose(), forcedTimeoutMs)) return
+    throw new Error(`Electron E2E forced close did not finish within ${forcedTimeoutMs}ms.`)
+  }
+
+  let closeError: unknown
+  const closing = target.close().catch((error: unknown) => {
+    closeError = error
+  })
+  if (await settlesWithin(closing, gracefulTimeoutMs)) {
+    if (closeError === undefined) return
+    await forceCloseWithinBudget()
+    throw closeError
+  }
+
+  // Playwright's ElectronApplication.close() can occasionally remain pending after the app has
+  // already completed its own shutdown. Only accept that case when the owned process tree is
+  // verifiably gone; a still-running app is force-closed and still fails a graceful cleanup.
+  const stoppedBeforeForceClose = target.isStopped ? await target.isStopped() : false
+  await forceCloseWithinBudget()
+  if (closeError !== undefined) throw closeError
+  if (requireGraceful && !stoppedBeforeForceClose) {
+    throw new Error(`Electron E2E graceful close did not finish within ${gracefulTimeoutMs}ms.`)
+  }
+}
+
+type BrandState = {
+  name: string
+  packaged: boolean
+  profile: string
+  logs: string
+  title: string
+  menus: string[]
+}
+type NativeMenuProbe = {
+  anchor: { x: number | undefined; y: number | undefined; zoom: number } | null
+  shown: boolean
+  closed: boolean
+  close: () => void
+  dispose: () => void
+}
+type ElectronApp = {
+  addCleanupAudit: (audit: () => Promise<void>) => void
+  evaluateMain: <T>(fn: (electron: MainProcessElectron) => T | Promise<T>) => Promise<T>
+  captureBrandState: () => Promise<BrandState>
+  restartWithBrandFixture: (
+    mode: 'legacy' | 'legacy-config' | 'custom' | 'onboarding'
+  ) => Promise<Page>
+
+  readonly page: Page
+  getStorageRoot: () => string
+  writeSomaCommerceSession: (session: {
+    token: string
+    expiresAt: string
+    accountId?: string
+  }) => Promise<void>
+  configureNativeSaveDialog: (path: string) => Promise<void>
+  openAdditionalRenderer: () => Promise<Page>
+  readNotebookFixtureRuns: (projectId: string, sessionId: string) => Promise<NotebookRunRecord[]>
+  authenticatedWebUrl: () => Promise<string>
+  allowRendererConsoleError: (text: string) => void
+  captureMainLog: (name: string) => Promise<string>
+  captureMainWindow: () => Promise<Buffer>
+  armDelegatedHandoffCleanupSabotage: (childName: string) => Promise<void>
+  beginResourceProfile: (options?: RuntimeResourceProfilerOptions) => Promise<void>
+  capturePersistedLocaleNativeQuitDialog: () => Promise<{
+    buttons: string[]
+    detail: string
+    includesRendererCatalog: boolean
+    message: string
+  } | null>
+  completeOnboarding: () => Promise<Page>
+  routeMarketplaceRequests: (origin: string) => Promise<void>
+  configureFileBrowserFixture: () => Promise<void>
+  configureFakeAgent: (options?: {
+    crossFramework?: boolean
+    providerBaseUrl?: string
+  }) => Promise<Page>
+  configureLiveAgent: (
+    settingsPath: string,
+    model: string,
+    credentialProfile?: string
+  ) => Promise<Page>
+  createTestDirectory: (name: string) => Promise<string>
+  configureSessionPackageDialogs: (options?: { availableBytes?: number }) => Promise<string>
+  restartWithPackage: (path: string) => Promise<Page>
+  emitPackageFileOpen: (path: string) => Promise<void>
+  emitSessionPackageProgress: (snapshot: PackageOperationSnapshot) => Promise<void>
+  emitSkillImportApprovalRequest: (request: ConversationSkillImportApprovalRequest) => Promise<void>
+  emitUpdateStatus: (status: UpdateStatus) => Promise<void>
+  enableFakeRemoteIt: () => Promise<Page>
+  findOverlayIsVisible: () => Promise<boolean>
+  captureFindOverlay: () => Promise<Buffer>
+  launchSecondInstance: () => Promise<Page>
+  mainWindowState: () => Promise<{ minimized: boolean; visible: boolean }>
+  observeMainWindowMenuPopup: (offset: number) => Promise<JSHandle<NativeMenuProbe>>
+  trustSourcePreviewCertificate: (certificate: string) => Promise<void>
+  setDefaultSessionCookie: (url: string) => Promise<void>
+  readClipboardText: () => Promise<string>
+  isClipboardWritable: () => Promise<boolean>
+  markResourceProfilePhase: (phase: string) => Promise<void>
+  pressMainWindowShortcut: (key: string, modifiers: ShortcutModifier[]) => Promise<void>
+  readFakeAgentPrompts: () => Promise<
+    readonly Readonly<{ sessionId: string; role: 'main' | 'delegate'; prompt: string }>[]
+  >
+  requestMainWindowClose: () => Promise<void>
+  restoreDelegatedHandoffCleanup: (childName: string) => Promise<void>
+  emitPreviewContextMenuAtCssPoint: (point: { x: number; y: number }) => Promise<void>
+  showMainWindow: () => Promise<void>
+  restart: (options?: { resourceProfilePhase?: string }) => Promise<Page>
+  restartAfterCrash: (options?: { force?: boolean }) => Promise<Page>
+  restartWithCorruptHistoricalSessionFile: (projectId: string) => Promise<Page>
+  restartWithSessionFixture: (
+    session: PersistedChatSession,
+    notebookRuns?: NotebookRunRecord[]
+  ) => Promise<Page>
+  sabotageDelegatedHandoffCleanup: (childName: string) => Promise<void>
+  recordResourceTiming: (name: string, durationMs: number) => void
+  captureResourceTimings: (prefix?: string) => Promise<void>
+  sampleResourceProfileNow: () => Promise<void>
+  setMainWindowSize: (width: number, height: number) => Promise<void>
+  getDisplays: () => Promise<MainWindowDisplay[]>
+  getMainWindowBounds: () => Promise<MainWindowBounds>
+  getMainWindowDisplayId: () => Promise<number>
+  setMainWindowBounds: (bounds: MainWindowBounds) => Promise<void>
+  auditSourceAttachments: () => Promise<JSHandle<boolean[]>>
+  pressSourcePreviewShortcut: (
+    url: string,
+    key: string,
+    modifiers?: ShortcutModifier[]
+  ) => Promise<void>
+  setMainWindowZoomFactor: (factor: number) => Promise<void>
+  finishResourceProfile: () => Promise<RuntimeProfileResult>
+}
+
+type MainProcessElectron = {
+  ipcMain: {
+    _invokeHandlers: Map<string, (event: unknown, ...args: unknown[]) => unknown>
+  }
+}
+
+const launchEnvironment = (
+  storageRoot: string,
+  fakeAgentBinRoot?: string,
+  inheritedEnvironment: NodeJS.ProcessEnv = process.env,
+  fakeRemoteItRoot?: string,
+  windowMode: E2eWindowMode = 'hidden',
+  sessionPerformanceTrace = false,
+  caseStepDelayMs = 0,
+  marketplaceSource?: E2eMarketplaceSource,
+  caseNetworkAccess: E2eCaseNetworkAccess = 'denied'
+): Record<string, string> => {
+  const environment: Record<string, string> = {}
+
+  for (const [key, value] of Object.entries(inheritedEnvironment)) {
+    if (value !== undefined && key !== 'ELECTRON_RENDERER_URL') environment[key] = value
+  }
+
+  if (inheritedEnvironment.OPEN_SCIENCE_E2E_ISOLATE_HOME === '1') {
+    // Acceptance processes must not discover the operator's provider credentials, home files,
+    // or shared credential-bootstrap lock. Keep only OS launch inputs and fixture controls.
+    const osInputs = new Set([
+      'path',
+      'pathext',
+      'systemroot',
+      'windir',
+      'comspec',
+      'temp',
+      'tmp',
+      'number_of_processors',
+      'processor_architecture',
+      'systemdrive',
+      // Keep the test display and Secret Service session when isolating Linux HOME.
+      'display',
+      'xauthority',
+      'dbus_session_bus_address',
+      'xdg_runtime_dir',
+      'xdg_current_desktop',
+      'desktop_session',
+      'gnome_desktop_session_id',
+      'kde_full_session',
+      'kde_session_version'
+    ])
+    for (const key of Object.keys(environment)) {
+      if (!osInputs.has(key.toLowerCase()) && !key.startsWith('OPEN_SCIENCE_E2E_'))
+        delete environment[key]
+    }
+    // The isolated profile still needs explicit signed-content and transport inputs injected by
+    // acceptance tests. These are test inputs, not credentials discovered from the host profile.
+    for (const key of [
+      'SOMA_CASE_PACKAGE_KEY_ID',
+      'SOMA_CASE_PACKAGE_PUBLIC_KEY',
+      'SOMA_OPS_URL',
+      'OPEN_SCIENCE_MICROMAMBA_BIN'
+    ] as const) {
+      const value = inheritedEnvironment[key]
+      if (value !== undefined) environment[key] = value
+    }
+    const fixtureHome = join(dirname(storageRoot), 'isolated home')
+    environment.HOME = fixtureHome
+    environment.USERPROFILE = fixtureHome
+    environment.APPDATA = join(fixtureHome, 'AppData', 'Roaming')
+    environment.LOCALAPPDATA = join(fixtureHome, 'AppData', 'Local')
+    environment.XDG_CONFIG_HOME = join(fixtureHome, '.config')
+    environment.XDG_DATA_HOME = join(fixtureHome, '.local', 'share')
+    if (process.platform === 'win32') {
+      // The packaged app's credential preflight and Electron itself expect these paths to exist.
+      environment.TEMP = join(fixtureHome, 'Temp')
+      environment.TMP = environment.TEMP
+    }
+  }
+  if (marketplaceSource) {
+    environment.SOMA_SKILL_MARKETPLACE_BASE_URL = marketplaceSource.baseUrl
+    environment.SOMA_SKILL_MARKETPLACE_KEY_ID = marketplaceSource.keyId
+    environment.SOMA_SKILL_MARKETPLACE_PUBLIC_KEY = marketplaceSource.publicKey
+  }
+  environment.OPEN_SCIENCE_INSTALLATION_STATE_ROOT ??= join(storageRoot, 'installation-state')
+  environment.OPEN_SCIENCE_CONFIG_ROOT = storageRoot
+  environment.OPEN_SCIENCE_USER_DATA = join(dirname(storageRoot), 'electron-profile')
+  environment.OPEN_SCIENCE_STORAGE_ROOT = storageRoot
+  environment.OPEN_SCIENCE_E2E_STORAGE_ROOT = storageRoot
+  environment.OPEN_SCIENCE_E2E_HANDOFF_CAPTURE_ROOT = join(storageRoot, 'e2e-handoff-captures')
+  environment.OPEN_SCIENCE_E2E_WINDOW_MODE = windowMode
+  // Case workflow steps are ordinary Node child processes. Most specs deny network APIs from
+  // inside the case script so a live fallback cannot be mistaken for an offline replay. The
+  // remote-delivery journey opts into real scientific network access explicitly because its
+  // declared behavior includes acquiring those sources. The guard no-ops outside workflow/data.
+  if (caseNetworkAccess === 'denied') {
+    // Electron filters unsupported NODE_OPTIONS before the backend starts. The case runner passes
+    // this trusted preload explicitly to JavaScript workflow children instead.
+    environment.SOMA_CASE_NODE_PRELOAD = resolve(APP_ROOT, 'e2e/fixtures/deny-case-network.cjs')
+    environment.SOMA_E2E_CASE_NETWORK_LOG = join(storageRoot, 'case-network-guard.log')
+  } else {
+    delete environment.SOMA_CASE_NODE_PRELOAD
+    delete environment.SOMA_E2E_CASE_NETWORK_LOG
+  }
+  if (caseStepDelayMs > 0) environment.SOMA_E2E_CASE_STEP_DELAY_MS = String(caseStepDelayMs)
+  if (environment.OPEN_SCIENCE_WINDOWS_APPCONTAINER_CERT === '1') {
+    environment.OPEN_SCIENCE_E2E_APPCONTAINER_DENIED_FILE = join(
+      dirname(storageRoot),
+      'outside-granted-roots.txt'
+    )
+  }
+  if (process.platform === 'win32' && environment.OPEN_SCIENCE_E2E_MICROMAMBA_EVENTS) {
+    // The production runner caches resolved tools under LocalAppData. Keep the controlled process
+    // fixture isolated from any micromamba selected by an ordinary Open-Science session.
+    environment.LOCALAPPDATA = join(storageRoot, 'local-app-data')
+  }
+  if (sessionPerformanceTrace) environment.OPEN_SCIENCE_PERF_SESSION_TRACE = '1'
+  if (fakeRemoteItRoot) {
+    environment.OPEN_SCIENCE_FAKE_REMOTEIT_STATE = join(
+      dirname(storageRoot),
+      'fake-remoteit-state.json'
+    )
+    environment.OPEN_SCIENCE_REMOTEIT_BIN = process.execPath
+  }
+  // The fixtures below implement the ACP protocol directly and therefore use internal adapters.
+  // Packaged builds ignore this switch and expose only released frameworks.
+  environment.OPEN_SCIENCE_E2E_ALLOW_INTERNAL_AGENT_FRAMEWORKS = '1'
+  if (fakeAgentBinRoot) {
+    const inheritedPath = Object.entries(environment).find(
+      ([key]) => key.toLowerCase() === 'path'
+    )?.[1]
+    for (const key of Object.keys(environment)) {
+      if (key.toLowerCase() === 'path') delete environment[key]
+    }
+    environment.OPEN_SCIENCE_AGENT_FRAMEWORK = 'opencode'
+    environment.PATH = `${fakeAgentBinRoot}${delimiter}${inheritedPath ?? ''}`
+  }
+  return environment
+}
+
+const prepareIsolatedHome = async (environment: Record<string, string>): Promise<void> => {
+  if (environment.OPEN_SCIENCE_E2E_ISOLATE_HOME !== '1') return
+  const directories = new Set(
+    [
+      environment.HOME,
+      environment.USERPROFILE,
+      environment.APPDATA,
+      environment.LOCALAPPDATA,
+      environment.TEMP,
+      environment.TMP,
+      environment.XDG_CONFIG_HOME,
+      environment.XDG_DATA_HOME
+    ].filter((value): value is string => typeof value === 'string' && value.length > 0)
+  )
+  await Promise.all([...directories].map((directory) => mkdir(directory, { recursive: true })))
+}
+
+const launchOpenScience = async (
+  { storageRoot, userDataRoot, fakeAgentBinRoot, marketplaceSource }: LaunchRoots,
+  fakeAgentEnabled: boolean,
+  fakeRemoteItEnabled: boolean,
+  fakeRemoteItRoot: string,
+  windowMode: E2eWindowMode,
+  sessionPerformanceTrace: boolean,
+  packagePath?: string,
+  caseStepDelayMs = 0,
+  caseNetworkAccess: E2eCaseNetworkAccess = 'denied'
+): Promise<ElectronApplication> => {
+  const environment = launchEnvironment(
+    storageRoot,
+    fakeAgentEnabled ? fakeAgentBinRoot : undefined,
+    process.env,
+    fakeRemoteItEnabled ? fakeRemoteItRoot : undefined,
+    windowMode,
+    sessionPerformanceTrace,
+    caseStepDelayMs,
+    marketplaceSource,
+    caseNetworkAccess
+  )
+  await prepareIsolatedHome(environment)
+  const application = await electron.launch({
+    ...electronLaunchTarget(userDataRoot),
+    args: [...electronLaunchTarget(userDataRoot).args, ...(packagePath ? [packagePath] : [])],
+    cwd: fakeRemoteItEnabled ? fakeRemoteItRoot : APP_ROOT,
+    env: {
+      ...environment,
+      ...(process.platform === 'darwin' && !process.env.OPEN_SCIENCE_E2E_EXECUTABLE
+        ? {
+            NODE_OPTIONS: `${process.env.NODE_OPTIONS ?? ''} --require=${JSON.stringify(resolve(APP_ROOT, 'e2e/fixtures/mock-node-credentials.cjs'))}`
+          }
+        : {}),
+      OPEN_SCIENCE_CONFIG_ROOT: storageRoot,
+      OPEN_SCIENCE_USER_DATA: userDataRoot
+    }
+  })
+
+  // Linux source certification requires an unlocked Secret Service on its test D-Bus session.
+  // Both ordinary Node and Electron use that same vault; no plaintext test fallback.
+
+  return application
+}
+
+const shellQuote = (value: string): string => `'${value.replaceAll("'", "'\\''")}'`
+
+const writeFakeAgentLauncher = async (binRoot: string): Promise<void> => {
+  await mkdir(binRoot, { recursive: true })
+
+  if (process.platform === 'win32') {
+    await writeFile(
+      join(binRoot, 'opencode.cmd'),
+      `@echo off\r\n"${process.execPath}" "${FAKE_AGENT_PATH}" %*\r\n`,
+      'utf8'
+    )
+    return
+  }
+
+  const launcher = join(binRoot, 'opencode')
+  await writeFile(
+    launcher,
+    `#!/bin/sh\nexec ${shellQuote(process.execPath)} ${shellQuote(FAKE_AGENT_PATH)} "$@"\n`,
+    'utf8'
+  )
+  await chmod(launcher, 0o755)
+}
+
+const writeFakeRemoteItCommands = async (root: string): Promise<void> => {
+  await mkdir(root, { recursive: true })
+  const source = `require(${JSON.stringify(FAKE_REMOTEIT_PATH)})\n`
+  await Promise.all(
+    ['exec-gql', 'service', 'status', 'version'].map((command) =>
+      writeFile(join(root, command), source, 'utf8')
+    )
+  )
+}
+
+const removeTreeForCleanup = async (root: string): Promise<void> => {
+  // Keep retries outside recursive rm so they cannot multiply with directory depth.
+  for (let attempt = 0; ; attempt += 1) {
+    try {
+      await rm(root, { force: true, maxRetries: 2, recursive: true, retryDelay: 200 })
+      return
+    } catch (error) {
+      const code = (error as NodeJS.ErrnoException).code
+      if (
+        !['EBUSY', 'ENOTEMPTY', 'EMFILE', 'ENFILE', 'EPERM'].includes(code ?? '') ||
+        attempt === 9
+      )
+        throw error
+      // Chromium keeps its profile databases (DIPS, LevelDB) mapped briefly after the process
+      // tree exits. Defender and the Windows indexer can hold the last handle a little longer.
+      await new Promise((resolve) => setTimeout(resolve, 500))
+    }
+  }
+}
+
+// The fixture owns its temp root: no process started from it may outlive the test. A crash-recovered
+// provisioning worker (for example micromamba's `package extract` children) can be orphaned when its
+// parent exits first, and Windows then refuses to delete the still-mapped executable without telling
+// us which process holds it. Resolve that by terminating every process whose image lives in the root.
+const terminateProcessesRunningUnder = async (root: string): Promise<number> => {
+  if (process.platform !== 'win32') return 0
+  const prefix = `${resolve(root).replace(/[\\/]+$/u, '')}\\`
+  const escaped = prefix.replaceAll("'", "''")
+  const script = [
+    "$ErrorActionPreference = 'Stop'",
+    `$prefix = '${escaped}'`,
+    '$processes = Get-CimInstance Win32_Process',
+    '$processes | Where-Object { $_.ExecutablePath -and $_.ExecutablePath.StartsWith($prefix, [StringComparison]::OrdinalIgnoreCase) } | Select-Object -ExpandProperty ProcessId'
+  ].join('; ')
+  let stdout: string
+  try {
+    ;({ stdout } = await execFileAsync(
+      'powershell.exe',
+      ['-NoLogo', '-NoProfile', '-NonInteractive', '-Command', script],
+      { encoding: 'utf8', timeout: 20_000, windowsHide: true }
+    ))
+  } catch (error) {
+    process.stderr.write(
+      `[e2e-cleanup] process sweep failed: ${error instanceof Error ? error.message : String(error)}\n`
+    )
+    return 0
+  }
+  const processIds = stdout
+    .split(/\r?\n/u)
+    .map((line) => Number(line.trim()))
+    .filter((pid) => Number.isInteger(pid) && pid > 0 && pid !== process.pid)
+  for (const pid of processIds) {
+    await execFileAsync('taskkill', ['/PID', String(pid), '/T', '/F'], {
+      timeout: 10_000,
+      windowsHide: true
+    }).catch(() => undefined)
+  }
+  return processIds.length
+}
+
+const releaseWindowsInputMethodLogHandles = async (root: string): Promise<void> => {
+  if (process.platform !== 'win32') return
+  const directories = [
+    join(root, 'isolated home', 'AppData', 'LocalLow', 'SogouPY', 'LOG', 'APP'),
+    join(root, 'isolated home', 'AppData', 'LocalLow', 'SogouPY', 'logs', 'SGTool')
+  ]
+  const processIds = new Set<number>()
+  for (const directory of directories) {
+    const entries = await readdir(directory).catch((error: NodeJS.ErrnoException) => {
+      if (error.code === 'ENOENT') return []
+      throw error
+    })
+    for (const entry of entries) {
+      const match = /^SGTool_(\d+)\.log$/u.exec(entry)
+      if (match?.[1]) processIds.add(Number(match[1]))
+    }
+  }
+  for (const processId of processIds) {
+    try {
+      process.kill(processId)
+    } catch {
+      // The isolated input-method helper may already have exited.
+    }
+  }
+  if (processIds.size > 0) await new Promise((resolve) => setTimeout(resolve, 250))
+}
+
+const makeTreeWritable = async (root: string): Promise<void> => {
+  await chmod(root, 0o700).catch(() => undefined)
+  const entries = await readdir(root, { withFileTypes: true }).catch(() => [])
+
+  await Promise.all(
+    entries.map(async (entry) => {
+      const path = join(root, entry.name)
+      if (entry.isDirectory()) await makeTreeWritable(path)
+      else if (!entry.isSymbolicLink()) await chmod(path, 0o600).catch(() => undefined)
+    })
+  )
+}
+
+// Protection may outlive Electron. Never erase its ownership/rollback evidence just because
+// the desktop process exited, including when a UAC removal request was cancelled.
+const assertProtectionCleanup = async (storageRoot: string): Promise<void> => {
+  const sandboxRoot = join(storageRoot, 'notebook-sandbox')
+  let installations: string[]
+  try {
+    installations = await readdir(sandboxRoot)
+  } catch (error) {
+    if ((error as NodeJS.ErrnoException).code === 'ENOENT') return
+    throw error
+  }
+  for (const installation of installations) {
+    const root = join(sandboxRoot, installation)
+    const records = await readdir(root)
+    const pending = records.some((name) =>
+      ['receipt.json', 'creating.json', 'acl-state.json', 'receipt.json.tmp'].includes(name)
+    )
+    const leases = records.includes('acl-leases') ? await readdir(join(root, 'acl-leases')) : []
+    if (pending || leases.length > 0) {
+      throw new Error(
+        'Notebook protection cleanup is unverified; retain the profile and ownership records.'
+      )
+    }
+  }
+}
+
+// A finally error must not replace the failing assertion or restart error that led to cleanup.
+const runWithCleanup = async <T>(
+  body: () => Promise<T>,
+  cleanup: () => Promise<void>
+): Promise<T> => {
+  let result!: T
+  let bodyError: unknown
+  let failed = false
+  try {
+    result = await body()
+  } catch (error) {
+    failed = true
+    bodyError = error
+  }
+  try {
+    await cleanup()
+  } catch (cleanupError) {
+    if (failed) {
+      throw new AggregateError(
+        [bodyError, cleanupError],
+        `Test body and cleanup failed; first error: ${String(bodyError)}`,
+        { cause: bodyError }
+      )
+    }
+    throw cleanupError
+  }
+  if (failed) throw bodyError
+  return result
+}
+
+const waitForRendererReady = async (page: Page): Promise<void> => {
+  const deadline = performance.now() + (process.platform === 'win32' ? 180_000 : 90_000)
+  const remainingTimeout = (): number => Math.max(1, deadline - performance.now())
+  await page.waitForLoadState('domcontentloaded', { timeout: remainingTimeout() })
+  // Hosted Windows spent 89s applying the real schema before application composition began.
+  // Keep readiness bounded and share its budget with settings; the fixture owns startup time
+  // independently of the test body's assertion budget.
+  await expect
+    .poll(
+      () =>
+        page.evaluate(async () => {
+          const bridge = globalThis as unknown as {
+            api: { databaseStartup: { getState: () => Promise<{ phase: string }> } }
+          }
+          // Preserve startup diagnostics when a migration blocks before the journey can begin.
+          return await bridge.api.databaseStartup.getState()
+        }),
+      { timeout: remainingTimeout() }
+    )
+    .toMatchObject({ phase: 'ready' })
+  await page
+    .getByTestId('settings-startup-loading')
+    .waitFor({ state: 'hidden', timeout: remainingTimeout() })
+}
+
+const applyHiddenWindowPresentation = async (
+  page: Page,
+  windowMode: E2eWindowMode
+): Promise<void> => {
+  // Hidden BrowserWindows do not produce animation frames reliably, so make
+  // presentation buffers commit immediately without changing normal-window tests.
+  if (windowMode === 'hidden') await page.emulateMedia({ reducedMotion: 'reduce' })
+}
+
+const openMainWindow = async (
+  application: ElectronApplication,
+  rendererFailures: RendererFailureGate,
+  windowMode: E2eWindowMode,
+  onFirstReady?: (page: Page) => Promise<void>
+): Promise<Page> => {
+  const page = await application.firstWindow()
+  await applyHiddenWindowPresentation(page, windowMode)
+  await rendererFailures.observe(page)
+  await waitForRendererReady(page)
+  await onFirstReady?.(page)
+  return page
+}
+
+const enableRendererRuntimeProfiling = async (page: Page): Promise<void> => {
+  await page.evaluate(() => {
+    ;(globalThis as typeof globalThis & { __OPEN_SCIENCE_PERF_PROFILE__?: boolean })[
+      '__OPEN_SCIENCE_PERF_PROFILE__'
+    ] = true
+  })
+}
+
+class ElectronAppHarness implements ElectronApp {
+  private readonly cleanupAudits: Array<() => Promise<void>> = []
+
+  getStorageRoot(): string {
+    return this.roots.storageRoot
+  }
+
+  async writeSomaCommerceSession(session: {
+    token: string
+    expiresAt: string
+    accountId?: string
+  }): Promise<void> {
+    const ciphertext = await this.runningApplication.evaluate(({ safeStorage }, value) => {
+      if (!safeStorage.isEncryptionAvailable()) {
+        throw new Error('OS secure storage is unavailable for the Soma account session.')
+      }
+      return safeStorage.encryptString(JSON.stringify(value)).toString('base64')
+    }, session)
+    await writeFile(
+      join(this.roots.storageRoot, 'soma-commerce-session.bin'),
+      Buffer.from(ciphertext, 'base64'),
+      { mode: 0o600 }
+    )
+  }
+
+  async configureNativeSaveDialog(path: string): Promise<void> {
+    await this.runningApplication.evaluate(({ dialog }, filePath) => {
+      dialog.showSaveDialog = async () => ({ canceled: false, filePath })
+    }, path)
+  }
+
+  async evaluateMain<T>(fn: (electron: MainProcessElectron) => T | Promise<T>): Promise<T> {
+    return this.runningApplication.evaluate(fn as unknown as (electron: unknown) => T | Promise<T>)
+  }
+
+  addCleanupAudit(audit: () => Promise<void>): void {
+    this.cleanupAudits.push(audit)
+  }
+  private application: ElectronApplication | undefined
+  private currentPage: Page | undefined
+  private mainLogDirectory: string | undefined
+  private flushTimeline = ''
+  private stopFlushDiagnostics: (() => void) | undefined
+  private fakeAgentEnabled = false
+  private fakeRemoteItEnabled = false
+  private readonly rendererFailures = new RendererFailureGate()
+  private resourceProfiler: RuntimeResourceProfiler | undefined
+  private rendererRuntimeProfilingArmed = false
+  private electronTraceArmed = false
+  private electronTraceSequence = 0
+  private electronTrace: { heapProfile: boolean } | undefined
+  private readonly electronTraceArtifacts: ElectronContentTraceArtifact[] = []
+  private readonly sabotagedDelegatedHandoffs = new Map<string, string>()
+
+  private constructor(
+    private readonly testRoot: string,
+    private readonly roots: LaunchRoots,
+    private readonly windowMode: E2eWindowMode,
+    private readonly caseStepDelayMs: number,
+    private readonly caseNetworkAccess: E2eCaseNetworkAccess
+  ) {}
+
+  static async create(
+    windowMode: E2eWindowMode,
+    testInfo: Pick<TestInfo, 'attach'>,
+    caseStepDelayMs = 0,
+    marketplaceSource?: E2eMarketplaceSource,
+    caseNetworkAccess: E2eCaseNetworkAccess = 'denied'
+  ): Promise<ElectronAppHarness> {
+    const testRoot = await mkdtemp(
+      join(
+        tmpdir(),
+        process.env.OPEN_SCIENCE_WINDOWS_APPCONTAINER_CERT === '1'
+          ? 'open-science-electron-e2e-程序-한글-'
+          : 'open-science-electron-e2e-'
+      )
+    )
+    const harness = new ElectronAppHarness(
+      testRoot,
+      {
+        fakeAgentBinRoot: join(testRoot, 'fake-agent-bin'),
+        fakeRemoteItRoot: join(testRoot, 'fake-remoteit'),
+        fakeRemoteItState: join(testRoot, 'fake-remoteit-state.json'),
+        storageRoot: join(testRoot, 'storage'),
+        userDataRoot: join(testRoot, 'electron-profile'),
+        marketplaceSource
+      },
+      windowMode,
+      caseStepDelayMs,
+      caseNetworkAccess
+    )
+    try {
+      await mkdir(harness.roots.storageRoot, { recursive: true })
+      const opencodeSeed = process.env.SOMA_E2E_OPENCODE_SEED
+      if (opencodeSeed) {
+        await cp(resolve(opencodeSeed), join(harness.roots.storageRoot, 'opencode-managed'), {
+          recursive: true
+        })
+      }
+      if (process.env.OPEN_SCIENCE_WINDOWS_APPCONTAINER_CERT === '1') {
+        await writeFile(join(testRoot, 'outside-granted-roots.txt'), 'isolation witness', 'utf8')
+      }
+      await writeFile(harness.roots.fakeRemoteItState, JSON.stringify({ services: [] }), 'utf8')
+      await writeFakeAgentLauncher(harness.roots.fakeAgentBinRoot)
+      await writeFakeRemoteItCommands(harness.roots.fakeRemoteItRoot)
+      await harness.launch()
+      // Specs start from English copy regardless of the Windows account's language. Set this
+      // only for a fresh fixture; relaunches must retain locale choices made by the test.
+      await harness.page.evaluate(() => window.api.locale.setPreference({ preference: 'en' }))
+      return harness
+    } catch (error) {
+      await harness
+        .captureMainLog('startup-failure.log')
+        .then((path) =>
+          testInfo.attach('startup-main-process-log', { path, contentType: 'text/plain' })
+        )
+        .catch(() => undefined)
+      try {
+        await harness.dispose()
+      } catch (cleanupError) {
+        throw new AggregateError(
+          [error, cleanupError],
+          'Electron fixture startup and cleanup failed.'
+        )
+      }
+      throw error
+    }
+  }
+
+  get page(): Page {
+    if (!this.currentPage) throw new Error('Electron application is not running.')
+    return this.currentPage
+  }
+
+  allowRendererConsoleError(text: string): void {
+    this.rendererFailures.allowConsoleError(text)
+  }
+
+  async captureMainLog(name: string): Promise<string> {
+    if (!/^[a-z0-9-]+\.log$/u.test(name)) throw new Error(`Invalid E2E log name: ${name}`)
+    const evidenceRoot = resolve('.scratch', 'notebook-lifecycle-e2e', 'evidence')
+    await mkdir(evidenceRoot, { recursive: true })
+    const destination = join(evidenceRoot, name)
+    if (!this.mainLogDirectory) throw new Error('Electron log directory is unavailable.')
+    await copyFile(join(this.mainLogDirectory, 'main.log'), destination)
+    // Business owners now log in the isolated Node configuration root. Preserve these before
+    // fixture teardown removes it, including backend startup stderr from each desktop launch.
+    const backendLogDirectory = join(this.roots.storageRoot, 'logs')
+    const backendLogs = await readdir(backendLogDirectory).catch((error: NodeJS.ErrnoException) => {
+      if (error.code === 'ENOENT') return []
+      throw error
+    })
+    for (const file of backendLogs.sort()) {
+      if (file !== 'main.log' && !/^desktop-backend-\d+-\d+\.log$/u.test(file)) continue
+      await appendFile(
+        destination,
+        `\n--- Node backend: ${file} ---\n${await readFile(join(backendLogDirectory, file), 'utf8')}`
+      )
+    }
+    if (this.flushTimeline) {
+      await appendFile(
+        destination,
+        `\n--- Electron E2E flush timeline ---\n${this.flushTimeline}`
+      ).catch(() => undefined)
+    }
+    return destination
+  }
+
+  async beginResourceProfile(options: RuntimeResourceProfilerOptions = {}): Promise<void> {
+    if (this.resourceProfiler) throw new Error('Runtime resource profiling is already active.')
+    const traceRequested = process.env.OPEN_SCIENCE_PERF_ELECTRON_TRACE === '1'
+    const heapProfileRequested = process.env.OPEN_SCIENCE_PERF_ELECTRON_HEAP_PROFILE === '1'
+    this.electronTraceArmed = traceRequested || heapProfileRequested
+    this.rendererRuntimeProfilingArmed = true
+    const profileDataRoot = join(this.testRoot, 'profile-data')
+    await mkdir(profileDataRoot, { recursive: true })
+    await this.close()
+    const settingsPath = join(this.roots.storageRoot, 'settings.json')
+    const settings = JSON.parse(await readFile(settingsPath, 'utf8')) as Record<string, unknown>
+    settings.dataRoot = profileDataRoot
+    await writeFile(settingsPath, `${JSON.stringify(settings, null, 2)}\n`, 'utf8')
+    await this.launch()
+    const dataRoot = await this.page.evaluate(
+      async () => (await window.api.storage.getInfo()).dataRoot
+    )
+    if (dataRoot !== profileDataRoot) {
+      throw new Error('Runtime resource profile did not activate its isolated data root.')
+    }
+    const profiler = new RuntimeResourceProfiler({
+      ...options,
+      dataRoot,
+      storageRoot: this.roots.storageRoot
+    })
+    this.resourceProfiler = profiler
+    await profiler.attach(this.runningApplication)
+  }
+
+  async capturePersistedLocaleNativeQuitDialog(): Promise<{
+    buttons: string[]
+    detail: string
+    includesRendererCatalog: boolean
+    message: string
+  } | null> {
+    return this.runningApplication.evaluate(captureNativeQuitDialog)
+  }
+
+  async markResourceProfilePhase(phase: string): Promise<void> {
+    if (!this.resourceProfiler) throw new Error('Runtime resource profiling is not active.')
+    this.resourceProfiler.markPhase(phase)
+    await this.resourceProfiler.sampleNow()
+  }
+
+  recordResourceTiming(name: string, durationMs: number): void {
+    this.resourceProfiler?.recordTiming(name, durationMs)
+  }
+
+  async captureResourceTimings(prefix = ''): Promise<void> {
+    if (!this.resourceProfiler) return
+    const collect = (): { name: string; duration: number }[] => {
+      const names = new Set([
+        'open-science:ipc-registration',
+        'open-science:renderer-bootstrap',
+        'open-science:i18n-init',
+        'open-science:i18n-locale-switch',
+        'open-science:persistence-runtime-lookup-fallback',
+        'open-science:persistence-runtime-lookup-catalog',
+        'open-science:persistence-runtime-lookup-ownership',
+        'open-science:persistence-runtime-lookup-read',
+        'open-science:persistence-runtime-lookup-targeted',
+        'open-science:startup-imports',
+        'open-science:renderer-runtime-event-batch',
+        'open-science:renderer-runtime-event-apply'
+      ])
+      const timings = performance
+        .getEntriesByType('measure')
+        .filter(
+          (entry) => names.has(entry.name) || entry.name.startsWith('open-science:ipc-surface:')
+        )
+        .map(({ name, duration }) => ({ name, duration }))
+      for (const name of new Set([...names, ...timings.map(({ name }) => name)])) {
+        performance.clearMeasures(name)
+      }
+      for (const entry of performance.getEntriesByType('paint')) {
+        if (entry.name === 'first-paint' || entry.name === 'first-contentful-paint') {
+          timings.push({ name: entry.name, duration: entry.startTime })
+        }
+      }
+      return timings
+    }
+    for (const timing of [
+      ...(await this.runningApplication.evaluate(collect)),
+      ...(await this.page.evaluate(collect))
+    ])
+      this.resourceProfiler.recordTiming(prefix + timing.name, timing.duration)
+  }
+
+  async sampleResourceProfileNow(): Promise<void> {
+    if (!this.resourceProfiler) throw new Error('Runtime resource profiling is not active.')
+    await this.resourceProfiler.sampleNow()
+  }
+
+  async finishResourceProfile(): Promise<RuntimeProfileResult> {
+    const profiler = this.resourceProfiler
+    if (!profiler) throw new Error('Runtime resource profiling is not active.')
+    await this.stopElectronTrace()
+    this.resourceProfiler = undefined
+    profiler.detach()
+    const result = await profiler.finish()
+    await Promise.all(
+      this.electronTraceArtifacts.map(async ({ path }, index) =>
+        copyFile(path, join(result.outputDirectory, `electron-trace-${index + 1}.json`))
+      )
+    )
+    return result
+  }
+
+  // Keep real renderer/preload navigation while replacing the external SSH directory read.
+  // This isolated Electron process is disposed after the test, including its IPC handler.
+  async configureFileBrowserFixture(): Promise<void> {
+    await this.runningApplication.evaluate(({ ipcMain }) => {
+      ipcMain.removeHandler('compute:list-dir')
+      ipcMain.handle('compute:list-dir', () => ({
+        entries: [],
+        truncated: false,
+        roots: { home: '/home/fixture', scratch: '/scratch/fixture' },
+        resolvedPath: '/home/fixture'
+      }))
+    })
+    await this.page.evaluate(async () => {
+      const bridge = window as unknown as {
+        api: {
+          compute: {
+            create: (request: { sshAlias: string; displayName: string }) => Promise<unknown>
+            bookmarksSet: (providerId: string, paths: string[]) => Promise<unknown>
+          }
+        }
+      }
+      await bridge.api.compute.create({
+        sshAlias: 'a11y-fixture',
+        displayName: 'Accessibility fixture'
+      })
+      await bridge.api.compute.bookmarksSet('ssh:a11y-fixture', ['/scratch/fixture/pinned'])
+    })
+  }
+
+  async openAdditionalRenderer(): Promise<Page> {
+    const next = this.runningApplication.waitForEvent('window')
+    await this.runningApplication.evaluate(({ app }) => {
+      const { createRequire } = process.getBuiltinModule('node:module')
+      const { join, sep } = process.getBuiltinModule('node:path')
+      const { realpathSync } = process.getBuiltinModule('node:fs')
+      const mainRoot = realpathSync(join(app.getAppPath(), 'out', 'main'))
+      const require = createRequire(join(app.getAppPath(), 'package.json'))
+      const module = Object.values(require.cache).find(
+        (entry) =>
+          typeof entry?.filename === 'string' &&
+          entry.filename.startsWith(mainRoot + sep) &&
+          typeof entry.exports?.createMainWindow === 'function'
+      )
+      if (!module) throw new Error('Built main-window factory is not loaded.')
+      module.exports.createMainWindow()
+    })
+    const page = await next
+    await page.waitForFunction(() => Boolean(window.api?.databaseStartup))
+    await waitForRendererReady(page)
+    return page
+  }
+
+  async readNotebookFixtureRuns(
+    projectId: string,
+    sessionId: string
+  ): Promise<NotebookRunRecord[]> {
+    const dataRoot = await this.page.evaluate(
+      async () => (await window.api.storage.getInfo()).dataRoot
+    )
+    return new NotebookRunRepository(dataRoot).readSessionRuns(projectId, sessionId)
+  }
+
+  async authenticatedWebUrl(): Promise<string> {
+    let port: number | undefined
+    await expect
+      .poll(async () => {
+        try {
+          port = (
+            JSON.parse(
+              await readFile(join(this.roots.storageRoot, 'web-service.json'), 'utf8')
+            ) as { port: number }
+          ).port
+        } catch {
+          return false
+        }
+        return Boolean(port)
+      })
+      .toBe(true)
+    const token = (await readFile(join(this.roots.storageRoot, 'web-token'), 'utf8')).trim()
+    return `http://127.0.0.1:${port}/?token=${encodeURIComponent(token)}`
+  }
+
+  async completeOnboarding(): Promise<Page> {
+    await this.page.evaluate(async () => {
+      const bridge = globalThis as unknown as {
+        api: { settings: { markOnboardingComplete: () => Promise<unknown> } }
+      }
+      await bridge.api.settings.markOnboardingComplete()
+    })
+    await this.page.reload({ waitUntil: 'domcontentloaded' })
+    return this.page
+  }
+
+  async configureLiveAgent(
+    settingsPath: string,
+    model: string,
+    credentialProfile?: string
+  ): Promise<Page> {
+    const source = JSON.parse(await readFile(settingsPath, 'utf8'))
+    const provider = source.providers?.find(
+      (candidate: { id: string }) => candidate.id === source.activeProviderId
+    )
+    if (!provider?.keyRef || source.activeModel !== model || !source.opencodePath) {
+      throw new Error('The requested live model and OpenCode must already be configured.')
+    }
+    if (process.platform === 'win32' && provider.keyRef.startsWith('enc:') && !credentialProfile) {
+      throw new Error('Encrypted Windows credentials require the source Electron profile.')
+    }
+    await this.close()
+    if (process.platform === 'win32' && credentialProfile) {
+      // Windows OSCrypt ciphertext belongs to the profile's DPAPI envelope. Copy only that
+      // envelope into the disposable profile, never decrypted keys or the source profile itself.
+      const original = JSON.parse(await readFile(join(credentialProfile, 'Local State'), 'utf8'))
+      if (!original.os_crypt?.encrypted_key) throw new Error('Source profile has no OSCrypt key.')
+      const statePath = join(this.roots.userDataRoot, 'Local State')
+      const state = JSON.parse(await readFile(statePath, 'utf8'))
+      state.os_crypt = original.os_crypt
+      await writeFile(statePath, JSON.stringify(state), 'utf8')
+    }
+    const target = join(this.roots.storageRoot, 'settings.json')
+    const settings = JSON.parse(await readFile(target, 'utf8'))
+    Object.assign(settings, {
+      providers: [provider],
+      activeProviderId: provider.id,
+      activeModel: model,
+      ...(source.claude ? { claude: source.claude } : {}),
+      ...(source.codex ? { codex: source.codex } : {}),
+      opencodePath: source.opencodePath,
+      opencodeVersion: source.opencodeVersion,
+      ...(source.codebuddyPath
+        ? {
+            codebuddyPath: source.codebuddyPath,
+            codebuddyVersion: source.codebuddyVersion
+          }
+        : {}),
+      agentFramework: 'opencode',
+      localePreference: 'en',
+      sessionDetailsModel: { mode: 'disabled' }
+    })
+    if (source.codex?.resolvedPath) {
+      const adapterTarget = join(
+        this.roots.storageRoot,
+        'codex-managed',
+        'adapter',
+        'dist',
+        'index.js'
+      )
+      await mkdir(dirname(adapterTarget), { recursive: true })
+      await copyFile(source.codex.resolvedPath, adapterTarget)
+      const sourceManagedRoot = dirname(dirname(dirname(source.codex.resolvedPath)))
+      if (source.codex.nativePath) {
+        const nativeRelativePath = relative(sourceManagedRoot, source.codex.nativePath)
+        if (!nativeRelativePath.startsWith('..') && !isAbsolute(nativeRelativePath)) {
+          const nativeTarget = join(this.roots.storageRoot, 'codex-managed', nativeRelativePath)
+          await mkdir(dirname(nativeTarget), { recursive: true })
+          await rm(nativeTarget, { force: true })
+          try {
+            await link(source.codex.nativePath, nativeTarget)
+          } catch {
+            await copyFile(source.codex.nativePath, nativeTarget)
+          }
+          settings.codex = { ...source.codex, nativePath: nativeTarget }
+        }
+      }
+    }
+    await writeFile(target, `${JSON.stringify(settings, null, 2)}\n`, 'utf8')
+    await this.launch()
+    await this.page.evaluate(() => window.api.settings.setAgentFramework({ id: 'opencode' }))
+    return this.page
+  }
+
+  async configureFakeAgent(options?: {
+    crossFramework?: boolean
+    providerBaseUrl?: string
+  }): Promise<Page> {
+    await this.page.evaluate(
+      async ({ providerName, providerBaseUrl }) => {
+        const bridge = globalThis as unknown as {
+          api: {
+            settings: {
+              setActiveProvider: (request: { id: string; model: string }) => Promise<unknown>
+              setAgentFramework: (request: { id: 'opencode' }) => Promise<unknown>
+              upsertProvider: (request: {
+                apiEndpoints: ['openai']
+                baseUrl: string
+                key: string
+                model: string
+                name: string
+                supportsImageInput: true
+                type: 'custom'
+              }) => Promise<{ providers: Array<{ id: string; name: string }> }>
+            }
+          }
+        }
+        const snapshot = await bridge.api.settings.upsertProvider({
+          type: 'custom',
+          name: providerName,
+          apiEndpoints: ['openai'],
+          baseUrl: providerBaseUrl ?? 'http://127.0.0.1:9/v1',
+          model: 'e2e-model',
+          key: 'e2e-key',
+          supportsImageInput: true
+        })
+        const provider = snapshot.providers.find((item) => item.name === providerName)
+        if (!provider) throw new Error('The E2E provider was not persisted.')
+
+        await bridge.api.settings.setActiveProvider({ id: provider.id, model: 'e2e-model' })
+        await bridge.api.settings.setAgentFramework({ id: 'opencode' })
+      },
+      { providerName: FAKE_PROVIDER_NAME, providerBaseUrl: options?.providerBaseUrl }
+    )
+
+    this.fakeAgentEnabled = true
+    // This is a test-only configuration restart, not an application quit. If background setup
+    // owns the close confirmation, do not spend the full cleanup budget before forcing the old
+    // isolated test process down and relaunching it.
+    await this.closeForCleanup(false, 5_000)
+    const settingsPath = join(this.roots.storageRoot, 'settings.json')
+    const settings = JSON.parse(await readFile(settingsPath, 'utf8')) as Record<string, unknown>
+    settings.agentFrameworkId = 'opencode'
+    settings.opencodePath = join(
+      this.roots.fakeAgentBinRoot,
+      process.platform === 'win32' ? 'opencode.cmd' : 'opencode'
+    )
+    settings.opencodeVersion = '1.0.0'
+    if (options?.crossFramework) {
+      // Both framework adapters remain real; this block replaces their external executables.
+      const codebuddyPath = join(
+        this.roots.fakeAgentBinRoot,
+        process.platform === 'win32' ? 'codebuddy.cmd' : 'codebuddy'
+      )
+      await writeFile(
+        codebuddyPath,
+        process.platform === 'win32'
+          ? `@echo off\r\nif "%~1"=="--version" (echo 2.138.0 & exit /b 0)\r\n"${process.execPath}" "${FAKE_AGENT_PATH}" %*\r\n`
+          : `#!/bin/sh\nif [ "$1" = "--version" ]; then echo 2.138.0; exit 0; fi\nexec ${shellQuote(process.execPath)} ${shellQuote(FAKE_AGENT_PATH)} "$@"\n`,
+        'utf8'
+      )
+      if (process.platform !== 'win32') await chmod(codebuddyPath, 0o755)
+      settings.codebuddyPath = codebuddyPath
+      settings.codebuddyVersion = '2.138.0'
+    }
+    if (
+      process.env.OPEN_SCIENCE_E2E_MICROMAMBA_EVENTS ||
+      process.env.OPEN_SCIENCE_E2E_REAL_MICROMAMBA
+    ) {
+      // Keep lifecycle checks on the mutation path itself. Without an explicit channel,
+      // named-environment creation first performs an unrelated live mirror probe.
+      settings.packageMirror = {
+        condaChannel: process.env.OPEN_SCIENCE_E2E_REAL_MICROMAMBA
+          ? 'https://mirrors.ustc.edu.cn/anaconda/cloud/conda-forge/'
+          : 'conda-forge'
+      }
+    }
+    // Specs assert English copy. Pin the locale so the host language can't leak in — Main
+    // resolves a 'system' preference from the OS language list, ignoring Chromium's --lang.
+    settings.localePreference = 'en'
+    if (process.platform === 'win32') {
+      // Inherit would spawn a second fake Agent just to generate the Session title. That extra
+      // process and its queued/running/terminal Session writes overlap the first user turn on
+      // Windows CI and leave the conversation stuck on Thinking.
+      settings.sessionDetailsModel = { mode: 'disabled' }
+    }
+    await writeFile(settingsPath, `${JSON.stringify(settings, null, 2)}\n`, 'utf8')
+    const persisted = JSON.parse(await readFile(settingsPath, 'utf8')) as {
+      agentFrameworkId?: unknown
+    }
+    if (persisted.agentFrameworkId !== 'opencode') {
+      throw new Error('The Electron E2E fake Agent framework was not persisted.')
+    }
+    await this.launch()
+    await this.page.evaluate(async () =>
+      (
+        globalThis as unknown as {
+          api: { settings: { setAgentFramework: (request: { id: string }) => Promise<unknown> } }
+        }
+      ).api.settings.setAgentFramework({ id: 'opencode' })
+    )
+    const activeFramework = await this.page.evaluate(
+      async () =>
+        (
+          await (
+            globalThis as unknown as {
+              api: { settings: { getSettings: () => Promise<{ agentFrameworkId?: string }> } }
+            }
+          ).api.settings.getSettings()
+        ).agentFrameworkId
+    )
+    if (activeFramework !== 'opencode') {
+      throw new Error(`The Electron E2E fake Agent did not become active: ${activeFramework}`)
+    }
+    return this.page
+  }
+
+  async createTestDirectory(name: string): Promise<string> {
+    if (!/^[a-z0-9-]+$/.test(name)) throw new Error(`Invalid E2E directory name: ${name}`)
+    const path = join(this.testRoot, name)
+    await mkdir(path, { recursive: true })
+    return path
+  }
+
+  async emitSessionPackageProgress(snapshot: PackageOperationSnapshot): Promise<void> {
+    // Presentation fixtures use the existing native event boundary, without a production test seam.
+    await this.runningApplication.evaluate(({ BrowserWindow }, snapshot) => {
+      BrowserWindow.getAllWindows()[0].webContents.send(
+        'sessions:package-operation-changed',
+        snapshot
+      )
+    }, snapshot)
+  }
+
+  async restartWithPackage(path: string): Promise<Page> {
+    await this.close()
+    await this.launch(path)
+    return this.page
+  }
+
+  async emitPackageFileOpen(path: string): Promise<void> {
+    await this.runningApplication.evaluate(({ app }, path) => {
+      app.emit('open-file', { preventDefault: () => undefined }, path)
+    }, path)
+  }
+
+  async configureSessionPackageDialogs(options?: { availableBytes?: number }): Promise<string> {
+    const archive = join(this.testRoot, 'research.science')
+    if (options?.availableBytes !== undefined)
+      await writeFile(
+        join(this.roots.storageRoot, 'e2e-available-disk-bytes'),
+        String(options.availableBytes)
+      )
+    await this.runningApplication.evaluate(({ dialog }, archive) => {
+      dialog.showSaveDialog = async () => ({ canceled: false, filePath: archive })
+      dialog.showOpenDialog = async () => ({ canceled: false, filePaths: [archive] })
+    }, archive)
+    return archive
+  }
+
+  async enableFakeRemoteIt(): Promise<Page> {
+    this.fakeRemoteItEnabled = true
+    return this.restart()
+  }
+
+  async findOverlayIsVisible(): Promise<boolean> {
+    return this.runningApplication.evaluate(({ BrowserWindow }) => {
+      const mainWindow = BrowserWindow.getAllWindows()[0]
+      if (!mainWindow) return false
+
+      return mainWindow.contentView.children.some((view) => {
+        const contents = (view as Electron.WebContentsView).webContents
+        if (!contents || contents.isDestroyed() || !contents.getURL().includes('/find-overlay/'))
+          return false
+        return view.getVisible()
+      })
+    })
+  }
+
+  async mainWindowState(): Promise<{ minimized: boolean; visible: boolean }> {
+    return this.runningApplication.evaluate(({ BrowserWindow }) => {
+      const mainWindow = BrowserWindow.getAllWindows()[0]
+      if (!mainWindow) throw new Error('Open-Science main window was not found.')
+
+      return { minimized: mainWindow.isMinimized(), visible: mainWindow.isVisible() }
+    })
+  }
+
+  async observeMainWindowMenuPopup(offset: number): Promise<JSHandle<NativeMenuProbe>> {
+    return this.runningApplication.evaluateHandle(({ BrowserWindow, Menu, screen }, nextOffset) => {
+      const window = BrowserWindow.getAllWindows()[0]
+      const area = screen.getDisplayMatching(window.getBounds()).workArea
+      window.setPosition(area.x + nextOffset, area.y + nextOffset)
+      const original = Menu.prototype.popup
+      const probe: NativeMenuProbe = {
+        anchor: null,
+        shown: false,
+        closed: false,
+        close: () => undefined,
+        dispose: () => {
+          Menu.prototype.popup = original
+          probe.close()
+        }
+      }
+      Menu.prototype.popup = function (options = {}) {
+        Menu.prototype.popup = original
+        probe.anchor = { x: options.x, y: options.y, zoom: window.webContents.getZoomFactor() }
+        this.once('menu-will-show', () => {
+          probe.shown = true
+        })
+        this.once('menu-will-close', () => {
+          probe.closed = true
+        })
+        probe.close = () => this.closePopup(options.window)
+        // Observe the production call while still opening and closing a real native popup.
+        return original.call(this, options)
+      }
+      return probe
+    }, offset)
+  }
+
+  async auditSourceAttachments(): Promise<JSHandle<boolean[]>> {
+    return this.runningApplication.evaluateHandle(({ BrowserWindow }) => {
+      const decisions: boolean[] = []
+      // Installed after production: observe its real preventDefault decision before guest creation.
+      BrowserWindow.getAllWindows()[0].webContents.on('will-attach-webview', (event) => {
+        decisions.push(event.defaultPrevented)
+      })
+      return decisions
+    })
+  }
+
+  // Trust only the current test's loopback certificate; retain normal verification elsewhere.
+  async trustSourcePreviewCertificate(certificate: string): Promise<void> {
+    await this.runningApplication.evaluate(({ session }, certificate) => {
+      session
+        .fromPartition('persist:open-science-source-preview-v1')
+        .setCertificateVerifyProc((request, callback) => {
+          callback(
+            request.hostname === '127.0.0.1' &&
+              request.certificate.data.trim() === certificate.trim()
+              ? 0
+              : -3
+          )
+        })
+    }, certificate)
+  }
+
+  async setDefaultSessionCookie(url: string): Promise<void> {
+    await this.runningApplication.evaluate(async ({ session }, cookieUrl) => {
+      await session.defaultSession.cookies.set({
+        url: cookieUrl,
+        name: 'hostOnlyCookie',
+        value: 'host-session',
+        path: '/'
+      })
+    }, url)
+  }
+
+  async readClipboardText(): Promise<string> {
+    return this.runningApplication.evaluate(({ clipboard }) => clipboard.readText())
+  }
+
+  // Some headless/remote Windows sessions expose a renderer clipboard that accepts writes but has
+  // no backing OS clipboard. Probe through Electron itself so copy-value assertions can be marked
+  // unavailable instead of reporting a product regression that cannot be observed here.
+  async isClipboardWritable(): Promise<boolean> {
+    const probe = `soma-clipboard-probe-${process.pid}-${Date.now()}`
+    try {
+      return await this.runningApplication.evaluate(({ clipboard }, value) => {
+        clipboard.writeText(value)
+        return clipboard.readText() === value
+      }, probe)
+    } catch {
+      return false
+    }
+  }
+
+  async captureMainWindow(): Promise<Buffer> {
+    const png = await this.runningApplication.evaluate(async ({ BrowserWindow }) => {
+      const mainWindow = BrowserWindow.getAllWindows().find((window) => !window.isDestroyed())
+      if (!mainWindow) throw new Error('Open Science main window was not found.')
+      const image = await mainWindow.webContents.capturePage(undefined, {
+        stayHidden: true,
+        stayAwake: true
+      })
+      if (image.isEmpty()) throw new Error('Open Science main window capture was empty.')
+      return image.toPNG().toString('base64')
+    })
+    return Buffer.from(png, 'base64')
+  }
+
+  async emitUpdateStatus(status: UpdateStatus): Promise<void> {
+    await this.runningApplication.evaluate(({ BrowserWindow }, nextStatus) => {
+      const mainWindow = BrowserWindow.getAllWindows()[0]
+      if (!mainWindow) throw new Error('Open Science main window was not found.')
+      mainWindow.webContents.send('update:status', nextStatus)
+    }, status)
+  }
+
+  async emitSkillImportApprovalRequest(
+    request: ConversationSkillImportApprovalRequest
+  ): Promise<void> {
+    await this.runningApplication.evaluate(({ BrowserWindow }, nextRequest) => {
+      const mainWindow = BrowserWindow.getAllWindows()[0]
+      if (!mainWindow) throw new Error('Open Science main window was not found.')
+      mainWindow.webContents.send('skills:conversation-import-request', nextRequest)
+    }, request)
+  }
+
+  async captureFindOverlay(): Promise<Buffer> {
+    // Capture the child WebContentsView with Electron's native API. The CDP screenshot
+    // path can fail for this independently composited view on macOS runners.
+    const capture = (): Promise<string> =>
+      this.runningApplication.evaluate(async ({ webContents }) => {
+        const overlay = webContents
+          .getAllWebContents()
+          .find(
+            (contents) => !contents.isDestroyed() && contents.getURL().includes('/find-overlay/')
+          )
+        if (!overlay) throw new Error('Find overlay was not found.')
+        const image = await overlay.capturePage(undefined, { stayHidden: true, stayAwake: true })
+        if (image.isEmpty()) throw new Error('Find overlay capture was empty.')
+        return image.toPNG().toString('base64')
+      })
+    // Viz may reject a copy during a compositor update even after the DOM is ready.
+    // Retry only that native capture error; persistent or unrelated failures still fail.
+    for (let attempt = 0; ; attempt += 1) {
+      try {
+        return Buffer.from(await capture(), 'base64')
+      } catch (error) {
+        if (
+          attempt >= 2 ||
+          !(error instanceof Error) ||
+          !error.message.includes('UnknownVizError')
+        ) {
+          throw error
+        }
+        await new Promise((resolve) => setTimeout(resolve, 100))
+      }
+    }
+  }
+
+  async showMainWindow(): Promise<void> {
+    await this.runningApplication.evaluate(({ BrowserWindow }) => {
+      const mainWindow = BrowserWindow.getAllWindows()[0]
+      if (!mainWindow) throw new Error('Open-Science main window was not found.')
+      mainWindow.show()
+    })
+    await expect.poll(() => this.mainWindowState()).toMatchObject({ visible: true })
+  }
+
+  async setMainWindowSize(width: number, height: number): Promise<void> {
+    await this.runningApplication.evaluate(
+      ({ BrowserWindow }, { width, height }) => {
+        BrowserWindow.getAllWindows()[0].setSize(width, height)
+      },
+      { width, height }
+    )
+  }
+
+  async getDisplays(): Promise<MainWindowDisplay[]> {
+    return this.runningApplication.evaluate(({ screen }) =>
+      screen.getAllDisplays().map(({ id, label, bounds, workArea, scaleFactor }) => ({
+        id,
+        label,
+        bounds,
+        workArea,
+        scaleFactor
+      }))
+    )
+  }
+
+  async getMainWindowBounds(): Promise<MainWindowBounds> {
+    return this.runningApplication.evaluate(({ BrowserWindow }) => {
+      const mainWindow = BrowserWindow.getAllWindows()[0]
+      if (!mainWindow) throw new Error('Open-Science main window was not found.')
+      return mainWindow.getBounds()
+    })
+  }
+
+  async getMainWindowDisplayId(): Promise<number> {
+    return this.runningApplication.evaluate(({ BrowserWindow, screen }) => {
+      const mainWindow = BrowserWindow.getAllWindows()[0]
+      if (!mainWindow) throw new Error('Open-Science main window was not found.')
+      return screen.getDisplayMatching(mainWindow.getBounds()).id
+    })
+  }
+
+  async setMainWindowBounds(bounds: MainWindowBounds): Promise<void> {
+    await this.runningApplication.evaluate(({ BrowserWindow }, nextBounds) => {
+      const mainWindow = BrowserWindow.getAllWindows()[0]
+      if (!mainWindow) throw new Error('Open-Science main window was not found.')
+      mainWindow.setBounds(nextBounds)
+    }, bounds)
+  }
+
+  async pressSourcePreviewShortcut(
+    url: string,
+    key: string,
+    modifiers: ShortcutModifier[] = []
+  ): Promise<void> {
+    await this.runningApplication.evaluate(
+      ({ webContents }, { url, key, modifiers }) => {
+        const contents = webContents
+          .getAllWebContents()
+          .find(
+            (candidate) =>
+              candidate.getType() === 'webview' &&
+              !candidate.isDestroyed() &&
+              candidate.getURL() === url
+          )
+        if (!contents) throw new Error('Source preview was not found.')
+        contents.focus()
+        contents.sendInputEvent({ type: 'keyDown', keyCode: key, modifiers })
+        contents.sendInputEvent({ type: 'keyUp', keyCode: key, modifiers })
+      },
+      { url, key, modifiers }
+    )
+  }
+
+  async setMainWindowZoomFactor(factor: number): Promise<void> {
+    await this.runningApplication.evaluate(({ BrowserWindow }, nextFactor) => {
+      const mainWindow = BrowserWindow.getAllWindows()[0]
+      if (!mainWindow) throw new Error('Open-Science main window was not found.')
+      mainWindow.webContents.setZoomFactor(nextFactor)
+    }, factor)
+  }
+
+  async launchSecondInstance(): Promise<Page> {
+    const { appPath, executable } = await this.runningApplication.evaluate(({ app }) => ({
+      appPath: app.getAppPath(),
+      executable: process.execPath
+    }))
+    await new Promise<void>((resolveLaunch, rejectLaunch) => {
+      const child = spawn(
+        executable,
+        [
+          `--user-data-dir=${this.roots.userDataRoot}`,
+          ...(process.env.OPEN_SCIENCE_E2E_EXECUTABLE ? [] : [appPath])
+        ],
+        {
+          cwd: APP_ROOT,
+          env: launchEnvironment(
+            this.roots.storageRoot,
+            this.fakeAgentEnabled ? this.roots.fakeAgentBinRoot : undefined,
+            process.env,
+            this.fakeRemoteItEnabled ? this.roots.fakeRemoteItRoot : undefined,
+            this.windowMode,
+            false,
+            this.caseStepDelayMs,
+            this.roots.marketplaceSource,
+            this.caseNetworkAccess
+          ),
+          stdio: 'ignore'
+        }
+      )
+      child.once('error', rejectLaunch)
+      child.once('exit', (code, signal) => {
+        if (code === 0) resolveLaunch()
+        else rejectLaunch(new Error(`Second Electron instance exited with ${code ?? signal}.`))
+      })
+    })
+    return this.page
+  }
+
+  async pressMainWindowShortcut(key: string, modifiers: ShortcutModifier[]): Promise<void> {
+    await this.runningApplication.evaluate(
+      ({ BrowserWindow }, input) => {
+        const mainWindow = BrowserWindow.getAllWindows()[0]
+        if (!mainWindow) throw new Error('Open-Science main window was not found.')
+
+        mainWindow.webContents.focus()
+        mainWindow.webContents.sendInputEvent({
+          type: 'keyDown',
+          keyCode: input.key,
+          modifiers: input.modifiers
+        })
+        mainWindow.webContents.sendInputEvent({
+          type: 'keyUp',
+          keyCode: input.key,
+          modifiers: input.modifiers
+        })
+      },
+      { key, modifiers }
+    )
+  }
+
+  async requestMainWindowClose(): Promise<void> {
+    await this.runningApplication.evaluate(({ BrowserWindow }) => {
+      const mainWindow = BrowserWindow.getAllWindows()[0]
+      if (!mainWindow) throw new Error('Open-Science main window was not found.')
+      mainWindow.close()
+    })
+  }
+
+  async emitPreviewContextMenuAtCssPoint(point: { x: number; y: number }): Promise<void> {
+    await this.runningApplication.evaluate(({ BrowserWindow }, cssPoint) => {
+      const mainWindow = BrowserWindow.getAllWindows()[0]
+      if (!mainWindow) throw new Error('Open-Science main window was not found.')
+      const { webContents } = mainWindow
+      const frame = webContents.mainFrame.framesInSubtree.find(
+        (candidate) =>
+          candidate !== webContents.mainFrame && candidate.url.startsWith('open-science-preview:')
+      )
+      if (!frame) throw new Error('Managed HTML preview frame was not found.')
+      const zoomFactor = webContents.getZoomFactor()
+      // Playwright injects CSS coordinates; Electron's native context-menu event reports DIPs.
+      const contextMenuPoint = {
+        x: Math.round(cssPoint.x * zoomFactor),
+        y: Math.round(cssPoint.y * zoomFactor)
+      }
+      webContents.emit(
+        'context-menu',
+        {} as Electron.Event,
+        {
+          ...contextMenuPoint,
+          frame,
+          isEditable: false,
+          formControlType: 'none'
+        } as Electron.ContextMenuParams
+      )
+    }, point)
+  }
+
+  async readFakeAgentPrompts(): Promise<
+    readonly Readonly<{ sessionId: string; role: 'main' | 'delegate'; prompt: string }>[]
+  > {
+    const path = join(this.roots.storageRoot, 'e2e-handoff-captures', 'provider-prompts.jsonl')
+    const content = await readFile(path, 'utf8').catch(() => '')
+    return content
+      .split('\n')
+      .filter(Boolean)
+      .map(
+        (line) =>
+          JSON.parse(line) as { sessionId: string; role: 'main' | 'delegate'; prompt: string }
+      )
+  }
+
+  async armDelegatedHandoffCleanupSabotage(childName: string): Promise<void> {
+    const captureRoot = join(this.roots.storageRoot, 'e2e-handoff-captures')
+    await mkdir(captureRoot, { recursive: true })
+    await writeFile(
+      join(captureRoot, `${Buffer.from(childName).toString('base64url')}.sabotage`),
+      '',
+      'utf8'
+    )
+  }
+
+  async sabotageDelegatedHandoffCleanup(childName: string): Promise<void> {
+    const dataRoot = await this.page.evaluate(
+      async () => (await window.api.storage.getInfo()).dataRoot
+    )
+    const deadline = Date.now() + 10_000
+    while (Date.now() < deadline) {
+      const target = await this.findDelegatedHandoff(dataRoot, childName)
+      if (target) {
+        await rm(target, { force: true })
+        await mkdir(target)
+        this.sabotagedDelegatedHandoffs.set(childName, target)
+        return
+      }
+      await new Promise((resolveDelay) => setTimeout(resolveDelay, 50))
+    }
+    const captureRoot = join(this.roots.storageRoot, 'e2e-handoff-captures')
+    const captures = await readdir(captureRoot).catch(() => [])
+    throw new Error(
+      `Timed out validating the sabotaged handoff for ${childName} under ${dataRoot}; captures: ${captures.join(', ') || 'none'}.`
+    )
+  }
+
+  async restoreDelegatedHandoffCleanup(childName: string): Promise<void> {
+    const target = this.sabotagedDelegatedHandoffs.get(childName)
+    if (!target) throw new Error(`No sabotaged delegated handoff exists for ${childName}.`)
+    await rm(target, { force: true, recursive: true })
+    this.sabotagedDelegatedHandoffs.delete(childName)
+  }
+
+  async captureBrandState(): Promise<BrandState> {
+    return this.runningApplication.evaluate(({ app, BrowserWindow, Menu }) => ({
+      name: app.getName(),
+      packaged: app.isPackaged,
+      profile: app.getPath('userData'),
+      logs: app.getPath('logs'),
+      title: BrowserWindow.getAllWindows()[0]?.getTitle() ?? '',
+      menus: Menu.getApplicationMenu()?.items.map((item) => item.label) ?? []
+    }))
+  }
+
+  async restartWithBrandFixture(
+    mode: 'legacy' | 'legacy-config' | 'custom' | 'onboarding'
+  ): Promise<Page> {
+    // This is a test-only configuration restart, not a user quit. Background setup can own the
+    // close confirmation while the application performs its own bounded 30s shutdown; spending
+    // the full graceful budget here makes the restart fail one tick before shutdown can finish.
+    await this.closeForCleanup(false, 5_000)
+    await prepareBrandStorageFixture(
+      this.roots.storageRoot,
+      this.testRoot,
+      mode,
+      Boolean(process.env.OPEN_SCIENCE_E2E_EXECUTABLE)
+    )
+    await this.launch()
+    return this.page
+  }
+
+  async restart(options: { resourceProfilePhase?: string } = {}): Promise<Page> {
+    // An in-test restart is not the product's user-quit path. Keep the session-flush handshake,
+    // but bound the graceful wait so background setup cannot consume the full shutdown budget.
+    await this.closeForCleanup(false, 5_000, true)
+    if (options.resourceProfilePhase) {
+      if (!this.resourceProfiler) throw new Error('Runtime resource profiling is not active.')
+      this.resourceProfiler.markPhase(options.resourceProfilePhase)
+    }
+    await this.launch(
+      undefined,
+      options.resourceProfilePhase === 'recovery' ? 'recovery-startup-ready' : 'startup-ready'
+    )
+    return this.page
+  }
+
+  async restartAfterCrash(options: { force?: boolean } = {}): Promise<Page> {
+    const application = this.application
+    if (!application) throw new Error('No Electron process is available to terminate.')
+    const child = application.process()
+    const before =
+      process.platform === 'win32' && child.pid !== undefined
+        ? await readProcessTree(child.pid)
+        : undefined
+    await this.stopElectronTrace(application)
+    const result = await terminateProcessTree(child, options.force ? 'SIGKILL' : undefined)
+    let reaped = result.reaped
+    // Windows termination is asynchronous even when taskkill succeeds. Playwright's child is
+    // a shell, so wait for the observed Electron descendants too before reusing the profile lock.
+    if (process.platform === 'win32') {
+      reaped = false
+      if (before?.complete) {
+        const deadline = Date.now() + 10_000
+        do {
+          const after = await readProcessTable()
+          reaped =
+            after.complete &&
+            before.processes.every(
+              ({ pid }) => selectProcessTree(after.processes, pid).length === 0
+            )
+          if (reaped || Date.now() >= deadline) break
+          await new Promise((resolve) => setTimeout(resolve, 100))
+        } while (Date.now() < deadline)
+      }
+    }
+    if (!reaped) throw new Error('Electron crash simulation did not reap the process tree.')
+    this.resourceProfiler?.detach(application)
+    this.application = undefined
+    this.currentPage = undefined
+    await this.launch()
+    return this.page
+  }
+
+  async restartWithSessionFixture(
+    session: PersistedChatSession,
+    notebookRuns: NotebookRunRecord[] = []
+  ): Promise<Page> {
+    if (![session.projectId, session.id].every((id) => /^[a-zA-Z0-9_-]+$/.test(id))) {
+      throw new Error('Invalid E2E Session fixture identity.')
+    }
+    const dataRoot = notebookRuns.length
+      ? await this.page.evaluate(async () => (await window.api.storage.getInfo()).dataRoot)
+      : undefined
+    await this.close()
+    const directory = join(this.roots.storageRoot, 'sessions', session.projectId)
+    await mkdir(directory, { recursive: true })
+    await writeFile(
+      join(directory, `${session.id}.json`),
+      JSON.stringify(createSessionFile(session))
+    )
+    if (dataRoot && notebookRuns.length) {
+      if (session.packageOrigin)
+        await mkdir(
+          join(dataRoot, 'artifacts', session.projectId, session.id, '.session-package'),
+          { recursive: true }
+        )
+      const repository = new NotebookRunRepository(dataRoot)
+      const lane = createRootNotebookLane(session.projectId, session.id, `root-frame-${session.id}`)
+      await repository.loadOrCreate({
+        projectId: session.projectId,
+        sessionId: session.id,
+        workspaceCwd: session.cwd,
+        lane
+      })
+      for (const run of notebookRuns)
+        await repository.appendRun({
+          projectId: session.projectId,
+          sessionId: session.id,
+          lane,
+          run
+        })
+    }
+    // Rebuild the catalog from the fixture file, just as the historical-session fixture does.
+    const client = createProjectDbClient(this.roots.storageRoot)
+    try {
+      await client.sessionProjectionState.deleteMany()
+    } finally {
+      await client.$disconnect()
+    }
+    await this.launch()
+    return this.page
+  }
+
+  async restartWithCorruptHistoricalSessionFile(projectId: string): Promise<Page> {
+    if (!/^[a-zA-Z0-9_-]+$/.test(projectId)) {
+      throw new Error(`Invalid E2E project id: ${projectId}`)
+    }
+    await this.close()
+    const projectSessionsRoot = join(this.roots.storageRoot, 'sessions', projectId)
+    await mkdir(projectSessionsRoot, { recursive: true })
+    await writeFile(join(projectSessionsRoot, 'corrupt-e2e-session.json'), '{invalid json', 'utf8')
+
+    // Exercise the historical-JSON backfill path. A healthy projection intentionally avoids
+    // inventorying every Session JSON on startup, so an unindexed out-of-band file alone should not
+    // trigger a scan.
+    const client = createProjectDbClient(this.roots.storageRoot)
+    try {
+      await client.sessionProjectionState.deleteMany()
+    } finally {
+      await client.$disconnect()
+    }
+
+    await this.launch()
+    return this.page
+  }
+
+  async dispose(): Promise<void> {
+    this.resourceProfiler?.abort()
+    this.resourceProfiler = undefined
+    const errors: unknown[] = []
+    try {
+      await this.closeForCleanup()
+    } catch (error) {
+      errors.push(error)
+    }
+    const filesystemDeadline = Date.now() + CLEANUP_FILESYSTEM_BUDGET_MS
+    const phases: Array<{ label: string; run: () => Promise<void> }> = [
+      {
+        label: 'protection-audit',
+        run: () => assertProtectionCleanup(this.roots.storageRoot)
+      },
+      ...this.cleanupAudits.map((audit, index) => ({
+        label: `cleanup-audit-${index + 1}`,
+        run: audit
+      })),
+      {
+        label: 'terminate-root-processes',
+        run: async () => {
+          const terminated = await terminateProcessesRunningUnder(this.testRoot)
+          if (terminated > 0) {
+            process.stderr.write(
+              `[e2e-cleanup] terminated ${terminated} process(es) still running from the test root\n`
+            )
+          }
+        }
+      },
+      { label: 'make-tree-writable', run: () => makeTreeWritable(this.testRoot) },
+      {
+        label: 'input-method-handles',
+        run: () => releaseWindowsInputMethodLogHandles(this.testRoot)
+      },
+      { label: 'remove-tree', run: () => removeTreeForCleanup(this.testRoot) }
+    ]
+    for (const phase of phases) {
+      if (
+        errors.length > 0 &&
+        (phase.label === 'make-tree-writable' || phase.label === 'remove-tree')
+      ) {
+        continue
+      }
+      const budgetMs = Math.max(
+        5_000,
+        Math.min(CLEANUP_PHASE_TIMEOUT_MS, filesystemDeadline - Date.now())
+      )
+      try {
+        await runCleanupPhase(phase.label, budgetMs, phase.run)
+      } catch (error) {
+        errors.push(error)
+      }
+    }
+    try {
+      this.rendererFailures.assertNoFailures()
+    } catch (error) {
+      if (errors.length === 0) throw error
+      errors.push(error)
+    }
+    if (errors.length > 0) {
+      throw new AggregateError(
+        errors,
+        `Electron fixture cleanup failed; inspect ${this.testRoot}: ${errors.map(String).join('; ')}`
+      )
+    }
+  }
+
+  // Keep production URL admission and redirect logic; route only the Node HTTP transport.
+  async routeMarketplaceRequests(origin: string): Promise<void> {
+    if (process.env.OPEN_SCIENCE_E2E_EXECUTABLE)
+      throw new Error('Marketplace transport routing requires the source-test Node preload.')
+    if (!/^http:\/\/127\.0\.0\.1:\d+$/.test(origin)) throw new Error('Invalid E2E origin.')
+    await writeFile(join(this.roots.storageRoot, 'e2e-marketplace-origin'), origin, { mode: 0o600 })
+  }
+
+  private async launch(packagePath?: string, timingName = 'startup-ready'): Promise<void> {
+    const launchStartedAt = performance.now()
+    this.application = await launchOpenScience(
+      this.roots,
+      this.fakeAgentEnabled,
+      this.fakeRemoteItEnabled,
+      this.roots.fakeRemoteItRoot,
+      this.windowMode,
+      this.resourceProfiler !== undefined,
+      packagePath,
+      this.caseStepDelayMs,
+      this.caseNetworkAccess
+    )
+    if (this.electronTraceArmed) {
+      const heapProfile = process.env.OPEN_SCIENCE_PERF_ELECTRON_HEAP_PROFILE === '1'
+      try {
+        await startElectronContentTrace(this.application, { heapProfile })
+        this.electronTrace = { heapProfile }
+      } catch (error) {
+        process.stderr.write(
+          `Electron content trace could not start; continuing without trace capture: ${error instanceof Error ? error.message : String(error)}\n`
+        )
+      }
+    }
+    await this.resourceProfiler?.attach(this.application)
+    try {
+      if (process.env.OPEN_SCIENCE_E2E_EXECUTABLE) {
+        const evidence = await this.application.evaluate(({ app }) => ({
+          packaged: app.isPackaged,
+          appPath: app.getAppPath(),
+          executable: process.execPath,
+          version: app.getVersion()
+        }))
+        const revision = process.env.OPEN_SCIENCE_E2E_EXPECTED_BUILD_SHA
+        if (
+          !evidence.packaged ||
+          !evidence.appPath.endsWith('app.asar') ||
+          normalizeExecutablePath(evidence.executable) !==
+            normalizeExecutablePath(process.env.OPEN_SCIENCE_E2E_EXECUTABLE) ||
+          (revision && !evidence.version.endsWith(`-nightly.${revision.slice(0, 7)}`))
+        ) {
+          throw new Error(`Packaged Electron identity mismatch: ${JSON.stringify(evidence)}`)
+        }
+        console.info('Packaged Electron identity:', JSON.stringify(evidence))
+      }
+      this.currentPage = await openMainWindow(
+        this.application,
+        this.rendererFailures,
+        this.windowMode,
+        this.rendererRuntimeProfilingArmed || this.resourceProfiler
+          ? async (page) => {
+              this.currentPage = page
+              if (this.rendererRuntimeProfilingArmed) {
+                await enableRendererRuntimeProfiling(page)
+              }
+              this.recordResourceTiming('first-' + timingName, performance.now() - launchStartedAt)
+              await this.captureResourceTimings(
+                timingName === 'recovery-startup-ready' ? 'first-recovery:' : 'first:'
+              )
+            }
+          : undefined
+      )
+      this.recordResourceTiming(timingName, performance.now() - launchStartedAt)
+      if (process.platform === 'win32' || process.env.OPEN_SCIENCE_E2E_FLUSH_DIAGNOSTICS === '1') {
+        this.stopFlushDiagnostics = await observeElectronFlushDiagnostics(
+          this.application,
+          this.currentPage,
+          (line) => {
+            this.flushTimeline += line + '\n'
+          }
+        )
+      }
+    } finally {
+      this.mainLogDirectory = await this.application
+        .evaluate(({ app }) => app.getPath('logs'))
+        .catch(() => undefined)
+    }
+  }
+
+  private get runningApplication(): ElectronApplication {
+    if (!this.application) throw new Error('Electron application is not running.')
+    return this.application
+  }
+
+  private async findDelegatedHandoff(
+    dataRoot: string,
+    childName: string
+  ): Promise<string | undefined> {
+    const attemptId = await this.page.evaluate(
+      async ({ expectedChildName }) => {
+        const loaded = await window.api.sessions.loadAll()
+        for (const session of loaded.sessions) {
+          const frame = session.conversationGraph?.frames.find(
+            (candidate) => candidate.delegateName === expectedChildName
+          )
+          const attempt = session.runtimeContext?.delegatedWork?.records
+            .find((record) => record.agentFrameId === frame?.id)
+            ?.attempts.at(-1)
+          if (attempt?.status === 'running') return attempt.id
+        }
+        return undefined
+      },
+      { expectedChildName: childName }
+    )
+    if (!attemptId) return undefined
+
+    const capturePath = join(
+      this.roots.storageRoot,
+      'e2e-handoff-captures',
+      `${Buffer.from(childName).toString('base64url')}.json`
+    )
+    const captured = await readFile(capturePath, 'utf8')
+      .then((content) => JSON.parse(content) as { executionId?: string; handoffPath?: string })
+      .catch(() => undefined)
+    if (!captured?.handoffPath) return undefined
+    const handoffPath = resolve(captured.handoffPath)
+    const artifactRoot = resolve(dataRoot, 'artifacts')
+    const artifactRelative = relative(artifactRoot, handoffPath)
+    if (
+      !isAbsolute(handoffPath) ||
+      artifactRelative === '..' ||
+      artifactRelative.startsWith(`..${sep}`) ||
+      isAbsolute(artifactRelative)
+    ) {
+      throw new Error(`Captured delegated handoff escaped the E2E artifact root: ${handoffPath}`)
+    }
+    if (captured.executionId !== attemptId) {
+      throw new Error(
+        `Captured delegated handoff execution ${captured.executionId ?? 'missing'} did not match durable Attempt ${attemptId}.`
+      )
+    }
+    return handoffPath
+  }
+
+  private async close(): Promise<void> {
+    await this.closeForCleanup(true)
+  }
+
+  // Setup can legitimately continue in the background after onboarding. A close request then
+  // opens the explicit pause confirmation; E2E cleanup must answer it instead of waiting forever.
+  private async dismissBackgroundSetupClosePrompt(page: Page): Promise<void> {
+    const pauseSetup = page.getByRole('button', {
+      name: 'Quit and pause setup',
+      exact: true
+    })
+    const deadline = Date.now() + 10_000
+    while (!page.isClosed() && Date.now() < deadline) {
+      if (await pauseSetup.isVisible().catch(() => false)) {
+        await pauseSetup.click().catch(() => undefined)
+        return
+      }
+      await new Promise((resolve) => setTimeout(resolve, 100))
+    }
+  }
+
+  private async closeForCleanup(
+    requireGraceful = false,
+    gracefulTimeoutMs = CLEANUP_GRACEFUL_TIMEOUT_MS,
+    preserveRestartState = requireGraceful
+  ): Promise<void> {
+    if (!this.application) return
+
+    const application = this.application
+    const page = this.currentPage
+    await this.stopElectronTrace(application)
+    this.resourceProfiler?.detach(application)
+    this.application = undefined
+    this.currentPage = undefined
+    // Playwright clears its internal process handle when close begins; keep the owned child for
+    // the force-reap checks that may run after the graceful timeout expires.
+    const applicationChild = application.process()
+    let forceReapUnverifiable = false
+    const closeRequest = (async () => {
+      if (preserveRestartState && page) {
+        const readWindowId = async (): Promise<number> =>
+          (await application.browserWindow(page)).evaluate((window) => window.id)
+        let windowId: number
+        try {
+          windowId = await readWindowId()
+        } catch (error) {
+          if (!String(error).includes('Resulting promise was garbage collected')) throw error
+          windowId = await readWindowId()
+        }
+        await installRestartPersistenceRetry(application, windowId, 5_000)
+      }
+      await application.close()
+    })()
+    const dismissClosePrompt = page
+      ? this.dismissBackgroundSetupClosePrompt(page)
+      : Promise.resolve()
+    try {
+      await closeElectronApplicationForCleanup(
+        {
+          close: async () => closeRequest,
+          isStopped: async () => {
+            if (applicationChild.pid === undefined) return true
+            const table = await readProcessTable().catch(() => undefined)
+            return Boolean(
+              table?.complete &&
+              selectProcessTree(table.processes, applicationChild.pid).length === 0
+            )
+          },
+          forceClose: async () => {
+            const before =
+              process.platform === 'win32' && applicationChild.pid !== undefined
+                ? await readProcessTree(applicationChild.pid).catch(() => undefined)
+                : undefined
+            const result = await terminateProcessTree(applicationChild)
+            if (result.reaped) return
+
+            // Windows process termination can land after taskkill reports a non-zero code. Accept the
+            // fallback only after every process observed in the owned tree has actually disappeared.
+            let remaining: Array<{ pid: number; kind: string; parentPid: number }> = []
+            let unverifiable = process.platform === 'win32' && !before?.complete
+            if (process.platform === 'win32' && before?.complete) {
+              const deadline = Date.now() + 10_000
+              do {
+                const after = await readProcessTable()
+                if (!after.complete) {
+                  // A wedged snapshot must not turn into an unbounded cleanup wait. The tree may
+                  // still be gone; report the uncertainty instead of hanging or failing silently.
+                  unverifiable = true
+                  break
+                }
+                remaining = before.processes
+                  .filter(({ pid }) => selectProcessTree(after.processes, pid).length > 0)
+                  .map(({ pid, kind, parentPid }) => ({ pid, kind, parentPid }))
+                const reaped = remaining.length === 0
+                if (reaped) return
+                if (Date.now() >= deadline) break
+                await new Promise((resolve) => setTimeout(resolve, 100))
+              } while (Date.now() < deadline)
+            }
+            if (unverifiable) {
+              forceReapUnverifiable = true
+              process.stderr.write(
+                '[e2e-cleanup] process table unavailable after forced close; continuing cleanup\n'
+              )
+              return
+            }
+            throw new Error(
+              `Electron E2E forced close did not reap the process tree. Remaining: ${JSON.stringify(remaining)}`
+            )
+          }
+        },
+        {
+          gracefulTimeoutMs,
+          forcedTimeoutMs: CLEANUP_FORCED_TIMEOUT_MS,
+          requireGraceful
+        }
+      )
+    } catch (error) {
+      if (forceReapUnverifiable) {
+        throw new Error('Electron E2E forced close did not reap a verifiable process tree.', {
+          cause: error
+        })
+      }
+      throw error
+    } finally {
+      void dismissClosePrompt
+      this.stopFlushDiagnostics?.()
+      this.stopFlushDiagnostics = undefined
+    }
+  }
+
+  private async stopElectronTrace(application = this.application): Promise<void> {
+    const trace = this.electronTrace
+    if (!trace || !application) return
+    this.electronTrace = undefined
+    const destination = join(
+      this.testRoot,
+      'electron-traces',
+      `trace-${String(++this.electronTraceSequence).padStart(2, '0')}.json`
+    )
+    try {
+      this.electronTraceArtifacts.push(
+        await stopElectronContentTrace(application, destination, trace)
+      )
+    } catch (error) {
+      process.stderr.write(
+        `Electron content trace could not be saved: ${error instanceof Error ? error.message : String(error)}\n`
+      )
+    }
+  }
+}
+
+const test = base.extend<{
+  app: ElectronApp
+  windowMode: E2eWindowMode
+  caseStepDelayMs: number
+  caseNetworkAccess: E2eCaseNetworkAccess
+  marketplaceSource: E2eMarketplaceSource | undefined
+}>({
+  // Packaged Windows windows need a presented surface for screenshots and native clipboard focus.
+  windowMode: [
+    process.platform === 'win32' && process.env.OPEN_SCIENCE_E2E_EXECUTABLE ? 'normal' : 'hidden',
+    { option: true }
+  ],
+  caseStepDelayMs: [0, { option: true }],
+  caseNetworkAccess: ['denied', { option: true }],
+  marketplaceSource: [undefined, { option: true }],
+  // Playwright fixture callbacks require an object pattern even when no base fixture is needed.
+  app: [
+    async (
+      { windowMode, caseStepDelayMs, caseNetworkAccess, marketplaceSource },
+      install,
+      testInfo
+    ) => {
+      const app = await ElectronAppHarness.create(
+        windowMode,
+        testInfo,
+        caseStepDelayMs,
+        marketplaceSource,
+        caseNetworkAccess
+      )
+
+      let bodyError: unknown
+      try {
+        await install(app)
+      } catch (error) {
+        bodyError = error
+      }
+      if (testInfo.status !== testInfo.expectedStatus) {
+        // Preserve the original test failure even if shutdown left no readable log.
+        await app
+          .captureMainLog('test-failure.log')
+          .then((path) => testInfo.attach('main-process-log', { path, contentType: 'text/plain' }))
+          .catch(() => undefined)
+      }
+      try {
+        await app.dispose()
+      } catch (cleanupError) {
+        await app
+          .captureMainLog('cleanup-failure.log')
+          .then((path) =>
+            testInfo.attach('cleanup-main-process-log', { path, contentType: 'text/plain' })
+          )
+          .catch(() => undefined)
+        if (bodyError !== undefined) {
+          throw new AggregateError([bodyError, cleanupError], 'Electron test and cleanup failed.')
+        }
+        throw cleanupError
+      }
+      if (bodyError !== undefined) throw bodyError
+    },
+    process.platform === 'win32' ? { timeout: 240_000 } : {}
+  ]
+})
+
+export {
+  runWithCleanup,
+  closeElectronApplicationForCleanup,
+  installRestartPersistenceRetry,
+  observeElectronFlushDiagnostics,
+  electronLaunchTarget,
+  launchOpenScience,
+  launchEnvironment,
+  removeTreeForCleanup,
+  test
+}
+export type { ElectronApp }

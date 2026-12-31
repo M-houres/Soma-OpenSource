@@ -1,0 +1,12 @@
+{
+  "skillId": "single-cell-alternative-splicing",
+  "catalogNumber": "SOMA-SK-0462",
+  "sourceId": "single-cell-alternative-splicing",
+  "legacyId": "codar-single-cell-virtual-cell-skill-c465911d82ad",
+  "sourcePackage": "05 单细胞与虚拟细胞",
+  "group": "单细胞与虚拟细胞",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "05 单细胞与虚拟细胞",
+  "sourceHash": "326d64cba8cf65de1468e5a682b618b6a63f5e454ee230d7a4e7ed0ad5bcf81d"
+}

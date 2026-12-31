@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-hicar",
+  "catalogNumber": "SOMA-SK-0343",
+  "sourceId": "nfcore-hicar",
+  "sourcePackage": "03 表观基因组学",
+  "group": "表观基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "03 表观基因组学",
+  "sourceHash": "bc7833cbfcbb2e953c24cf372f99de5d7d7839e6cfa27e734f79e701d4430db2"
+}

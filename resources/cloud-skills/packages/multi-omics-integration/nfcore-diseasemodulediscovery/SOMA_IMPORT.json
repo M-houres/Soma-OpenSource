@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-diseasemodulediscovery",
+  "catalogNumber": "SOMA-SK-0508",
+  "sourceId": "nfcore-diseasemodulediscovery",
+  "sourcePackage": "11 网络与系统生物学",
+  "group": "多组学整合",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "11 网络与系统生物学",
+  "sourceHash": "88b0e5ffa82d7378e1768ba2e5e66798f80a413117988116c53569a0d3188e2b"
+}

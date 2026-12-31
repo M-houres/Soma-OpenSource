@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-metaboigniter",
+  "catalogNumber": "SOMA-SK-0572",
+  "sourceId": "nfcore-metaboigniter",
+  "sourcePackage": "08 代谢组学",
+  "group": "代谢组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "08 代谢组学",
+  "sourceHash": "651c3d867933397ec1e78d7011b51edf4e11523112b8118f566ebd5cf9be1139"
+}

@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "bulk-rnaseq",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/bulk-rnaseq",
+  "license": "MIT",
+  "sourceLicenseDeclared": "MIT",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "wsl-or-linux",
+  "windowsNativeAvailable": "no",
+  "sourceMetadata": {
+    "name": "bulk-rnaseq",
+    "descriptionSha256": "8510e4529dd60c761ff25f71f923417838b22970a657256a3af89e45ee923a5b",
+    "descriptionLength": 476
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "04ad25c3300e184d15c8684848df2a2e2218d6bafc844efac226cffa10a71474",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "04ad25c3300e184d15c8684848df2a2e2218d6bafc844efac226cffa10a71474",
+        "bytes": 17576
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false
+}

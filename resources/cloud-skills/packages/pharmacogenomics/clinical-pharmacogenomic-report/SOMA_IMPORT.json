@@ -1,0 +1,12 @@
+{
+  "skillId": "clinical-pharmacogenomic-report",
+  "catalogNumber": "SOMA-SK-0860",
+  "sourceId": "clinical-pharmacogenomic-report",
+  "legacyId": "codar-pharmacogenomics-skill-6eaee3ab3fc4",
+  "sourcePackage": "17 药物基因组学",
+  "group": "药物基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "17 药物基因组学",
+  "sourceHash": "1ebdaa8be2ad4016b9016711d34ce2866bc0924defd1c15ef2b2ade496aa4f52"
+}

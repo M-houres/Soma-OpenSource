@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-molkart",
+  "catalogNumber": "SOMA-SK-0489",
+  "sourceId": "nfcore-molkart",
+  "sourcePackage": "06 空间组学",
+  "group": "空间组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "06 空间组学",
+  "sourceHash": "6a29b2fb1e5f22b0ed734aad4275782c7a7d61978d27187f528f5bf775043c89"
+}

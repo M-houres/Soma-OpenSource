@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "slug": "totalsegmentator-organ-segmentation",
+  "provenanceKind": "soma-original",
+  "upstreamRepo": "M-houres/Soma",
+  "upstreamRepoUrl": "https://github.com/M-houres/Soma",
+  "upstreamCommit": "36c92688066f695cc4b17a0e4b3934c25674fd14",
+  "sourcePath": "resources/skills/totalsegmentator-organ-segmentation",
+  "license": "Apache-2.0",
+  "sourceLicenseDeclared": "Apache-2.0",
+  "rootRepositoryLicense": "Apache-2.0",
+  "licenseFallback": false,
+  "licenseFiles": [
+    "LICENSE"
+  ],
+  "importedAt": "2026-11-14T00:00:00+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "totalsegmentator-organ-segmentation",
+    "descriptionSha256": "227cd01d66f053f5eff609b4a0485890fae24a568992441f529e9ef9b42148f6",
+    "descriptionLength": 54
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "3bd274640fbc6250b28847c27cf823bfae5a1ebdd5ea87eca231ecd632be532a",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "3bd274640fbc6250b28847c27cf823bfae5a1ebdd5ea87eca231ecd632be532a",
+        "bytes": 2547
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false,
+  "references": [
+    {
+      "name": "TotalSegmentator",
+      "url": "https://github.com/wasserth/TotalSegmentator",
+      "license": "Apache-2.0"
+    }
+  ],
+  "verification": {
+    "asOf": "2026-11-14",
+    "level": "syntax-ok",
+    "evidenceKind": "soma-original",
+    "workflowPassed": false,
+    "note": "Soma-authored first-batch Skill. Structure and frontmatter validated; end-to-end workflow not yet executed."
+  }
+}

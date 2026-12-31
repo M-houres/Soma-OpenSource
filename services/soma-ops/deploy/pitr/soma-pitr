@@ -1,0 +1,597 @@
+#!/usr/bin/env bash
+set -euo pipefail
+umask 077
+
+readonly CONFIG_FILE=${SOMA_PITR_CONFIG:-/etc/soma/pitr.conf}
+if [[ -r "$CONFIG_FILE" ]]; then
+  # shellcheck disable=SC1090
+  source "$CONFIG_FILE"
+fi
+
+readonly ROOT_DIR=/var/lib/soma-pitr
+readonly WAL_DIR="$ROOT_DIR/wal"
+readonly BASEBACKUP_DIR="$ROOT_DIR/basebackup"
+readonly STATUS_DIR="$ROOT_DIR/status"
+readonly TMP_DIR="$ROOT_DIR/tmp"
+readonly LOCK_DIR="$ROOT_DIR/locks"
+readonly UPLOADED_DIR="$STATUS_DIR/uploaded-wal"
+readonly ARCHIVE_STATUS="$STATUS_DIR/archive.json"
+readonly MONITOR_STATUS="$STATUS_DIR/status.json"
+readonly BASEBACKUP_STATUS="$STATUS_DIR/basebackup.json"
+readonly ALERT_MARKER="$STATUS_DIR/alert-firing.json"
+readonly SECRET_DIR=/etc/soma/pitr
+readonly PGPASS_FILE="$SECRET_DIR/pgpass"
+
+timestamp() {
+  date -u +%Y-%m-%dT%H:%M:%SZ
+}
+
+stamp() {
+  date -u +%Y%m%dT%H%M%SZ
+}
+
+epoch() {
+  date -u +%s
+}
+
+log() {
+  printf '%s %s\n' "$(timestamp)" "$*" >&2
+}
+
+die() {
+  log "ERROR: $*"
+  exit 1
+}
+
+require_root() {
+  [[ ${EUID:-$(id -u)} -eq 0 ]] || die "must run as root"
+}
+
+container_running() {
+  local name=$1
+  [[ "$(docker inspect -f '{{.State.Running}}' "$name" 2>/dev/null || true)" == "true" ]]
+}
+
+sql() {
+  docker exec "$PG_CONTAINER" psql -U "$PG_USER" -d "$PG_DB" \
+    -v ON_ERROR_STOP=1 -Atc "$1"
+}
+
+sql_database() {
+  local database=$1
+  local statement=$2
+  docker exec "$PG_CONTAINER" psql -U "$PG_USER" -d "$database" \
+    -v ON_ERROR_STOP=1 -Atc "$statement"
+}
+
+json_number_or_zero() {
+  local value=${1:-0}
+  if [[ "$value" =~ ^[0-9]+$ ]]; then
+    printf '%s' "$value"
+  else
+    printf '0'
+  fi
+}
+
+atomic_json() {
+  local destination=$1
+  local payload=$2
+  local temporary
+  temporary=$(mktemp "$STATUS_DIR/.$(basename "$destination").XXXXXX")
+  printf '%s\n' "$payload" >"$temporary"
+  chmod 0644 "$temporary"
+  mv -f "$temporary" "$destination"
+}
+
+ensure_layout() {
+  local pg_uid pg_gid
+  pg_uid=$(docker exec "$PG_CONTAINER" id -u postgres)
+  pg_gid=$(docker exec "$PG_CONTAINER" id -g postgres)
+  install -d -m 0700 -o root -g root "$ROOT_DIR" "$BASEBACKUP_DIR" "$STATUS_DIR"
+  install -d -m 0700 -o root -g root "$TMP_DIR" "$LOCK_DIR" "$UPLOADED_DIR" "$ROOT_DIR/evidence"
+  install -d -m 0700 -o "$pg_uid" -g "$pg_gid" "$WAL_DIR"
+  install -d -m 0700 -o root -g root "$SECRET_DIR"
+}
+
+acquire_lock() {
+  local name=$1
+  local descriptor=$2
+  eval "exec ${descriptor}>\"$LOCK_DIR/${name}.lock\""
+  eval "flock -n ${descriptor}" || die "another $name operation is already running"
+}
+
+remote_path() {
+  printf 'cos:%s/%s' "$BUCKET" "$REMOTE_PREFIX"
+}
+
+rclone_bin() {
+  rclone --config "$RCLONE_CONFIG" --s3-no-check-bucket "$@"
+}
+
+latest_wal_file() {
+  find "$WAL_DIR" -maxdepth 1 -type f -regextype posix-extended \
+    \( -regex '.*/[0-9A-F]{24}(\.partial|\.history)?' \
+       -o -regex '.*/[0-9A-F]{8}\.history' \) \
+    -printf '%T@ %p\n' 2>/dev/null | sort -nr | head -n 1 | cut -d' ' -f2-
+}
+
+latest_basebackup_metadata() {
+  find "$BASEBACKUP_DIR" -mindepth 2 -maxdepth 2 -type f -name metadata.json \
+    -print 2>/dev/null | sort -r | head -n 1
+}
+
+status_payload() {
+  ensure_layout
+  local receiver_running=false
+  local slot_json='{"exists":false}'
+  local slot_active
+  local wal_status
+  local retained_bytes=0
+  local latest_wal latest_wal_epoch=0 wal_age=0
+  local archive_epoch=0 archive_age=0
+  local base_epoch=0 base_age=0 base_stamp="" base_metadata=""
+  local disk_use=0 hba_errors=0 wal_dir_bytes=0
+  local now
+  now=$(epoch)
+  local reasons=()
+
+  container_running "$RECEIVER_CONTAINER" && receiver_running=true
+
+  slot_json=$(sql "SELECT json_build_object('exists', true, 'active', active, 'walStatus', wal_status, 'restartLsn', restart_lsn, 'confirmedFlushLsn', confirmed_flush_lsn, 'retainedBytes', pg_wal_lsn_diff(pg_current_wal_lsn(), restart_lsn)::bigint)::text FROM pg_replication_slots WHERE slot_name = '$SLOT_NAME';")
+  if [[ -z "$slot_json" ]]; then
+    slot_json='{"exists":false}'
+  fi
+  slot_active=$(printf '%s' "$slot_json" | jq -r '.active // false')
+  wal_status=$(printf '%s' "$slot_json" | jq -r '.walStatus // "missing"')
+  retained_bytes=$(printf '%s' "$slot_json" | jq -r '.retainedBytes // 0')
+
+  latest_wal=$(latest_wal_file || true)
+  if [[ -n "$latest_wal" ]]; then
+    latest_wal_epoch=$(stat -c %Y "$latest_wal")
+    wal_age=$((now > latest_wal_epoch ? now - latest_wal_epoch : 0))
+  fi
+  wal_dir_bytes=$(du -sb "$WAL_DIR" 2>/dev/null | cut -f1 || printf '0')
+
+  if [[ -r "$ARCHIVE_STATUS" ]]; then
+    archive_epoch=$(jq -r '.lastUploadAtEpoch // 0' "$ARCHIVE_STATUS" 2>/dev/null || printf '0')
+  fi
+  archive_epoch=$(json_number_or_zero "$archive_epoch")
+  archive_age=$((now > archive_epoch && archive_epoch > 0 ? now - archive_epoch : 0))
+
+  base_metadata=$(latest_basebackup_metadata || true)
+  if [[ -n "$base_metadata" ]]; then
+    base_epoch=$(jq -r '.createdAtEpoch // 0' "$base_metadata" 2>/dev/null || printf '0')
+    base_stamp=$(jq -r '.stamp // ""' "$base_metadata" 2>/dev/null || true)
+  fi
+  base_epoch=$(json_number_or_zero "$base_epoch")
+  base_age=$((now > base_epoch && base_epoch > 0 ? now - base_epoch : 0))
+
+  disk_use=$(df -P / | awk 'NR == 2 { gsub(/%/, "", $5); print $5 }')
+  disk_use=$(json_number_or_zero "$disk_use")
+  hba_errors=$(sql "SELECT count(*) FROM pg_hba_file_rules WHERE error IS NOT NULL;")
+  hba_errors=$(json_number_or_zero "$hba_errors")
+
+  [[ "$receiver_running" == true ]] || reasons+=("wal_receiver_not_running")
+  [[ "$(printf '%s' "$slot_json" | jq -r '.exists')" == true ]] || reasons+=("replication_slot_missing")
+  [[ "$slot_active" == true ]] || reasons+=("replication_slot_inactive")
+  [[ "$wal_status" == "reserved" || "$wal_status" == "extended" || "$wal_status" == "streaming" ]] || reasons+=("wal_status_${wal_status}")
+  (( retained_bytes <= SLOT_LAG_WARN_BYTES )) || reasons+=("replication_slot_lag_exceeds_threshold")
+  (( wal_age > 0 && wal_age <= WAL_STALE_WARN_SECONDS )) || reasons+=("wal_receiver_stale")
+  (( archive_epoch > 0 && archive_age <= UPLOAD_STALE_WARN_SECONDS )) || reasons+=("wal_upload_stale")
+  (( base_epoch > 0 && base_age <= BASEBACKUP_STALE_WARN_SECONDS )) || reasons+=("basebackup_stale")
+  (( disk_use < DISK_WARN_PERCENT )) || reasons+=("disk_usage_threshold")
+  (( hba_errors == 0 )) || reasons+=("pg_hba_errors")
+
+  local reasons_json='[]'
+  local reason
+  for reason in "${reasons[@]}"; do
+    reasons_json=$(jq -c --arg reason "$reason" '. + [$reason]' <<<"$reasons_json")
+  done
+
+  jq -n \
+    --arg schema 'soma-pitr-status/v1' \
+    --arg checkedAt "$(timestamp)" \
+    --argjson degraded "$([[ ${#reasons[@]} -gt 0 ]] && printf true || printf false)" \
+    --argjson receiverRunning "$receiver_running" \
+    --arg receiverContainer "$RECEIVER_CONTAINER" \
+    --argjson slot "$slot_json" \
+    --arg latestWal "$latest_wal" \
+    --argjson latestWalEpoch "$latest_wal_epoch" \
+    --argjson walAgeSeconds "$wal_age" \
+    --argjson walDirectoryBytes "$(json_number_or_zero "$wal_dir_bytes")" \
+    --argjson lastUploadAtEpoch "$archive_epoch" \
+    --argjson uploadAgeSeconds "$archive_age" \
+    --argjson basebackupEpoch "$base_epoch" \
+    --arg basebackupStamp "$base_stamp" \
+    --argjson basebackupAgeSeconds "$base_age" \
+    --argjson diskUsePercent "$disk_use" \
+    --argjson pgHbaErrors "$hba_errors" \
+    --argjson reasons "$reasons_json" \
+    '{schema:$schema,checkedAt:$checkedAt,degraded:$degraded,receiver:{running:$receiverRunning,container:$receiverContainer,latestWal:$latestWal,latestWalEpoch:$latestWalEpoch,walAgeSeconds:$walAgeSeconds,walDirectoryBytes:$walDirectoryBytes},slot:$slot,lastUploadAtEpoch:$lastUploadAtEpoch,uploadAgeSeconds:$uploadAgeSeconds,basebackup:{epoch:$basebackupEpoch,stamp:$basebackupStamp,ageSeconds:$basebackupAgeSeconds},diskUsePercent:$diskUsePercent,pgHbaErrors:$pgHbaErrors,reasons:$reasons}'
+}
+
+extract_alert_urls() {
+  [[ -r "$OPS_ENV_FILE" ]] || return 0
+  grep -m 1 '^OPS_ALERT_PRIMARY_WEBHOOK_URL=' "$OPS_ENV_FILE" 2>/dev/null \
+    | cut -d= -f2- | tr -d '\r' || true
+  grep -m 1 '^OPS_ALERT_SECONDARY_WEBHOOK_URL=' "$OPS_ENV_FILE" 2>/dev/null \
+    | cut -d= -f2- | tr -d '\r' || true
+}
+
+send_alert() {
+  local event=$1
+  local severity=$2
+  local title=$3
+  local message=$4
+  local details=$5
+  local urls=()
+  local payload event_id delivered=0 route=0 code url
+  mapfile -t urls < <(extract_alert_urls)
+  if [[ ${#urls[@]} -lt 2 || -z "${urls[0]:-}" || -z "${urls[1]:-}" ]]; then
+    log "alerting is not configured; incident remains recorded locally"
+    return 1
+  fi
+  event_id="soma-pitr-$(date -u +%Y%m%dT%H%M%SZ)-$$"
+  payload=$(jq -nc \
+    --arg source 'soma-ops' \
+    --arg eventId "$event_id" \
+    --arg sentAt "$(timestamp)" \
+    --arg incidentId 'soma-pitr' \
+    --arg event "$event" \
+    --arg severity "$severity" \
+    --arg title "$title" \
+    --arg message "$message" \
+    --argjson details "$details" \
+    '{source:$source,eventId:$eventId,sentAt:$sentAt,incidentId:$incidentId,event:$event,severity:$severity,title:$title,message:$message,details:$details}')
+  for url in "${urls[@]}"; do
+    [[ -n "$url" ]] || continue
+    route=$((route + 1))
+    code=$(curl -sS -o /dev/null -w '%{http_code}' --max-time 8 \
+      -H 'content-type: application/json' --data-binary "$payload" "$url" || true)
+    log "PITR alert route=$route http=$code event=$event"
+    if [[ "$code" =~ ^2[0-9][0-9]$ ]]; then
+      delivered=$((delivered + 1))
+    fi
+  done
+  [[ "$delivered" -eq 2 ]]
+}
+
+monitor_command() {
+  require_root
+  ensure_layout
+  acquire_lock monitor 8
+  local status degraded reasons details marker_age now marker_epoch
+  status=$(status_payload)
+  atomic_json "$MONITOR_STATUS" "$status"
+  degraded=$(jq -r '.degraded' <<<"$status")
+  reasons=$(jq -c '.reasons' <<<"$status")
+  details=$(jq -c '{reasons:.reasons,slot:.slot,receiver:.receiver,lastUploadAtEpoch:.lastUploadAtEpoch,basebackup:.basebackup,diskUsePercent:.diskUsePercent}' <<<"$status")
+  now=$(epoch)
+  if [[ "$degraded" == true ]]; then
+    if [[ ! -f "$ALERT_MARKER" ]]; then
+      if send_alert firing critical 'Soma PITR is degraded' 'PostgreSQL WAL streaming, upload, or base-backup health is outside the recovery contract.' "$details"; then
+        jq -n --arg at "$(timestamp)" --argjson epoch "$now" --argjson reasons "$reasons" '{at:$at,epoch:$epoch,reasons:$reasons}' >"$ALERT_MARKER"
+      fi
+    else
+      marker_epoch=$(jq -r '.epoch // 0' "$ALERT_MARKER" 2>/dev/null || printf '0')
+      marker_epoch=$(json_number_or_zero "$marker_epoch")
+      marker_age=$((now > marker_epoch ? now - marker_epoch : 0))
+      if (( marker_age >= ALERT_REPEAT_SECONDS )); then
+        if send_alert firing critical 'Soma PITR remains degraded' 'PostgreSQL WAL streaming, upload, or base-backup health is still outside the recovery contract.' "$details"; then
+          jq -n --arg at "$(timestamp)" --argjson epoch "$now" --argjson reasons "$reasons" '{at:$at,epoch:$epoch,reasons:$reasons}' >"$ALERT_MARKER"
+        fi
+      fi
+    fi
+    log "PITR degraded reasons=$reasons"
+    exit 1
+  fi
+  if [[ -f "$ALERT_MARKER" ]]; then
+    if send_alert recovered info 'Soma PITR recovered' 'PostgreSQL WAL streaming, upload, and base-backup health are back inside the recovery contract.' "$details"; then
+      rm -f "$ALERT_MARKER"
+    fi
+  fi
+  log "PITR healthy"
+}
+
+archive_command() {
+  require_root
+  ensure_layout
+  acquire_lock archive 9
+  local files=()
+  mapfile -d '' files < <(find "$WAL_DIR" -maxdepth 1 -type f -regextype posix-extended \
+    \( -regex '.*/[0-9A-F]{24}' -o -regex '.*/[0-9A-F]{8}\.history' \) -print0)
+  local uploaded=0 failed=0 file base marker temporary sha remote
+  local remote_root
+  remote_root=$(remote_path)
+  local last_name="" last_sha="" last_epoch=0
+  if [[ -r "$ARCHIVE_STATUS" ]]; then
+    last_name=$(jq -r '.lastUploadName // ""' "$ARCHIVE_STATUS" 2>/dev/null || true)
+    last_sha=$(jq -r '.lastUploadSha256 // ""' "$ARCHIVE_STATUS" 2>/dev/null || true)
+    last_epoch=$(jq -r '.lastUploadAtEpoch // 0' "$ARCHIVE_STATUS" 2>/dev/null || printf '0')
+  fi
+  last_epoch=$(json_number_or_zero "$last_epoch")
+
+  for file in "${files[@]}"; do
+    [[ -f "$file" ]] || continue
+    base=${file##*/}
+    marker="$UPLOADED_DIR/$base"
+    [[ -f "$marker" ]] && continue
+    temporary=$(mktemp "$TMP_DIR/${base}.XXXXXX.gz.gpg")
+    if ! gzip -n -9 -c "$file" | gpg --batch --yes --no-symkey-cache \
+      --pinentry-mode loopback --passphrase-file "$BACKUP_PASSPHRASE_FILE" \
+      --symmetric --cipher-algo AES256 --s2k-digest-algo SHA512 \
+      --s2k-count 65011712 --compress-algo none --output "$temporary"; then
+      failed=$((failed + 1))
+      log "failed to encrypt WAL $base"
+      rm -f "$temporary"
+      continue
+    fi
+    sha=$(sha256sum "$temporary" | awk '{print $1}')
+    printf '%s  %s.gz.gpg\n' "$sha" "$base" >"${temporary}.sha256"
+    remote="$remote_root/wal/$base.gz.gpg"
+    if rclone_bin copyto --retries 3 --low-level-retries 10 "$temporary" "$remote" \
+      && rclone_bin copyto --retries 3 --low-level-retries 10 "${temporary}.sha256" "${remote}.sha256"; then
+      if [[ "$(rclone_bin cat "${remote}.sha256" 2>/dev/null | awk '{print $1}')" == "$sha" ]]; then
+        printf '%s\n' "$sha" >"$marker"
+        uploaded=$((uploaded + 1))
+        last_name="$base"
+        last_sha="$sha"
+        last_epoch=$(epoch)
+      else
+        failed=$((failed + 1))
+        log "remote checksum mismatch for WAL $base"
+      fi
+    else
+      failed=$((failed + 1))
+      log "failed to upload WAL $base"
+    fi
+    rm -f "$temporary" "${temporary}.sha256"
+  done
+
+  local cutoff
+  cutoff=$(( $(epoch) - LOCAL_WAL_RETENTION_DAYS * 86400 ))
+  for file in "${files[@]}"; do
+    [[ -f "$file" ]] || continue
+    base=${file##*/}
+    [[ -f "$UPLOADED_DIR/$base" ]] || continue
+    [[ "$(stat -c %Y "$file")" -lt "$cutoff" ]] && rm -f "$file"
+  done
+  find "$TMP_DIR" -type f -mtime +2 -delete 2>/dev/null || true
+
+  atomic_json "$ARCHIVE_STATUS" "$(jq -n \
+    --arg schema 'soma-pitr-archive/v1' \
+    --arg checkedAt "$(timestamp)" \
+    --argjson uploadedThisRun "$uploaded" \
+    --argjson failedThisRun "$failed" \
+    --arg lastUploadName "$last_name" \
+    --arg lastUploadSha256 "$last_sha" \
+    --argjson lastUploadAtEpoch "$last_epoch" \
+    '{schema:$schema,checkedAt:$checkedAt,uploadedThisRun:$uploadedThisRun,failedThisRun:$failedThisRun,lastUploadName:$lastUploadName,lastUploadSha256:$lastUploadSha256,lastUploadAtEpoch:$lastUploadAtEpoch}')"
+  log "WAL archive complete uploaded=$uploaded failed=$failed"
+  (( failed == 0 ))
+}
+
+basebackup_command() {
+  require_root
+  ensure_layout
+  acquire_lock basebackup 7
+  container_running "$RECEIVER_CONTAINER" || die "WAL receiver is not running"
+  local slot_active
+  slot_active=$(sql "SELECT coalesce((SELECT active FROM pg_replication_slots WHERE slot_name = '$SLOT_NAME'), false);")
+  [[ "$slot_active" == "t" || "$slot_active" == "true" ]] || die "replication slot is not active"
+  [[ -r "$BACKUP_PASSPHRASE_FILE" ]] || die "backup passphrase is not readable"
+
+  local backup_stamp directory raw metadata_file encrypted sha remote_root remote_dir
+  local start_lsn stop_lsn start_wal_segment start_timeline pg_version pg_uid pg_gid
+  backup_stamp=$(stamp)
+  directory="$BASEBACKUP_DIR/$backup_stamp"
+  raw="$directory/raw"
+  metadata_file="$directory/metadata.json"
+  encrypted="$directory/basebackup.tar.gz.gpg"
+  install -d -m 0700 -o root -g root "$directory"
+  install -d -m 0700 -o root -g root "$raw"
+  pg_uid=$(docker exec "$PG_CONTAINER" id -u postgres)
+  pg_gid=$(docker exec "$PG_CONTAINER" id -g postgres)
+  chown "$pg_uid:$pg_gid" "$raw"
+
+  log "starting pg_basebackup stamp=$backup_stamp"
+  docker run --rm --network "$PG_DOCKER_NETWORK" --user "$pg_uid:$pg_gid" \
+    -e PGPASSFILE=/pgpass -v "$PGPASS_FILE:/pgpass:ro" -v "$raw:/backup" \
+    postgres:16-alpine pg_basebackup -h "$PG_CONTAINER" -p 5432 -U "$REPLICATION_USER" \
+    -D /backup -Ft -z -X stream -c fast --manifest-checksums=SHA256 -l "soma-pitr-$backup_stamp"
+  stop_lsn=$(sql "SELECT pg_current_wal_lsn();")
+  start_lsn=$(tar -xOzf "$raw/base.tar.gz" backup_label | sed -n 's/^START WAL LOCATION: \([0-9A-F/]*\).*/\1/p')
+  start_timeline=$(tar -xOzf "$raw/base.tar.gz" backup_label | sed -n 's/^START TIMELINE: \(.*\)$/\1/p')
+  start_wal_segment=$(sql "SELECT pg_walfile_name('$start_lsn');")
+  pg_version=$(sql "SHOW server_version;")
+  [[ -n "$start_lsn" && -n "$start_wal_segment" && -n "$start_timeline" ]] \
+    || die "could not resolve the base-backup start WAL segment"
+  jq -n \
+    --arg schema 'soma-pitr-basebackup/v1' \
+    --arg stamp "$backup_stamp" \
+    --arg createdAt "$(timestamp)" \
+    --argjson createdAtEpoch "$(epoch)" \
+    --arg startLsn "$start_lsn" \
+    --arg startWalSegment "$start_wal_segment" \
+    --arg stopLsn "$stop_lsn" \
+    --arg startTimeline "$start_timeline" \
+    --arg pgVersion "$pg_version" \
+    --arg sourceContainer "$PG_CONTAINER" \
+    '{schema:$schema,stamp:$stamp,createdAt:$createdAt,createdAtEpoch:$createdAtEpoch,startLsn:$startLsn,startWalSegment:$startWalSegment,stopLsn:$stopLsn,startTimeline:$startTimeline,pgVersion:$pgVersion,sourceContainer:$sourceContainer,format:"pg_basebackup-tar-gzip-aes256-gpg"}' >"$metadata_file"
+  chmod 0600 "$metadata_file"
+  tar -C "$directory" -cf - metadata.json -C "$raw" base.tar.gz pg_wal.tar.gz \
+    | gpg --batch --yes --no-symkey-cache --pinentry-mode loopback \
+      --passphrase-file "$BACKUP_PASSPHRASE_FILE" --symmetric --cipher-algo AES256 \
+      --s2k-digest-algo SHA512 --s2k-count 65011712 --compress-algo none \
+      --output "$encrypted"
+  sha=$(sha256sum "$encrypted" | awk '{print $1}')
+  printf '%s  basebackup.tar.gz.gpg\n' "$sha" >"${encrypted}.sha256"
+  remote_root=$(remote_path)
+  remote_dir="$remote_root/basebackup/$backup_stamp"
+  rclone_bin copyto --retries 3 --low-level-retries 10 "$encrypted" "$remote_dir/basebackup.tar.gz.gpg"
+  rclone_bin copyto --retries 3 --low-level-retries 10 "${encrypted}.sha256" "$remote_dir/basebackup.tar.gz.gpg.sha256"
+  rclone_bin copyto --retries 3 --low-level-retries 10 "$metadata_file" "$remote_dir/metadata.json"
+  [[ "$(rclone_bin cat "$remote_dir/basebackup.tar.gz.gpg.sha256" 2>/dev/null | awk '{print $1}')" == "$sha" ]] \
+    || die "remote base-backup checksum mismatch"
+  rm -rf -- "$raw"
+
+  local -a old_directories=()
+  mapfile -t old_directories < <(find "$BASEBACKUP_DIR" -mindepth 1 -maxdepth 1 -type d -printf '%f\n' | sort -r | tail -n +$((LOCAL_BASEBACKUP_KEEP + 1)))
+  local old
+  for old in "${old_directories[@]}"; do
+    rm -rf -- "$BASEBACKUP_DIR/$old"
+  done
+  atomic_json "$BASEBACKUP_STATUS" "$(jq -n \
+    --arg schema 'soma-pitr-basebackup-status/v1' \
+    --arg checkedAt "$(timestamp)" \
+    --arg stamp "$backup_stamp" \
+    --argjson epoch "$(epoch)" \
+    --arg sha256 "$sha" \
+    --arg startLsn "$start_lsn" \
+    --arg startWalSegment "$start_wal_segment" \
+    --arg stopLsn "$stop_lsn" \
+    '{schema:$schema,checkedAt:$checkedAt,stamp:$stamp,epoch:$epoch,sha256:$sha256,startLsn:$startLsn,startWalSegment:$startWalSegment,stopLsn:$stopLsn}')"
+  log "base backup complete stamp=$backup_stamp sha256=$sha"
+}
+
+switch_command() {
+  require_root
+  ensure_layout
+  acquire_lock switch 6
+  if ! container_running "$RECEIVER_CONTAINER"; then
+    log "WAL receiver is not running; refusing to force an unarchived WAL switch"
+    exit 1
+  fi
+  local lsn
+  lsn=$(sql "SELECT pg_switch_wal();")
+  log "requested WAL switch lsn=$lsn"
+  sleep 3
+  archive_command
+}
+
+setup_command() {
+  require_root
+  ensure_layout
+  acquire_lock setup 5
+  [[ -r "$BACKUP_PASSPHRASE_FILE" ]] || die "existing backup passphrase is missing"
+  command -v gpg >/dev/null || die "gpg is required"
+  command -v rclone >/dev/null || die "rclone is required"
+  rclone_bin lsf --max-depth 1 "cos:$BUCKET" >/dev/null || die "cannot access COS bucket"
+
+  local pg_uid pg_gid network_subnet hba_file config_file backup_dir
+  pg_uid=$(docker exec "$PG_CONTAINER" id -u postgres)
+  pg_gid=$(docker exec "$PG_CONTAINER" id -g postgres)
+  network_subnet=$(docker network inspect "$PG_DOCKER_NETWORK" --format '{{(index .IPAM.Config 0).Subnet}}')
+  hba_file=$(sql "SHOW hba_file;")
+  config_file=$(sql "SHOW config_file;")
+  backup_dir="$ROOT_DIR/config-backups/$(stamp)"
+  install -d -m 0700 -o root -g root "$backup_dir"
+  docker cp "$PG_CONTAINER:$hba_file" "$backup_dir/pg_hba.conf"
+  docker cp "$PG_CONTAINER:$config_file" "$backup_dir/postgresql.conf"
+
+  if [[ ! -s "$PGPASS_FILE" ]]; then
+    local password temporary
+    password=$(openssl rand -hex 32)
+    temporary=$(mktemp "$SECRET_DIR/pgpass.XXXXXX")
+    printf '%s:5432:replication:%s:%s\n' "$PG_CONTAINER" "$REPLICATION_USER" "$password" >"$temporary"
+    chown "$pg_uid:$pg_gid" "$temporary"
+    chmod 0600 "$temporary"
+    mv -f "$temporary" "$PGPASS_FILE"
+  fi
+  local replication_password
+  replication_password=$(awk -F: '{print $5}' "$PGPASS_FILE")
+  [[ -n "$replication_password" ]] || die "replication password is empty"
+
+  local role_exists
+  role_exists=$(sql "SELECT count(*) FROM pg_roles WHERE rolname = '$REPLICATION_USER';")
+  if [[ "$role_exists" == "0" ]]; then
+    printf "CREATE ROLE %s WITH LOGIN REPLICATION PASSWORD '%s';\n" "$REPLICATION_USER" "$replication_password" \
+      | docker exec -i "$PG_CONTAINER" psql -U "$PG_USER" -d "$PG_DB" -v ON_ERROR_STOP=1
+  else
+    printf "ALTER ROLE %s WITH LOGIN REPLICATION PASSWORD '%s';\n" "$REPLICATION_USER" "$replication_password" \
+      | docker exec -i "$PG_CONTAINER" psql -U "$PG_USER" -d "$PG_DB" -v ON_ERROR_STOP=1
+  fi
+
+  local hba_line
+  hba_line="host replication $REPLICATION_USER $network_subnet scram-sha-256"
+  if ! docker exec "$PG_CONTAINER" grep -Fqx "$hba_line" "$hba_file"; then
+    printf '\n# Soma PITR streaming replication\n%s\n' "$hba_line" \
+      | docker exec -i "$PG_CONTAINER" tee -a "$hba_file" >/dev/null
+  fi
+  sql "ALTER SYSTEM SET max_slot_wal_keep_size = '$MAX_SLOT_WAL_KEEP_SIZE';" >/dev/null
+  sql "SELECT pg_reload_conf();" >/dev/null
+  sleep 2
+  local hba_errors
+  hba_errors=$(sql "SELECT count(*) FROM pg_hba_file_rules WHERE error IS NOT NULL;")
+  [[ "$hba_errors" == "0" ]] || die "PostgreSQL rejected the new pg_hba configuration"
+
+  local slot_exists
+  slot_exists=$(sql "SELECT count(*) FROM pg_replication_slots WHERE slot_name = '$SLOT_NAME';")
+  if [[ "$slot_exists" == "0" ]]; then
+    sql "SELECT pg_create_physical_replication_slot('$SLOT_NAME', true);" >/dev/null
+  fi
+
+  docker rm -f "$RECEIVER_CONTAINER" >/dev/null 2>&1 || true
+  docker run -d --name "$RECEIVER_CONTAINER" --restart unless-stopped \
+    --network "$PG_DOCKER_NETWORK" --user "$pg_uid:$pg_gid" \
+    -e PGPASSFILE=/pgpass -v "$PGPASS_FILE:/pgpass:ro" \
+    -v "$WAL_DIR:$WAL_DIR" --entrypoint pg_receivewal postgres:16-alpine \
+    -D "$WAL_DIR" -h "$PG_CONTAINER" -p 5432 -U "$REPLICATION_USER" \
+    -S "$SLOT_NAME" --synchronous --status-interval=10 --verbose >/dev/null
+
+  local deadline
+  deadline=$(( $(epoch) + 30 ))
+  while (( $(epoch) < deadline )); do
+    if container_running "$RECEIVER_CONTAINER" && compgen -G "$WAL_DIR/*.partial" >/dev/null; then
+      break
+    fi
+    sleep 1
+  done
+  if ! compgen -G "$WAL_DIR/*.partial" >/dev/null; then
+    docker logs --tail 80 "$RECEIVER_CONTAINER" >&2 || true
+    die "pg_receivewal did not start streaming"
+  fi
+  local receiver_active
+  receiver_active=$(sql "SELECT coalesce((SELECT active FROM pg_replication_slots WHERE slot_name = '$SLOT_NAME'), false);")
+  [[ "$receiver_active" == "t" || "$receiver_active" == "true" ]] || die "replication slot did not become active"
+  log "PITR setup complete receiver=$RECEIVER_CONTAINER slot=$SLOT_NAME"
+}
+
+restore_drill_command() {
+  require_root
+  ensure_layout
+  acquire_lock restore-drill 4
+  local drill_script=/usr/local/sbin/soma-pitr-restore-drill
+  [[ -x "$drill_script" ]] || die "restore drill helper is missing: $drill_script"
+  "$drill_script"
+}
+
+status_command() {
+  require_root
+  status_payload | jq .
+}
+
+usage() {
+  cat >&2 <<'EOF'
+usage: soma-pitr <setup|archive|basebackup|switch|monitor|restore-drill|status>
+EOF
+  exit 2
+}
+
+main() {
+  local command=${1:-}
+  case "$command" in
+    setup) setup_command ;;
+    archive) archive_command ;;
+    basebackup) basebackup_command ;;
+    switch) switch_command ;;
+    monitor) monitor_command ;;
+    restore-drill) restore_drill_command ;;
+    status) status_command ;;
+    *) usage ;;
+  esac
+}
+
+if [[ "${BASH_SOURCE[0]}" == "$0" ]]; then
+  main "$@"
+fi

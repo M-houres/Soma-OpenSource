@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "scvelo",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/scvelo",
+  "license": "BSD-3-Clause",
+  "sourceLicenseDeclared": "BSD-3-Clause",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "scvelo",
+    "descriptionSha256": "cbb26701785778e79da1d92f9a2b9f2c0e2005fe866ebd54f8415a8a29723031",
+    "descriptionLength": 410
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "7af2adb400f478cfab7a8ca5e5ea703638f6696a2f4ebd372032bedf6bf1f718",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "7af2adb400f478cfab7a8ca5e5ea703638f6696a2f4ebd372032bedf6bf1f718",
+        "bytes": 13223
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false
+}

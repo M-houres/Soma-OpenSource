@@ -1,0 +1,11 @@
+{
+  "skillId": "14-cancer-genomics-driver-gene-analysis",
+  "catalogNumber": "SOMA-SK-0790",
+  "sourceId": "14-cancer-genomics-driver-gene-analysis",
+  "sourcePackage": "14 肿瘤基因组学",
+  "group": "肿瘤基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "14 肿瘤基因组学",
+  "sourceHash": "f99cfc8ccbb5e4369d986aaee2138d05b763e032fa5c2e78733b01bb176d99c1"
+}

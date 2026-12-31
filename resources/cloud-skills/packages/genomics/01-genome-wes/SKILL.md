@@ -1,0 +1,45 @@
+---
+name: "WES分析"
+displayName: "WES分析"
+description: "当用户需要从外显子组测序数据获得胚系小变异，并评估捕获效率和可解释缺口时使用。"
+license: "Apache-2.0"
+tool_type: "reference"
+metadata:
+  version: "1.0.0"
+  last-reviewed: "2026-11-15"
+  skill-author: Soma
+  soma:
+    catalog-number: "SOMA-SK-0203"
+    group: "基因组学"
+    phase: "qc"
+    runtime: "reference"
+    os: ["windows", "macos", "linux"]
+    gpu: false
+    dependencies: []
+    inputs: ["not-declared"]
+    outputs: ["not-declared"]
+    rights-basis: "soma-owned-or-authorized"
+    upstream-license: "Apache-2.0"
+    upstream:
+      repo: "https://skills.cn-wlcb.ufileos.com/skill-system-storage/plugins/codar-genomics/0.3.0/package.tar.gz"
+      commit: "3a8db6a8586501e17cc4d214bbd65c4b88e92297c0451b87eee18dc1b64c4367"
+      kind: soma-import
+    references: []
+  source:
+    package: "01 基因组学"
+    sourceId: "01-genome-wes"
+---
+
+# WES分析
+
+> Soma 云市场技能 · SOMA-SK-0203 · 基因组学
+
+捕获探针 BED 和参考版本决定 WES 能看见什么。开始时确认探针版本、是否需要 padding、样本关系和期望最低深度。
+
+流程包含原始质控、比对、重复处理、目标区覆盖评估、胚系小变异调用、过滤和注释。变异调用可在扩展目标区运行，但报告必须区分探针内、padding 和离靶结果。
+
+## 外显子组特有质控
+
+报告目标区覆盖比例、均一性、捕获特异性、重复率和关键外显子低覆盖清单。平均深度不能替代“达到 10×/20×/30× 的目标碱基比例”。GC 极端、假基因同源和重复区域应标为检测受限。
+
+交付 BAM/CRAM、VCF、捕获质控、低覆盖 BED 和注释结果。未发现变异不等于排除疾病，尤其不能覆盖非捕获区、复杂 SV、重复扩增和低比例嵌合。

@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "slug": "bio-cfdna-preprocessing",
+  "upstreamRepo": "GPTomics/bioSkills",
+  "upstreamRepoUrl": "https://github.com/GPTomics/bioSkills",
+  "upstreamCommit": "d91ed3d563019e649dc854c56ccd62551359488a",
+  "sourcePath": "bioSkills-d91ed3d563019e649dc854c56ccd62551359488a/liquid-biopsy/cfdna-preprocessing",
+  "license": "MIT",
+  "sourceLicenseDeclared": "",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": true,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T00:00:00.000Z",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "bio-cfdna-preprocessing",
+    "descriptionSha256": "952f96621e7fb383280727cb6a35afc65cdb3796a489c0f3ad99f8e93470bc0a",
+    "descriptionLength": 830
+  },
+  "dependencies": {
+    "files": [],
+    "requirements": [],
+    "pythonImports": [
+      "numpy",
+      "pysam"
+    ]
+  },
+  "sourceArchive": {
+    "url": "https://codeload.github.com/GPTomics/bioSkills/zip/d91ed3d563019e649dc854c56ccd62551359488a",
+    "sha256": "e5bd378770f3738c12260a286a3474bd97c41e4dfab0790eee21631e7818016f",
+    "bytes": 7944515,
+    "repositoryLicenseFile": {
+      "path": "LICENSE",
+      "sha256": "b6438355ac356d6b2dad8a3a0fafa76d5b8d371ee5fb457d97811132899b986f",
+      "bytes": 1065
+    }
+  },
+  "g9": {
+    "focusGroup": "肿瘤与精准医学",
+    "curation": "high-value medical/life-science workflow; writing, presentation, job-search, fake-data and generic-assistant skills excluded",
+    "fileCounts": {
+      "python": 1,
+      "r": 0,
+      "shell": 0
+    },
+    "totalBytes": 28115
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "2b88d938346989cffa07338510a95ce6521fc4da3585e028ed67aebb1dcd52bd",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "2b88d938346989cffa07338510a95ce6521fc4da3585e028ed67aebb1dcd52bd",
+        "bytes": 19129
+      }
+    ]
+  },
+  "verification": {
+    "asOf": "2026-10-22",
+    "level": "syntax-ok",
+    "evidenceKind": "static-syntax-check",
+    "workflowPassed": false,
+    "pythonFileCount": 1,
+    "compileFailureCount": 0,
+    "helpStatus": "not-run",
+    "note": "Static import, Python syntax and CLI help smoke only; end-to-end scientific workflow execution was not verified."
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "skillId": "07-proteomics-protein-quantification",
+  "catalogNumber": "SOMA-SK-0550",
+  "sourceId": "07-proteomics-protein-quantification",
+  "sourcePackage": "07 蛋白质组学",
+  "group": "蛋白质组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "07 蛋白质组学",
+  "sourceHash": "e02c70721cf89e48e8e1aebcbb539315b803063be3e3b51f9c372a10b62444e2"
+}

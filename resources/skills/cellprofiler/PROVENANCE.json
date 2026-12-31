@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "cellprofiler",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/cellprofiler",
+  "license": "MIT",
+  "sourceLicenseDeclared": "MIT",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "cellprofiler",
+    "descriptionSha256": "95eb16e0c86e0cd45d7c566ac2f6c4391bdf0c47d40558ad552356bbba390937",
+    "descriptionLength": 262
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "eaede9e8be4d3180d563f3217c6cd1b51fc0e61993b2bc196a5d384f41ff7231",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "eaede9e8be4d3180d563f3217c6cd1b51fc0e61993b2bc196a5d384f41ff7231",
+        "bytes": 8405
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false
+}

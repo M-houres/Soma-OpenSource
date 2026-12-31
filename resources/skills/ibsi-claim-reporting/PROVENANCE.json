@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "slug": "ibsi-claim-reporting",
+  "provenanceKind": "soma-original",
+  "upstreamRepo": "M-houres/Soma",
+  "upstreamRepoUrl": "https://github.com/M-houres/Soma",
+  "upstreamCommit": "36c92688066f695cc4b17a0e4b3934c25674fd14",
+  "sourcePath": "resources/skills/ibsi-claim-reporting",
+  "license": "Apache-2.0",
+  "sourceLicenseDeclared": "Apache-2.0",
+  "rootRepositoryLicense": "Apache-2.0",
+  "licenseFallback": false,
+  "licenseFiles": [
+    "LICENSE"
+  ],
+  "importedAt": "2026-11-14T00:00:00+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "ibsi-claim-reporting",
+    "descriptionSha256": "2fefe463d691eaa3bd0ffa2ade599fc8238f90d620d354c5f92e650a62446cd6",
+    "descriptionLength": 42
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "a59e0c85d73c5c6db926f3d78193078b9517277cff5c5ac0ecbc777669d5ceb1",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "a59e0c85d73c5c6db926f3d78193078b9517277cff5c5ac0ecbc777669d5ceb1",
+        "bytes": 2553
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false,
+  "references": [
+    {
+      "name": "CLAIM",
+      "url": "https://www.radiomics.world/",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "name": "IBSI",
+      "url": "https://theibsi.github.io/",
+      "license": "CC-BY-4.0"
+    }
+  ],
+  "verification": {
+    "asOf": "2026-11-14",
+    "level": "syntax-ok",
+    "evidenceKind": "soma-original",
+    "workflowPassed": false,
+    "note": "Soma-authored first-batch Skill. Structure and frontmatter validated; end-to-end workflow not yet executed."
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "promptContractVersion": "1",
+  "marker": "【Soma 统一运行契约 v1】",
+  "specialists": 35,
+  "basePromptChars": {
+    "min": 409,
+    "median": 519,
+    "max": 684
+  },
+  "contractedPromptChars": {
+    "min": 1011,
+    "median": 1121,
+    "max": 1286
+  },
+  "checks": {
+    "workflow": 35,
+    "boundary": 35,
+    "taskConfirmation": 35,
+    "evidenceGrading": 35,
+    "toolFailure": 35,
+    "outputStructure": 35,
+    "stoppingConditions": 35,
+    "neighboringSpecialistHandoff": 35,
+    "selfReview": 35
+  }
+}

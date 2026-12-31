@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "pyhealth",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/pyhealth",
+  "license": "MIT（根仓库；技能元数据缺失）",
+  "sourceLicenseDeclared": null,
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": true,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "native-windows-gpu",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "pyhealth",
+    "descriptionSha256": "ca29c142469870e464ce4e02ccd73e0d00813eb8bbd534e8a6b0f97bc2d94018",
+    "descriptionLength": 358
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "4d656b4eedcb1b95eba787f3822b4187d364e5a1db5b1fbef04cf3d69510d8d5",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "4d656b4eedcb1b95eba787f3822b4187d364e5a1db5b1fbef04cf3d69510d8d5",
+        "bytes": 8881
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false
+}

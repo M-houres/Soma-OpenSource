@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "slug": "bio-ml-biomarker-discovery",
+  "upstreamRepo": "GPTomics/bioSkills",
+  "upstreamRepoUrl": "https://github.com/GPTomics/bioSkills",
+  "upstreamCommit": "d91ed3d563019e649dc854c56ccd62551359488a",
+  "sourcePath": "bioSkills-d91ed3d563019e649dc854c56ccd62551359488a/machine-learning/biomarker-discovery",
+  "license": "MIT",
+  "sourceLicenseDeclared": "",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": true,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T00:00:00.000Z",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "bio-machine-learning-biomarker-discovery",
+    "descriptionSha256": "c5b48a407004a20273621e12d13ec844ddbd7d2d104a0ba9837519bc11ee44b7",
+    "descriptionLength": 620
+  },
+  "dependencies": {
+    "files": [],
+    "requirements": [],
+    "pythonImports": [
+      "boruta",
+      "numpy",
+      "pandas",
+      "sklearn"
+    ]
+  },
+  "sourceArchive": {
+    "url": "https://codeload.github.com/GPTomics/bioSkills/zip/d91ed3d563019e649dc854c56ccd62551359488a",
+    "sha256": "e5bd378770f3738c12260a286a3474bd97c41e4dfab0790eee21631e7818016f",
+    "bytes": 7944515,
+    "repositoryLicenseFile": {
+      "path": "LICENSE",
+      "sha256": "b6438355ac356d6b2dad8a3a0fafa76d5b8d371ee5fb457d97811132899b986f",
+      "bytes": 1065
+    }
+  },
+  "g9": {
+    "focusGroup": "临床统计与试验",
+    "curation": "high-value medical/life-science workflow; writing, presentation, job-search, fake-data and generic-assistant skills excluded",
+    "fileCounts": {
+      "python": 2,
+      "r": 0,
+      "shell": 0
+    },
+    "totalBytes": 28732
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "496e0fcda68a6e3411f4125c8299aae9b78841316029b5b6087dc5ca81ecc767",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "496e0fcda68a6e3411f4125c8299aae9b78841316029b5b6087dc5ca81ecc767",
+        "bytes": 20218
+      }
+    ]
+  },
+  "verification": {
+    "asOf": "2026-10-22",
+    "level": "syntax-ok",
+    "evidenceKind": "compile-only",
+    "workflowPassed": false,
+    "pythonFileCount": 2,
+    "compileFailureCount": 0,
+    "helpStatus": "not-applicable",
+    "note": "Static import, Python syntax and CLI help smoke only; end-to-end scientific workflow execution was not verified."
+  }
+}

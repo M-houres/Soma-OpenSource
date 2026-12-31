@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-detaxizer",
+  "catalogNumber": "SOMA-SK-0742",
+  "sourceId": "nfcore-detaxizer",
+  "sourcePackage": "01 基因组学",
+  "group": "宏基因组与微生物组",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "01 基因组学",
+  "sourceHash": "7fc60b972075bcfadbcda75676d0a68fe453fcdcfa329c80b90e57b23ee1b7b3"
+}

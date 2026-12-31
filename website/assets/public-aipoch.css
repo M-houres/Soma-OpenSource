@@ -1,0 +1,583 @@
+body.public-aipoch {
+  --pub-bg: #f7f7f5;
+  --pub-surface: #fff;
+  --pub-ink: #111;
+  --pub-muted: #5d5d58;
+  --pub-line: #e7e4db;
+  --pub-display: Georgia, 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', serif;
+  background: var(--pub-bg);
+  color: var(--pub-ink);
+  font-family: Inter, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+}
+
+body.public-aipoch main {
+  background: var(--pub-bg);
+}
+
+body.public-aipoch .wrap,
+body.public-aipoch .narrow {
+  width: min(1120px, calc(100vw - 40px));
+  max-width: none;
+  margin-inline: auto;
+  padding-inline: 0;
+}
+
+body.public-aipoch .legal-hero .wrap,
+body.public-aipoch .legal-section .wrap {
+  width: min(900px, calc(100vw - 40px));
+}
+
+body.public-aipoch .page-hero,
+body.public-aipoch .legal-hero,
+body.public-aipoch .invite-hero {
+  padding: 84px 0 64px;
+  border-bottom: 1px solid var(--pub-line);
+  background:
+    radial-gradient(760px 480px at 8% 0%, rgb(224 221 255 / 62%), transparent 68%),
+    radial-gradient(720px 420px at 94% 15%, rgb(255 227 213 / 54%), transparent 70%),
+    linear-gradient(145deg, #faf9f5, #f5f1ea);
+}
+
+body.public-aipoch .kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #62615c;
+  font-family: 'IBM Plex Mono', Consolas, monospace;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: none;
+}
+
+body.public-aipoch .kicker::before {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #7668ed;
+}
+
+body.public-aipoch .page-hero h1,
+body.public-aipoch .legal-hero h1,
+body.public-aipoch .invite-hero h1 {
+  margin: 20px 0 0;
+  font-family: var(--pub-display);
+  font-size: 64px;
+  font-weight: 400;
+  letter-spacing: -0.045em;
+  line-height: 1.06;
+}
+
+body.public-aipoch .page-hero p,
+body.public-aipoch .legal-hero > .wrap > p,
+body.public-aipoch .invite-lede {
+  max-width: 760px;
+  margin: 24px 0 0;
+  color: var(--pub-muted);
+  font-size: 16px;
+  line-height: 1.72;
+}
+
+body.public-aipoch .about-grid {
+  display: grid;
+  align-items: center;
+  gap: 64px;
+  grid-template-columns: minmax(0, 1fr) minmax(400px, 0.9fr);
+}
+
+body.public-aipoch .about-visual {
+  overflow: hidden;
+  margin: 0;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 24px;
+  background: #fff;
+  box-shadow: 0 24px 58px rgba(37, 28, 70, 0.1);
+}
+
+body.public-aipoch .about-visual img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+body.public-aipoch .section {
+  padding: 72px 0;
+  border-top: 0;
+}
+
+body.public-aipoch .about-statement h2,
+body.public-aipoch .about-version h2 {
+  margin: 18px 0 0;
+  font-family: var(--pub-display);
+  font-size: 46px;
+  font-weight: 400;
+  letter-spacing: -0.04em;
+  line-height: 1.1;
+}
+
+body.public-aipoch .about-statement > p,
+body.public-aipoch .about-version p {
+  margin: 20px 0 0;
+  color: var(--pub-muted);
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+body.public-aipoch .about-principles {
+  display: grid;
+  gap: 14px;
+}
+
+body.public-aipoch .about-principles > div {
+  padding: 22px 24px;
+  border: 1px solid rgba(0, 0, 0, 0.07);
+  border-radius: 18px;
+  background: #fff;
+}
+
+body.public-aipoch .about-principles span {
+  color: #4f45c7;
+  font-family: 'IBM Plex Mono', Consolas, monospace;
+  font-size: 12px;
+}
+
+body.public-aipoch .about-principles b {
+  display: block;
+  margin-top: 8px;
+  font-size: 18px;
+}
+
+body.public-aipoch .about-principles p {
+  margin: 8px 0 0;
+  color: var(--pub-muted);
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+body.public-aipoch .section-tint {
+  background: #fff;
+}
+
+body.public-aipoch .about-version {
+  display: grid;
+  align-items: end;
+  gap: 48px;
+  grid-template-columns: minmax(0, 1fr) minmax(500px, 1.1fr);
+}
+
+body.public-aipoch .version-facts {
+  display: grid;
+  border: 1px solid var(--pub-line);
+  border-radius: 20px;
+  background: #f7f7f5;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+body.public-aipoch .version-facts > div {
+  padding: 22px 20px;
+  border-right: 1px solid var(--pub-line);
+}
+
+body.public-aipoch .version-facts > div:last-child {
+  border-right: 0;
+}
+
+body.public-aipoch .version-facts span {
+  color: var(--pub-muted);
+  font-size: 12px;
+}
+
+body.public-aipoch .version-facts b {
+  display: block;
+  margin-top: 7px;
+  font-size: 22px;
+}
+
+body.public-aipoch .about-boundary .check-list {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+}
+
+body.public-aipoch .about-boundary .check-list li {
+  padding: 15px 18px;
+  border: 1px solid rgba(0, 0, 0, 0.07);
+  border-radius: 14px;
+  background: #fff;
+  color: var(--pub-muted);
+  font-size: 14px;
+}
+
+body.public-aipoch .legal-hero {
+  padding-bottom: 52px;
+}
+
+body.public-aipoch .legal-date {
+  display: inline-flex;
+  margin-top: 28px;
+  padding: 7px 11px;
+  border: 1px solid var(--pub-line);
+  border-radius: 999px;
+  background: rgb(255 255 255 / 65%);
+  color: var(--pub-muted);
+  font-size: 12px;
+}
+
+body.public-aipoch .legal-section {
+  padding: 58px 0 90px;
+}
+
+body.public-aipoch .legal-section .prose h2 {
+  margin: 0;
+  padding: 27px 0 16px;
+  border-bottom: 1px solid var(--pub-line);
+  font-family: Inter, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  font-size: 24px;
+  font-weight: 720;
+  letter-spacing: -0.025em;
+  line-height: 1.25;
+}
+
+body.public-aipoch .legal-section .prose h2:not(:first-child) {
+  margin-top: 20px;
+}
+
+body.public-aipoch .legal-section .prose p {
+  margin: 14px 0 22px;
+  color: var(--pub-muted);
+  font-size: 15px;
+  line-height: 1.82;
+}
+
+body.public-aipoch .page-hero-grid {
+  display: grid;
+  align-items: center;
+  gap: 56px;
+  grid-template-columns: minmax(0, 1fr) minmax(320px, 0.6fr);
+}
+
+body.public-aipoch .page-fact {
+  padding: 30px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 22px;
+  background: rgb(255 255 255 / 82%);
+}
+
+body.public-aipoch .page-fact b {
+  display: block;
+  font-family: var(--pub-display);
+  font-size: 52px;
+  font-weight: 400;
+  line-height: 1;
+}
+
+body.public-aipoch .page-fact span,
+body.public-aipoch .page-fact small {
+  display: block;
+  margin-top: 10px;
+  color: var(--pub-muted);
+  font-size: 13px;
+}
+
+body.public-aipoch .integrity-layout {
+  display: grid;
+  align-items: start;
+  gap: 58px;
+  grid-template-columns: minmax(0, 1fr) 300px;
+}
+
+body.public-aipoch .integrity-main h2 {
+  margin: 36px 0 18px;
+  font-family: var(--pub-display);
+  font-size: 38px;
+  font-weight: 400;
+}
+
+body.public-aipoch .integrity-main h2:first-child {
+  margin-top: 0;
+}
+
+body.public-aipoch .integrity-table {
+  overflow: hidden;
+  border: 1px solid var(--pub-line);
+  border-radius: 16px;
+  background: #fff;
+}
+
+body.public-aipoch .integrity-table > div {
+  display: grid;
+  min-height: 52px;
+  align-items: center;
+  gap: 20px;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--pub-line);
+  grid-template-columns: 150px minmax(0, 1fr);
+}
+
+body.public-aipoch .integrity-table > div:last-child {
+  border-bottom: 0;
+}
+
+body.public-aipoch .integrity-table span {
+  color: var(--pub-muted);
+  font-size: 12px;
+}
+
+body.public-aipoch .integrity-table b {
+  min-width: 0;
+  font-size: 13px;
+}
+
+body.public-aipoch .integrity-aside {
+  position: sticky;
+  top: 100px;
+  padding: 26px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 20px;
+  background: #fff;
+}
+
+body.public-aipoch .integrity-aside h3 {
+  margin: 14px 0 0;
+  font-family: var(--pub-display);
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 1.16;
+}
+
+body.public-aipoch .integrity-aside p {
+  color: var(--pub-muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+body.public-aipoch .integrity-aside .text-link {
+  display: flex;
+  margin-top: 14px;
+  color: var(--pub-ink);
+  font-size: 13px;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+body.public-aipoch .invite-grid {
+  display: grid;
+  align-items: center;
+  gap: 64px;
+  grid-template-columns: minmax(0, 1.1fr) minmax(380px, 0.9fr);
+}
+
+body.public-aipoch .status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 11px;
+  border: 1px solid var(--pub-line);
+  border-radius: 999px;
+  background: rgb(255 255 255 / 70%);
+  color: var(--pub-muted);
+  font-family: 'IBM Plex Mono', Consolas, monospace;
+  font-size: 11px;
+}
+
+body.public-aipoch .status-pill i {
+  background: #7668ed;
+}
+
+body.public-aipoch .invite-hero h1 {
+  max-width: 760px;
+  font-size: 66px;
+}
+
+body.public-aipoch .invite-hero .mark {
+  background: linear-gradient(transparent 64%, #ffe2a8 64%);
+}
+
+body.public-aipoch .invite-principles {
+  display: grid;
+  margin-top: 34px;
+  border: 1px solid var(--pub-line);
+  border-radius: 18px;
+  background: rgb(255 255 255 / 68%);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+body.public-aipoch .invite-principles > div {
+  padding: 20px;
+  border-right: 1px solid var(--pub-line);
+}
+
+body.public-aipoch .invite-principles > div:last-child {
+  border-right: 0;
+}
+
+body.public-aipoch .invite-principles span {
+  color: #4f45c7;
+  font-family: 'IBM Plex Mono', Consolas, monospace;
+  font-size: 12px;
+}
+
+body.public-aipoch .invite-principles b {
+  display: block;
+  margin-top: 8px;
+  font-size: 15px;
+}
+
+body.public-aipoch .invite-principles p {
+  margin: 8px 0 0;
+  color: var(--pub-muted);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+body.public-aipoch .invite-ticket {
+  padding: 30px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 24px;
+  background: #fff;
+  box-shadow: 0 26px 64px rgba(36, 27, 70, 0.1);
+}
+
+body.public-aipoch .invite-ticket-head,
+body.public-aipoch .invite-ticket-title {
+  font-family: 'IBM Plex Mono', Consolas, monospace;
+}
+
+body.public-aipoch .invite-ticket-head span,
+body.public-aipoch .invite-ticket-foot span,
+body.public-aipoch .invite-ticket label,
+body.public-aipoch .invite-step > span,
+body.public-aipoch .invite-lookup-form label {
+  color: #575752;
+  font-size: 12px;
+}
+
+body.public-aipoch .invite-ticket-title > span {
+  color: #575752;
+}
+
+body.public-aipoch .invite-ticket-message,
+body.public-aipoch .invite-ticket dt {
+  color: #575752;
+  opacity: 1;
+}
+
+body.public-aipoch .not-found {
+  min-height: 72vh;
+  padding: 100px 0;
+  background:
+    radial-gradient(700px 420px at 50% 0%, rgb(224 221 255 / 65%), transparent 72%),
+    linear-gradient(145deg, #faf9f5, #f4f0e9);
+}
+
+body.public-aipoch .not-found .wrap {
+  max-width: 760px;
+  text-align: center;
+}
+
+body.public-aipoch .not-found .error-code {
+  color: #7b72e9;
+  font-family: 'IBM Plex Mono', Consolas, monospace;
+  font-size: 16px;
+}
+
+body.public-aipoch .not-found h1 {
+  margin: 18px 0 0;
+  font-family: var(--pub-display);
+  font-size: 56px;
+  font-weight: 400;
+  letter-spacing: -0.045em;
+  line-height: 1.08;
+}
+
+body.public-aipoch .not-found p {
+  max-width: 620px;
+  margin: 22px auto 0;
+  color: var(--pub-muted);
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+body.public-aipoch .not-found .hero-actions {
+  justify-content: center;
+  margin-top: 28px;
+}
+
+@media (max-width: 900px) {
+  body.public-aipoch .about-grid,
+  body.public-aipoch .about-version,
+  body.public-aipoch .page-hero-grid,
+  body.public-aipoch .integrity-layout,
+  body.public-aipoch .invite-grid {
+    gap: 38px;
+    grid-template-columns: 1fr;
+  }
+
+  body.public-aipoch .version-facts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  body.public-aipoch .version-facts > div:nth-child(2) {
+    border-right: 0;
+  }
+
+  body.public-aipoch .version-facts > div:nth-child(-n + 2) {
+    border-bottom: 1px solid var(--pub-line);
+  }
+
+  body.public-aipoch .integrity-aside {
+    position: static;
+  }
+}
+
+@media (max-width: 640px) {
+  body.public-aipoch .wrap,
+  body.public-aipoch .narrow,
+  body.public-aipoch .legal-hero .wrap,
+  body.public-aipoch .legal-section .wrap {
+    width: calc(100vw - 32px);
+  }
+
+  body.public-aipoch .page-hero,
+  body.public-aipoch .legal-hero,
+  body.public-aipoch .invite-hero {
+    padding: 58px 0 44px;
+  }
+
+  body.public-aipoch .page-hero h1,
+  body.public-aipoch .legal-hero h1,
+  body.public-aipoch .invite-hero h1 {
+    font-size: 42px;
+  }
+
+  body.public-aipoch .about-statement h2,
+  body.public-aipoch .about-version h2 {
+    font-size: 36px;
+  }
+
+  body.public-aipoch .section {
+    padding: 54px 0;
+  }
+
+  body.public-aipoch .invite-principles {
+    grid-template-columns: 1fr;
+  }
+
+  body.public-aipoch .invite-principles > div {
+    border-right: 0;
+    border-bottom: 1px solid var(--pub-line);
+  }
+
+  body.public-aipoch .invite-principles > div:last-child {
+    border-bottom: 0;
+  }
+
+  body.public-aipoch .integrity-table > div {
+    gap: 6px;
+    grid-template-columns: 1fr;
+  }
+
+  body.public-aipoch .not-found h1 {
+    font-size: 40px;
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "slug": "bio-clinical-cdisc-data-handling",
+  "upstreamRepo": "GPTomics/bioSkills",
+  "upstreamRepoUrl": "https://github.com/GPTomics/bioSkills",
+  "upstreamCommit": "d91ed3d563019e649dc854c56ccd62551359488a",
+  "sourcePath": "bioSkills-d91ed3d563019e649dc854c56ccd62551359488a/clinical-biostatistics/cdisc-data-handling",
+  "license": "MIT",
+  "sourceLicenseDeclared": "",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": true,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T00:00:00.000Z",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "bio-clinical-biostatistics-cdisc-data",
+    "descriptionSha256": "b012ee2fec2b4f8ccf9b7110166dfa307377e1bc6fa8ff6fed4eb27ab77a7683",
+    "descriptionLength": 473
+  },
+  "dependencies": {
+    "files": [],
+    "requirements": [],
+    "pythonImports": [
+      "numpy",
+      "pandas",
+      "pyreadstat"
+    ]
+  },
+  "sourceArchive": {
+    "url": "https://codeload.github.com/GPTomics/bioSkills/zip/d91ed3d563019e649dc854c56ccd62551359488a",
+    "sha256": "e5bd378770f3738c12260a286a3474bd97c41e4dfab0790eee21631e7818016f",
+    "bytes": 7944515,
+    "repositoryLicenseFile": {
+      "path": "LICENSE",
+      "sha256": "b6438355ac356d6b2dad8a3a0fafa76d5b8d371ee5fb457d97811132899b986f",
+      "bytes": 1065
+    }
+  },
+  "g9": {
+    "focusGroup": "临床统计与试验",
+    "curation": "high-value medical/life-science workflow; writing, presentation, job-search, fake-data and generic-assistant skills excluded",
+    "fileCounts": {
+      "python": 1,
+      "r": 0,
+      "shell": 0
+    },
+    "totalBytes": 38383
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "86018a82c8eb9b9d378c9347a67a9de4c2ffbda26e902d1364fe928bab9690fd",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "86018a82c8eb9b9d378c9347a67a9de4c2ffbda26e902d1364fe928bab9690fd",
+        "bytes": 29764
+      }
+    ]
+  },
+  "verification": {
+    "asOf": "2026-10-22",
+    "level": "syntax-ok",
+    "evidenceKind": "compile-only",
+    "workflowPassed": false,
+    "pythonFileCount": 1,
+    "compileFailureCount": 0,
+    "helpStatus": "not-applicable",
+    "note": "Static import, Python syntax and CLI help smoke only; end-to-end scientific workflow execution was not verified."
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "anndata",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/anndata",
+  "license": "BSD-3-Clause",
+  "sourceLicenseDeclared": "BSD-3-Clause license",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "anndata",
+    "descriptionSha256": "ca12a24bcb378e60c01f4bf457dab5b875f61255b92b066ea42fa06b463c7ce2",
+    "descriptionLength": 274
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "bdc6876371e6e2eea558691b1ebc13615ed7740ae73ecec995b44aeed24ca3cd",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "bdc6876371e6e2eea558691b1ebc13615ed7740ae73ecec995b44aeed24ca3cd",
+        "bytes": 16926
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false
+}

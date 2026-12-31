@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-alleleexpression",
+  "catalogNumber": "SOMA-SK-0351",
+  "sourceId": "nfcore-alleleexpression",
+  "sourcePackage": "04 转录组学",
+  "group": "转录组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "04 转录组学",
+  "sourceHash": "0ed2511a22b8491d7f3aeac2fbc66e3ff32d981fdbe90819617aecac6c3c72de"
+}

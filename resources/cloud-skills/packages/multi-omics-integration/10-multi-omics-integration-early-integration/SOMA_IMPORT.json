@@ -1,0 +1,11 @@
+{
+  "skillId": "10-multi-omics-integration-early-integration",
+  "catalogNumber": "SOMA-SK-0496",
+  "sourceId": "10-multi-omics-integration-early-integration",
+  "sourcePackage": "10 多组学整合",
+  "group": "多组学整合",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "10 多组学整合",
+  "sourceHash": "3125052a0787ea1497e831b490cbefa1f0bcec830dc5ddf8886d9d8a6f0dce34"
+}

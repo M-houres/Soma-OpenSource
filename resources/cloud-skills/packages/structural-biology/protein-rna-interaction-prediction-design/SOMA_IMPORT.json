@@ -1,0 +1,11 @@
+{
+  "skillId": "protein-rna-interaction-prediction-design",
+  "catalogNumber": "SOMA-SK-0619",
+  "sourceId": "protein-rna-interaction-prediction-design",
+  "sourcePackage": "12 结构生物学",
+  "group": "结构生物学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "12 结构生物学",
+  "sourceHash": "ca242aee87d769a1227de63d0f11f8bd8fb642d31985843695f5f2d8ce68f396"
+}

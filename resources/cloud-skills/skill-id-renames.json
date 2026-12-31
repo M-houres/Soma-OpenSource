@@ -1,0 +1,734 @@
+[
+  {
+    "oldId": "codar-science-core-skill-5783cf040033",
+    "newId": "stats-exploratory-analysis",
+    "catalogNumber": "SOMA-SK-0018",
+    "displayName": "探索性数据分析与统计检验"
+  },
+  {
+    "oldId": "codar-genomics-skill-8dae37d175c2",
+    "newId": "data-genome-browser-tracks",
+    "catalogNumber": "SOMA-SK-0032",
+    "displayName": "基因组浏览器与轨道制作"
+  },
+  {
+    "oldId": "codar-science-core-skill-8ea27ececb8a",
+    "newId": "data-privacy-deidentification",
+    "catalogNumber": "SOMA-SK-0050",
+    "displayName": "科研数据隐私与脱敏"
+  },
+  {
+    "oldId": "codar-science-core-skill-7df0e90a8879",
+    "newId": "data-file-format-integrity",
+    "catalogNumber": "SOMA-SK-0022",
+    "displayName": "生物信息文件格式转换与完整性校验"
+  },
+  {
+    "oldId": "codar-biological-foundation-models-skill-968fc835494c",
+    "newId": "ml-biomedical-time-series",
+    "catalogNumber": "SOMA-SK-0059",
+    "displayName": "生物医学时间序列预测"
+  },
+  {
+    "oldId": "codar-biological-foundation-models-skill-b3e81cd907bf",
+    "newId": "microbiology-foundation-model",
+    "catalogNumber": "SOMA-SK-0076",
+    "displayName": "MGM微生物组基础模型"
+  },
+  {
+    "oldId": "codar-genomics-skill-34a85dd44d83",
+    "newId": "sequencing-coverage-efficiency",
+    "catalogNumber": "SOMA-SK-0137",
+    "displayName": "测序覆盖度与捕获效率评估"
+  },
+  {
+    "oldId": "codar-genomics-skill-f846d6c7c02e",
+    "newId": "sequencing-contamination-detection",
+    "catalogNumber": "SOMA-SK-0139",
+    "displayName": "基因组污染检测"
+  },
+  {
+    "oldId": "codar-genomics-skill-621e40d260ec",
+    "newId": "genomics-long-read-assembly",
+    "catalogNumber": "SOMA-SK-0160",
+    "displayName": "长读长从头组装"
+  },
+  {
+    "oldId": "codar-genomics-skill-9fa27c62ad98",
+    "newId": "genomics-long-read-alignment",
+    "catalogNumber": "SOMA-SK-0142",
+    "displayName": "长读长序列比对"
+  },
+  {
+    "oldId": "codar-genomics-skill-051d110c21d5",
+    "newId": "sequencing-basecalling",
+    "catalogNumber": "SOMA-SK-0144",
+    "displayName": "Nanopore碱基识别"
+  },
+  {
+    "oldId": "codar-genomics-skill-f848f42a3b8f",
+    "newId": "genomics-vcf-normalization",
+    "catalogNumber": "SOMA-SK-0214",
+    "displayName": "VCF规范化与整理"
+  },
+  {
+    "oldId": "codar-genomics-skill-375042abef9f",
+    "newId": "genomics-vcf-sample-qc",
+    "catalogNumber": "SOMA-SK-0215",
+    "displayName": "VCF质量统计与样本一致性"
+  },
+  {
+    "oldId": "codar-genomics-skill-c603eced80b6",
+    "newId": "genomics-pangenome-synteny",
+    "catalogNumber": "SOMA-SK-0269",
+    "displayName": "泛基因组与共线性分析"
+  },
+  {
+    "oldId": "codar-genomics-skill-60dabe524e2d",
+    "newId": "genomics-assembly-qc",
+    "catalogNumber": "SOMA-SK-0155",
+    "displayName": "基因组从头组装与质控"
+  },
+  {
+    "oldId": "codar-genomics-skill-6a22d56655e6",
+    "newId": "genomics-annotation-projection",
+    "catalogNumber": "SOMA-SK-0174",
+    "displayName": "跨物种基因注释投影"
+  },
+  {
+    "oldId": "codar-population-genetics-skill-2f7331489179",
+    "newId": "genomics-imputation-phasing",
+    "catalogNumber": "SOMA-SK-0233",
+    "displayName": "基因型填充与相位推断"
+  },
+  {
+    "oldId": "codar-population-genetics-skill-af20751abdaa",
+    "newId": "genomics-gwas-interpretation",
+    "catalogNumber": "SOMA-SK-0224",
+    "displayName": "GWAS功能解释"
+  },
+  {
+    "oldId": "codar-population-genetics-skill-c907656b2bbb",
+    "newId": "genomics-locus-gene-prioritization",
+    "catalogNumber": "SOMA-SK-0263",
+    "displayName": "GWAS位点到基因优先排序"
+  },
+  {
+    "oldId": "codar-population-genetics-skill-bcd4e831d390",
+    "newId": "genomics-phenome-wide-association",
+    "catalogNumber": "SOMA-SK-0264",
+    "displayName": "PheWAS全表型关联分析"
+  },
+  {
+    "oldId": "codar-population-genetics-skill-3c97877219ca",
+    "newId": "genomics-transcriptome-wide-association",
+    "catalogNumber": "SOMA-SK-0267",
+    "displayName": "TWAS转录组关联分析"
+  },
+  {
+    "oldId": "codar-epigenomics-skill-43e96d934309",
+    "newId": "genomics-methylation-array-deconvolution",
+    "catalogNumber": "SOMA-SK-0300",
+    "displayName": "甲基化芯片预处理与细胞组成校正"
+  },
+  {
+    "oldId": "codar-epigenomics-skill-dd650a316a11",
+    "newId": "genomics-chromatin-architecture",
+    "catalogNumber": "SOMA-SK-0335",
+    "displayName": "染色质区室与TAD分析"
+  },
+  {
+    "oldId": "codar-epigenomics-skill-c25f4b7b7ef7",
+    "newId": "genomics-chromatin-allelic-state",
+    "catalogNumber": "SOMA-SK-0312",
+    "displayName": "染色质状态与等位基因特异分析"
+  },
+  {
+    "oldId": "codar-single-cell-virtual-cell-skill-34489bc511b1",
+    "newId": "single-cell-metabolite-communication",
+    "catalogNumber": "SOMA-SK-0449",
+    "displayName": "代谢物介导的细胞通讯分析"
+  },
+  {
+    "oldId": "codar-single-cell-virtual-cell-skill-8acb039f50d8",
+    "newId": "single-cell-differential-abundance",
+    "catalogNumber": "SOMA-SK-0460",
+    "displayName": "单细胞差异丰度分析"
+  },
+  {
+    "oldId": "codar-single-cell-virtual-cell-skill-531981831e47",
+    "newId": "single-cell-regulatory-network",
+    "catalogNumber": "SOMA-SK-0451",
+    "displayName": "单细胞调控网络分析"
+  },
+  {
+    "oldId": "codar-single-cell-virtual-cell-skill-a2220a8d9b3b",
+    "newId": "single-cell-public-data",
+    "catalogNumber": "SOMA-SK-0438",
+    "displayName": "单细胞公共数据检索"
+  },
+  {
+    "oldId": "codar-single-cell-virtual-cell-skill-c465911d82ad",
+    "newId": "single-cell-alternative-splicing",
+    "catalogNumber": "SOMA-SK-0462",
+    "displayName": "单细胞可变剪接分析"
+  },
+  {
+    "oldId": "codar-single-cell-virtual-cell-skill-63d78b9e9deb",
+    "newId": "single-cell-cohort-integration",
+    "catalogNumber": "SOMA-SK-0439",
+    "displayName": "单细胞跨队列整合与元分析"
+  },
+  {
+    "oldId": "codar-single-cell-virtual-cell-skill-d27b60c7c67f",
+    "newId": "single-cell-format-interchange",
+    "catalogNumber": "SOMA-SK-0417",
+    "displayName": "单细胞数据格式与读写"
+  },
+  {
+    "oldId": "codar-single-cell-virtual-cell-skill-1e2432ed20a2",
+    "newId": "single-cell-transposon-expression",
+    "catalogNumber": "SOMA-SK-0179",
+    "displayName": "单细胞转座元件表达分析"
+  },
+  {
+    "oldId": "codar-single-cell-virtual-cell-skill-52156de0f22e",
+    "newId": "single-cell-secreted-signaling",
+    "catalogNumber": "SOMA-SK-0467",
+    "displayName": "分泌蛋白活性推断"
+  },
+  {
+    "oldId": "codar-single-cell-virtual-cell-skill-7910253608ac",
+    "newId": "single-cell-probabilistic-modeling",
+    "catalogNumber": "SOMA-SK-0448",
+    "displayName": "scVI单细胞概率建模"
+  },
+  {
+    "oldId": "codar-multi-omics-integration-skill-f307fb75a99e",
+    "newId": "workflow-multi-omics-design",
+    "catalogNumber": "SOMA-SK-0498",
+    "displayName": "多组学整合方案设计"
+  },
+  {
+    "oldId": "codar-network-systems-biology-skill-8f502e94e312",
+    "newId": "compute-differential-regulation",
+    "catalogNumber": "SOMA-SK-0511",
+    "displayName": "差异调控网络"
+  },
+  {
+    "oldId": "codar-network-systems-biology-skill-8ba6335a232b",
+    "newId": "data-network-visualization",
+    "catalogNumber": "SOMA-SK-0091",
+    "displayName": "生物网络可视化"
+  },
+  {
+    "oldId": "codar-network-systems-biology-skill-95b7e261987a",
+    "newId": "compute-topology-community",
+    "catalogNumber": "SOMA-SK-0515",
+    "displayName": "生物网络拓扑与社区分析"
+  },
+  {
+    "oldId": "codar-network-systems-biology-skill-643ce863bac0",
+    "newId": "compute-temporal-gene-network",
+    "catalogNumber": "SOMA-SK-0516",
+    "displayName": "时序基因调控网络"
+  },
+  {
+    "oldId": "codar-network-systems-biology-skill-61b4f081a8ba",
+    "newId": "drug-network-pharmacology",
+    "catalogNumber": "SOMA-SK-0526",
+    "displayName": "网络药理学分析"
+  },
+  {
+    "oldId": "codar-network-systems-biology-skill-2f6098b9f026",
+    "newId": "microbiology-community-metabolism",
+    "catalogNumber": "SOMA-SK-0529",
+    "displayName": "微生物群落代谢网络"
+  },
+  {
+    "oldId": "codar-network-systems-biology-skill-433ba00f2db3",
+    "newId": "compute-systems-network-modeling",
+    "catalogNumber": "SOMA-SK-0534",
+    "displayName": "SBML生物网络建模"
+  },
+  {
+    "oldId": "codar-proteomics-skill-da00a1a58fbf",
+    "newId": "proteomics-public-data",
+    "catalogNumber": "SOMA-SK-0553",
+    "displayName": "蛋白质组公共数据检索"
+  },
+  {
+    "oldId": "codar-proteomics-skill-8693681298ab",
+    "newId": "proteomics-quality-control",
+    "catalogNumber": "SOMA-SK-0537",
+    "displayName": "蛋白质组数据质量控制"
+  },
+  {
+    "oldId": "codar-proteomics-skill-7ae7402e3a27",
+    "newId": "proteomics-affinity-profiling",
+    "catalogNumber": "SOMA-SK-0555",
+    "displayName": "亲和蛋白质组分析"
+  },
+  {
+    "oldId": "codar-proteomics-skill-b71591a7fdfe",
+    "newId": "proteomics-peptide-protein-inference",
+    "catalogNumber": "SOMA-SK-0540",
+    "displayName": "肽段鉴定与蛋白质推断"
+  },
+  {
+    "oldId": "codar-metabolomics-skill-b6b79833d938",
+    "newId": "metabolomics-differential-statistics",
+    "catalogNumber": "SOMA-SK-0589",
+    "displayName": "代谢组差异与多变量统计"
+  },
+  {
+    "oldId": "codar-metabolomics-skill-de77e184e99c",
+    "newId": "metabolomics-public-data",
+    "catalogNumber": "SOMA-SK-0578",
+    "displayName": "代谢组公共数据库检索"
+  },
+  {
+    "oldId": "codar-metabolomics-skill-6576bc6ebfc6",
+    "newId": "metabolomics-normalization-batch-qc",
+    "catalogNumber": "SOMA-SK-0567",
+    "displayName": "代谢组质量控制归一化与批次校正"
+  },
+  {
+    "oldId": "codar-metabolomics-skill-d16269920d3b",
+    "newId": "metabolomics-ion-mobility",
+    "catalogNumber": "SOMA-SK-0579",
+    "displayName": "离子迁移率与CCS分析"
+  },
+  {
+    "oldId": "codar-metabolomics-skill-b039392abfbe",
+    "newId": "metabolomics-capillary-electrophoresis",
+    "catalogNumber": "SOMA-SK-0569",
+    "displayName": "CE-MS代谢组分析"
+  },
+  {
+    "oldId": "codar-metabolomics-skill-fd0b2c1e9e67",
+    "newId": "metabolomics-acquisition-design",
+    "catalogNumber": "SOMA-SK-0570",
+    "displayName": "DDA与DIA质谱采集方案设计"
+  },
+  {
+    "oldId": "codar-metabolomics-skill-db7f235f33c7",
+    "newId": "metabolomics-nmr-profiling",
+    "catalogNumber": "SOMA-SK-0583",
+    "displayName": "NMR代谢组分析"
+  },
+  {
+    "oldId": "codar-structural-biology-skill-ae07cbb61d9c",
+    "newId": "structure-protein-interface",
+    "catalogNumber": "SOMA-SK-0608",
+    "displayName": "蛋白质结构几何与界面分析"
+  },
+  {
+    "oldId": "codar-structural-biology-skill-a3e4c4972704",
+    "newId": "structure-visualization",
+    "catalogNumber": "SOMA-SK-0609",
+    "displayName": "蛋白质结构可视化"
+  },
+  {
+    "oldId": "codar-structural-biology-skill-d66a62127abe",
+    "newId": "structure-database-search",
+    "catalogNumber": "SOMA-SK-0610",
+    "displayName": "蛋白质结构数据库检索"
+  },
+  {
+    "oldId": "codar-structural-biology-skill-d86f85ae926d",
+    "newId": "structure-similarity-search",
+    "catalogNumber": "SOMA-SK-0611",
+    "displayName": "蛋白质结构相似性搜索"
+  },
+  {
+    "oldId": "codar-structural-biology-skill-e59ef60f44c1",
+    "newId": "structure-preprocessing",
+    "catalogNumber": "SOMA-SK-0612",
+    "displayName": "蛋白质结构预处理"
+  },
+  {
+    "oldId": "codar-structural-biology-skill-c52eb09a0d86",
+    "newId": "structure-quality-assessment",
+    "catalogNumber": "SOMA-SK-0613",
+    "displayName": "蛋白质结构质量评估"
+  },
+  {
+    "oldId": "codar-structural-biology-skill-8a509f648fcf",
+    "newId": "structure-pocket-detection",
+    "catalogNumber": "SOMA-SK-0614",
+    "displayName": "蛋白质结合口袋识别"
+  },
+  {
+    "oldId": "codar-structural-biology-skill-38610a393efc",
+    "newId": "structure-cryoem-search",
+    "catalogNumber": "SOMA-SK-0616",
+    "displayName": "冷冻电镜结构数据检索"
+  },
+  {
+    "oldId": "codar-ai-drug-discovery-skill-548a78d41975",
+    "newId": "chemistry-molecule-normalization",
+    "catalogNumber": "SOMA-SK-0643",
+    "displayName": "分子结构标准化与格式转换"
+  },
+  {
+    "oldId": "codar-ai-drug-discovery-skill-ecdcb2e8729a",
+    "newId": "chemistry-descriptor-fingerprint",
+    "catalogNumber": "SOMA-SK-0631",
+    "displayName": "分子描述符与指纹计算"
+  },
+  {
+    "oldId": "codar-ai-drug-discovery-skill-4b3d539c16e4",
+    "newId": "chemistry-similarity-substructure",
+    "catalogNumber": "SOMA-SK-0635",
+    "displayName": "分子相似性与子结构检索"
+  },
+  {
+    "oldId": "codar-ai-drug-discovery-skill-2746f9c90ed8",
+    "newId": "chemistry-commercial-availability",
+    "catalogNumber": "SOMA-SK-0644",
+    "displayName": "化合物商业可获得性检索"
+  },
+  {
+    "oldId": "codar-ai-drug-discovery-skill-019020d6d431",
+    "newId": "chemistry-compound-identity",
+    "catalogNumber": "SOMA-SK-0645",
+    "displayName": "化合物信息检索与身份核对"
+  },
+  {
+    "oldId": "codar-ai-drug-discovery-skill-7d4b069d201e",
+    "newId": "chemistry-scaffold-analysis",
+    "catalogNumber": "SOMA-SK-0636",
+    "displayName": "化学骨架与SAR分析"
+  },
+  {
+    "oldId": "codar-ai-drug-discovery-skill-3b970ca3787a",
+    "newId": "chemistry-conformer-shape",
+    "catalogNumber": "SOMA-SK-0637",
+    "displayName": "三维构象与形状相似性"
+  },
+  {
+    "oldId": "codar-ai-drug-discovery-skill-8c038dcfa7a1",
+    "newId": "drug-degrader-design",
+    "catalogNumber": "SOMA-SK-0665",
+    "displayName": "靶向蛋白降解剂设计"
+  },
+  {
+    "oldId": "codar-ai-drug-discovery-skill-1d7a2fed2d2f",
+    "newId": "drug-pharmacokinetic-analysis",
+    "catalogNumber": "SOMA-SK-0850",
+    "displayName": "非房室药代动力学分析"
+  },
+  {
+    "oldId": "codar-ai-drug-discovery-skill-453f712bccd5",
+    "newId": "drug-toxicology-risk",
+    "catalogNumber": "SOMA-SK-0667",
+    "displayName": "候选化合物毒理风险评估"
+  },
+  {
+    "oldId": "codar-ai-drug-discovery-skill-ecd6a3a020ac",
+    "newId": "drug-pose-energy-validation",
+    "catalogNumber": "SOMA-SK-0656",
+    "displayName": "结合自由能与对接姿势验证"
+  },
+  {
+    "oldId": "codar-ai-drug-discovery-skill-234f2aa1b6af",
+    "newId": "drug-antimicrobial-peptide",
+    "catalogNumber": "SOMA-SK-0668",
+    "displayName": "抗菌肽活性与MIC预测"
+  },
+  {
+    "oldId": "codar-ai-drug-discovery-skill-fe472e506807",
+    "newId": "drug-target-evidence",
+    "catalogNumber": "SOMA-SK-0660",
+    "displayName": "药物靶点证据整合与验证"
+  },
+  {
+    "oldId": "codar-ai-drug-discovery-skill-3ff1730281b2",
+    "newId": "drug-gpcr-ligand-pharmacology",
+    "catalogNumber": "SOMA-SK-0664",
+    "displayName": "GPCR配体药理分析"
+  },
+  {
+    "oldId": "codar-synthetic-biology-skill-b445f574ee7e",
+    "newId": "genomics-synthetic-motif-logo",
+    "catalogNumber": "SOMA-SK-0688",
+    "displayName": "合成构建基序扫描与Logo绘制"
+  },
+  {
+    "oldId": "codar-synthetic-biology-skill-69a227d2435c",
+    "newId": "workflow-cell-free-synthesis",
+    "catalogNumber": "SOMA-SK-0689",
+    "displayName": "无细胞蛋白质合成优化"
+  },
+  {
+    "oldId": "codar-synthetic-biology-skill-fe647817ee01",
+    "newId": "genomics-restriction-enzyme-map",
+    "catalogNumber": "SOMA-SK-0690",
+    "displayName": "限制性内切酶分析与酶切图"
+  },
+  {
+    "oldId": "codar-synthetic-biology-skill-b8f6e93ae6b8",
+    "newId": "genomics-crispr-screen-hits",
+    "catalogNumber": "SOMA-SK-0695",
+    "displayName": "CRISPR筛选命中分析"
+  },
+  {
+    "oldId": "codar-synthetic-biology-skill-35225e00444c",
+    "newId": "genomics-crispr-screen-qc",
+    "catalogNumber": "SOMA-SK-0696",
+    "displayName": "CRISPR筛选质量控制"
+  },
+  {
+    "oldId": "codar-synthetic-biology-skill-9e2a7f80fa36",
+    "newId": "genomics-hdr-template-design",
+    "catalogNumber": "SOMA-SK-0686",
+    "displayName": "HDR供体模板设计"
+  },
+  {
+    "oldId": "codar-metagenomics-microbiome-skill-74ef037207b6",
+    "newId": "microbiology-strain-tracking",
+    "catalogNumber": "SOMA-SK-0729",
+    "displayName": "菌株追踪与传播分析"
+  },
+  {
+    "oldId": "codar-metagenomics-microbiome-skill-1bf7fdfa4f12",
+    "newId": "microbiology-community-diversity",
+    "catalogNumber": "SOMA-SK-0732",
+    "displayName": "微生物群落多样性分析"
+  },
+  {
+    "oldId": "codar-metagenomics-microbiome-skill-6d767f4123d7",
+    "newId": "microbiology-biosynthetic-clusters",
+    "catalogNumber": "SOMA-SK-0733",
+    "displayName": "微生物生物合成基因簇识别与分类"
+  },
+  {
+    "oldId": "codar-metagenomics-microbiome-skill-98577461ac21",
+    "newId": "microbiology-public-data",
+    "catalogNumber": "SOMA-SK-0737",
+    "displayName": "微生物组公共数据检索"
+  },
+  {
+    "oldId": "codar-metagenomics-microbiome-skill-710fd81db85a",
+    "newId": "microbiology-edna-metabarcoding",
+    "catalogNumber": "SOMA-SK-0738",
+    "displayName": "eDNA宏条形码分析"
+  },
+  {
+    "oldId": "codar-immunomics-skill-9d26269418e5",
+    "newId": "immunology-antibody-developability",
+    "catalogNumber": "SOMA-SK-0745",
+    "displayName": "抗体工程与可开发性评估"
+  },
+  {
+    "oldId": "codar-immunomics-skill-794dc76e7289",
+    "newId": "immunology-flow-differential-state",
+    "catalogNumber": "SOMA-SK-0116",
+    "displayName": "流式细胞差异丰度与状态分析"
+  },
+  {
+    "oldId": "codar-immunomics-skill-ef98e44cf176",
+    "newId": "immunology-vaccine-epitope-coverage",
+    "catalogNumber": "SOMA-SK-0748",
+    "displayName": "疫苗表位与人群HLA覆盖设计"
+  },
+  {
+    "oldId": "codar-immunomics-skill-1c670551ea1b",
+    "newId": "immunology-flow-data-qc",
+    "catalogNumber": "SOMA-SK-0123",
+    "displayName": "FCS数据质量控制与转换"
+  },
+  {
+    "oldId": "codar-immunomics-skill-4237c34f531d",
+    "newId": "immunology-receptor-antigen-specificity",
+    "catalogNumber": "SOMA-SK-0766",
+    "displayName": "TCR与BCR抗原特异性预测"
+  },
+  {
+    "oldId": "codar-clinical-genomics-skill-696719e6ca9d",
+    "newId": "clinical-cnv-classification",
+    "catalogNumber": "SOMA-SK-0936",
+    "displayName": "ACMG与ClinGen胚系CNV分类"
+  },
+  {
+    "oldId": "codar-precision-medicine-skill-c3b2ae1b951e",
+    "newId": "clinical-molecular-trial-matching",
+    "catalogNumber": "SOMA-SK-0943",
+    "displayName": "分子特征驱动的临床试验匹配"
+  },
+  {
+    "oldId": "codar-precision-medicine-skill-a91e53fcf5a4",
+    "newId": "clinical-prediction-validation",
+    "catalogNumber": "SOMA-SK-0947",
+    "displayName": "临床预测模型验证"
+  },
+  {
+    "oldId": "codar-precision-medicine-skill-65e7adb188af",
+    "newId": "clinical-prognostic-survival",
+    "catalogNumber": "SOMA-SK-0948",
+    "displayName": "预后生物标志物生存分析"
+  },
+  {
+    "oldId": "codar-precision-medicine-skill-a6316cbec4a6",
+    "newId": "data-clinical-interoperability",
+    "catalogNumber": "SOMA-SK-0894",
+    "displayName": "FHIR与EHR数据互操作"
+  },
+  {
+    "oldId": "codar-cancer-genomics-skill-810674cdf14b",
+    "newId": "oncology-public-cohort",
+    "catalogNumber": "SOMA-SK-0817",
+    "displayName": "癌症公共队列分析"
+  },
+  {
+    "oldId": "codar-cancer-genomics-skill-d7bb180eca96",
+    "newId": "oncology-gene-dependency",
+    "catalogNumber": "SOMA-SK-0818",
+    "displayName": "癌症基因依赖性分析"
+  },
+  {
+    "oldId": "codar-cancer-genomics-skill-1c6b4862ef35",
+    "newId": "oncology-focal-amplification",
+    "catalogNumber": "SOMA-SK-0805",
+    "displayName": "焦点扩增与ecDNA分析"
+  },
+  {
+    "oldId": "codar-cancer-genomics-skill-f5f1feb94f8a",
+    "newId": "oncology-variant-landscape",
+    "catalogNumber": "SOMA-SK-0819",
+    "displayName": "肿瘤变异图谱可视化"
+  },
+  {
+    "oldId": "codar-cancer-genomics-skill-8d1334cb7465",
+    "newId": "oncology-somatic-variant-calling",
+    "catalogNumber": "SOMA-SK-0794",
+    "displayName": "肿瘤单样本体细胞变异检测"
+  },
+  {
+    "oldId": "codar-cancer-genomics-skill-0f1a67cb337a",
+    "newId": "oncology-cnv-drivers",
+    "catalogNumber": "SOMA-SK-0811",
+    "displayName": "肿瘤拷贝数变异与驱动事件"
+  },
+  {
+    "oldId": "codar-liquid-biopsy-skill-25a86261e762",
+    "newId": "oncology-liquid-biopsy-validation",
+    "catalogNumber": "SOMA-SK-0954",
+    "displayName": "液体活检检测性能验证"
+  },
+  {
+    "oldId": "codar-liquid-biopsy-skill-9e3ea67c5824",
+    "newId": "oncology-cfdna-umi-consensus",
+    "catalogNumber": "SOMA-SK-0960",
+    "displayName": "cfDNA预处理与UMI共识"
+  },
+  {
+    "oldId": "codar-pharmacogenomics-skill-ce92a8e2cef3",
+    "newId": "clinical-epigenetic-drug-response",
+    "catalogNumber": "SOMA-SK-0849",
+    "displayName": "表观遗传与药物响应整合"
+  },
+  {
+    "oldId": "codar-pharmacogenomics-skill-6eaee3ab3fc4",
+    "newId": "clinical-pharmacogenomic-report",
+    "catalogNumber": "SOMA-SK-0860",
+    "displayName": "药物基因组临床报告"
+  },
+  {
+    "oldId": "codar-pharmacogenomics-skill-d7e79be5f985",
+    "newId": "clinical-pharmacogenomic-evidence",
+    "catalogNumber": "SOMA-SK-0862",
+    "displayName": "药物基因组证据检索"
+  },
+  {
+    "oldId": "codar-pharmacogenomics-skill-f598ea0758c7",
+    "newId": "clinical-drug-interaction-modeling",
+    "catalogNumber": "SOMA-SK-0876",
+    "displayName": "药物相互作用与PK-PD建模"
+  },
+  {
+    "oldId": "codar-pharmacogenomics-skill-7de8bb563b88",
+    "newId": "clinical-pharmacogenomic-guidelines",
+    "catalogNumber": "SOMA-SK-0864",
+    "displayName": "CPIC与DPWG用药指南解释"
+  },
+  {
+    "oldId": "codar-ai-medical-imaging-skill-b83b12010f5f",
+    "newId": "imaging-oncology-public-data",
+    "catalogNumber": "SOMA-SK-0976",
+    "displayName": "癌症影像公共数据检索"
+  },
+  {
+    "oldId": "codar-ai-medical-imaging-skill-691a6cadf29b",
+    "newId": "imaging-multimodal-model-evaluation",
+    "catalogNumber": "SOMA-SK-0987",
+    "displayName": "临床多模态LLM评估"
+  },
+  {
+    "oldId": "codar-ai-medical-imaging-skill-7fe83ad0dc2c",
+    "newId": "imaging-volume-registration",
+    "catalogNumber": "SOMA-SK-0977",
+    "displayName": "三维医学影像配准与重采样"
+  },
+  {
+    "oldId": "codar-ai-medical-imaging-skill-01068e306471",
+    "newId": "imaging-neuro-electrophysiology",
+    "catalogNumber": "SOMA-SK-0978",
+    "displayName": "神经影像与电生理分析"
+  },
+  {
+    "oldId": "codar-ai-medical-imaging-skill-fa0c7475f84c",
+    "newId": "imaging-microscopy-data-management",
+    "catalogNumber": "SOMA-SK-0979",
+    "displayName": "显微影像数据管理"
+  },
+  {
+    "oldId": "codar-ai-medical-imaging-skill-f11068c4ce70",
+    "newId": "imaging-trustworthy-models",
+    "catalogNumber": "SOMA-SK-0988",
+    "displayName": "医学影像模型可信评估"
+  },
+  {
+    "oldId": "codar-ai-medical-imaging-skill-8cb56489672c",
+    "newId": "imaging-dicom-deidentification",
+    "catalogNumber": "SOMA-SK-0984",
+    "displayName": "DICOM影像处理与去标识"
+  },
+  {
+    "oldId": "codar-ai-medical-imaging-skill-17b79f53b067",
+    "newId": "imaging-anatomical-segmentation",
+    "catalogNumber": "SOMA-SK-0995",
+    "displayName": "nnU-Net医学影像分割"
+  },
+  {
+    "oldId": "codar-ai-medical-imaging-skill-fee1b9af9ecf",
+    "newId": "imaging-particle-tracking",
+    "catalogNumber": "SOMA-SK-0998",
+    "displayName": "单颗粒跟踪与扩散分析"
+  },
+  {
+    "oldId": "codar-ai-medical-imaging-skill-822421b455be",
+    "newId": "imaging-microscopy-quantification",
+    "catalogNumber": "SOMA-SK-1001",
+    "displayName": "生物显微图像处理与定量"
+  },
+  {
+    "oldId": "codar-scratch-wound-analysis",
+    "newId": "pathology-wound-closure",
+    "catalogNumber": "SOMA-SK-1003",
+    "displayName": "细胞划痕面积与闭合率分析"
+  },
+  {
+    "oldId": "codar-ai-medical-imaging-skill-1434076691ef",
+    "newId": "pathology-cell-segmentation",
+    "catalogNumber": "SOMA-SK-1004",
+    "displayName": "Cellpose细胞与细胞核分割"
+  },
+  {
+    "oldId": "codar-ai-medical-imaging-skill-42aa0f50c59e",
+    "newId": "pathology-virtual-spatial-omics",
+    "catalogNumber": "SOMA-SK-1008",
+    "displayName": "H&E虚拟空间转录组预测"
+  }
+]

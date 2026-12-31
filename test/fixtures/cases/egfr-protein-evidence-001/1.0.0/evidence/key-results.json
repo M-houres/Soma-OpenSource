@@ -1,0 +1,28 @@
+{
+  "caseId": "egfr-protein-evidence-001",
+  "headline": "EGFR 的六段结构/功能注释、三个实验结构、1,210 个 AlphaFold 残基和 40 条自然变异被组合成可复算的多域证据地图",
+  "facts": {
+    "accession": "P00533",
+    "sequenceLength": 1210,
+    "domainCount": 6,
+    "experimentalStructureCount": 3,
+    "experimentalResidueCounts": {
+      "1IVO": 511,
+      "1M14": 307,
+      "3GOP": 299
+    },
+    "meanAlphaFoldPlddt": 75.95,
+    "naturalVariantCount": 40,
+    "experimentallyObservedVariantCount": 36,
+    "predictionOnlyVariantCount": 4,
+    "gradeCounts": {
+      "A": 1,
+      "B": 1,
+      "C": 2,
+      "D": 2
+    },
+    "sensitivityScenarioCount": 9,
+    "alwaysGradeAAcrossScenarios": []
+  },
+  "limitation": "UniProt 注释、PDB 实验覆盖与 AlphaFold 预测被分别标注；本案例不提供 ACMG/AMP 分类、诊断、预后、治疗选择或药物靶点建议。"
+}

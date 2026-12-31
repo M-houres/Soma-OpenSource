@@ -1,0 +1,11 @@
+{
+  "skillId": "12-structural-biology-molecular-docking",
+  "catalogNumber": "SOMA-SK-0657",
+  "sourceId": "12-structural-biology-molecular-docking",
+  "sourcePackage": "12 结构生物学",
+  "group": "AI 药物发现",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "12 结构生物学",
+  "sourceHash": "ac013c88bbe5c97e21cabc32834c29b7baefb185def724535f83b906146e4287"
+}

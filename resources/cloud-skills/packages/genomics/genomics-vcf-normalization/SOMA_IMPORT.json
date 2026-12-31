@@ -1,0 +1,12 @@
+{
+  "skillId": "genomics-vcf-normalization",
+  "catalogNumber": "SOMA-SK-0214",
+  "sourceId": "genomics-vcf-normalization",
+  "legacyId": "codar-genomics-skill-f848f42a3b8f",
+  "sourcePackage": "01 基因组学",
+  "group": "基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "01 基因组学",
+  "sourceHash": "744b2adeeaf2d5c7b0d48dd84e0906eb2d0b19e8a992bbcd25d3ce597059b0f7"
+}

@@ -1,0 +1,11 @@
+{
+  "skillId": "18-precision-medicine-patient-stratification",
+  "catalogNumber": "SOMA-SK-0944",
+  "sourceId": "18-precision-medicine-patient-stratification",
+  "sourcePackage": "18 精准医学",
+  "group": "精准医学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "18 精准医学",
+  "sourceHash": "f5a45cbb6fd79b08e3f4e725050b45ba92489916aa5e49c0f2b80c81fb888694"
+}

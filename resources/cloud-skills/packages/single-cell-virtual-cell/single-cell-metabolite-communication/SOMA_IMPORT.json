@@ -1,0 +1,12 @@
+{
+  "skillId": "single-cell-metabolite-communication",
+  "catalogNumber": "SOMA-SK-0449",
+  "sourceId": "single-cell-metabolite-communication",
+  "legacyId": "codar-single-cell-virtual-cell-skill-34489bc511b1",
+  "sourcePackage": "05 单细胞与虚拟细胞",
+  "group": "单细胞与虚拟细胞",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "05 单细胞与虚拟细胞",
+  "sourceHash": "c26c312ded83a1220ad13053c3c0713d575af4316c1f0c7089c5725139fb139e"
+}

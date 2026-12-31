@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-fetchngs",
+  "catalogNumber": "SOMA-SK-0046",
+  "sourceId": "nfcore-fetchngs",
+  "sourcePackage": "00 通用科研与数据服务",
+  "group": "计算环境与可复现",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "00 通用科研与数据服务",
+  "sourceHash": "ab6d0ffc9edb10cce567134b753fbbac3f75492ed201fb9a540372866bfde289"
+}

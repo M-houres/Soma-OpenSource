@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-phaseimpute",
+  "catalogNumber": "SOMA-SK-0237",
+  "sourceId": "nfcore-phaseimpute",
+  "sourcePackage": "02 群体遗传学",
+  "group": "群体遗传学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "02 群体遗传学",
+  "sourceHash": "e7f53fb7695254affa138d240ea9c9e0e7458178dcfdb8ba9cfa831393f5a348"
+}

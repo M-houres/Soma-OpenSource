@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-cellpainting",
+  "catalogNumber": "SOMA-SK-1009",
+  "sourceId": "nfcore-cellpainting",
+  "sourcePackage": "20 AI医学影像",
+  "group": "计算病理",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "20 AI医学影像",
+  "sourceHash": "547dd934a179d154eaa620cf3992b1acef8f178745c9034d8f2ef48167f742c4"
+}

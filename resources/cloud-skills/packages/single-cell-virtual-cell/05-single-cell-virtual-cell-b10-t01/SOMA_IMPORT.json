@@ -1,0 +1,11 @@
+{
+  "skillId": "05-single-cell-virtual-cell-b10-t01",
+  "catalogNumber": "SOMA-SK-0444",
+  "sourceId": "05-single-cell-virtual-cell-b10-t01",
+  "sourcePackage": "05 单细胞与虚拟细胞",
+  "group": "单细胞与虚拟细胞",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "05 单细胞与虚拟细胞",
+  "sourceHash": "bf4dd1262fd46621014625f4a762e387fa56a0d0fffac8adc60faf1b536e71c0"
+}

@@ -1,0 +1,11 @@
+{
+  "skillId": "08-metabolomics-icp-ms-analysis",
+  "catalogNumber": "SOMA-SK-0581",
+  "sourceId": "08-metabolomics-icp-ms-analysis",
+  "sourcePackage": "08 代谢组学",
+  "group": "代谢组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "08 代谢组学",
+  "sourceHash": "0b8f44f24ced042af5751ae4bd7659efbc60ed6a79c35d2590e1f6ed358ec35e"
+}

@@ -1,0 +1,53 @@
+{
+  "_note": "Self-hosting template. Replace the placeholder organization, contact, and URL values before applying it. Paid sales stay disabled until you review your own legal, refund, and payment setup. Do not add secrets to this file.",
+  "site": {
+    "siteName": "Soma",
+    "baseUrl": "https://example.com",
+    "downloadUrl": "https://example.com/downloads/soma",
+    "docsUrl": "https://example.com/docs.html",
+    "termsUrl": "https://example.com/terms.html",
+    "privacyUrl": "https://example.com/privacy.html",
+    "refundUrl": "https://example.com/refund.html",
+    "maintenanceMode": false,
+    "maintenanceMessage": "",
+    "allowedPlatforms": ["windows"]
+  },
+  "support": {
+    "email": "support@example.com",
+    "responseWindowHours": 24,
+    "refundPolicy": "manual_review"
+  },
+  "customer_service": {
+    "email": "support@example.com",
+    "wechat": null,
+    "wechatGroupQrUrl": null,
+    "wechatGroupName": null,
+    "wechatGroupNote": null,
+    "qq": null,
+    "phone": null,
+    "workingHours": "Weekdays 09:00-18:00",
+    "responseWindowHours": 24,
+    "helpUrl": "https://example.com/docs-troubleshooting.html"
+  },
+  "paid_sales": {
+    "enabled": false,
+    "operatorLegalName": "Example Research Organization",
+    "operatorRegisteredAddress": "123 Example Street",
+    "refundPolicyUrl": "https://example.com/refund.html",
+    "privacyRequestUrl": "https://example.com/privacy.html#rights",
+    "disclosureReviewedAt": null,
+    "disclosureReviewedBy": null
+  },
+  "feature_flags": {
+    "caseStore": false,
+    "skillMarketplace": true,
+    "invitations": true,
+    "campaigns": true,
+    "notifications": true,
+    "scheduledTasks": false,
+    "goalMode": false,
+    "remoteSkillUpdates": true,
+    "computerUse": false,
+    "trial": true
+  }
+}

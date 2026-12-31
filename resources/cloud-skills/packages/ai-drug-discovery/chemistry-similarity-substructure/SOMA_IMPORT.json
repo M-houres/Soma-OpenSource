@@ -1,0 +1,12 @@
+{
+  "skillId": "chemistry-similarity-substructure",
+  "catalogNumber": "SOMA-SK-0635",
+  "sourceId": "chemistry-similarity-substructure",
+  "legacyId": "codar-ai-drug-discovery-skill-4b3d539c16e4",
+  "sourcePackage": "22 AI药物发现",
+  "group": "AI 药物发现",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "22 AI药物发现",
+  "sourceHash": "8618189b22b074c864da4725faeab3e8102add82da779d282ffafac460703a63"
+}

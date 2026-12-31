@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-catalog",
+  "catalogNumber": "SOMA-SK-0049",
+  "sourceId": "nfcore-catalog",
+  "sourcePackage": "00 通用科研与数据服务",
+  "group": "计算环境与可复现",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "00 通用科研与数据服务",
+  "sourceHash": "eb8e49930f2f7ad60b4123544c38030e03349c001aa0e5f9d69b30c8f5e59d95"
+}

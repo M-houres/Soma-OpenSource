@@ -1,0 +1,12 @@
+{
+  "skillId": "structure-preprocessing",
+  "catalogNumber": "SOMA-SK-0612",
+  "sourceId": "structure-preprocessing",
+  "legacyId": "codar-structural-biology-skill-e59ef60f44c1",
+  "sourcePackage": "12 结构生物学",
+  "group": "结构生物学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "12 结构生物学",
+  "sourceHash": "46a0120d79d0b0068debf4bc1b7547ea1f77f57f317975dd2a5f3bb6eb70cd9a"
+}

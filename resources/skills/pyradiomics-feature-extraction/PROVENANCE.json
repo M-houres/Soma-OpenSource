@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "slug": "pyradiomics-feature-extraction",
+  "provenanceKind": "soma-original",
+  "upstreamRepo": "M-houres/Soma",
+  "upstreamRepoUrl": "https://github.com/M-houres/Soma",
+  "upstreamCommit": "36c92688066f695cc4b17a0e4b3934c25674fd14",
+  "sourcePath": "resources/skills/pyradiomics-feature-extraction",
+  "license": "Apache-2.0",
+  "sourceLicenseDeclared": "Apache-2.0",
+  "rootRepositoryLicense": "Apache-2.0",
+  "licenseFallback": false,
+  "licenseFiles": [
+    "LICENSE"
+  ],
+  "importedAt": "2026-11-14T00:00:00+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "pyradiomics-feature-extraction",
+    "descriptionSha256": "570fea0e72b37b090cb654999f9f41f9811e8a439cc1ed78d3d9be18919653b7",
+    "descriptionLength": 46
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "ea5bab2d6e614b4d862fa612f4ec4e705f0ae46ba8744cda220a88d418163f8f",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "ea5bab2d6e614b4d862fa612f4ec4e705f0ae46ba8744cda220a88d418163f8f",
+        "bytes": 2787
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false,
+  "references": [
+    {
+      "name": "PyRadiomics",
+      "url": "https://github.com/AIM-Harvard/pyradiomics",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "name": "IBSI",
+      "url": "https://theibsi.github.io/",
+      "license": "CC-BY-4.0"
+    }
+  ],
+  "verification": {
+    "asOf": "2026-11-14",
+    "level": "syntax-ok",
+    "evidenceKind": "soma-original",
+    "workflowPassed": false,
+    "note": "Soma-authored first-batch Skill. Structure and frontmatter validated; end-to-end workflow not yet executed."
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "slug": "bio-workflow-clinical-trial",
+  "upstreamRepo": "GPTomics/bioSkills",
+  "upstreamRepoUrl": "https://github.com/GPTomics/bioSkills",
+  "upstreamCommit": "d91ed3d563019e649dc854c56ccd62551359488a",
+  "sourcePath": "bioSkills-d91ed3d563019e649dc854c56ccd62551359488a/workflows/clinical-trial-pipeline",
+  "license": "MIT",
+  "sourceLicenseDeclared": "",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": true,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T00:00:00.000Z",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "bio-workflows-clinical-trial-pipeline",
+    "descriptionSha256": "71fa9dd9cb44776e5097556ff49e5e112f37ac339ca03186a9fe2d80e3e58736",
+    "descriptionLength": 567
+  },
+  "dependencies": {
+    "files": [],
+    "requirements": [],
+    "pythonImports": [
+      "matplotlib",
+      "numpy",
+      "pandas",
+      "pyreadstat",
+      "scipy",
+      "sklearn",
+      "statsmodels",
+      "tableone"
+    ]
+  },
+  "sourceArchive": {
+    "url": "https://codeload.github.com/GPTomics/bioSkills/zip/d91ed3d563019e649dc854c56ccd62551359488a",
+    "sha256": "e5bd378770f3738c12260a286a3474bd97c41e4dfab0790eee21631e7818016f",
+    "bytes": 7944515,
+    "repositoryLicenseFile": {
+      "path": "LICENSE",
+      "sha256": "b6438355ac356d6b2dad8a3a0fafa76d5b8d371ee5fb457d97811132899b986f",
+      "bytes": 1065
+    }
+  },
+  "g9": {
+    "focusGroup": "临床统计与试验",
+    "curation": "high-value medical/life-science workflow; writing, presentation, job-search, fake-data and generic-assistant skills excluded",
+    "fileCounts": {
+      "python": 1,
+      "r": 0,
+      "shell": 0
+    },
+    "totalBytes": 39521
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "06b8750aac703c8f199d9c25d67fb80dff96b3efb94f38b9dfd8a9dae091a24e",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "06b8750aac703c8f199d9c25d67fb80dff96b3efb94f38b9dfd8a9dae091a24e",
+        "bytes": 24943
+      }
+    ]
+  },
+  "verification": {
+    "asOf": "2026-10-22",
+    "level": "syntax-ok",
+    "evidenceKind": "compile-only",
+    "workflowPassed": false,
+    "pythonFileCount": 1,
+    "compileFailureCount": 0,
+    "helpStatus": "not-applicable",
+    "note": "Static import, Python syntax and CLI help smoke only; end-to-end scientific workflow execution was not verified."
+  }
+}

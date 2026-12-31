@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "slug": "bio-chip-seq-super-enhancers",
+  "upstreamRepo": "GPTomics/bioSkills",
+  "upstreamRepoUrl": "https://github.com/GPTomics/bioSkills",
+  "upstreamCommit": "d91ed3d563019e649dc854c56ccd62551359488a",
+  "sourcePath": "bioSkills-d91ed3d563019e649dc854c56ccd62551359488a/chip-seq/super-enhancers",
+  "license": "MIT",
+  "sourceLicenseDeclared": "",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": true,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T00:00:00.000Z",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "bio-chipseq-super-enhancers",
+    "descriptionSha256": "145bace435c392bfed2eecfe2ff8f259d47aa0617113419531d9dedb42844c51",
+    "descriptionLength": 610
+  },
+  "dependencies": {
+    "files": [],
+    "requirements": [],
+    "pythonImports": [
+      "matplotlib",
+      "pandas"
+    ]
+  },
+  "sourceArchive": {
+    "url": "https://codeload.github.com/GPTomics/bioSkills/zip/d91ed3d563019e649dc854c56ccd62551359488a",
+    "sha256": "e5bd378770f3738c12260a286a3474bd97c41e4dfab0790eee21631e7818016f",
+    "bytes": 7944515,
+    "repositoryLicenseFile": {
+      "path": "LICENSE",
+      "sha256": "b6438355ac356d6b2dad8a3a0fafa76d5b8d371ee5fb457d97811132899b986f",
+      "bytes": 1065
+    }
+  },
+  "g9": {
+    "focusGroup": "表观遗传",
+    "curation": "high-value medical/life-science workflow; writing, presentation, job-search, fake-data and generic-assistant skills excluded",
+    "fileCounts": {
+      "python": 1,
+      "r": 0,
+      "shell": 1
+    },
+    "totalBytes": 28021
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "1b3edacfc328166f9c566608378fa630d05cf01926c6222f3c733c894f59899d",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "1b3edacfc328166f9c566608378fa630d05cf01926c6222f3c733c894f59899d",
+        "bytes": 16963
+      }
+    ]
+  }
+}

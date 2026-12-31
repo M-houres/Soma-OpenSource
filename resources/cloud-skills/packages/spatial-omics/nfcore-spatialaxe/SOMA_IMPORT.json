@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-spatialaxe",
+  "catalogNumber": "SOMA-SK-0493",
+  "sourceId": "nfcore-spatialaxe",
+  "sourcePackage": "06 空间组学",
+  "group": "空间组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "06 空间组学",
+  "sourceHash": "f8dfd2dfb743eb6128dcfdc7652f772916ab9a6e7677cd5ef2570b14b574ab2d"
+}

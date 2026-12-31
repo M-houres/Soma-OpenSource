@@ -1,0 +1,11 @@
+{
+  "skillId": "20-ai-medical-imaging-ai-whole-slide-image-analysis",
+  "catalogNumber": "SOMA-SK-1002",
+  "sourceId": "20-ai-medical-imaging-ai-whole-slide-image-analysis",
+  "sourcePackage": "20 AI医学影像",
+  "group": "计算病理",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "20 AI医学影像",
+  "sourceHash": "7afa48ef4b3554cc53e3a548e655cb633141a05f39a2fb9e114c0a663404a3cb"
+}

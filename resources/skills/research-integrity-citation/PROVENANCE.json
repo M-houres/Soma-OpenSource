@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "slug": "research-integrity-citation",
+  "upstreamRepo": "Liozhang/research-integrity-skill",
+  "upstreamRepoUrl": "https://github.com/Liozhang/research-integrity-skill",
+  "upstreamCommit": "ec7ee4f489837f620817e76132d900a7d255522e",
+  "sourcePath": "SKILL.md",
+  "sourceUrl": "https://github.com/Liozhang/research-integrity-skill/blob/ec7ee4f489837f620817e76132d900a7d255522e/SKILL.md",
+  "license": "MIT",
+  "sourceLicenseDeclared": "MIT",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [
+    "LICENSE"
+  ],
+  "licenseSource": "upstream LICENSE",
+  "importedAt": "2026-12-28T00:00:00Z",
+  "runtimeClass": "python-scripts",
+  "windowsNativeAvailable": "yes",
+  "dependencies": {
+    "files": [],
+    "requirements": [
+      "Python>=3.9（标准库）",
+      "联网核查 Crossref/PubMed"
+    ],
+    "pythonImports": [
+      "__future__",
+      "argparse",
+      "citation_core",
+      "concurrent",
+      "csv",
+      "datetime",
+      "html",
+      "json",
+      "pathlib",
+      "re",
+      "sys",
+      "urllib"
+    ]
+  },
+  "sourceArchive": {
+    "url": "https://codeload.github.com/Liozhang/research-integrity-skill/zip/ec7ee4f489837f620817e76132d900a7d255522e",
+    "sha256": "cb7827a46fee872dec7cce01de45d7791b1a0e88ecd054b5149e6eb065dbd047",
+    "bytes": 39759
+  },
+  "g9": {
+    "focusGroup": "学术打假",
+    "curation": "Curated MIT-licensed research-integrity skills from the open-source community; evidence-boundary and Soma metadata adaptations applied.",
+    "fileCounts": {
+      "python": 3,
+      "r": 0,
+      "shell": 0,
+      "node": 0
+    },
+    "totalBytes": 82495,
+    "fileCount": 13
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "6d322f498b6de0fa9c16c3a2bcda43fa0ca7f7b9346c8e9d133fea3929654247",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "1c9c4bccfae568595fb22235fceb42118fc947c9a94effa5ad2c3aa52d2bec29",
+        "bytes": 12335
+      }
+    ]
+  },
+  "verification": {
+    "recordedAt": "2026-12-28T00:00:00Z",
+    "workflowPassed": false,
+    "executionStatus": "syntax-ok",
+    "level": "syntax-ok",
+    "python": {
+      "fileCount": 3,
+      "runtimeAvailable": true,
+      "smokeStatus": "help-ok",
+      "note": "All bundled Python files compile; no end-to-end scientific workflow was executed for this import."
+    },
+    "note": "A syntax or help check is not a passed scientific/integrity workflow. Final misconduct determinations require human and institutional review."
+  },
+  "soma": {
+    "groupId": "academic-fraud-review",
+    "groupName": "学术打假",
+    "adaptations": [
+      "Frontmatter converted to Soma metadata schema; renamed for Soma (research-integrity-citation).",
+      "Two backslash-in-f-string expressions rewritten to a temporary variable for Python 3.10 compatibility.",
+      "Root-level upstream skill: sourcePath is SKILL.md because the marketplace path schema rejects \".\"."
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-metapep",
+  "catalogNumber": "SOMA-SK-0756",
+  "sourceId": "nfcore-metapep",
+  "sourcePackage": "16 免疫组学",
+  "group": "免疫组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "16 免疫组学",
+  "sourceHash": "38965ec548e4a16a744d948b29ad9e69af3c5388b9ff208c6b15072f24053a5c"
+}

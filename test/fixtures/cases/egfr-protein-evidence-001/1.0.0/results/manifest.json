@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "caseId": "egfr-protein-evidence-001",
+  "generatedAt": "2026-11-15T13:36:46.252Z",
+  "variables": {
+    "plddt-threshold": 70,
+    "min-resolved-fraction": 0.5
+  },
+  "sources": [
+    {
+      "id": "uniprot-p00533",
+      "path": "data/cache/P00533.json",
+      "sizeBytes": 418611,
+      "sha256": "90c459656751eac791efc2f369f49145d38cc949f5b41bf628180ac0a6874b02"
+    },
+    {
+      "id": "pdb-1ivo",
+      "path": "data/cache/1IVO.pdb",
+      "sizeBytes": 815346,
+      "sha256": "379b94ebbbb3c0653c85edc13bd2d9dddda5c553e95e7558560f5153c89c6e2f"
+    },
+    {
+      "id": "pdb-1m14",
+      "path": "data/cache/1M14.pdb",
+      "sizeBytes": 239031,
+      "sha256": "26e921115bb8a9c4b424388b92cbcbe0015abf7a10279c10ae0686e5e16d8f0a"
+    },
+    {
+      "id": "pdb-3gop",
+      "path": "data/cache/3GOP.pdb",
+      "sizeBytes": 235467,
+      "sha256": "94453578f41826c190aa841dc2851679b354138e83369aa2924b55e5d714880d"
+    },
+    {
+      "id": "alphafold-p00533-api",
+      "path": "data/cache/alphafold-P00533.json",
+      "sizeBytes": 12049,
+      "sha256": "6f0b5ba320021a23fe02e1f93bd92dfd4ce0871cdc91240fac8f5ce508ca8226"
+    },
+    {
+      "id": "alphafold-p00533-model",
+      "path": "data/cache/AF-P00533-F1-model_v6.pdb",
+      "sizeBytes": 772334,
+      "sha256": "8b381730ae157a75f2fbc78043aff7b9e605a30420dfe749a56cd61f12125cb9"
+    }
+  ],
+  "files": [
+    {
+      "path": "results/annotation/egfr-domain-map.json",
+      "bytes": 39488,
+      "sha256": "c5d20d12604061cc4730e8c1ac571652ea628af9cdfdff1362ddee5dceecaf6d"
+    },
+    {
+      "path": "results/annotation/egfr-domain-structure-map.csv",
+      "bytes": 570,
+      "sha256": "bf9b93f9962baa7b28390112b0128a725e91966f314f87fd8bc0373b01fd972a"
+    },
+    {
+      "path": "results/annotation/egfr-pdb-coverage.csv",
+      "bytes": 397,
+      "sha256": "fdedb91f38a1e85fc0110fc8118c5c716fda9574a4b1780e06be6ce1e4bc532b"
+    },
+    {
+      "path": "results/evidence/egfr-domain-grades.csv",
+      "bytes": 794,
+      "sha256": "549eaaadd5980de5fc8085926e9628ba6dc2eb22701afcaaf83151f26a8dadde"
+    },
+    {
+      "path": "results/evidence/egfr-domain-grades.json",
+      "bytes": 4028,
+      "sha256": "2410f3ec601a5362a8833c7cdb69bd29d87628396ad0e1ee8659143f9b54e2e5"
+    },
+    {
+      "path": "results/evidence/egfr-variant-tiers.csv",
+      "bytes": 3223,
+      "sha256": "dde23a00fef61f3fcc242e47c33b1194a1ca3a4f4e36b1516c061fd405e6f423"
+    },
+    {
+      "path": "results/figures/egfr-domain-evidence-map.svg",
+      "bytes": 4840,
+      "sha256": "456f79e99a6f26eb9cf5dde62530cd7f38d01a9d92838a06f8bc94534d9d099b"
+    },
+    {
+      "path": "results/structure/egfr-domain-confidence.csv",
+      "bytes": 677,
+      "sha256": "be137615d7d803f831137edb83c6e1b56236cc6949959d9cc068620c104ec864"
+    },
+    {
+      "path": "results/structure/egfr-domain-confidence.json",
+      "bytes": 3231,
+      "sha256": "bb1a656ac3c9bc0b3ce5798fbd65e4d5d6158671a482621a2db7028ddebd293f"
+    },
+    {
+      "path": "results/structure/egfr-plddt-residues.csv",
+      "bytes": 30669,
+      "sha256": "994eb7cfe7ee930f3b20f2d405bd56eeadbd14a12eedc23ba354ea1994cb893c"
+    },
+    {
+      "path": "results/structure/egfr-plddt-residues.json",
+      "bytes": 179530,
+      "sha256": "68dac7a6a493446f9da8d0167f9f57488477245243117d0da3d46a037f4df310"
+    },
+    {
+      "path": "results/summary.md",
+      "bytes": 4586,
+      "sha256": "e0f651044008e81c988b9fa8ade43b64fd9c0e1a13f6a1d798c7de357eca7776"
+    },
+    {
+      "path": "results/validation/egfr-sensitivity-summary.json",
+      "bytes": 1327,
+      "sha256": "304ff023e9a2e7ee4dcd38c6837ad5addd4638ada64b13fc1add1cc6bd99a343"
+    },
+    {
+      "path": "results/validation/egfr-sensitivity.csv",
+      "bytes": 1332,
+      "sha256": "233708fb85b2e2a2f3678ebf894a6bb7cc65fb927b1a9e858bde4769c029b2fb"
+    },
+    {
+      "path": "results/variants/egfr-variant-context.csv",
+      "bytes": 5859,
+      "sha256": "e2c76e3474fe5848955e8327758825297763494878eb40ddaf603800db991253"
+    },
+    {
+      "path": "results/variants/egfr-variant-context.json",
+      "bytes": 22645,
+      "sha256": "604e84f44f8044b1525aae3b39a36e6d500fceea34798c2d803e8c360b342b65"
+    },
+    {
+      "path": "results/variants/egfr-variant-summary.json",
+      "bytes": 1716,
+      "sha256": "a47446d01dbc61a2437d44d550228c9bece62f2e747970b78265746091ed5261"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-phageannotator",
+  "catalogNumber": "SOMA-SK-0722",
+  "sourceId": "nfcore-phageannotator",
+  "sourcePackage": "09 宏基因组与微生物组",
+  "group": "宏基因组与微生物组",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "09 宏基因组与微生物组",
+  "sourceHash": "c10ada1ea62c37c491d6af5c901d82ffa42347bf19533a9eed19cb3057e9ecde"
+}

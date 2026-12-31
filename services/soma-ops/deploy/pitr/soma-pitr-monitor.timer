@@ -1,0 +1,11 @@
+[Unit]
+Description=Check Soma PITR every five minutes
+
+[Timer]
+OnCalendar=*-*-* *:02/5:00
+Persistent=false
+AccuracySec=30s
+Unit=soma-pitr-monitor.service
+
+[Install]
+WantedBy=timers.target

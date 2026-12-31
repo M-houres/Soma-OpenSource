@@ -1,0 +1,11 @@
+{
+  "skillId": "02-population-genetics-ldsc-analysis",
+  "catalogNumber": "SOMA-SK-0243",
+  "sourceId": "02-population-genetics-ldsc-analysis",
+  "sourcePackage": "02 群体遗传学",
+  "group": "群体遗传学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "02 群体遗传学",
+  "sourceHash": "4a5157248a6cc69587e8b52e259e46941ece32a516bfb2949484a65cf7456bf3"
+}

@@ -1,0 +1,11 @@
+{
+  "skillId": "14-cancer-genomics-somatic-mutation",
+  "catalogNumber": "SOMA-SK-0793",
+  "sourceId": "14-cancer-genomics-somatic-mutation",
+  "sourcePackage": "14 肿瘤基因组学",
+  "group": "肿瘤基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "14 肿瘤基因组学",
+  "sourceHash": "934076085f32d021384f1af7064762553e71edc2ef0ac016314700d663352bb2"
+}

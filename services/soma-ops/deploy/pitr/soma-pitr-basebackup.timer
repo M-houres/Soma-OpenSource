@@ -1,0 +1,12 @@
+[Unit]
+Description=Take one Soma PITR base backup daily
+
+[Timer]
+OnCalendar=*-*-* 03:37:00
+Persistent=true
+RandomizedDelaySec=30min
+AccuracySec=1min
+Unit=soma-pitr-basebackup.service
+
+[Install]
+WantedBy=timers.target

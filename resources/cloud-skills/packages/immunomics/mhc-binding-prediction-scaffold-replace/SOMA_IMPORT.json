@@ -1,0 +1,11 @@
+{
+  "skillId": "mhc-binding-prediction-scaffold-replace",
+  "catalogNumber": "SOMA-SK-0746",
+  "sourceId": "mhc-binding-prediction-scaffold-replace",
+  "sourcePackage": "16 免疫组学",
+  "group": "免疫组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "16 免疫组学",
+  "sourceHash": "6431c68d2c787480bb75720d93e90171c51efac1d6add737bc072e0d28e85068"
+}

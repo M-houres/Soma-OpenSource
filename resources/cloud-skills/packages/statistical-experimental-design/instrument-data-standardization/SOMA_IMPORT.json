@@ -1,0 +1,11 @@
+{
+  "skillId": "instrument-data-standardization",
+  "catalogNumber": "SOMA-SK-0104",
+  "sourceId": "instrument-data-standardization",
+  "sourcePackage": "00 通用科研与数据服务",
+  "group": "统计、设计与实验自动化",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "00 通用科研与数据服务",
+  "sourceHash": "9ee02c51bb898690ee329797e9739264414e461ebca49351962dc6ee4fb3dd27"
+}

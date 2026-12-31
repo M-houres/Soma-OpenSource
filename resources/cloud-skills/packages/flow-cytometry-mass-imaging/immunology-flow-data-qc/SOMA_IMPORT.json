@@ -1,0 +1,12 @@
+{
+  "skillId": "immunology-flow-data-qc",
+  "catalogNumber": "SOMA-SK-0123",
+  "sourceId": "immunology-flow-data-qc",
+  "legacyId": "codar-immunomics-skill-1c670551ea1b",
+  "sourcePackage": "16 免疫组学",
+  "group": "流式与质谱成像",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "16 免疫组学",
+  "sourceHash": "b5dbb15098850b210ec05d405d2e9d57a1cf30ccc36d5ce580024255c55ca266"
+}

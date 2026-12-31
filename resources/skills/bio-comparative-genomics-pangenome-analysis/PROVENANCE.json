@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "slug": "bio-comparative-genomics-pangenome-analysis",
+  "upstreamRepo": "GPTomics/bioSkills",
+  "upstreamRepoUrl": "https://github.com/GPTomics/bioSkills",
+  "upstreamCommit": "d91ed3d563019e649dc854c56ccd62551359488a",
+  "sourcePath": "bioSkills-d91ed3d563019e649dc854c56ccd62551359488a/comparative-genomics/pangenome-analysis",
+  "license": "MIT",
+  "sourceLicenseDeclared": "",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": true,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T00:00:00.000Z",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "bio-comparative-genomics-pangenome-analysis",
+    "descriptionSha256": "8c72ca173ddf6b095250ce2b69ebbd445c4cd7f02bb449cb44433478a814b20a",
+    "descriptionLength": 765
+  },
+  "dependencies": {
+    "files": [],
+    "requirements": [],
+    "pythonImports": [
+      "numpy",
+      "pandas"
+    ]
+  },
+  "sourceArchive": {
+    "url": "https://codeload.github.com/GPTomics/bioSkills/zip/d91ed3d563019e649dc854c56ccd62551359488a",
+    "sha256": "e5bd378770f3738c12260a286a3474bd97c41e4dfab0790eee21631e7818016f",
+    "bytes": 7944515,
+    "repositoryLicenseFile": {
+      "path": "LICENSE",
+      "sha256": "b6438355ac356d6b2dad8a3a0fafa76d5b8d371ee5fb457d97811132899b986f",
+      "bytes": 1065
+    }
+  },
+  "g9": {
+    "focusGroup": "基因组与基因编辑",
+    "curation": "high-value medical/life-science workflow; writing, presentation, job-search, fake-data and generic-assistant skills excluded",
+    "fileCounts": {
+      "python": 0,
+      "r": 0,
+      "shell": 1
+    },
+    "totalBytes": 43584
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "5740b6aba20341fcf9cf2ec07ea464d314e7ed3fa885a6969eb433e38db5714e",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "5740b6aba20341fcf9cf2ec07ea464d314e7ed3fa885a6969eb433e38db5714e",
+        "bytes": 34020
+      }
+    ]
+  }
+}

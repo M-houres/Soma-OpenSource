@@ -1,0 +1,58 @@
+version: 1
+checks:
+  - id: fetch-sources
+    kind: sha256-matches
+    target: data/cache/P00533.json|90c459656751eac791efc2f369f49145d38cc949f5b41bf628180ac0a6874b02
+    description: 固定 UniProt P00533 快照。
+  - id: fetch-sources
+    kind: sha256-matches
+    target: data/cache/1IVO.pdb|379b94ebbbb3c0653c85edc13bd2d9dddda5c553e95e7558560f5153c89c6e2f
+    description: 固定 PDB 1IVO 快照。
+  - id: fetch-sources
+    kind: sha256-matches
+    target: data/cache/1M14.pdb|26e921115bb8a9c4b424388b92cbcbe0015abf7a10279c10ae0686e5e16d8f0a
+    description: 固定 PDB 1M14 快照。
+  - id: fetch-sources
+    kind: sha256-matches
+    target: data/cache/3GOP.pdb|94453578f41826c190aa841dc2851679b354138e83369aa2924b55e5d714880d
+    description: 固定 PDB 3GOP 快照。
+  - id: fetch-sources
+    kind: sha256-matches
+    target: data/cache/alphafold-P00533.json|6f0b5ba320021a23fe02e1f93bd92dfd4ce0871cdc91240fac8f5ce508ca8226
+    description: 固定 AlphaFold API 快照。
+  - id: fetch-sources
+    kind: sha256-matches
+    target: data/cache/AF-P00533-F1-model_v6.pdb|8b381730ae157a75f2fbc78043aff7b9e605a30420dfe749a56cd61f12125cb9
+    description: 固定 AlphaFold model v6 快照。
+  - id: annotate-domains
+    kind: required-value
+    target: 'results/annotation/egfr-domain-map.json|"domainCount": 6'
+    description: 六个功能区。
+  - id: score-structures
+    kind: row-count
+    target: results/structure/egfr-plddt-residues.csv|1210|1210
+    description: 1,210 个残基的 pLDDT。
+  - id: map-variants
+    kind: row-count
+    target: results/variants/egfr-variant-context.csv|40|40
+    description: 40 条自然变异。
+  - id: grade-evidence
+    kind: row-count
+    target: results/evidence/egfr-domain-grades.csv|6|6
+    description: 六个结构证据等级。
+  - id: sensitivity-analysis
+    kind: row-count
+    target: results/validation/egfr-sensitivity.csv|9|9
+    description: 九个敏感性场景。
+  - id: research-report
+    kind: file-exists
+    target: results/summary.md
+    description: 研究报告存在。
+  - id: research-report
+    kind: file-exists
+    target: results/figures/egfr-domain-evidence-map.svg
+    description: 结构证据图存在。
+  - id: validate-results
+    kind: required-value
+    target: 'results/validation.json|"status": "passed"'
+    description: 独立验收通过。

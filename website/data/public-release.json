@@ -1,0 +1,52 @@
+{
+  "schema": "soma-public-release/v2",
+  "channel": "stable",
+  "capturedAt": "2026-12-27T18:03:39.211Z",
+  "source": {
+    "baseUrl": "https://soma.restin.top/app/stable",
+    "versionUrl": "https://soma.restin.top/app/stable/version.json",
+    "checksumsUrl": "https://soma.restin.top/app/stable/SHA256SUMS.txt",
+    "latestUrl": "https://soma.restin.top/app/stable/latest.yml",
+    "installerUrl": "https://soma.restin.top/app/stable/releases/4.6.20/90ae3c29592c6c65/Soma-4.6.20-win-x64-setup.exe",
+    "verifiedSha256": {
+      "versionJson": "cdeb45a58d4b24b69264efabdf5ff38b8ea0010ade65316521f64a66dc3d52cc",
+      "checksums": "b71f34ed06d30fc6b0c39731e495eb81ac69d0678743fed5bc029a889f90c106",
+      "latestYml": "4b6d08b4db8b69e2027e82f6f7cb79b0f96be36a8fd0f075e72b7502dd545b07"
+    },
+    "releaseManifest": null
+  },
+  "version": "4.6.20",
+  "releaseDate": "2026-12-27T17:59:05.701Z",
+  "downloads": {
+    "win-x64": {
+      "label": "Windows 10 19041+ / 11 x64 · Win11 ARM64 模拟运行",
+      "file": "Soma-4.6.20-win-x64-setup.exe",
+      "bytes": 205901412,
+      "sha256": "90ae3c29592c6c65e01deb16150e286c1d2fed3790e77d2e077ef415ca5c2f99",
+      "url": "https://soma.restin.top/app/stable/releases/4.6.20/90ae3c29592c6c65/Soma-4.6.20-win-x64-setup.exe"
+    }
+  },
+  "installer": {
+    "label": "Windows 10 19041+ / 11 x64 · Win11 ARM64 模拟运行",
+    "file": "Soma-4.6.20-win-x64-setup.exe",
+    "bytes": 205901412,
+    "sha256": "90ae3c29592c6c65e01deb16150e286c1d2fed3790e77d2e077ef415ca5c2f99",
+    "url": "https://soma.restin.top/app/stable/releases/4.6.20/90ae3c29592c6c65/Soma-4.6.20-win-x64-setup.exe"
+  },
+  "signature": {
+    "authenticode": "NotSigned",
+    "timestamped": false,
+    "signatureRiskAccepted": true,
+    "platforms": {
+      "win-x64": {
+        "kind": "authenticode",
+        "status": "NotSigned",
+        "timestamped": false
+      }
+    }
+  },
+  "releaseEligible": false,
+  "blockers": [
+    "PUBLIC_RELEASE_NOT_ELIGIBLE"
+  ]
+}

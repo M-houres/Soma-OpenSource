@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-smrnaseq",
+  "catalogNumber": "SOMA-SK-0186",
+  "sourceId": "nfcore-smrnaseq",
+  "sourcePackage": "04 转录组学",
+  "group": "基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "04 转录组学",
+  "sourceHash": "55181278abd77f78ca7865959be7382ebdf0ec1da1c5b5b82d34c2bcfa5edc35"
+}

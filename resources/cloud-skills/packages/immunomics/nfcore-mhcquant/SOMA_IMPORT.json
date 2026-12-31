@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-mhcquant",
+  "catalogNumber": "SOMA-SK-0757",
+  "sourceId": "nfcore-mhcquant",
+  "sourcePackage": "16 免疫组学",
+  "group": "免疫组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "16 免疫组学",
+  "sourceHash": "aa2e3d59261ad50b325f446ab15addc628f35f10779d5c9d09bfbc5980bd07ee"
+}

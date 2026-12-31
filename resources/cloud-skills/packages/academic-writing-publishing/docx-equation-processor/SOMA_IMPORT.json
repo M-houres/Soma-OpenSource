@@ -1,0 +1,11 @@
+{
+  "skillId": "docx-equation-processor",
+  "catalogNumber": "SOMA-SK-1052",
+  "sourceId": "docx-equation-processor",
+  "sourcePackage": "00 通用科研与数据服务",
+  "group": "学术写作与投稿",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "00 通用科研与数据服务",
+  "sourceHash": "60d2ef5dbf4b4970f82e4057b40ca0959734b925f8cb81f764d2ebb1dfea429c"
+}

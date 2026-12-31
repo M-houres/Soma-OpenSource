@@ -1,0 +1,10 @@
+scenario_id,plddt_threshold,minimum_coverage,grade_a_domains,grade_b_domains,grade_c_domains,grade_d_domains,grade_a_count,grade_b_count,grade_c_count,grade_d_count,baseline,changed_domains_vs_baseline
+plddt-50-coverage-0-25,50,0.25,kinase,extracellular,transmembrane;juxtamembrane,signal-peptide;disordered-ctd,1,1,2,2,false,0
+plddt-50-coverage-0-5,50,0.5,kinase,extracellular,transmembrane;juxtamembrane,signal-peptide;disordered-ctd,1,1,2,2,false,0
+plddt-50-coverage-0-75,50,0.75,kinase,extracellular,transmembrane;juxtamembrane,signal-peptide;disordered-ctd,1,1,2,2,false,0
+plddt-70-coverage-0-25,70,0.25,kinase,extracellular,transmembrane;juxtamembrane,signal-peptide;disordered-ctd,1,1,2,2,false,0
+plddt-70-coverage-0-5,70,0.5,kinase,extracellular,transmembrane;juxtamembrane,signal-peptide;disordered-ctd,1,1,2,2,true,0
+plddt-70-coverage-0-75,70,0.75,kinase,extracellular,transmembrane;juxtamembrane,signal-peptide;disordered-ctd,1,1,2,2,false,0
+plddt-90-coverage-0-25,90,0.25,,extracellular,transmembrane;juxtamembrane;kinase,signal-peptide;disordered-ctd,0,1,3,2,false,1
+plddt-90-coverage-0-5,90,0.5,,extracellular,transmembrane;juxtamembrane;kinase,signal-peptide;disordered-ctd,0,1,3,2,false,1
+plddt-90-coverage-0-75,90,0.75,,extracellular,transmembrane;juxtamembrane;kinase,signal-peptide;disordered-ctd,0,1,3,2,false,1

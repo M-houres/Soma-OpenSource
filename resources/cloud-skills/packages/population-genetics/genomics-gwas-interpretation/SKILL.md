@@ -1,0 +1,48 @@
+---
+name: "GWAS功能解释"
+displayName: "GWAS功能解释"
+description: "当用户有疾病遗传关联结果，不知道涉及什么通路、组织或细胞类型、想补机制解释和富集图，或提出MAGMA/分层LDSC时使用；区分遗传信号富集与普通基因列表富集。"
+license: "Apache-2.0"
+tool_type: "reference"
+metadata:
+  version: "1.0.0"
+  last-reviewed: "2026-11-15"
+  skill-author: Soma
+  soma:
+    catalog-number: "SOMA-SK-0224"
+    group: "群体遗传学"
+    phase: "acquire"
+    runtime: "reference"
+    os: ["windows", "macos", "linux"]
+    gpu: false
+    dependencies: []
+    inputs: ["not-declared"]
+    outputs: ["not-declared"]
+    rights-basis: "soma-owned-or-authorized"
+    upstream-license: "Apache-2.0"
+    upstream:
+      repo: "https://skills.cn-wlcb.ufileos.com/skill-system-storage/plugins/codar-population-genetics/0.3.2/package.tar.gz"
+      commit: "dc70a02bcb9823a0167a2529018edee8bc0ae9fdd67bb1bac191c488f20e2722"
+      kind: soma-import
+    references: []
+  source:
+    package: "02 群体遗传学"
+    sourceId: "genomics-gwas-interpretation"
+    legacyId: "codar-population-genetics-skill-af20751abdaa"
+---
+
+# GWAS功能解释
+
+> Soma 云市场技能 · SOMA-SK-0224 · 群体遗传学
+
+先明确输入是全部汇总统计、独立位点还是精细定位结果。基因、通路、组织和细胞富集回答不同问题，不应把多个数据库输出混为“功能证明”。
+
+基因层聚合需校正基因长度、变异数和 LD；通路分析使用预先定义基因集并处理重叠；组织/细胞富集要说明表达或开放染色质背景。分层 LDSC 等方法需使用祖源匹配 LD 和明确注释版本。
+
+使用实际测试范围做多重校正，并通过去除 MHC 等强 LD 区、改变基因边界或数据库版本做敏感性分析。交付基因/通路/组织结果、背景集、版本和 leading genes。
+
+富集说明关联信号在某类注释中集中，不等于每个成员基因都致病，也不能替代位点到基因和实验验证。
+
+## 识别、执行与自动交付
+
+用户说“这些点有什么生物学意义”时检查输入是全量、可信集还是筛选列表，再读[功能解释操作](references/功能解释操作.md)。背景集和检验范围由研究设计确定，不由期望通路决定。实际结果直接输出效应/富集及校正信息图；只对部分手选基因作图必须说明选择，不能冒充全局证据。

@@ -1,0 +1,256 @@
+schemaVersion: 1
+id: egfr-protein-evidence-001
+version: 1.0.0
+title: EGFR 多域结构证据地图
+summary: 从 UniProt P00533、RCSB PDB 1IVO/1M14/3GOP 与 AlphaFold AF-P00533-F1 v6 的固定公开快照，构建 EGFR 胞外域、跨膜区、近膜区、激酶域和 C 端无序区的证据地图。流程包含真实下载与哈希锁定、PDB DBREF 残基映射、逐残基 pLDDT、自然变异结构语境、可变阈值证据分级、9 组敏感性分析、图表、报告与独立机器验收；不输出致病性、临床、治疗或靶点结论。
+domain: 蛋白质研究
+domainTags:
+  - 结构生物学
+  - 受体酪氨酸激酶
+  - 变异注释
+  - 生物信息学
+researchQuestion: >-
+  EGFR（UniProt P00533）的多域结构注释、三个实验结构覆盖、AlphaFold 逐残基置信度和自然变异位置，能否被组合成一张可追溯的多源证据地图，并明确标出实验覆盖缺口、预测不确定性和临床解释边界？
+difficulty: advanced
+estimatedMinutes: 35
+pricingEligibility: paid-eligible
+variables:
+  - id: plddt-threshold
+    label: AlphaFold pLDDT 置信阈值
+    description: 判断功能区预测置信度时使用的中位 pLDDT 阈值。改变后仅重跑证据分级、敏感性、报告和验收。
+    type: number
+    defaultValue: 70
+    minimum: 40
+    maximum: 95
+  - id: min-resolved-fraction
+    label: 最小实验结构覆盖比例
+    description: A/B 级结构证据要求功能区被实验结构覆盖的最低残基比例。改变后仅影响依赖证据分级的步骤。
+    type: number
+    defaultValue: 0.5
+    minimum: 0.1
+    maximum: 1
+requiredResources:
+  skills: []
+  connectors: []
+  models:
+    requiredCapabilities:
+      - tool-use
+    recommended: Node.js 20+
+  permissions:
+    default: ask
+dataManifest:
+  manifestPath: data/manifest.yaml
+  downloadRequired: true
+  totalDownloadBytes: 2492838
+  access: public
+  rawDataBundled: false
+workflow:
+  entry: workflow/steps.yaml
+  validation: workflow/validation.yaml
+  steps:
+    - id: fetch-sources
+      run: data/fetch.mjs
+      needs: []
+      outputs:
+        - data/cache/P00533.json
+        - data/cache/1IVO.pdb
+        - data/cache/1M14.pdb
+        - data/cache/3GOP.pdb
+        - data/cache/alphafold-P00533.json
+        - data/cache/AF-P00533-F1-model_v6.pdb
+      successCriteria:
+        - 从 UniProt、RCSB PDB 和 AlphaFold DB 下载六个固定公开快照
+        - 每个文件的大小与 SHA-256 均和 data/source-lock.json 一致
+      recovery: 检查来源服务和网络；如上游版本变化，必须发布新案例版本并重新审阅锁文件，不得绕过哈希校验。
+      requiresApproval: false
+      skippable: false
+      estimatedMinutes: 8
+      cache: data/cache
+    - id: annotate-domains
+      run: workflow/annotate-domains.mjs
+      needs:
+        - fetch-sources
+      outputs:
+        - results/annotation/egfr-domain-map.json
+        - results/annotation/egfr-domain-structure-map.csv
+        - results/annotation/egfr-pdb-coverage.csv
+      successCriteria:
+        - 仅从 UniProt P00533 固定注释提取六个结构/功能片段
+        - 按 PDB DBREF 将 ATOM CA 残基映射到 UniProt，并核对三字母残基与 UniProt 序列
+      recovery: 核对 UniProt feature 与 PDB DBREF；不得用 PDB 原始编号直接冒充 UniProt 编号。
+      requiresApproval: false
+      skippable: false
+      estimatedMinutes: 5
+      cache: data/cache
+    - id: score-structures
+      run: workflow/score-structures.mjs
+      needs:
+        - annotate-domains
+      outputs:
+        - results/structure/egfr-plddt-residues.csv
+        - results/structure/egfr-plddt-residues.json
+        - results/structure/egfr-domain-confidence.csv
+        - results/structure/egfr-domain-confidence.json
+      successCriteria:
+        - AlphaFold model v6 产生 1,210 个逐残基 pLDDT，并与 UniProt 序列一致
+        - 功能区中位、均值、最小和最大 pLDDT 均由残基值计算
+      recovery: 核对 AlphaFold 模型版本、残基编号与 CA B-factor；不得把其他字段当作 pLDDT。
+      requiresApproval: false
+      skippable: false
+      estimatedMinutes: 4
+    - id: map-variants
+      run: workflow/map-variants.mjs
+      needs:
+        - annotate-domains
+        - score-structures
+      outputs:
+        - results/variants/egfr-variant-context.csv
+        - results/variants/egfr-variant-context.json
+        - results/variants/egfr-variant-summary.json
+      successCriteria:
+        - 40 条 UniProt Natural variant 全部映射到残基、功能区和实验覆盖语境
+        - 保留 UniProt 原始描述，但不把描述转写为致病性、治疗反应或临床建议
+      recovery: 检查 UniProt Natural variant 结构与序列范围；任何遗漏都必须显式失败。
+      requiresApproval: false
+      skippable: false
+      estimatedMinutes: 3
+    - id: grade-evidence
+      run: workflow/grade-evidence.mjs
+      needs:
+        - map-variants
+      outputs:
+        - results/evidence/egfr-domain-grades.csv
+        - results/evidence/egfr-domain-grades.json
+        - results/evidence/egfr-variant-tiers.csv
+      successCriteria:
+        - 六个功能区按 pLDDT、实验覆盖和结构数量生成结构证据等级
+        - 每条变异获得纯结构语境层级，并明确不是 ACMG 分类或临床判断
+      recovery: 检查变量范围和上游域/结构结果；不得通过修改等级定义来隐藏低置信区。
+      requiresApproval: false
+      skippable: false
+      estimatedMinutes: 3
+      usesVariables:
+        - plddt-threshold
+        - min-resolved-fraction
+    - id: sensitivity-analysis
+      run: workflow/sensitivity-analysis.mjs
+      needs:
+        - grade-evidence
+      outputs:
+        - results/validation/egfr-sensitivity.csv
+        - results/validation/egfr-sensitivity-summary.json
+      successCriteria:
+        - 扫描 pLDDT 50/70/90 与覆盖 25%/50%/75% 的九个场景
+        - 记录等级变化、跨场景稳定 A 区和阈值依赖，不把结果解释为临床证据
+      recovery: 从真实功能区置信与覆盖表重算；不得手工填入场景计数。
+      requiresApproval: false
+      skippable: false
+      estimatedMinutes: 3
+      usesVariables:
+        - plddt-threshold
+        - min-resolved-fraction
+    - id: research-report
+      run: workflow/report.mjs
+      needs:
+        - sensitivity-analysis
+      outputs:
+        - results/summary.md
+        - results/figures/egfr-domain-evidence-map.svg
+        - results/manifest.json
+      successCriteria:
+        - 报告中的来源哈希、结构覆盖、pLDDT、变异计数和敏感性结果均可追溯
+        - 图表只呈现实际计算出的功能区、覆盖和等级
+      recovery: 从真实结果重新生成；不得把 AlphaFold 预测写成实验结构。
+      requiresApproval: false
+      skippable: false
+      estimatedMinutes: 5
+      usesVariables:
+        - plddt-threshold
+        - min-resolved-fraction
+    - id: validate-results
+      run: workflow/validate-results.mjs
+      needs:
+        - research-report
+      outputs:
+        - results/validation.json
+      successCriteria:
+        - 独立重读全部来源并核对六个哈希、1,210 残基、6 个功能区、3 个结构、40 条变异和 9 个场景
+        - 结果清单、CSV/JSON、报告与图均通过交叉检查；机器验收不被表述为科学或临床验证
+      recovery: 按 validation.json 的错误修复并重跑；失败结果不得标记为通过。
+      requiresApproval: false
+      skippable: false
+      estimatedMinutes: 3
+      usesVariables:
+        - plddt-threshold
+        - min-resolved-fraction
+validation:
+  path: workflow/validation.yaml
+  checks:
+    - id: fetch-sources
+      kind: sha256-matches
+      target: data/cache/P00533.json|90c459656751eac791efc2f369f49145d38cc949f5b41bf628180ac0a6874b02
+      description: 只接受固定的 UniProt P00533 快照。
+    - id: fetch-sources
+      kind: sha256-matches
+      target: data/cache/1IVO.pdb|379b94ebbbb3c0653c85edc13bd2d9dddda5c553e95e7558560f5153c89c6e2f
+      description: 只接受固定的 PDB 1IVO 快照。
+    - id: fetch-sources
+      kind: sha256-matches
+      target: data/cache/1M14.pdb|26e921115bb8a9c4b424388b92cbcbe0015abf7a10279c10ae0686e5e16d8f0a
+      description: 只接受固定的 PDB 1M14 快照。
+    - id: fetch-sources
+      kind: sha256-matches
+      target: data/cache/3GOP.pdb|94453578f41826c190aa841dc2851679b354138e83369aa2924b55e5d714880d
+      description: 只接受固定的 PDB 3GOP 快照。
+    - id: fetch-sources
+      kind: sha256-matches
+      target: data/cache/alphafold-P00533.json|6f0b5ba320021a23fe02e1f93bd92dfd4ce0871cdc91240fac8f5ce508ca8226
+      description: 只接受固定的 AlphaFold API 快照。
+    - id: fetch-sources
+      kind: sha256-matches
+      target: data/cache/AF-P00533-F1-model_v6.pdb|8b381730ae157a75f2fbc78043aff7b9e605a30420dfe749a56cd61f12125cb9
+      description: 只接受固定的 AlphaFold model v6 快照。
+    - id: annotate-domains
+      kind: required-value
+      target: 'results/annotation/egfr-domain-map.json|"domainCount": 6'
+      description: UniProt 注释必须形成六个功能区。
+    - id: score-structures
+      kind: row-count
+      target: results/structure/egfr-plddt-residues.csv|1210|1210
+      description: AlphaFold 逐残基表必须覆盖 1,210 个残基。
+    - id: map-variants
+      kind: row-count
+      target: results/variants/egfr-variant-context.csv|40|40
+      description: 自然变异表必须包含 40 条记录。
+    - id: grade-evidence
+      kind: row-count
+      target: results/evidence/egfr-domain-grades.csv|6|6
+      description: 六个功能区必须全部生成结构证据等级。
+    - id: sensitivity-analysis
+      kind: row-count
+      target: results/validation/egfr-sensitivity.csv|9|9
+      description: 敏感性分析必须包含九个场景。
+    - id: research-report
+      kind: file-exists
+      target: results/summary.md
+      description: 研究报告存在。
+    - id: research-report
+      kind: file-exists
+      target: results/figures/egfr-domain-evidence-map.svg
+      description: 真实结果图存在。
+    - id: validate-results
+      kind: required-value
+      target: 'results/validation.json|"status": "passed"'
+      description: 独立验收通过。
+exports:
+  soma: true
+  codex: true
+  generic: true
+compatibility:
+  somaMinVersion: 1.0.0
+  operatingSystems:
+    - windows
+    - macos
+    - linux
+  runtimes:
+    - node

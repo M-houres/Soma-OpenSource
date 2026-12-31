@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "imaging-data-commons",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/imaging-data-commons",
+  "license": "MIT（IDC 数据许可混合）",
+  "sourceLicenseDeclared": "This skill is provided under the MIT License. IDC data itself has individual licensing (mostly CC-BY, some CC-NC) that must be respected when using the data.",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "native-windows-service",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "imaging-data-commons",
+    "descriptionSha256": "4590491f2f0c833d8b672ff14abc2a867c06a47246405177075af9906b5557dc",
+    "descriptionLength": 374
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "cc46804ea6a942137c68717acdcad180862af6ae4b5f53950e97c7b78df52c61",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "cc46804ea6a942137c68717acdcad180862af6ae4b5f53950e97c7b78df52c61",
+        "bytes": 32489
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false
+}

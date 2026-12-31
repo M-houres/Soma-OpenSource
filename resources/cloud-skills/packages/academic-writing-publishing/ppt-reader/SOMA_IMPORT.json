@@ -1,0 +1,11 @@
+{
+  "skillId": "ppt-reader",
+  "catalogNumber": "SOMA-SK-1051",
+  "sourceId": "ppt-reader",
+  "sourcePackage": "00 通用科研与数据服务",
+  "group": "学术写作与投稿",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "00 通用科研与数据服务",
+  "sourceHash": "32f0d560f5eb1f118437aef0e16262e4bbe4d7c637a8fda62a371f89958964fb"
+}

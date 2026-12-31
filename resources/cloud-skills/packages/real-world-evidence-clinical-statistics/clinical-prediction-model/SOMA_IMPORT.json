@@ -1,0 +1,11 @@
+{
+  "skillId": "clinical-prediction-model",
+  "catalogNumber": "SOMA-SK-1053",
+  "sourceId": "clinical-prediction-model",
+  "sourcePackage": "OpenScience",
+  "group": "真实世界证据与临床统计",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "OpenScience",
+  "sourceHash": "f2d851830a675b413f117ee849937d1cd9ea0d64e7846a08ad899d5764b3d4c0"
+}

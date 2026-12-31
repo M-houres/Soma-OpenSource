@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "slug": "bio-immunoinformatics-neoantigen-prediction",
+  "upstreamRepo": "GPTomics/bioSkills",
+  "upstreamRepoUrl": "https://github.com/GPTomics/bioSkills",
+  "upstreamCommit": "d91ed3d563019e649dc854c56ccd62551359488a",
+  "sourcePath": "bioSkills-d91ed3d563019e649dc854c56ccd62551359488a/immunoinformatics/neoantigen-prediction",
+  "license": "MIT",
+  "sourceLicenseDeclared": "",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": true,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T00:00:00.000Z",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "bio-immunoinformatics-neoantigen-prediction",
+    "descriptionSha256": "4b8aed2dbb75629e795e7c278409ec73f517770abb897c0ea918f1daa93aa082",
+    "descriptionLength": 678
+  },
+  "dependencies": {
+    "files": [],
+    "requirements": [],
+    "pythonImports": [
+      "pandas"
+    ]
+  },
+  "sourceArchive": {
+    "url": "https://codeload.github.com/GPTomics/bioSkills/zip/d91ed3d563019e649dc854c56ccd62551359488a",
+    "sha256": "e5bd378770f3738c12260a286a3474bd97c41e4dfab0790eee21631e7818016f",
+    "bytes": 7944515,
+    "repositoryLicenseFile": {
+      "path": "LICENSE",
+      "sha256": "b6438355ac356d6b2dad8a3a0fafa76d5b8d371ee5fb457d97811132899b986f",
+      "bytes": 1065
+    }
+  },
+  "g9": {
+    "focusGroup": "免疫与肿瘤微环境",
+    "curation": "high-value medical/life-science workflow; writing, presentation, job-search, fake-data and generic-assistant skills excluded",
+    "fileCounts": {
+      "python": 1,
+      "r": 0,
+      "shell": 0
+    },
+    "totalBytes": 22636
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "15b664e98bd12895651f770eadc8324f4ef58cd24b66b6d3515cd451c01e9af0",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "15b664e98bd12895651f770eadc8324f4ef58cd24b66b6d3515cd451c01e9af0",
+        "bytes": 15978
+      }
+    ]
+  }
+}

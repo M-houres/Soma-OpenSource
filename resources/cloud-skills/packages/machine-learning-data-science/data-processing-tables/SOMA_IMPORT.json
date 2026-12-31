@@ -1,0 +1,11 @@
+{
+  "skillId": "data-processing-tables",
+  "catalogNumber": "SOMA-SK-0020",
+  "sourceId": "data-processing-tables",
+  "sourcePackage": "00 通用科研与数据服务",
+  "group": "机器学习与数据科学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "00 通用科研与数据服务",
+  "sourceHash": "df6cf7474f4b3fdbf245c262b6beb67a011c9d3a3606d82ccd1dbf45bf586d0b"
+}

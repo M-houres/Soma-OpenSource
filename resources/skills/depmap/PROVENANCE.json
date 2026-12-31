@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "depmap",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/depmap",
+  "license": "CC-BY-4.0",
+  "sourceLicenseDeclared": "CC-BY-4.0",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "native-windows-service",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "depmap",
+    "descriptionSha256": "b531561e4dfbf4f1d76b7ead187cc97df378677eb80f3ecf44b68ef652381ddf",
+    "descriptionLength": 331
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "6bb551d272a5a153d6c07e7fdb8f6138e7abe74d303efd539a2ca3acd148a230",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "6bb551d272a5a153d6c07e7fdb8f6138e7abe74d303efd539a2ca3acd148a230",
+        "bytes": 14579
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false
+}

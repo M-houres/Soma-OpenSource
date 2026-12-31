@@ -1,0 +1,12 @@
+{
+  "skillId": "genomics-chromatin-allelic-state",
+  "catalogNumber": "SOMA-SK-0312",
+  "sourceId": "genomics-chromatin-allelic-state",
+  "legacyId": "codar-epigenomics-skill-c25f4b7b7ef7",
+  "sourcePackage": "03 表观基因组学",
+  "group": "表观基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "03 表观基因组学",
+  "sourceHash": "377823b1f45701da57561efbdfc2b7bf850c3ee1bbd957a381599a553ea04a8b"
+}

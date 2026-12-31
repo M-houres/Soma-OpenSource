@@ -1,0 +1,12 @@
+{
+  "skillId": "sequencing-contamination-detection",
+  "catalogNumber": "SOMA-SK-0139",
+  "sourceId": "sequencing-contamination-detection",
+  "legacyId": "codar-genomics-skill-f846d6c7c02e",
+  "sourcePackage": "01 基因组学",
+  "group": "测序质控",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "01 基因组学",
+  "sourceHash": "fb188c41578bbdeb6d298ad99a69c355e2d2d83483055d77f09b60a42bbde83f"
+}

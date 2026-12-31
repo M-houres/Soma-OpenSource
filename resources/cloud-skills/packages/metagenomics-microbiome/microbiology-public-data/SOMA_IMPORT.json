@@ -1,0 +1,12 @@
+{
+  "skillId": "microbiology-public-data",
+  "catalogNumber": "SOMA-SK-0737",
+  "sourceId": "microbiology-public-data",
+  "legacyId": "codar-metagenomics-microbiome-skill-98577461ac21",
+  "sourcePackage": "09 宏基因组与微生物组",
+  "group": "宏基因组与微生物组",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "09 宏基因组与微生物组",
+  "sourceHash": "8ed3f251246ceb00bd59432c2d0a1c6df59d09498b4cf4cd13d3ffdbe21f921e"
+}

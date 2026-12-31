@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "citation-management",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/citation-management",
+  "license": "MIT",
+  "sourceLicenseDeclared": "MIT License",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "native-windows-service",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "citation-management",
+    "descriptionSha256": "e670ed40a3162517db070e6a1c39c6e6e7130da56a1709bf8ddca4fc81cbe72a",
+    "descriptionLength": 368
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "221582bc69674520a9e59f5e853e9f1bce0ff40779799c49aec942be05ff7c1f",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "221582bc69674520a9e59f5e853e9f1bce0ff40779799c49aec942be05ff7c1f",
+        "bytes": 17444
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false
+}

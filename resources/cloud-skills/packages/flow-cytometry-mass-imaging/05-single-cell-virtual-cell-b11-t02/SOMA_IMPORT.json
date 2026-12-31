@@ -1,0 +1,11 @@
+{
+  "skillId": "05-single-cell-virtual-cell-b11-t02",
+  "catalogNumber": "SOMA-SK-0113",
+  "sourceId": "05-single-cell-virtual-cell-b11-t02",
+  "sourcePackage": "16 免疫组学",
+  "group": "流式与质谱成像",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "16 免疫组学",
+  "sourceHash": "ef207999f39cc6c98cea5f5ec1f483cd091241836a8616524695826ad638e833"
+}

@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-pixelator",
+  "catalogNumber": "SOMA-SK-0491",
+  "sourceId": "nfcore-pixelator",
+  "sourcePackage": "05 单细胞与虚拟细胞",
+  "group": "空间组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "05 单细胞与虚拟细胞",
+  "sourceHash": "8dbc5f15f6373db5151b944927c06e6a26b8229265a0ae5595bcd6c249fd77be"
+}

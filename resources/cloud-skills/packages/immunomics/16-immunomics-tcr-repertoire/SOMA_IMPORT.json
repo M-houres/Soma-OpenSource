@@ -1,0 +1,11 @@
+{
+  "skillId": "16-immunomics-tcr-repertoire",
+  "catalogNumber": "SOMA-SK-0767",
+  "sourceId": "16-immunomics-tcr-repertoire",
+  "sourcePackage": "16 免疫组学",
+  "group": "免疫组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "16 免疫组学",
+  "sourceHash": "245a4162852fa2467e027bc404dc48174e037965bdc66dc5c3873d24cd1e9f3f"
+}

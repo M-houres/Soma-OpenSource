@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-hic",
+  "catalogNumber": "SOMA-SK-0342",
+  "sourceId": "nfcore-hic",
+  "sourcePackage": "03 表观基因组学",
+  "group": "表观基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "03 表观基因组学",
+  "sourceHash": "011771e7be9a32d5377f26579baca62a9a40979487f32f5fc968c1898e4aa4b1"
+}

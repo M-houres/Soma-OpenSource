@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-kmermaid",
+  "catalogNumber": "SOMA-SK-0280",
+  "sourceId": "nfcore-kmermaid",
+  "sourcePackage": "01 基因组学",
+  "group": "比较基因组与进化",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "01 基因组学",
+  "sourceHash": "c5288aa70483370fd0680b0c154e6ad1f227fa5a31491e3d9b239099df8bce0f"
+}

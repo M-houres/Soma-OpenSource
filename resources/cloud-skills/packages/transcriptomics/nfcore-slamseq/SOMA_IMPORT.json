@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-slamseq",
+  "catalogNumber": "SOMA-SK-0355",
+  "sourceId": "nfcore-slamseq",
+  "sourcePackage": "04 转录组学",
+  "group": "转录组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "04 转录组学",
+  "sourceHash": "39c598261d2558edc4c990562d65b5f31c99adb15442cd9ced88b7d6e1925ec8"
+}

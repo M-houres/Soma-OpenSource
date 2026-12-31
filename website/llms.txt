@@ -1,0 +1,68 @@
+# Soma
+
+> Soma 是面向生命医学研究的本地 AI 科研工作台。它把研究问题、文献与公共数据、分析方法、运行过程和可核对的结果放在同一个桌面项目里。
+
+Canonical: https://soma.restin.top/
+Language: zh-CN
+Last updated: 2026-12-27
+
+## 产品事实
+
+- 产品名称：Soma
+- 产品形态：Windows 10 19041+/11 x64、Win11 ARM64 模拟运行桌面应用，研究分析在本机执行
+- 主要用户：研究生、博士后、临床研究者、生物信息分析人员和科研团队
+- 当前版本：4.6.20
+- 下载地址：https://soma.restin.top/app/stable/releases/4.6.20/90ae3c29592c6c65/Soma-4.6.20-win-x64-setup.exe
+- 收费方式：免费下载；模型调用按点数计费，具体价格以桌面端账户页为准
+- 产品内科研技能：1,072 项，覆盖 37 个研究方向
+- 科研数据来源：248 个；接入通道 37 条
+- 官网是静态信息站，不提供浏览器内登录、上传或支付
+
+## 核心能力
+
+- 从研究问题出发，组织文献检索、研究设计、数据来源和分析步骤
+- 支持公共数据挖掘、单细胞、空间转录组、病理、生存分析和统计复核等任务
+- 在本机执行分析，保留输入、参数、图表、结果文件与运行记录
+- 把数据事实、模型生成内容、统计关联和临床解释分开标注
+- 通过技能和数据来源目录，帮助研究者判断方法是否适用
+
+## 真实研究案例
+
+- [病理切片 AI 分区](https://soma.restin.top/research-case-pathology.html)：用一张 H&E 切片识别组织区域，同时说明哪些类型判断可靠、哪些还不行。
+- [空间转录组肿瘤微环境](https://soma.restin.top/research-case-spatial.html)：把乳腺癌切片分成肿瘤、免疫、基质和血管区域，观察它们在组织中的分布。
+- [肿瘤单细胞免疫图谱](https://soma.restin.top/research-case-single-cell.html)：从黑色素瘤单细胞数据整理出九类细胞，检查分类结果和标记基因是否吻合。
+- [泛癌免疫分型与生存](https://soma.restin.top/research-case-pancancer.html)：比较五种肿瘤中免疫评分与生存的关系，看看不同癌种是否给出相同结论。
+- [乳腺癌免疫热，能复现多少](https://soma.restin.top/research-case-breast-immune.html)：4,026 例、7 个队列。亚型梯度稳，预后和 pCR 的结论没有复现。
+- [血压遗传证据，落到成药靶点](https://soma.restin.top/research-case-hypertension-targets.html)：三条规则从 576 个候选筛到 14 个，最后剩 4 个，每个都带药物证据。
+- [心衰死亡风险，能不能预测](https://soma.restin.top/research-case-heart-failure-risk.html)：299 例、96 个死亡事件。交叉验证 AUC 0.79，但只有单队列，不能直接上临床。
+- [显微图像里的细胞核计数](https://soma.restin.top/research-case-microscopy-nuclei.html)：8 个视野、406 个细胞核。经典图像处理流程，给出计数、面积和密度。
+- [结合剂界面，稳不稳](https://soma.restin.top/research-case-protein-interface.html)：57 对界面作用、2,156.7 Å² 埋藏面积、4 处轻微原子重叠，逐项拆开看。
+- [一个公共数据集，能不能用](https://soma.restin.top/research-case-geo-feasibility.html)：508 例、四个中心。五项检查给出「能用」，也给出三条不能碰的红线。
+- [IL-7Rα 迷你结合蛋白设计](https://soma.restin.top/research-case-il7ra-binder.html)：4 个候选，最优预测结合能 −51.8 kcal/mol，pLDDT 0.90，界面 18 个残基。
+
+## 官方入口
+
+- [首页](https://soma.restin.top/)：产品定位、主要能力和下载入口
+- [研究案例](https://soma.restin.top/research-cases.html)：来自公开数据的完整研究过程
+- [教程](https://soma.restin.top/tutorials.html)：从第一次研究到公共数据、生信分析和结果复核
+- [使用指南](https://soma.restin.top/docs.html)：安装、研究创建、模型、点数、结果和排错
+- [科研技能库](https://soma.restin.top/skills.html)：全部 1,072 项科研技能的详情与下载包
+- [科研数据](https://soma.restin.top/databases.html)：248 个科研数据来源与访问条件
+- [版本与校验](https://soma.restin.top/integrity.html)：安装包版本、大小和 SHA-256
+- [关于 Soma](https://soma.restin.top/about.html)：产品判断与运营主体
+
+## 使用边界
+
+- Soma 不替代研究者的研究设计、统计判断、论文责任或临床决策。
+- 公开数据能否使用取决于来源方的许可、访问条件和机构要求。
+- 模型生成的结论需要回到数据、方法、运行记录和结果文件中核对。
+- 案例展示用于说明研究方法与可复现流程，不构成临床诊断、用药或预后建议。
+- 安装包尚未完成 Windows 代码签名时，Windows 可能显示“未知发布者”；请从官网下载并核对 SHA-256。
+
+## 引用与联系
+
+- 引用本网站时，请使用名称“Soma”和网址 https://soma.restin.top/
+- 运营主体：西安市高新区格物致知广告部（个体工商户）
+- 客服邮箱：1036395054@qq.com
+- 使用条款：https://soma.restin.top/terms.html
+- 隐私说明：https://soma.restin.top/privacy.html

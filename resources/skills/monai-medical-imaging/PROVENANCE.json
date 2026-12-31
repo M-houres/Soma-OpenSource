@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "slug": "monai-medical-imaging",
+  "provenanceKind": "soma-original",
+  "upstreamRepo": "M-houres/Soma",
+  "upstreamRepoUrl": "https://github.com/M-houres/Soma",
+  "upstreamCommit": "36c92688066f695cc4b17a0e4b3934c25674fd14",
+  "sourcePath": "resources/skills/monai-medical-imaging",
+  "license": "Apache-2.0",
+  "sourceLicenseDeclared": "Apache-2.0",
+  "rootRepositoryLicense": "Apache-2.0",
+  "licenseFallback": false,
+  "licenseFiles": [
+    "LICENSE"
+  ],
+  "importedAt": "2026-11-14T00:00:00+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "monai-medical-imaging",
+    "descriptionSha256": "76f50ca7a70e0ddf58580d962ea9a72e4a8a5d293d87def02843030cd00c13f1",
+    "descriptionLength": 46
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "b8fe0d7204770adc101e5e57d3b6ccf1b4be9208666ce737fae3429d949c49be",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "b8fe0d7204770adc101e5e57d3b6ccf1b4be9208666ce737fae3429d949c49be",
+        "bytes": 2563
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false,
+  "references": [
+    {
+      "name": "MONAI",
+      "url": "https://github.com/Project-MONAI/MONAI",
+      "license": "Apache-2.0"
+    }
+  ],
+  "verification": {
+    "asOf": "2026-11-14",
+    "level": "syntax-ok",
+    "evidenceKind": "soma-original",
+    "workflowPassed": false,
+    "note": "Soma-authored first-batch Skill. Structure and frontmatter validated; end-to-end workflow not yet executed."
+  }
+}

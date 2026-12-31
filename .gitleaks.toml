@@ -1,0 +1,103 @@
+title = "Soma secret scanning policy"
+
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Generated dependencies, build outputs, temporary work and local runtime data are not release source"
+paths = [
+  '''(^|/)(node_modules|dist|out|release|coverage|tmp|\.git|\.cache)(/|$)''',
+  '''(^|/)\.artifacts(/|$)''',
+  '''(^|/)(playwright-report|test-results|blob-report)(/|$)''',
+  '''(^|/)resources/cases/.*/data/cache(/|$)''',
+  '''^resources/(bin|default-envs)(/|$)'''
+]
+
+[[allowlists]]
+description = "Reviewed synthetic secrets in test fixtures and examples; G0 triage 2026-10-23"
+paths = [
+  '''^e2e/session-residency-capacity\.spec\.ts$''',
+  '''^e2e/source-preview-storage\.spec\.ts$''',
+  '''^packages/diagnostics/src/logger\.test\.ts$''',
+  '''^packages/diagnostics/src/startup-error\.test\.ts$''',
+  '''^packages/pdf-translation/test/contracts\.test\.ts$''',
+  '''^src/main/acp/auto-operation-inventory\.test\.ts$''',
+  '''^src/main/acp/permission-broker-registry\.test\.ts$''',
+  '''^src/main/acp/permission-broker\.test\.ts$''',
+  '''^src/main/acp/prompt-turn-workflow\.test\.ts$''',
+  '''^src/main/acp/runtime-events\.test\.ts$''',
+  '''^src/main/acp/runtime-plan-composition\.test\.ts$''',
+  '''^src/main/acp/runtime\.test\.ts$''',
+  '''^src/main/agents/agents-mutations\.test\.ts$''',
+  '''^src/main/literature/pdf-translation/index\.test\.ts$''',
+  '''^src/main/memory/service\.test\.ts$''',
+  '''^src/main/notebook/trust-bundle\.test\.ts$''',
+  '''^src/main/permission-grants/capability\.test\.ts$''',
+  '''^src/main/runtime-network-node\.integration\.test\.ts$''',
+  '''^src/main/session-diagnostics/export-evidence\.integration\.test\.ts$''',
+  '''^src/main/session-diagnostics/notebook\.test\.ts$''',
+  '''^src/main/session-diagnostics/projection\.test\.ts$''',
+  '''^src/main/settings/bootstrap\.integration\.test\.ts$''',
+  '''^src/main/settings/codex-auth\.test\.ts$''',
+  '''^src/main/settings/connector-template\.test\.ts$''',
+  '''^src/main/settings/provider-auth-lifecycle\.test\.ts$''',
+  '''^src/main/settings/service\.test\.ts$''',
+  '''^src/main/storage/migration-service\.test\.ts$''',
+  '''^src/renderer/src/pages/literature/JournalManager\.render\.test\.tsx$''',
+  '''^src/renderer/src/pages/literature/LiteratureLibraryPage\.render\.test\.tsx$''',
+  '''^src/shared/pdf-translation\.test\.ts$''',
+  '''^src/shared/provider-text-generation-failure\.test\.ts$''',
+  '''^services/soma-ops/test/unit/admin-mfa\.test\.ts$'''
+]
+targetRules = [
+  "generic-api-key",
+  "jwt",
+  "private-key",
+  "aws-access-token",
+  "gitlab-pat",
+  "curl-auth-user",
+  "curl-auth-header"
+]
+
+[[allowlists]]
+description = "Reviewed public identifiers and placeholders in packaged research resources"
+paths = [
+  '''^resources/cases/pubmed-evidence-map-001/1\.0\.0/data/manifest\.yaml$''',
+  '''^resources/skills/bio-atac-seq-single-cell-atac/usage-guide\.md$''',
+  '''^resources/skills/bio-tcr-bcr-analysis-scirpy-analysis/SKILL\.md$''',
+  '''^resources/skills/bio-workflows-multiome-pipeline/SKILL\.md$''',
+  '''^resources/skills/bio-workflows-multiome-pipeline/usage-guide\.md$''',
+  '''^resources/skills/database-lookup/references/noaa\.md$''',
+  '''^services/soma-ops/\.env\.example$'''
+]
+
+[[allowlists]]
+description = "Hash catalog entries contain npm package paths, not credentials"
+paths = [
+  '''^src/main/notebook/windows-runtime-catalog\.json$'''
+]
+targetRules = ["generic-api-key"]
+
+[[allowlists]]
+description = "Generated public case previews contain dataset accession identifiers, not credentials"
+paths = [
+  '''^src/shared/soma-case-public-previews\.generated\.ts$'''
+]
+targetRules = ["generic-api-key"]
+
+[[allowlists]]
+description = "Historical comment containing the words credentials and missing/corrupt configuration"
+regexTarget = "line"
+regexes = [
+  '''A supplied update identity selects data and credentials: missing/corrupt configuration must'''
+]
+
+[[allowlists]]
+description = "Synthetic web-token string in the imported upstream fixture; current source was replaced with token=test in G0"
+commits = ["f955af5d5b04135febd893ced754da9f24431b31"]
+paths = ['''^scripts/windows-installer-smoke\.test\.ts$''']
+
+[[allowlists]]
+description = "Reviewed SHA-256 digest of the Soma Ops secret-permission recovery script in incident evidence; this file records release hashes, not credentials"
+paths = ['''^docs/evidence/2026-10-27/soma-ops-secret-permission-incident-20261027T151250Z\.json$''']
+targetRules = ["generic-api-key"]

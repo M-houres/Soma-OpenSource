@@ -1,0 +1,11 @@
+{
+  "skillId": "17-pharmacogenomics-drug-response-prediction",
+  "catalogNumber": "SOMA-SK-0859",
+  "sourceId": "17-pharmacogenomics-drug-response-prediction",
+  "sourcePackage": "17 药物基因组学",
+  "group": "药物基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "17 药物基因组学",
+  "sourceHash": "0bd612c62e22ba2ff076c2167f18f1728367a61d652ccedaef162f3965604c35"
+}

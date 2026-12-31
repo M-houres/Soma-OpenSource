@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "relion",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/relion",
+  "license": "MIT",
+  "sourceLicenseDeclared": "MIT",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "wsl-or-linux",
+  "windowsNativeAvailable": "no",
+  "sourceMetadata": {
+    "name": "relion",
+    "descriptionSha256": "78f0523a01893812c00a8e6d85d57311c320c601d8d139f88334d20e77a713cf",
+    "descriptionLength": 269
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "937d414cb57b5258dc3b58faff1219c6bb0158393bddc29600500f303ebfa568",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "937d414cb57b5258dc3b58faff1219c6bb0158393bddc29600500f303ebfa568",
+        "bytes": 8675
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false
+}

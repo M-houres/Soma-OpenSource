@@ -1,0 +1,11 @@
+{
+  "skillId": "01-genome-variant-filtering",
+  "catalogNumber": "SOMA-SK-0208",
+  "sourceId": "01-genome-variant-filtering",
+  "sourcePackage": "01 基因组学",
+  "group": "基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "01 基因组学",
+  "sourceHash": "e0a12c7e2a92f0dbd8d4dcb954fc352370cea3e64726c3a9d36dd37d4cc9f320"
+}

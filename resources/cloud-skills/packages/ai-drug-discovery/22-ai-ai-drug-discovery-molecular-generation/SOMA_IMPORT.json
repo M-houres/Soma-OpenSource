@@ -1,0 +1,11 @@
+{
+  "skillId": "22-ai-ai-drug-discovery-molecular-generation",
+  "catalogNumber": "SOMA-SK-0669",
+  "sourceId": "22-ai-ai-drug-discovery-molecular-generation",
+  "sourcePackage": "22 AI药物发现",
+  "group": "AI 药物发现",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "22 AI药物发现",
+  "sourceHash": "7fbb45de09f22d4fd7124e9e76f652ad0364452a780c7f14cc2d47c86a301c5c"
+}

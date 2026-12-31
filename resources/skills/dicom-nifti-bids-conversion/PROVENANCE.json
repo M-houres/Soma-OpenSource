@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "slug": "dicom-nifti-bids-conversion",
+  "provenanceKind": "soma-original",
+  "upstreamRepo": "M-houres/Soma",
+  "upstreamRepoUrl": "https://github.com/M-houres/Soma",
+  "upstreamCommit": "36c92688066f695cc4b17a0e4b3934c25674fd14",
+  "sourcePath": "resources/skills/dicom-nifti-bids-conversion",
+  "license": "Apache-2.0",
+  "sourceLicenseDeclared": "Apache-2.0",
+  "rootRepositoryLicense": "Apache-2.0",
+  "licenseFallback": false,
+  "licenseFiles": [
+    "LICENSE"
+  ],
+  "importedAt": "2026-11-14T00:00:00+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "dicom-nifti-bids-conversion",
+    "descriptionSha256": "23949d406ac55b5fcc5b780f3e4a9169a82e23e5a209aa1e1db1e587a7bc701e",
+    "descriptionLength": 54
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "e13c996dcf5f81bcfaad69a63ae48168f271b042bd22dd0ae9001ce9f6e08c43",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "e13c996dcf5f81bcfaad69a63ae48168f271b042bd22dd0ae9001ce9f6e08c43",
+        "bytes": 2735
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false,
+  "references": [
+    {
+      "name": "BIDS",
+      "url": "https://bids.neuroimaging.io/",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "name": "dcm2niix",
+      "url": "https://github.com/rordenlab/dcm2niix",
+      "license": "BSD-3-Clause"
+    }
+  ],
+  "verification": {
+    "asOf": "2026-11-14",
+    "level": "syntax-ok",
+    "evidenceKind": "soma-original",
+    "workflowPassed": false,
+    "note": "Soma-authored first-batch Skill. Structure and frontmatter validated; end-to-end workflow not yet executed."
+  }
+}

@@ -1,0 +1,375 @@
+{
+  "version": 1,
+  "generatedFrom": {
+    "path": "seed-catalog.json",
+    "sha256": "720d629548ea68fd3bebe259d09750416cf6c10eee0bd34bce4bef9d76fd35f2"
+  },
+  "source": {
+    "id": "soma-bundled",
+    "name": "Soma"
+  },
+  "totals": {
+    "specialists": 38,
+    "preinstalled": 3,
+    "cloud": 35
+  },
+  "specialists": [
+    {
+      "id": "auto-research-specialist",
+      "preinstall": true,
+      "archive": "seed-packages/auto-research-specialist-1.0.2.zip",
+      "release": "seed-packages/auto-research-specialist-1.0.2.release.json",
+      "display_name": "自动科研专家",
+      "summary": "从证据检索、数据获取、研究设计到分析验证与写作，端到端执行可复核的生物医学研究。",
+      "version": "1.0.2",
+      "skill_count": 27,
+      "connector_count": 24,
+      "repository": "https://github.com/aipoch/medical-research-skills",
+      "commit": "93d6a7ee9f08584149eec2608e69c6a6a0ce72fe",
+      "license": "MIT"
+    },
+    {
+      "id": "public-clinical-survey-specialist",
+      "preinstall": true,
+      "archive": "seed-packages/public-clinical-survey-specialist-1.0.1.zip",
+      "release": "seed-packages/public-clinical-survey-specialist-1.0.1.release.json",
+      "display_name": "临床人群调查数据挖掘专家",
+      "summary": "基于 NHANES、CHARLS 等公共调查，完成复杂抽样、加权估计、队列构建与可复核的流行病学分析。",
+      "version": "1.0.1",
+      "skill_count": 6,
+      "connector_count": 2,
+      "repository": "https://github.com/M-houres/Soma",
+      "commit": "93d6a7ee9f08584149eec2608e69c6a6a0ce72fe",
+      "license": "Proprietary"
+    },
+    {
+      "id": "evidence-synthesis-meta-analysis-specialist",
+      "preinstall": true,
+      "archive": "seed-packages/evidence-synthesis-meta-analysis-specialist-1.0.1.zip",
+      "release": "seed-packages/evidence-synthesis-meta-analysis-specialist-1.0.1.release.json",
+      "display_name": "文献证据图谱与 Meta 分析专家",
+      "summary": "从 PubMed、Europe PMC 等来源完成检索、去重、纳排、证据图谱、偏倚评估和 Meta 合并。",
+      "version": "1.0.1",
+      "skill_count": 10,
+      "connector_count": 2,
+      "repository": "https://github.com/M-houres/Soma",
+      "commit": "93d6a7ee9f08584149eec2608e69c6a6a0ce72fe",
+      "license": "Proprietary"
+    },
+    {
+      "id": "cancer-multiomics-public-data-specialist",
+      "directory": "cancer-multiomics-public-data-specialist",
+      "display_name": "肿瘤多组学公共数据专家",
+      "summary": "整合 TCGA/GDC、cBioPortal、DepMap 等肿瘤多组学数据，开展分子分型、依赖性和预后证据分析。",
+      "version": "1.0.2",
+      "skill_count": 10,
+      "connector_count": 4
+    },
+    {
+      "id": "cancer-registry-rwe-specialist",
+      "directory": "cancer-registry-rwe-specialist",
+      "display_name": "肿瘤登记与真实世界数据专家",
+      "summary": "围绕肿瘤登记、真实世界队列与生存结局，设计登记数据分析、趋势比较和预测模型验证。",
+      "version": "1.0.2",
+      "skill_count": 8,
+      "connector_count": 4
+    },
+    {
+      "id": "computational-pathology-specialist",
+      "directory": "computational-pathology-specialist",
+      "display_name": "计算病理与公共病理数据专家",
+      "summary": "面向 TCGA/IDC 全切片病理，完成组织检测、瓦片化、特征提取、空间分析与生存关联。",
+      "version": "1.0.2",
+      "skill_count": 7,
+      "connector_count": 4
+    },
+    {
+      "id": "drug-target-pharmacology-data-specialist",
+      "directory": "drug-target-pharmacology-data-specialist",
+      "display_name": "药物靶点与公共药理数据专家",
+      "summary": "连接 ChEMBL、Open Targets、PubChem 等药理资源，构建靶点—药物—疾病证据链和可成药性评估。",
+      "version": "1.0.2",
+      "skill_count": 8,
+      "connector_count": 5
+    },
+    {
+      "id": "epigenetics-gene-regulation-specialist",
+      "directory": "epigenetics-gene-regulation-specialist",
+      "display_name": "表观遗传与基因调控公共数据专家",
+      "summary": "基于 ENCODE、GEO、GTEx 等数据，完成 ATAC/ChIP、甲基化、增强子连接和调控网络分析。",
+      "version": "1.0.2",
+      "skill_count": 11,
+      "connector_count": 4
+    },
+    {
+      "id": "global-burden-public-health-specialist",
+      "directory": "global-burden-public-health-specialist",
+      "display_name": "公共卫生与全球疾病负担数据专家",
+      "summary": "连接 GBD、WHO、World Bank 等公共卫生数据，完成疾病负担、年龄标准化、趋势分解和跨国比较。",
+      "version": "1.0.2",
+      "skill_count": 6,
+      "connector_count": 3
+    },
+    {
+      "id": "human-genetics-mendelian-randomization-specialist",
+      "directory": "human-genetics-mendelian-randomization-specialist",
+      "display_name": "人类遗传学与孟德尔随机化专家",
+      "summary": "基于 GWAS、FinnGen、gnomAD 等公共遗传数据，完成因果推断、共定位、精细定位和多基因风险分析。",
+      "version": "1.0.2",
+      "skill_count": 10,
+      "connector_count": 4
+    },
+    {
+      "id": "icu-ehr-public-data-specialist",
+      "directory": "icu-ehr-public-data-specialist",
+      "display_name": "重症与电子病历公共数据专家",
+      "summary": "面向 MIMIC、eICU 等授权 EHR 数据，完成表型定义、时序特征、结局建模与目标试验模拟。",
+      "version": "1.0.2",
+      "skill_count": 8,
+      "connector_count": 3
+    },
+    {
+      "id": "medical-imaging-radiomics-specialist",
+      "directory": "medical-imaging-radiomics-specialist",
+      "display_name": "医学影像公共数据与影像组学专家",
+      "summary": "基于 IDC、TCIA 等公开影像数据，完成 DICOM 质控、分割、影像组学特征和预测模型验证。",
+      "version": "1.0.2",
+      "skill_count": 9,
+      "connector_count": 3
+    },
+    {
+      "id": "microbiome-public-sequencing-specialist",
+      "directory": "microbiome-public-sequencing-specialist",
+      "display_name": "微生物组与公共测序数据专家",
+      "summary": "从 SRA、ENA、MGnify 等公共测序数据完成扩增子/宏基因组 QC、分类、差异丰度和功能分析。",
+      "version": "1.0.2",
+      "skill_count": 10,
+      "connector_count": 3
+    },
+    {
+      "id": "protein-structure-function-specialist",
+      "directory": "protein-structure-function-specialist",
+      "display_name": "蛋白结构与功能公共数据专家",
+      "summary": "整合 PDB、AlphaFold、UniProt 与互作通路数据，开展结构证据、口袋、对接和功能注释分析。",
+      "version": "1.0.2",
+      "skill_count": 11,
+      "connector_count": 5
+    },
+    {
+      "id": "public-transcriptomics-specialist",
+      "directory": "public-transcriptomics-specialist",
+      "display_name": "公共转录组数据挖掘专家",
+      "summary": "从 GEO、ArrayExpress 等公共表达数据完成 QC、差异表达、富集、共表达与可复现报告。",
+      "version": "1.0.2",
+      "skill_count": 10,
+      "connector_count": 4
+    },
+    {
+      "id": "single-cell-spatial-atlas-specialist",
+      "directory": "single-cell-spatial-atlas-specialist",
+      "display_name": "单细胞与空间公共图谱专家",
+      "summary": "利用 CELLxGENE、HCA 与空间组学数据，完成细胞注释、整合、轨迹、通讯和空间域分析。",
+      "version": "1.0.2",
+      "skill_count": 11,
+      "connector_count": 3
+    },
+    {
+      "id": "clinical-data-interoperability-specialist",
+      "directory": "clinical-data-interoperability-specialist",
+      "display_name": "临床数据标准与互操作专家",
+      "summary": "把医院数据、EDC 与登记数据映射到 OMOP CDM、CDISC、FHIR 和 REDCap，交付可核验的 ETL、术语映射与数据质量报告。",
+      "version": "1.0.1",
+      "skill_count": 10,
+      "connector_count": 3
+    },
+    {
+      "id": "target-trial-emulation-specialist",
+      "directory": "target-trial-emulation-specialist",
+      "display_name": "目标试验模拟与真实世界证据专家",
+      "summary": "把真实世界数据问题形式化为目标试验，用新用户、活性对照、倾向评分、负向对照和敏感性分析控制偏倚。",
+      "version": "1.0.1",
+      "skill_count": 10,
+      "connector_count": 3
+    },
+    {
+      "id": "clinical-trial-design-regulatory-specialist",
+      "directory": "clinical-trial-design-regulatory-specialist",
+      "display_name": "临床试验设计与监管科学专家",
+      "summary": "从 PICO、终点、样本量、随机化、盲法、适应性设计到 DSMB、注册披露和监管递交，形成可执行试验方案。",
+      "version": "1.0.1",
+      "skill_count": 11,
+      "connector_count": 3
+    },
+    {
+      "id": "clinical-pharmacology-safety-specialist",
+      "directory": "clinical-pharmacology-safety-specialist",
+      "display_name": "临床药理与药物警戒专家",
+      "summary": "围绕药物相互作用、器官功能剂量、治疗药物监测与不良事件信号，形成可追溯的用药安全评估。",
+      "version": "1.0.1",
+      "skill_count": 10,
+      "connector_count": 4
+    },
+    {
+      "id": "pharmacogenomics-precision-dosing-specialist",
+      "directory": "pharmacogenomics-precision-dosing-specialist",
+      "display_name": "药物基因组学与精准用药专家",
+      "summary": "把 CPIC/PharmGKB 证据、HLA 风险、CYP 表型与药物暴露转化为可审计的基因导向用药建议。",
+      "version": "1.0.1",
+      "skill_count": 11,
+      "connector_count": 3
+    },
+    {
+      "id": "evidence-grading-guideline-specialist",
+      "directory": "evidence-grading-guideline-specialist",
+      "display_name": "证据分级与指南制定专家",
+      "summary": "从系统评价到 GRADE、RoB 2、ROBINS-I、QUADAS-2 和 living guideline，输出可复算的证据分级与推荐。",
+      "version": "1.0.1",
+      "skill_count": 11,
+      "connector_count": 3
+    },
+    {
+      "id": "clinical-prediction-model-specialist",
+      "directory": "clinical-prediction-model-specialist",
+      "display_name": "临床预测模型与验证专家",
+      "summary": "覆盖预测模型开发、内部验证、外部验证、校准、决策曲线和 TRIPOD 报告，避免只看 AUC。",
+      "version": "1.0.1",
+      "skill_count": 10,
+      "connector_count": 3
+    },
+    {
+      "id": "imaging-ai-validation-specialist",
+      "directory": "imaging-ai-validation-specialist",
+      "display_name": "医学影像 AI 与外部验证专家",
+      "summary": "把影像队列、分割、影像组学和病理模型串成可复现流程，重点审计中心效应、批次效应与外部验证。",
+      "version": "1.0.1",
+      "skill_count": 10,
+      "connector_count": 3
+    },
+    {
+      "id": "multiomics-integration-specialist",
+      "directory": "multiomics-integration-specialist",
+      "display_name": "多组学整合与系统生物学专家",
+      "summary": "将转录组、蛋白组、代谢组和临床表型做批次校正、相似网络、MOFA 与通路解释，明确因果边界。",
+      "version": "1.0.1",
+      "skill_count": 10,
+      "connector_count": 4
+    },
+    {
+      "id": "causal-inference-biostatistics-specialist",
+      "directory": "causal-inference-biostatistics-specialist",
+      "display_name": "因果推断与生物统计方法学专家",
+      "summary": "为观察性研究和临床试验提供 estimand、混杂控制、缺失数据、多重性与敏感性分析的统计方案。",
+      "version": "1.0.1",
+      "skill_count": 11,
+      "connector_count": 3
+    },
+    {
+      "id": "scientific-writing-reporting-specialist",
+      "directory": "scientific-writing-reporting-specialist",
+      "display_name": "学术写作与报告规范专家",
+      "summary": "按 CONSORT、STROBE、PRISMA、TRIPOD 等规范组织结果、图表、摘要与投稿材料，守住证据边界。",
+      "version": "1.0.1",
+      "skill_count": 10,
+      "connector_count": 3
+    },
+    {
+      "id": "research-data-governance-specialist",
+      "directory": "research-data-governance-specialist",
+      "display_name": "科研数据治理与可复现性专家",
+      "summary": "从数据字典、去标识、版本控制、工作流容器到 FAIR 元数据与归档，交付可审计的科研数据资产。",
+      "version": "1.0.1",
+      "skill_count": 10,
+      "connector_count": 4
+    },
+    {
+      "id": "protein-design-engineering-specialist",
+      "directory": "protein-design-engineering-specialist",
+      "display_name": "蛋白设计与工程专家",
+      "summary": "把序列、结构、功能位点和实验约束组织成可验证的蛋白设计、筛选与工程优化路线。",
+      "version": "1.0.1",
+      "skill_count": 9,
+      "connector_count": 4
+    },
+    {
+      "id": "cryoem-structure-validator",
+      "directory": "cryoem-structure-validator",
+      "display_name": "冷冻电镜结构验证专家",
+      "summary": "围绕半图独立性、图质量、模型几何、配体密度和归档元数据，审计冷冻电镜结构的可信度。",
+      "version": "1.0.1",
+      "skill_count": 5,
+      "connector_count": 2
+    },
+    {
+      "id": "spatial-multiomics-architect",
+      "directory": "spatial-multiomics-architect",
+      "display_name": "空间多组学与组织微环境专家",
+      "summary": "整合空间转录组、空间蛋白与组织形态，分析区域、邻域、细胞比例和微环境信号。",
+      "version": "1.0.1",
+      "skill_count": 6,
+      "connector_count": 3
+    },
+    {
+      "id": "proteomics-ptm-specialist",
+      "directory": "proteomics-ptm-specialist",
+      "display_name": "蛋白质组与翻译后修饰专家",
+      "summary": "处理质谱蛋白组与修饰组数据，审计定量、位点定位、缺失模式和通路解释。",
+      "version": "1.0.1",
+      "skill_count": 6,
+      "connector_count": 4
+    },
+    {
+      "id": "metabolomics-exposomics-specialist",
+      "directory": "metabolomics-exposomics-specialist",
+      "display_name": "代谢组与暴露组专家",
+      "summary": "处理代谢组与暴露组特征，区分注释等级、批次漂移、缺失机制和生物学解释边界。",
+      "version": "1.0.2",
+      "skill_count": 6,
+      "connector_count": 3
+    },
+    {
+      "id": "immunogenomics-neoantigen-specialist",
+      "directory": "immunogenomics-neoantigen-specialist",
+      "display_name": "免疫组库与肿瘤抗原专家",
+      "summary": "整合 HLA、肿瘤变异、表达与 TCR/BCR 数据，评估新抗原候选、免疫浸润和验证路径。",
+      "version": "1.0.1",
+      "skill_count": 6,
+      "connector_count": 4
+    },
+    {
+      "id": "gene-editing-synthetic-biology-specialist",
+      "directory": "gene-editing-synthetic-biology-specialist",
+      "display_name": "基因编辑与合成生物学专家",
+      "summary": "设计 gRNA、碱基编辑、先导编辑与 HDR 构建体，并评估脱靶、嵌合和分阶段验证。",
+      "version": "1.0.1",
+      "skill_count": 6,
+      "connector_count": 4
+    },
+    {
+      "id": "neuroimaging-connectomics-architect",
+      "directory": "neuroimaging-connectomics-architect",
+      "display_name": "多模态神经影像与连接组专家",
+      "summary": "设计结构 MRI、功能 MRI、弥散 MRI 与电生理的多模态连接组分析，重点控制头动、站点效应和多重比较。",
+      "version": "1.0.1",
+      "skill_count": 6,
+      "connector_count": 3
+    },
+    {
+      "id": "pharmacometrics-pkpd-designer",
+      "directory": "pharmacometrics-pkpd-designer",
+      "display_name": "药代动力学 PK/PD 与剂量优化专家",
+      "summary": "设计 NCA、群体 PK/PD 与剂量模拟，报告不确定度、协变量影响和亚组达标情况。",
+      "version": "1.0.2",
+      "skill_count": 6,
+      "connector_count": 3
+    },
+    {
+      "id": "synthesis-route-optimizer",
+      "directory": "synthesis-route-optimizer",
+      "display_name": "合成路线与反应优化专家",
+      "summary": "比较逆合成路线，审计关键键构建、收率、纯度、安全与放大风险，并设计分阶段优化实验。",
+      "version": "1.0.2",
+      "skill_count": 7,
+      "connector_count": 4
+    }
+  ]
+}

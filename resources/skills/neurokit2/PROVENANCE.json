@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "neurokit2",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/neurokit2",
+  "license": "MIT",
+  "sourceLicenseDeclared": "MIT",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "neurokit2",
+    "descriptionSha256": "dbc420dfcfd289d443fa124ccb3c1bd15706188eaae12acfa5895c43890c44e7",
+    "descriptionLength": 316
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "140f47e1771d1c1503bece7d9481396f8381d58da013c08f0d5cf24637959c86",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "140f47e1771d1c1503bece7d9481396f8381d58da013c08f0d5cf24637959c86",
+        "bytes": 16340
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false
+}

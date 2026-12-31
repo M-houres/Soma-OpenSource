@@ -1,0 +1,11 @@
+[Unit]
+Description=Daily Soma off-host backup retention
+
+[Timer]
+OnCalendar=*-*-* 03:30:00
+RandomizedDelaySec=15m
+Persistent=true
+Unit=soma-ops-offsite-retention.service
+
+[Install]
+WantedBy=timers.target

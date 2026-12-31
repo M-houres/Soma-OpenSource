@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "pytdc",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/pytdc",
+  "license": "MIT",
+  "sourceLicenseDeclared": "MIT",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "pytdc",
+    "descriptionSha256": "9ad5b3a01d8c81c4062fcfe611dfe75b6fe31fe49479c35d180c629440caa6cd",
+    "descriptionLength": 257
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "b75c3be5e37ca77e3788cc83442378c7260649f2d421285bd9c62e552fcd9ae1",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "b75c3be5e37ca77e3788cc83442378c7260649f2d421285bd9c62e552fcd9ae1",
+        "bytes": 15461
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false
+}

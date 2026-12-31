@@ -1,0 +1,11 @@
+{
+  "skillId": "single-cell-genetic-variant-detection",
+  "catalogNumber": "SOMA-SK-0464",
+  "sourceId": "single-cell-genetic-variant-detection",
+  "sourcePackage": "05 单细胞与虚拟细胞",
+  "group": "单细胞与虚拟细胞",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "05 单细胞与虚拟细胞",
+  "sourceHash": "89bd4af4aac1cfd2816200d141d502769415df8a9d1627af1942fce222956c16"
+}

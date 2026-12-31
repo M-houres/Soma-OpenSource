@@ -1,0 +1,11 @@
+{
+  "skillId": "02-population-genetics-population-stratification",
+  "catalogNumber": "SOMA-SK-0222",
+  "sourceId": "02-population-genetics-population-stratification",
+  "sourcePackage": "02 群体遗传学",
+  "group": "群体遗传学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "02 群体遗传学",
+  "sourceHash": "f5151e5bdb79f6922be5b87a8df6f5df13fce03da2a92968665c18c218e8a672"
+}

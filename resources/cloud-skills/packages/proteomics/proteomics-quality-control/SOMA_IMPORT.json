@@ -1,0 +1,12 @@
+{
+  "skillId": "proteomics-quality-control",
+  "catalogNumber": "SOMA-SK-0537",
+  "sourceId": "proteomics-quality-control",
+  "legacyId": "codar-proteomics-skill-8693681298ab",
+  "sourcePackage": "07 蛋白质组学",
+  "group": "蛋白质组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "07 蛋白质组学",
+  "sourceHash": "bdf4e401e1e44f72102ebd184ccfd4fa8b75c6751f034358de50506e14a7136f"
+}

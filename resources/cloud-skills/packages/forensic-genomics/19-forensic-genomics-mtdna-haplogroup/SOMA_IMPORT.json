@@ -1,0 +1,11 @@
+{
+  "skillId": "19-forensic-genomics-mtdna-haplogroup",
+  "catalogNumber": "SOMA-SK-0969",
+  "sourceId": "19-forensic-genomics-mtdna-haplogroup",
+  "sourcePackage": "19 法医基因组学",
+  "group": "法医基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "19 法医基因组学",
+  "sourceHash": "406698985d7c98ddc8040befc398bc56e3c71cfba7b7de8d6ebbafb0b71df237"
+}

@@ -1,0 +1,11 @@
+{
+  "skillId": "14-cancer-genomics-intratumor-heterogeneity",
+  "catalogNumber": "SOMA-SK-0810",
+  "sourceId": "14-cancer-genomics-intratumor-heterogeneity",
+  "sourcePackage": "14 肿瘤基因组学",
+  "group": "肿瘤基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "14 肿瘤基因组学",
+  "sourceHash": "7fe0457706cb901982117ee0b3951112afd36b1c419984796568dab45594b294"
+}

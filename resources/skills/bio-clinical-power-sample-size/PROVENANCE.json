@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "slug": "bio-clinical-power-sample-size",
+  "upstreamRepo": "GPTomics/bioSkills",
+  "upstreamRepoUrl": "https://github.com/GPTomics/bioSkills",
+  "upstreamCommit": "d91ed3d563019e649dc854c56ccd62551359488a",
+  "sourcePath": "bioSkills-d91ed3d563019e649dc854c56ccd62551359488a/clinical-biostatistics/power-and-sample-size",
+  "license": "MIT",
+  "sourceLicenseDeclared": "",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": true,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T00:00:00.000Z",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "bio-clinical-biostatistics-power-sample-size",
+    "descriptionSha256": "d5d0cf46c5a25974625e36135fca46222e9c1ad6e125ad034e644300db2ecf7c",
+    "descriptionLength": 461
+  },
+  "dependencies": {
+    "files": [],
+    "requirements": [],
+    "pythonImports": [
+      "numpy",
+      "scipy",
+      "statsmodels"
+    ]
+  },
+  "sourceArchive": {
+    "url": "https://codeload.github.com/GPTomics/bioSkills/zip/d91ed3d563019e649dc854c56ccd62551359488a",
+    "sha256": "e5bd378770f3738c12260a286a3474bd97c41e4dfab0790eee21631e7818016f",
+    "bytes": 7944515,
+    "repositoryLicenseFile": {
+      "path": "LICENSE",
+      "sha256": "b6438355ac356d6b2dad8a3a0fafa76d5b8d371ee5fb457d97811132899b986f",
+      "bytes": 1065
+    }
+  },
+  "g9": {
+    "focusGroup": "临床统计与试验",
+    "curation": "high-value medical/life-science workflow; writing, presentation, job-search, fake-data and generic-assistant skills excluded",
+    "fileCounts": {
+      "python": 1,
+      "r": 0,
+      "shell": 0
+    },
+    "totalBytes": 47568
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "ceb6a0dc743ab9bb7c1bf9b080097cd1453736af025ceaa02f630ba5749abde5",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "ceb6a0dc743ab9bb7c1bf9b080097cd1453736af025ceaa02f630ba5749abde5",
+        "bytes": 32258
+      }
+    ]
+  },
+  "verification": {
+    "asOf": "2026-11-14",
+    "level": "workflow-verified",
+    "evidenceKind": "windows-real-workflow",
+    "workflowPassed": true,
+    "pythonFileCount": 1,
+    "compileFailureCount": 0,
+    "helpStatus": "not-required-for-workflow",
+    "checksPassed": 11,
+    "checksFailed": 0,
+    "environment": "Windows 10.0.22631; Python 3.10.11; statsmodels 0.14.6; scipy 1.15.3",
+    "evidencePath": "docs/evidence/G9_SKILL_WORKFLOW_20261022.md",
+    "machineReadableEvidencePath": "resources/skill-audit-evidence/workflows/2026-11-14/g9-skill-workflows.json",
+    "workflowSmoke": "python scripts/verify-g9-skill-workflows.py",
+    "note": "Deterministic clinical-trial design scenarios executed and independently checked. This verifies computation, not a clinical finding or regulatory validation."
+  },
+  "somaPatches": [
+    {
+      "date": "2026-10-22",
+      "file": "examples/power_sample_size.py",
+      "reason": "The functions accepted alpha/power but hard-coded critical values, producing incorrect sample sizes. Critical values now derive from the declared alpha and power."
+    }
+  ]
+}

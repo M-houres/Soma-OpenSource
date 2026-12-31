@@ -1,0 +1,11 @@
+{
+  "skillId": "scientific-database-access",
+  "catalogNumber": "SOMA-SK-1020",
+  "sourceId": "scientific-database-access",
+  "sourcePackage": "00 通用科研与数据服务",
+  "group": "文献与证据综合",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "00 通用科研与数据服务",
+  "sourceHash": "d14aeeafc2a214844aa817ad47cd6dd43685d1cc1133c5ea5130487b718aac15"
+}

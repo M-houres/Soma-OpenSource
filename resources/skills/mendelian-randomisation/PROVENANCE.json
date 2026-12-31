@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "slug": "mendelian-randomisation",
+  "upstreamRepo": "aipoch/skills",
+  "upstreamRepoUrl": "https://github.com/aipoch/skills",
+  "upstreamCommit": "686e09dfdb45d9fa1a08664f06bb93769b3c9d91",
+  "sourcePath": "medical-research-skills-686e09dfdb45d9fa1a08664f06bb93769b3c9d91/scientific-skills/Data Analysis/mendelian-randomisation",
+  "license": "MIT",
+  "sourceLicenseDeclared": "MIT",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T00:00:00Z",
+  "runtimeClass": "native-windows-service",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "mendelian-randomisation",
+    "descriptionSha256": "debf8b346efdb2cdc8c1d4530cc5708ff2d99963b8df5d6cfa63f2c1b04c7de4",
+    "descriptionLength": 2
+  },
+  "dependencies": {
+    "files": [],
+    "requirements": [],
+    "pythonImports": [
+      "__future__",
+      "matplotlib",
+      "numpy",
+      "scipy"
+    ]
+  },
+  "sourceArchive": {
+    "url": "https://codeload.github.com/aipoch/skills/zip/686e09dfdb45d9fa1a08664f06bb93769b3c9d91",
+    "sha256": "847db735adb10b05a16fdfd9490dbd2e0216621ba8616b1ce6569095707c21f5",
+    "bytes": 296229686,
+    "repositoryLicenseFile": {
+      "path": "LICENSE",
+      "sha256": "92cd32f3b4857f97a3ad6bf276c42dea2e93fd2bb714b08d75a558c9f215f596",
+      "bytes": 1063
+    }
+  },
+  "g9": {
+    "focusGroup": "精准医学",
+    "curation": "high-value medical/life-science workflow; writing, presentation, job-search, fake-data and generic-assistant skills excluded",
+    "fileCounts": {
+      "python": 2,
+      "r": 0,
+      "shell": 0
+    },
+    "totalBytes": 52111
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "49a3f654dd099a0c48da73a3049968f45e3e02e5c371a90c5a91e48add282c33",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "49a3f654dd099a0c48da73a3049968f45e3e02e5c371a90c5a91e48add282c33",
+        "bytes": 12437
+      }
+    ]
+  },
+  "verification": {
+    "recordedAt": "2026-10-22T00:00:00Z",
+    "workflowPassed": false,
+    "executionStatus": "syntax-ok",
+    "python": {
+      "fileCount": 2,
+      "runtimeAvailable": true,
+      "smokeStatus": "syntax-ok",
+      "reportedSmokeStatus": "syntax-ok",
+      "helpStatus": "help-ok",
+      "evidenceKind": "cli-help-only"
+    },
+    "r": {
+      "fileCount": 0,
+      "runtimeAvailable": false,
+      "executed": false,
+      "note": null
+    },
+    "shell": {
+      "fileCount": 0,
+      "executed": false
+    },
+    "note": "A successful help or syntax check is not a passed scientific workflow."
+  },
+  "somaAudit": {
+    "upstreamEvalReportDisposition": "moved-to-audit-evidence",
+    "reason": "Upstream report claimed Production Ready/deployable=true while PROVENANCE.workflowPassed=false",
+    "movedTo": "resources/skill-audit-evidence/upstream-eval-reports/mendelian-randomisation/eval_report_mendelian-randomisation_result.json",
+    "movedAt": "2026-10-22"
+  }
+}

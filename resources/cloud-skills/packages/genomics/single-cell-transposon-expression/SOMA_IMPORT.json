@@ -1,0 +1,12 @@
+{
+  "skillId": "single-cell-transposon-expression",
+  "catalogNumber": "SOMA-SK-0179",
+  "sourceId": "single-cell-transposon-expression",
+  "legacyId": "codar-single-cell-virtual-cell-skill-1e2432ed20a2",
+  "sourcePackage": "05 单细胞与虚拟细胞",
+  "group": "基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "05 单细胞与虚拟细胞",
+  "sourceHash": "ce7b9067cb975d324b2da502a46183d12adea5cd20d09f4cc3a96b93c9f9d6c8"
+}

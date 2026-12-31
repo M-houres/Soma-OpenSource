@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-crisprseq",
+  "catalogNumber": "SOMA-SK-0700",
+  "sourceId": "nfcore-crisprseq",
+  "sourcePackage": "26 合成生物学",
+  "group": "合成生物学与基因编辑",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "26 合成生物学",
+  "sourceHash": "da26599109de0b1d359f46c082d0ef6e0c67a593dd3045bdfd468fe8a0e3d0f6"
+}

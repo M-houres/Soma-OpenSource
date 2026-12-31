@@ -1,0 +1,11 @@
+{
+  "skillId": "08-metabolomics-untargeted-metabolomics",
+  "catalogNumber": "SOMA-SK-0568",
+  "sourceId": "08-metabolomics-untargeted-metabolomics",
+  "sourcePackage": "08 代谢组学",
+  "group": "代谢组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "08 代谢组学",
+  "sourceHash": "515bd9e7c97118939d6bdac86a9f284a02b66c15673b20e8645b24e9a9de5a0b"
+}

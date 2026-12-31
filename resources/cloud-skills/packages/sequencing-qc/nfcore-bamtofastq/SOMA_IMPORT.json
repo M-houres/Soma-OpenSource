@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-bamtofastq",
+  "catalogNumber": "SOMA-SK-0145",
+  "sourceId": "nfcore-bamtofastq",
+  "sourcePackage": "01 基因组学",
+  "group": "测序质控",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "01 基因组学",
+  "sourceHash": "7b3b3d41915e217881ac82fa8c5b62af45bdc50f4049b3d204740676c15a9958"
+}

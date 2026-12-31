@@ -1,0 +1,12 @@
+{
+  "skillId": "metabolomics-differential-statistics",
+  "catalogNumber": "SOMA-SK-0589",
+  "sourceId": "metabolomics-differential-statistics",
+  "legacyId": "codar-metabolomics-skill-b6b79833d938",
+  "sourcePackage": "08 代谢组学",
+  "group": "代谢组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "08 代谢组学",
+  "sourceHash": "c4bd00abd709b0c2427b7f1a52f7786d3842b708dc6ec01fd2a3af3b6526d68e"
+}

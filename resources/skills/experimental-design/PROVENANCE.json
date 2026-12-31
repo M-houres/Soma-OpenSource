@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "experimental-design",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/experimental-design",
+  "license": "MIT",
+  "sourceLicenseDeclared": "MIT license",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "experimental-design",
+    "descriptionSha256": "bee009f25ec605aed61c218772eb03913be6581df928ec0f4295be51e9169721",
+    "descriptionLength": 1014
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "b0f3ceb3fee341bf8cfea8f6d4fcbaed591e0d38cd7d7085461e3a7d22e1f889",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "b0f3ceb3fee341bf8cfea8f6d4fcbaed591e0d38cd7d7085461e3a7d22e1f889",
+        "bytes": 17085
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false
+}

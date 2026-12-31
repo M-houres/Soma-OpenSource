@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-neutronstar",
+  "catalogNumber": "SOMA-SK-0168",
+  "sourceId": "nfcore-neutronstar",
+  "sourcePackage": "01 基因组学",
+  "group": "基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "01 基因组学",
+  "sourceHash": "ec9de04ffe61316b2daa4b61b4d57fe5532a2b057c95bc3db82eaf9e392eb562"
+}

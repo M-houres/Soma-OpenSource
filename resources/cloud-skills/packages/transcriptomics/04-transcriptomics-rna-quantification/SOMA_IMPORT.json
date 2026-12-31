@@ -1,0 +1,11 @@
+{
+  "skillId": "04-transcriptomics-rna-quantification",
+  "catalogNumber": "SOMA-SK-0358",
+  "sourceId": "04-transcriptomics-rna-quantification",
+  "sourcePackage": "04 转录组学",
+  "group": "转录组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "04 转录组学",
+  "sourceHash": "0e8e803c1bd67f84636029013505218e4909c23432f189db5066b45c53e0fe67"
+}

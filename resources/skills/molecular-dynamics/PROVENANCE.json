@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "molecular-dynamics",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/molecular-dynamics",
+  "license": "MIT",
+  "sourceLicenseDeclared": "MIT",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "native-windows-gpu",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "molecular-dynamics",
+    "descriptionSha256": "5878cf58e362b447bd15d0c9a6be62c1ddcf194e18be6319191698d874ac22aa",
+    "descriptionLength": 312
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "f5ed013ea9a220fc0fa18d05064fa3b99375828a0896025ac47377803aa750a0",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "f5ed013ea9a220fc0fa18d05064fa3b99375828a0896025ac47377803aa750a0",
+        "bytes": 19916
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false
+}

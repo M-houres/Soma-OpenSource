@@ -1,0 +1,11 @@
+{
+  "skillId": "15-liquid-biopsy-exosome-rna-analysis",
+  "catalogNumber": "SOMA-SK-0953",
+  "sourceId": "15-liquid-biopsy-exosome-rna-analysis",
+  "sourcePackage": "15 液体活检",
+  "group": "液体活检",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "15 液体活检",
+  "sourceHash": "7c8609f6f6c975d68657b8a293fe5c48522ecf928239369650ba185f18883861"
+}

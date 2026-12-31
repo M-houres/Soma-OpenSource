@@ -1,0 +1,11 @@
+{
+  "skillId": "02-population-genetics-rare-variant-analysis",
+  "catalogNumber": "SOMA-SK-0242",
+  "sourceId": "02-population-genetics-rare-variant-analysis",
+  "sourcePackage": "02 群体遗传学",
+  "group": "群体遗传学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "02 群体遗传学",
+  "sourceHash": "92e8ad03dad4fc462bbf0b311a7c33986fbb9795b920fe5aa8e676b4bc9338fc"
+}

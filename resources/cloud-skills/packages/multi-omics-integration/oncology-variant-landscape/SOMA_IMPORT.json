@@ -1,0 +1,12 @@
+{
+  "skillId": "oncology-variant-landscape",
+  "catalogNumber": "SOMA-SK-0819",
+  "sourceId": "oncology-variant-landscape",
+  "legacyId": "codar-cancer-genomics-skill-f5f1feb94f8a",
+  "sourcePackage": "14 肿瘤基因组学",
+  "group": "多组学整合",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "14 肿瘤基因组学",
+  "sourceHash": "ae9d7eeefc8ffddd5e201d7fd1983115168dacd4fff6008c4876d4e6b7f96a86"
+}

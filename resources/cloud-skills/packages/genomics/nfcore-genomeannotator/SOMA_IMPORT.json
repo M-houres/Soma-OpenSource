@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-genomeannotator",
+  "catalogNumber": "SOMA-SK-0178",
+  "sourceId": "nfcore-genomeannotator",
+  "sourcePackage": "01 基因组学",
+  "group": "基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "01 基因组学",
+  "sourceHash": "e6967e9eebd38f136af0823c0939090bbaf4fecc56d12ef921461a52269bcf36"
+}

@@ -1,0 +1,11 @@
+{
+  "skillId": "fine-mapping-scaffold-replace",
+  "catalogNumber": "SOMA-SK-0262",
+  "sourceId": "fine-mapping-scaffold-replace",
+  "sourcePackage": "02 群体遗传学",
+  "group": "群体遗传学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "02 群体遗传学",
+  "sourceHash": "4b98d026ddd9d1a3c4edcec4e6f998d35518e88f3f6458eb8ddab8cdba9fe2aa"
+}

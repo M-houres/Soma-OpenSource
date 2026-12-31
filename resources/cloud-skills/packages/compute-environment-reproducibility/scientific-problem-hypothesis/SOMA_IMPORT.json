@@ -1,0 +1,11 @@
+{
+  "skillId": "scientific-problem-hypothesis",
+  "catalogNumber": "SOMA-SK-0014",
+  "sourceId": "scientific-problem-hypothesis",
+  "sourcePackage": "00 通用科研与数据服务",
+  "group": "计算环境与可复现",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "00 通用科研与数据服务",
+  "sourceHash": "fdc58ce133b56a72ed7dc36412f48f1747ce20e8f9abddff5dd2a2415363467b"
+}

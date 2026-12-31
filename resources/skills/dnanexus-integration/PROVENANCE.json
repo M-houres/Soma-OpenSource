@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "dnanexus-integration",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/dnanexus-integration",
+  "license": "MIT",
+  "sourceLicenseDeclared": "MIT",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "external-compute",
+  "windowsNativeAvailable": "conditional",
+  "sourceMetadata": {
+    "name": "dnanexus-integration",
+    "descriptionSha256": "5658990772123b8d2ace64c7aa00bb79b5dd5ad7ec317ad89bb329fd5ee35a7a",
+    "descriptionLength": 265
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "b1fe51102863a9abeef8e2ab0b406995ce384b501196be1be48b438f622b5c39",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "b1fe51102863a9abeef8e2ab0b406995ce384b501196be1be48b438f622b5c39",
+        "bytes": 13199
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": true
+}

@@ -1,0 +1,12 @@
+{
+  "skillId": "structure-protein-interface",
+  "catalogNumber": "SOMA-SK-0608",
+  "sourceId": "structure-protein-interface",
+  "legacyId": "codar-structural-biology-skill-ae07cbb61d9c",
+  "sourcePackage": "12 结构生物学",
+  "group": "结构生物学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "12 结构生物学",
+  "sourceHash": "e0415dc7f3d849572278e830a27eaf73104941af0558433158e98b2aecccac3d"
+}

@@ -1,0 +1,12 @@
+{
+  "skillId": "oncology-cnv-drivers",
+  "catalogNumber": "SOMA-SK-0811",
+  "sourceId": "oncology-cnv-drivers",
+  "legacyId": "codar-cancer-genomics-skill-0f1a67cb337a",
+  "sourcePackage": "14 肿瘤基因组学",
+  "group": "肿瘤基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "14 肿瘤基因组学",
+  "sourceHash": "fd183c67e0cd6614c52d73680b879f8fd021081291406d684621b5e4baf2d873"
+}

@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "clinical-reports",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/clinical-reports",
+  "license": "MIT",
+  "sourceLicenseDeclared": "MIT",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "clinical-reports",
+    "descriptionSha256": "537b1f08220061e0aba2ad9c30bef8a4ae21e3cd6701ddeb79ebe0743162cf1a",
+    "descriptionLength": 289
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "17fb01fe0da5b1d5dc4ffcffbfdf72f744cb5a9dbd3a1493218b82a71054891e",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "17fb01fe0da5b1d5dc4ffcffbfdf72f744cb5a9dbd3a1493218b82a71054891e",
+        "bytes": 16618
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false
+}

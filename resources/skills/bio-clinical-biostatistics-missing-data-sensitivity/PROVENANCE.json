@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "slug": "bio-clinical-biostatistics-missing-data-sensitivity",
+  "upstreamRepo": "GPTomics/bioSkills",
+  "upstreamRepoUrl": "https://github.com/GPTomics/bioSkills",
+  "upstreamCommit": "d91ed3d563019e649dc854c56ccd62551359488a",
+  "sourcePath": "bioSkills-d91ed3d563019e649dc854c56ccd62551359488a/clinical-biostatistics/missing-data-sensitivity",
+  "license": "MIT",
+  "sourceLicenseDeclared": "",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": true,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T00:00:00.000Z",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "bio-clinical-biostatistics-missing-data",
+    "descriptionSha256": "468f9e7a7518207e788536f29bb915da3b862ee9331b525e1506be5932e623d0",
+    "descriptionLength": 493
+  },
+  "dependencies": {
+    "files": [],
+    "requirements": [],
+    "pythonImports": [
+      "numpy",
+      "pandas",
+      "sklearn",
+      "statsmodels"
+    ]
+  },
+  "sourceArchive": {
+    "url": "https://codeload.github.com/GPTomics/bioSkills/zip/d91ed3d563019e649dc854c56ccd62551359488a",
+    "sha256": "e5bd378770f3738c12260a286a3474bd97c41e4dfab0790eee21631e7818016f",
+    "bytes": 7944515,
+    "repositoryLicenseFile": {
+      "path": "LICENSE",
+      "sha256": "b6438355ac356d6b2dad8a3a0fafa76d5b8d371ee5fb457d97811132899b986f",
+      "bytes": 1065
+    }
+  },
+  "g9": {
+    "focusGroup": "临床试验",
+    "curation": "high-value medical/life-science workflow; writing, presentation, job-search, fake-data and generic-assistant skills excluded",
+    "fileCounts": {
+      "python": 1,
+      "r": 0,
+      "shell": 0
+    },
+    "totalBytes": 51539
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "68d5a22088c015518028b6891c097a8013c9423d4302ede81557d7f5b8a6e805",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "68d5a22088c015518028b6891c097a8013c9423d4302ede81557d7f5b8a6e805",
+        "bytes": 34031
+      }
+    ]
+  }
+}

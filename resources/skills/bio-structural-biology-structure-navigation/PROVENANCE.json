@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "slug": "bio-structural-biology-structure-navigation",
+  "upstreamRepo": "GPTomics/bioSkills",
+  "upstreamRepoUrl": "https://github.com/GPTomics/bioSkills",
+  "upstreamCommit": "d91ed3d563019e649dc854c56ccd62551359488a",
+  "sourcePath": "bioSkills-d91ed3d563019e649dc854c56ccd62551359488a/structural-biology/structure-navigation",
+  "license": "MIT",
+  "sourceLicenseDeclared": "",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": true,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T00:00:00.000Z",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "bio-structural-biology-structure-navigation",
+    "descriptionSha256": "0e2d407af9b4305518a60e111a2ec20ef294e5376b8dc846b9a02bf8d3595345",
+    "descriptionLength": 592
+  },
+  "dependencies": {
+    "files": [],
+    "requirements": [],
+    "pythonImports": [
+      "Bio"
+    ]
+  },
+  "sourceArchive": {
+    "url": "https://codeload.github.com/GPTomics/bioSkills/zip/d91ed3d563019e649dc854c56ccd62551359488a",
+    "sha256": "e5bd378770f3738c12260a286a3474bd97c41e4dfab0790eee21631e7818016f",
+    "bytes": 7944515,
+    "repositoryLicenseFile": {
+      "path": "LICENSE",
+      "sha256": "b6438355ac356d6b2dad8a3a0fafa76d5b8d371ee5fb457d97811132899b986f",
+      "bytes": 1065
+    }
+  },
+  "g9": {
+    "focusGroup": "结构生物学与药物设计",
+    "curation": "high-value medical/life-science workflow; writing, presentation, job-search, fake-data and generic-assistant skills excluded",
+    "fileCounts": {
+      "python": 4,
+      "r": 0,
+      "shell": 0
+    },
+    "totalBytes": 22575
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "59dbb4db4730aae03f5aa430435d51a50af08c11158a0343c5b67388ab3a53d7",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "59dbb4db4730aae03f5aa430435d51a50af08c11158a0343c5b67388ab3a53d7",
+        "bytes": 15296
+      }
+    ]
+  },
+  "verification": {
+    "asOf": "2026-10-22",
+    "level": "syntax-ok",
+    "evidenceKind": "static-syntax-check",
+    "workflowPassed": false,
+    "pythonFileCount": 1,
+    "compileFailureCount": 0,
+    "helpStatus": "not-run",
+    "note": "Static import, Python syntax and CLI help smoke only; end-to-end scientific workflow execution was not verified."
+  }
+}

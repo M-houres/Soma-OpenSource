@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "liteparse",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/liteparse",
+  "license": "Apache-2.0",
+  "sourceLicenseDeclared": "Apache-2.0",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "liteparse",
+    "descriptionSha256": "b4f1147086ca65ae9d4d5a881d5b77e340fbf64e6f6126e187e8c5e3bffe4e30",
+    "descriptionLength": 422
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "917710ea6724938a5f9c9f88295c15089860f57f45f4ae8713366ee0bef1f0d3",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "917710ea6724938a5f9c9f88295c15089860f57f45f4ae8713366ee0bef1f0d3",
+        "bytes": 13164
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false
+}

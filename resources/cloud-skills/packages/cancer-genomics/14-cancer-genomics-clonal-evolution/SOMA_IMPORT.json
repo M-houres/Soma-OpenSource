@@ -1,0 +1,11 @@
+{
+  "skillId": "14-cancer-genomics-clonal-evolution",
+  "catalogNumber": "SOMA-SK-0812",
+  "sourceId": "14-cancer-genomics-clonal-evolution",
+  "sourcePackage": "14 肿瘤基因组学",
+  "group": "肿瘤基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "14 肿瘤基因组学",
+  "sourceHash": "1b9df11b19ca5ceb80db2b69aacd553c1a0bd68d4561eae977a6f46c1729de89"
+}

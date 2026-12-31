@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "slug": "chai1",
+  "provenanceKind": "bundled-inherited",
+  "upstreamRepo": "M-houres/Soma",
+  "upstreamRepoUrl": "https://github.com/M-houres/Soma",
+  "upstreamCommit": "36c92688066f695cc4b17a0e4b3934c25674fd14",
+  "sourcePath": "bundled/chai1",
+  "license": "Apache-2.0",
+  "sourceLicenseDeclared": "Apache-2.0",
+  "rootRepositoryLicense": null,
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T09:40:00+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "chai1",
+    "descriptionSha256": "1e059c1c8a9d28e0c6e513d2fd814ae08329ce523c530d1c8a9728d941dcb7a8",
+    "descriptionLength": 32
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "e815f790c5f976a523c82a882302a67c106ae7173f670d17e34de1cf9bbe25db",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "e815f790c5f976a523c82a882302a67c106ae7173f670d17e34de1cf9bbe25db",
+        "bytes": 5379
+      }
+    ]
+  },
+  "verification": {
+    "asOf": "2026-10-22",
+    "level": "reference-only",
+    "evidenceKind": "bundled-inherited",
+    "workflowPassed": false,
+    "note": "Inherited from the Soma/Open-Science bundled skill set. No upstream commit binding or end-to-end workflow was recorded in this workspace."
+  },
+  "originalUpstreamRepo": "aipoch/open-science",
+  "upstreamKind": "soma-bundled"
+}

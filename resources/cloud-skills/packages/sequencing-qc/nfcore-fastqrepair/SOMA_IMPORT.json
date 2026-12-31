@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-fastqrepair",
+  "catalogNumber": "SOMA-SK-0147",
+  "sourceId": "nfcore-fastqrepair",
+  "sourcePackage": "01 基因组学",
+  "group": "测序质控",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "01 基因组学",
+  "sourceHash": "14469410381caba4d257821db2b3fadb6e412586d18aa67f256934d399883ea4"
+}

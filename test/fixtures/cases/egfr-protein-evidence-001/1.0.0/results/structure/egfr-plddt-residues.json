@@ -1,0 +1,8476 @@
+{
+  "schemaVersion": 1,
+  "caseId": "egfr-protein-evidence-001",
+  "residues": [
+    {
+      "position": 1,
+      "residue_name": "MET",
+      "amino_acid": "M",
+      "plddt": 39.94,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 2,
+      "residue_name": "ARG",
+      "amino_acid": "R",
+      "plddt": 38.81,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 3,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 48.25,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 4,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 42.94,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 5,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 41.34,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 6,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 49.47,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 7,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 48.5,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 8,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 46.78,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 9,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 49.91,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 10,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 51.81,
+      "confidence_band": "low"
+    },
+    {
+      "position": 11,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 50.09,
+      "confidence_band": "low"
+    },
+    {
+      "position": 12,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 52.34,
+      "confidence_band": "low"
+    },
+    {
+      "position": 13,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 51.25,
+      "confidence_band": "low"
+    },
+    {
+      "position": 14,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 51.88,
+      "confidence_band": "low"
+    },
+    {
+      "position": 15,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 52.34,
+      "confidence_band": "low"
+    },
+    {
+      "position": 16,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 47.47,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 17,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 48.75,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 18,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 44.38,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 19,
+      "residue_name": "CYS",
+      "amino_acid": "C",
+      "plddt": 36.91,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 20,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 37.09,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 21,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 33.31,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 22,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 32.91,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 23,
+      "residue_name": "ARG",
+      "amino_acid": "R",
+      "plddt": 31.64,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 24,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 32.12,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 25,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 45.75,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 26,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 50.81,
+      "confidence_band": "low"
+    },
+    {
+      "position": 27,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 69.94,
+      "confidence_band": "low"
+    },
+    {
+      "position": 28,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 81.94,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 29,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 86.25,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 30,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 84.31,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 31,
+      "residue_name": "CYS",
+      "amino_acid": "C",
+      "plddt": 85.44,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 32,
+      "residue_name": "GLN",
+      "amino_acid": "Q",
+      "plddt": 76.06,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 33,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 83.19,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 34,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 80.75,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 35,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 85.12,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 36,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 80.06,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 37,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 88.38,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 38,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 89.12,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 39,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 74.75,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 40,
+      "residue_name": "GLN",
+      "amino_acid": "Q",
+      "plddt": 79.69,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 41,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 67.25,
+      "confidence_band": "low"
+    },
+    {
+      "position": 42,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 78.69,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 43,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 84.19,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 44,
+      "residue_name": "PHE",
+      "amino_acid": "F",
+      "plddt": 89.12,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 45,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 88.44,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 46,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 82.12,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 47,
+      "residue_name": "HIS",
+      "amino_acid": "H",
+      "plddt": 84,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 48,
+      "residue_name": "PHE",
+      "amino_acid": "F",
+      "plddt": 93.06,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 49,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 88.38,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 50,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 83.69,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 51,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 89.81,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 52,
+      "residue_name": "GLN",
+      "amino_acid": "Q",
+      "plddt": 92.12,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 53,
+      "residue_name": "ARG",
+      "amino_acid": "R",
+      "plddt": 85.94,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 54,
+      "residue_name": "MET",
+      "amino_acid": "M",
+      "plddt": 88.25,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 55,
+      "residue_name": "PHE",
+      "amino_acid": "F",
+      "plddt": 94.38,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 56,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 91.56,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 57,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 92.38,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 58,
+      "residue_name": "CYS",
+      "amino_acid": "C",
+      "plddt": 92.19,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 59,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 96,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 60,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 92,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 61,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 90.94,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 62,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 83.88,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 63,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 84.44,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 64,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 92.62,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 65,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 97.81,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 66,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 97.56,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 67,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 97.94,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 68,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 96.5,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 69,
+      "residue_name": "TYR",
+      "amino_acid": "Y",
+      "plddt": 95.62,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 70,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 96.69,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 71,
+      "residue_name": "GLN",
+      "amino_acid": "Q",
+      "plddt": 95.12,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 72,
+      "residue_name": "ARG",
+      "amino_acid": "R",
+      "plddt": 93.44,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 73,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 90.62,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 74,
+      "residue_name": "TYR",
+      "amino_acid": "Y",
+      "plddt": 94.12,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 75,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 95.31,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 76,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 97.31,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 77,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 96.25,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 78,
+      "residue_name": "PHE",
+      "amino_acid": "F",
+      "plddt": 95.94,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 79,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 98,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 80,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 97.12,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 81,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 97.06,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 82,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 97.94,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 83,
+      "residue_name": "GLN",
+      "amino_acid": "Q",
+      "plddt": 97.25,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 84,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 96.75,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 85,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 97,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 86,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 92.38,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 87,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 91.88,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 88,
+      "residue_name": "TYR",
+      "amino_acid": "Y",
+      "plddt": 97.62,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 89,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 98.56,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 90,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 98.38,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 91,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 98.5,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 92,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 97.62,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 93,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 96.62,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 94,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 97.44,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 95,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 96.44,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 96,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 96.69,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 97,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 94.75,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 98,
+      "residue_name": "ARG",
+      "amino_acid": "R",
+      "plddt": 96.69,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 99,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 98.12,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 100,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 97.56,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 101,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 98.12,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 102,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 97.25,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 103,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 97.5,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 104,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 98.12,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 105,
+      "residue_name": "GLN",
+      "amino_acid": "Q",
+      "plddt": 97.44,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 106,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 97.5,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 107,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 98.19,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 108,
+      "residue_name": "ARG",
+      "amino_acid": "R",
+      "plddt": 96.12,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 109,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 94.44,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 110,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 86.88,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 111,
+      "residue_name": "MET",
+      "amino_acid": "M",
+      "plddt": 84.5,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 112,
+      "residue_name": "TYR",
+      "amino_acid": "Y",
+      "plddt": 93.25,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 113,
+      "residue_name": "TYR",
+      "amino_acid": "Y",
+      "plddt": 91.81,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 114,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 89.25,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 115,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 87.25,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 116,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 93.31,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 117,
+      "residue_name": "TYR",
+      "amino_acid": "Y",
+      "plddt": 96.5,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 118,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 97.56,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 119,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 98.31,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 120,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 98.06,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 121,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 97.81,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 122,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 96.5,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 123,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 95.38,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 124,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 95.88,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 125,
+      "residue_name": "TYR",
+      "amino_acid": "Y",
+      "plddt": 93.25,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 126,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 90.38,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 127,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 89.69,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 128,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 88.75,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 129,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 88.25,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 130,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 90,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 131,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 92.81,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 132,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 95.31,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 133,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 93.56,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 134,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 94.81,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 135,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 97.06,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 136,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 96.94,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 137,
+      "residue_name": "MET",
+      "amino_acid": "M",
+      "plddt": 97.94,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 138,
+      "residue_name": "ARG",
+      "amino_acid": "R",
+      "plddt": 96.75,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 139,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 97.56,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 140,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 98,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 141,
+      "residue_name": "GLN",
+      "amino_acid": "Q",
+      "plddt": 97.06,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 142,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 97.44,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 143,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 97.69,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 144,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 94.44,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 145,
+      "residue_name": "HIS",
+      "amino_acid": "H",
+      "plddt": 95.25,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 146,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 94.19,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 147,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 96.44,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 148,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 97.38,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 149,
+      "residue_name": "ARG",
+      "amino_acid": "R",
+      "plddt": 97.06,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 150,
+      "residue_name": "PHE",
+      "amino_acid": "F",
+      "plddt": 96.38,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 151,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 94.44,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 152,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 92.19,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 153,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 92.69,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 154,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 91.38,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 155,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 92.38,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 156,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 94.12,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 157,
+      "residue_name": "CYS",
+      "amino_acid": "C",
+      "plddt": 93.25,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 158,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 93.88,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 159,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 94.19,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 160,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 91.81,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 161,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 94.19,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 162,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 96.88,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 163,
+      "residue_name": "GLN",
+      "amino_acid": "Q",
+      "plddt": 96.56,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 164,
+      "residue_name": "TRP",
+      "amino_acid": "W",
+      "plddt": 95.75,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 165,
+      "residue_name": "ARG",
+      "amino_acid": "R",
+      "plddt": 95.56,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 166,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 96.62,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 167,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 97.19,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 168,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 95.62,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 169,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 90.81,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 170,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 89.75,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 171,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 89.94,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 172,
+      "residue_name": "PHE",
+      "amino_acid": "F",
+      "plddt": 92.5,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 173,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 90.38,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 174,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 89.19,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 175,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 89.12,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 176,
+      "residue_name": "MET",
+      "amino_acid": "M",
+      "plddt": 90.44,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 177,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 87.81,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 178,
+      "residue_name": "MET",
+      "amino_acid": "M",
+      "plddt": 86.12,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 179,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 84.62,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 180,
+      "residue_name": "PHE",
+      "amino_acid": "F",
+      "plddt": 80.19,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 181,
+      "residue_name": "GLN",
+      "amino_acid": "Q",
+      "plddt": 69.19,
+      "confidence_band": "low"
+    },
+    {
+      "position": 182,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 64.62,
+      "confidence_band": "low"
+    },
+    {
+      "position": 183,
+      "residue_name": "HIS",
+      "amino_acid": "H",
+      "plddt": 59.84,
+      "confidence_band": "low"
+    },
+    {
+      "position": 184,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 60.78,
+      "confidence_band": "low"
+    },
+    {
+      "position": 185,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 62.22,
+      "confidence_band": "low"
+    },
+    {
+      "position": 186,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 76.44,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 187,
+      "residue_name": "CYS",
+      "amino_acid": "C",
+      "plddt": 87.25,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 188,
+      "residue_name": "GLN",
+      "amino_acid": "Q",
+      "plddt": 90.31,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 189,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 92,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 190,
+      "residue_name": "CYS",
+      "amino_acid": "C",
+      "plddt": 94.12,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 191,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 96.19,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 192,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 95.31,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 193,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 96.06,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 194,
+      "residue_name": "CYS",
+      "amino_acid": "C",
+      "plddt": 95.94,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 195,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 94.12,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 196,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 94.44,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 197,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 94.5,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 198,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 96.81,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 199,
+      "residue_name": "CYS",
+      "amino_acid": "C",
+      "plddt": 97.31,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 200,
+      "residue_name": "TRP",
+      "amino_acid": "W",
+      "plddt": 96.88,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 201,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 93.81,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 202,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 92.62,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 203,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 93.12,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 204,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 95.62,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 205,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 95.5,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 206,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 96.56,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 207,
+      "residue_name": "CYS",
+      "amino_acid": "C",
+      "plddt": 97.56,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 208,
+      "residue_name": "GLN",
+      "amino_acid": "Q",
+      "plddt": 97.75,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 209,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 96.69,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 210,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 97.06,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 211,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 96.62,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 212,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 95.75,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 213,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 95.19,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 214,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 95.44,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 215,
+      "residue_name": "CYS",
+      "amino_acid": "C",
+      "plddt": 95.56,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 216,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 95.06,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 217,
+      "residue_name": "GLN",
+      "amino_acid": "Q",
+      "plddt": 91.81,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 218,
+      "residue_name": "GLN",
+      "amino_acid": "Q",
+      "plddt": 90.81,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 219,
+      "residue_name": "CYS",
+      "amino_acid": "C",
+      "plddt": 92.94,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 220,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 90.06,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 221,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 92,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 222,
+      "residue_name": "ARG",
+      "amino_acid": "R",
+      "plddt": 95.88,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 223,
+      "residue_name": "CYS",
+      "amino_acid": "C",
+      "plddt": 97.31,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 224,
+      "residue_name": "ARG",
+      "amino_acid": "R",
+      "plddt": 95.62,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 225,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 93.69,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 226,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 94.56,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 227,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 94.12,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 228,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 92.06,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 229,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 93.19,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 230,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 95.06,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 231,
+      "residue_name": "CYS",
+      "amino_acid": "C",
+      "plddt": 96.12,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 232,
+      "residue_name": "CYS",
+      "amino_acid": "C",
+      "plddt": 96.81,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 233,
+      "residue_name": "HIS",
+      "amino_acid": "H",
+      "plddt": 96.19,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 234,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 94.94,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 235,
+      "residue_name": "GLN",
+      "amino_acid": "Q",
+      "plddt": 95.75,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 236,
+      "residue_name": "CYS",
+      "amino_acid": "C",
+      "plddt": 96.38,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 237,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 94.06,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 238,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 94.25,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 239,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 95.44,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 240,
+      "residue_name": "CYS",
+      "amino_acid": "C",
+      "plddt": 96.62,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 241,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 95.81,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 242,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 93.81,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 243,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 94,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 244,
+      "residue_name": "ARG",
+      "amino_acid": "R",
+      "plddt": 94.31,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 245,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 93.12,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 246,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 94.5,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 247,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 95.62,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 248,
+      "residue_name": "CYS",
+      "amino_acid": "C",
+      "plddt": 95.75,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 249,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 94.25,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 250,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 93.5,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 251,
+      "residue_name": "CYS",
+      "amino_acid": "C",
+      "plddt": 95.44,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 252,
+      "residue_name": "ARG",
+      "amino_acid": "R",
+      "plddt": 94.62,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 253,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 92.06,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 254,
+      "residue_name": "PHE",
+      "amino_acid": "F",
+      "plddt": 92.75,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 255,
+      "residue_name": "ARG",
+      "amino_acid": "R",
+      "plddt": 93.38,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 256,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 93.19,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 257,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 89.88,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 258,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 90.12,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 259,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 93.94,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 260,
+      "residue_name": "CYS",
+      "amino_acid": "C",
+      "plddt": 94.88,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 261,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 92.69,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 262,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 90.62,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 263,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 89.88,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 264,
+      "residue_name": "CYS",
+      "amino_acid": "C",
+      "plddt": 91.5,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 265,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 91.5,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 266,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 90.19,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 267,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 89.81,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 268,
+      "residue_name": "MET",
+      "amino_acid": "M",
+      "plddt": 88.31,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 269,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 91,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 270,
+      "residue_name": "TYR",
+      "amino_acid": "Y",
+      "plddt": 90.12,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 271,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 91.62,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 272,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 88.31,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 273,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 88.62,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 274,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 90.56,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 275,
+      "residue_name": "TYR",
+      "amino_acid": "Y",
+      "plddt": 89.06,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 276,
+      "residue_name": "GLN",
+      "amino_acid": "Q",
+      "plddt": 89.62,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 277,
+      "residue_name": "MET",
+      "amino_acid": "M",
+      "plddt": 87.25,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 278,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 89.88,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 279,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 89.06,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 280,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 89.81,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 281,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 88.38,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 282,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 90.19,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 283,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 90.31,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 284,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 93.56,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 285,
+      "residue_name": "TYR",
+      "amino_acid": "Y",
+      "plddt": 91.75,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 286,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 91.75,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 287,
+      "residue_name": "PHE",
+      "amino_acid": "F",
+      "plddt": 87.62,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 288,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 84.38,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 289,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 88.56,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 290,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 90.88,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 291,
+      "residue_name": "CYS",
+      "amino_acid": "C",
+      "plddt": 93.38,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 292,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 90.75,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 293,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 90.88,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 294,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 88.94,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 295,
+      "residue_name": "CYS",
+      "amino_acid": "C",
+      "plddt": 85.19,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 296,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 78.19,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 297,
+      "residue_name": "ARG",
+      "amino_acid": "R",
+      "plddt": 73.62,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 298,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 69.62,
+      "confidence_band": "low"
+    },
+    {
+      "position": 299,
+      "residue_name": "TYR",
+      "amino_acid": "Y",
+      "plddt": 80.56,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 300,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 80.69,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 301,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 89.5,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 302,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 86.69,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 303,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 80.81,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 304,
+      "residue_name": "HIS",
+      "amino_acid": "H",
+      "plddt": 79.44,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 305,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 85.88,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 306,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 87.62,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 307,
+      "residue_name": "CYS",
+      "amino_acid": "C",
+      "plddt": 87.5,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 308,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 80.06,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 309,
+      "residue_name": "ARG",
+      "amino_acid": "R",
+      "plddt": 71.44,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 310,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 72.06,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 311,
+      "residue_name": "CYS",
+      "amino_acid": "C",
+      "plddt": 80.31,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 312,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 73.44,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 313,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 73.94,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 314,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 82.06,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 315,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 82.38,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 316,
+      "residue_name": "TYR",
+      "amino_acid": "Y",
+      "plddt": 81.5,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 317,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 83.31,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 318,
+      "residue_name": "MET",
+      "amino_acid": "M",
+      "plddt": 84.88,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 319,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 81.38,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 320,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 77.69,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 321,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 76.88,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 322,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 74.19,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 323,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 78.94,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 324,
+      "residue_name": "ARG",
+      "amino_acid": "R",
+      "plddt": 82.25,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 325,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 88.88,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 326,
+      "residue_name": "CYS",
+      "amino_acid": "C",
+      "plddt": 87.19,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 327,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 87.25,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 328,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 86.31,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 329,
+      "residue_name": "CYS",
+      "amino_acid": "C",
+      "plddt": 82.25,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 330,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 81.44,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 331,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 78.81,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 332,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 78.94,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 333,
+      "residue_name": "CYS",
+      "amino_acid": "C",
+      "plddt": 77.19,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 334,
+      "residue_name": "ARG",
+      "amino_acid": "R",
+      "plddt": 85.44,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 335,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 87.81,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 336,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 86.88,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 337,
+      "residue_name": "CYS",
+      "amino_acid": "C",
+      "plddt": 93,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 338,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 92.81,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 339,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 91.81,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 340,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 93.44,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 341,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 83.56,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 342,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 81.5,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 343,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 84.25,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 344,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 85.19,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 345,
+      "residue_name": "PHE",
+      "amino_acid": "F",
+      "plddt": 91.06,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 346,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 86.62,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 347,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 87.31,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 348,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 89.75,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 349,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 90.31,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 350,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 95.81,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 351,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 96.5,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 352,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 95.94,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 353,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 96.12,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 354,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 94.44,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 355,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 95.75,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 356,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 96.75,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 357,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 94.12,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 358,
+      "residue_name": "HIS",
+      "amino_acid": "H",
+      "plddt": 94.19,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 359,
+      "residue_name": "PHE",
+      "amino_acid": "F",
+      "plddt": 95.25,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 360,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 91.94,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 361,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 90.5,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 362,
+      "residue_name": "CYS",
+      "amino_acid": "C",
+      "plddt": 93.81,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 363,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 93.56,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 364,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 93.56,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 365,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 96.12,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 366,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 92.06,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 367,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 90.56,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 368,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 94.44,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 369,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 97.5,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 370,
+      "residue_name": "HIS",
+      "amino_acid": "H",
+      "plddt": 96.56,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 371,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 97.31,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 372,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 95.62,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 373,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 95.56,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 374,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 93.5,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 375,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 94.81,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 376,
+      "residue_name": "PHE",
+      "amino_acid": "F",
+      "plddt": 96.38,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 377,
+      "residue_name": "ARG",
+      "amino_acid": "R",
+      "plddt": 94.56,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 378,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 92.56,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 379,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 93.38,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 380,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 91.5,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 381,
+      "residue_name": "PHE",
+      "amino_acid": "F",
+      "plddt": 90.81,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 382,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 89,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 383,
+      "residue_name": "HIS",
+      "amino_acid": "H",
+      "plddt": 93,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 384,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 93.38,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 385,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 96.44,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 386,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 96.69,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 387,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 96.69,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 388,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 96.31,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 389,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 94.94,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 390,
+      "residue_name": "GLN",
+      "amino_acid": "Q",
+      "plddt": 94.62,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 391,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 96.38,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 392,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 97.12,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 393,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 96.06,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 394,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 96.44,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 395,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 97.62,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 396,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 96.44,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 397,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 94.88,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 398,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 96.88,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 399,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 95.94,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 400,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 95.69,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 401,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 96.81,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 402,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 90.38,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 403,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 90.88,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 404,
+      "residue_name": "PHE",
+      "amino_acid": "F",
+      "plddt": 94.75,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 405,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 97.88,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 406,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 97.19,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 407,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 97.81,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 408,
+      "residue_name": "GLN",
+      "amino_acid": "Q",
+      "plddt": 95.56,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 409,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 95.75,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 410,
+      "residue_name": "TRP",
+      "amino_acid": "W",
+      "plddt": 97.44,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 411,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 95.88,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 412,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 92.31,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 413,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 92.62,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 414,
+      "residue_name": "ARG",
+      "amino_acid": "R",
+      "plddt": 93.69,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 415,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 95,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 416,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 96,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 417,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 97.62,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 418,
+      "residue_name": "HIS",
+      "amino_acid": "H",
+      "plddt": 95.88,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 419,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 97.19,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 420,
+      "residue_name": "PHE",
+      "amino_acid": "F",
+      "plddt": 97.94,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 421,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 96.25,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 422,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 95.81,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 423,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 97.69,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 424,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 96.31,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 425,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 96.06,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 426,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 97,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 427,
+      "residue_name": "ARG",
+      "amino_acid": "R",
+      "plddt": 89.5,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 428,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 87.88,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 429,
+      "residue_name": "ARG",
+      "amino_acid": "R",
+      "plddt": 80.5,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 430,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 78.12,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 431,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 82.75,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 432,
+      "residue_name": "GLN",
+      "amino_acid": "Q",
+      "plddt": 72.44,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 433,
+      "residue_name": "HIS",
+      "amino_acid": "H",
+      "plddt": 75.06,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 434,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 68.12,
+      "confidence_band": "low"
+    },
+    {
+      "position": 435,
+      "residue_name": "GLN",
+      "amino_acid": "Q",
+      "plddt": 82.44,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 436,
+      "residue_name": "PHE",
+      "amino_acid": "F",
+      "plddt": 86.25,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 437,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 93.69,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 438,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 97.56,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 439,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 96.06,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 440,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 97.5,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 441,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 95.06,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 442,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 94.19,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 443,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 96.69,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 444,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 96.25,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 445,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 97.25,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 446,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 96.69,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 447,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 97.44,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 448,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 97.5,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 449,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 96.06,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 450,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 97.25,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 451,
+      "residue_name": "ARG",
+      "amino_acid": "R",
+      "plddt": 94.62,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 452,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 95.5,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 453,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 97.25,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 454,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 94.06,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 455,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 96.06,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 456,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 95.94,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 457,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 91.38,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 458,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 89.19,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 459,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 82.5,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 460,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 92.81,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 461,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 96.44,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 462,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 95.19,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 463,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 96.75,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 464,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 95.19,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 465,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 93.38,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 466,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 96.31,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 467,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 94.19,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 468,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 96.25,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 469,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 97.12,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 470,
+      "residue_name": "CYS",
+      "amino_acid": "C",
+      "plddt": 96.62,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 471,
+      "residue_name": "TYR",
+      "amino_acid": "Y",
+      "plddt": 96.94,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 472,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 95.25,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 473,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 93.56,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 474,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 95.31,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 475,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 96.06,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 476,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 95.25,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 477,
+      "residue_name": "TRP",
+      "amino_acid": "W",
+      "plddt": 95.44,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 478,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 93.44,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 479,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 93.25,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 480,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 94.19,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 481,
+      "residue_name": "PHE",
+      "amino_acid": "F",
+      "plddt": 95.69,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 482,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 83.06,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 483,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 77.94,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 484,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 77,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 485,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 81.12,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 486,
+      "residue_name": "GLN",
+      "amino_acid": "Q",
+      "plddt": 91.06,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 487,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 90.44,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 488,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 94.62,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 489,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 91.62,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 490,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 94.75,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 491,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 92.56,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 492,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 92.69,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 493,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 94.31,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 494,
+      "residue_name": "ARG",
+      "amino_acid": "R",
+      "plddt": 93.5,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 495,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 88.25,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 496,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 89.5,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 497,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 91.38,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 498,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 94.38,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 499,
+      "residue_name": "CYS",
+      "amino_acid": "C",
+      "plddt": 94.81,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 500,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 93.62,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 501,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 93.81,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 502,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 93.25,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 503,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 93.12,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 504,
+      "residue_name": "GLN",
+      "amino_acid": "Q",
+      "plddt": 94.75,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 505,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 95.38,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 506,
+      "residue_name": "CYS",
+      "amino_acid": "C",
+      "plddt": 96.56,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 507,
+      "residue_name": "HIS",
+      "amino_acid": "H",
+      "plddt": 97.06,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 508,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 96.69,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 509,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 97.38,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 510,
+      "residue_name": "CYS",
+      "amino_acid": "C",
+      "plddt": 96.75,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 511,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 95.5,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 512,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 95.06,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 513,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 94.25,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 514,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 95.19,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 515,
+      "residue_name": "CYS",
+      "amino_acid": "C",
+      "plddt": 97.12,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 516,
+      "residue_name": "TRP",
+      "amino_acid": "W",
+      "plddt": 97.25,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 517,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 96.56,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 518,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 95.69,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 519,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 96.25,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 520,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 96.69,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 521,
+      "residue_name": "ARG",
+      "amino_acid": "R",
+      "plddt": 95.88,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 522,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 96.56,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 523,
+      "residue_name": "CYS",
+      "amino_acid": "C",
+      "plddt": 96.31,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 524,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 94.56,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 525,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 94.19,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 526,
+      "residue_name": "CYS",
+      "amino_acid": "C",
+      "plddt": 95.31,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 527,
+      "residue_name": "ARG",
+      "amino_acid": "R",
+      "plddt": 93.94,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 528,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 92.88,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 529,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 95.25,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 530,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 95.44,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 531,
+      "residue_name": "ARG",
+      "amino_acid": "R",
+      "plddt": 94.31,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 532,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 90.5,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 533,
+      "residue_name": "ARG",
+      "amino_acid": "R",
+      "plddt": 89.88,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 534,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 95.06,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 535,
+      "residue_name": "CYS",
+      "amino_acid": "C",
+      "plddt": 96.75,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 536,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 96.44,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 537,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 94.31,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 538,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 94.62,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 539,
+      "residue_name": "CYS",
+      "amino_acid": "C",
+      "plddt": 95.25,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 540,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 95.81,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 541,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 94.88,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 542,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 94,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 543,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 91.44,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 544,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 89.31,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 545,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 89.19,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 546,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 94,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 547,
+      "residue_name": "ARG",
+      "amino_acid": "R",
+      "plddt": 95.94,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 548,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 97,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 549,
+      "residue_name": "PHE",
+      "amino_acid": "F",
+      "plddt": 96.44,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 550,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 95.69,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 551,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 93.5,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 552,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 91.81,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 553,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 93,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 554,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 94.62,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 555,
+      "residue_name": "CYS",
+      "amino_acid": "C",
+      "plddt": 96.38,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 556,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 95.81,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 557,
+      "residue_name": "GLN",
+      "amino_acid": "Q",
+      "plddt": 96.12,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 558,
+      "residue_name": "CYS",
+      "amino_acid": "C",
+      "plddt": 96.06,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 559,
+      "residue_name": "HIS",
+      "amino_acid": "H",
+      "plddt": 96.31,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 560,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 96.44,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 561,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 96.81,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 562,
+      "residue_name": "CYS",
+      "amino_acid": "C",
+      "plddt": 96.75,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 563,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 96,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 564,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 95.56,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 565,
+      "residue_name": "GLN",
+      "amino_acid": "Q",
+      "plddt": 94.69,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 566,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 90.69,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 567,
+      "residue_name": "MET",
+      "amino_acid": "M",
+      "plddt": 88.38,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 568,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 93.56,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 569,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 95.44,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 570,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 96.38,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 571,
+      "residue_name": "CYS",
+      "amino_acid": "C",
+      "plddt": 96.75,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 572,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 95.75,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 573,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 94.31,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 574,
+      "residue_name": "ARG",
+      "amino_acid": "R",
+      "plddt": 94.5,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 575,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 92.44,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 576,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 95.19,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 577,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 94.56,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 578,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 96.44,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 579,
+      "residue_name": "CYS",
+      "amino_acid": "C",
+      "plddt": 96.5,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 580,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 96.38,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 581,
+      "residue_name": "GLN",
+      "amino_acid": "Q",
+      "plddt": 95.31,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 582,
+      "residue_name": "CYS",
+      "amino_acid": "C",
+      "plddt": 96.62,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 583,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 95.81,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 584,
+      "residue_name": "HIS",
+      "amino_acid": "H",
+      "plddt": 96.5,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 585,
+      "residue_name": "TYR",
+      "amino_acid": "Y",
+      "plddt": 96.81,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 586,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 96.38,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 587,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 94.75,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 588,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 92.25,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 589,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 92.69,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 590,
+      "residue_name": "HIS",
+      "amino_acid": "H",
+      "plddt": 95,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 591,
+      "residue_name": "CYS",
+      "amino_acid": "C",
+      "plddt": 96.75,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 592,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 95.31,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 593,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 96.19,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 594,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 95.31,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 595,
+      "residue_name": "CYS",
+      "amino_acid": "C",
+      "plddt": 94.56,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 596,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 92.31,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 597,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 90.88,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 598,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 86.75,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 599,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 87.19,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 600,
+      "residue_name": "MET",
+      "amino_acid": "M",
+      "plddt": 84.44,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 601,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 85.5,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 602,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 84.75,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 603,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 81.38,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 604,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 75.94,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 605,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 83.31,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 606,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 87.19,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 607,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 90.88,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 608,
+      "residue_name": "TRP",
+      "amino_acid": "W",
+      "plddt": 92.69,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 609,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 94.25,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 610,
+      "residue_name": "TYR",
+      "amino_acid": "Y",
+      "plddt": 94.12,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 611,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 95.31,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 612,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 93.31,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 613,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 92.69,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 614,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 92.69,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 615,
+      "residue_name": "HIS",
+      "amino_acid": "H",
+      "plddt": 94.56,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 616,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 96.25,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 617,
+      "residue_name": "CYS",
+      "amino_acid": "C",
+      "plddt": 95.94,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 618,
+      "residue_name": "HIS",
+      "amino_acid": "H",
+      "plddt": 94.88,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 619,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 93.25,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 620,
+      "residue_name": "CYS",
+      "amino_acid": "C",
+      "plddt": 92.56,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 621,
+      "residue_name": "HIS",
+      "amino_acid": "H",
+      "plddt": 90.62,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 622,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 87.25,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 623,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 88.5,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 624,
+      "residue_name": "CYS",
+      "amino_acid": "C",
+      "plddt": 86.88,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 625,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 84.06,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 626,
+      "residue_name": "TYR",
+      "amino_acid": "Y",
+      "plddt": 84.81,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 627,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 88.12,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 628,
+      "residue_name": "CYS",
+      "amino_acid": "C",
+      "plddt": 91.12,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 629,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 90.5,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 630,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 88.81,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 631,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 90.06,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 632,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 87.5,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 633,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 85.75,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 634,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 82.75,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 635,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 81.06,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 636,
+      "residue_name": "CYS",
+      "amino_acid": "C",
+      "plddt": 80.94,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 637,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 68.69,
+      "confidence_band": "low"
+    },
+    {
+      "position": 638,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 54.84,
+      "confidence_band": "low"
+    },
+    {
+      "position": 639,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 47.25,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 640,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 42.06,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 641,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 38.94,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 642,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 32.31,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 643,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 37.66,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 644,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 35.25,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 645,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 36.75,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 646,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 38.66,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 647,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 44.69,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 648,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 49.34,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 649,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 44.56,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 650,
+      "residue_name": "MET",
+      "amino_acid": "M",
+      "plddt": 54.16,
+      "confidence_band": "low"
+    },
+    {
+      "position": 651,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 56.09,
+      "confidence_band": "low"
+    },
+    {
+      "position": 652,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 57.22,
+      "confidence_band": "low"
+    },
+    {
+      "position": 653,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 57.12,
+      "confidence_band": "low"
+    },
+    {
+      "position": 654,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 62.91,
+      "confidence_band": "low"
+    },
+    {
+      "position": 655,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 66.31,
+      "confidence_band": "low"
+    },
+    {
+      "position": 656,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 68.88,
+      "confidence_band": "low"
+    },
+    {
+      "position": 657,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 72.06,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 658,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 73.5,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 659,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 75.62,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 660,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 77.62,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 661,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 77.06,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 662,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 77.62,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 663,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 79.88,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 664,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 79.69,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 665,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 78.19,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 666,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 77.38,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 667,
+      "residue_name": "PHE",
+      "amino_acid": "F",
+      "plddt": 76.5,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 668,
+      "residue_name": "MET",
+      "amino_acid": "M",
+      "plddt": 76.06,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 669,
+      "residue_name": "ARG",
+      "amino_acid": "R",
+      "plddt": 74,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 670,
+      "residue_name": "ARG",
+      "amino_acid": "R",
+      "plddt": 72,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 671,
+      "residue_name": "ARG",
+      "amino_acid": "R",
+      "plddt": 70.19,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 672,
+      "residue_name": "HIS",
+      "amino_acid": "H",
+      "plddt": 69.19,
+      "confidence_band": "low"
+    },
+    {
+      "position": 673,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 65.62,
+      "confidence_band": "low"
+    },
+    {
+      "position": 674,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 65.56,
+      "confidence_band": "low"
+    },
+    {
+      "position": 675,
+      "residue_name": "ARG",
+      "amino_acid": "R",
+      "plddt": 59.41,
+      "confidence_band": "low"
+    },
+    {
+      "position": 676,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 59.88,
+      "confidence_band": "low"
+    },
+    {
+      "position": 677,
+      "residue_name": "ARG",
+      "amino_acid": "R",
+      "plddt": 59.28,
+      "confidence_band": "low"
+    },
+    {
+      "position": 678,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 55.97,
+      "confidence_band": "low"
+    },
+    {
+      "position": 679,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 52.38,
+      "confidence_band": "low"
+    },
+    {
+      "position": 680,
+      "residue_name": "ARG",
+      "amino_acid": "R",
+      "plddt": 52.25,
+      "confidence_band": "low"
+    },
+    {
+      "position": 681,
+      "residue_name": "ARG",
+      "amino_acid": "R",
+      "plddt": 52.41,
+      "confidence_band": "low"
+    },
+    {
+      "position": 682,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 48.38,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 683,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 46.44,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 684,
+      "residue_name": "GLN",
+      "amino_acid": "Q",
+      "plddt": 44.56,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 685,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 47.59,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 686,
+      "residue_name": "ARG",
+      "amino_acid": "R",
+      "plddt": 40.22,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 687,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 42.16,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 688,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 37.22,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 689,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 36.41,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 690,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 34.66,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 691,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 29.34,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 692,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 30.58,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 693,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 36.44,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 694,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 35.31,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 695,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 38.53,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 696,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 43.44,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 697,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 42.41,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 698,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 40.53,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 699,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 40.19,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 700,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 38.94,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 701,
+      "residue_name": "GLN",
+      "amino_acid": "Q",
+      "plddt": 42.03,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 702,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 41.75,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 703,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 56.72,
+      "confidence_band": "low"
+    },
+    {
+      "position": 704,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 64.69,
+      "confidence_band": "low"
+    },
+    {
+      "position": 705,
+      "residue_name": "ARG",
+      "amino_acid": "R",
+      "plddt": 75.12,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 706,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 80.19,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 707,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 81.31,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 708,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 81.75,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 709,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 81.31,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 710,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 82.88,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 711,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 82.94,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 712,
+      "residue_name": "PHE",
+      "amino_acid": "F",
+      "plddt": 82.31,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 713,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 85.19,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 714,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 88,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 715,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 85.5,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 716,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 86.69,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 717,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 85.94,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 718,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 79.69,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 719,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 73.31,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 720,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 72.31,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 721,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 64.19,
+      "confidence_band": "low"
+    },
+    {
+      "position": 722,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 57.78,
+      "confidence_band": "low"
+    },
+    {
+      "position": 723,
+      "residue_name": "PHE",
+      "amino_acid": "F",
+      "plddt": 62.38,
+      "confidence_band": "low"
+    },
+    {
+      "position": 724,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 72.69,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 725,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 82.56,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 726,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 86.25,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 727,
+      "residue_name": "TYR",
+      "amino_acid": "Y",
+      "plddt": 89.56,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 728,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 87,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 729,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 88.44,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 730,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 87.69,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 731,
+      "residue_name": "TRP",
+      "amino_acid": "W",
+      "plddt": 86.31,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 732,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 85.31,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 733,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 78.06,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 734,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 71.06,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 735,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 68.69,
+      "confidence_band": "low"
+    },
+    {
+      "position": 736,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 70.38,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 737,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 68,
+      "confidence_band": "low"
+    },
+    {
+      "position": 738,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 71.12,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 739,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 77,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 740,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 82.12,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 741,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 86.19,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 742,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 90.38,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 743,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 89.44,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 744,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 88.94,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 745,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 86.38,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 746,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 85.31,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 747,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 77.5,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 748,
+      "residue_name": "ARG",
+      "amino_acid": "R",
+      "plddt": 63.78,
+      "confidence_band": "low"
+    },
+    {
+      "position": 749,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 57.41,
+      "confidence_band": "low"
+    },
+    {
+      "position": 750,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 50.12,
+      "confidence_band": "low"
+    },
+    {
+      "position": 751,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 46.34,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 752,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 44.81,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 753,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 47.84,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 754,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 43.41,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 755,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 54.5,
+      "confidence_band": "low"
+    },
+    {
+      "position": 756,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 62.5,
+      "confidence_band": "low"
+    },
+    {
+      "position": 757,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 61.81,
+      "confidence_band": "low"
+    },
+    {
+      "position": 758,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 63.53,
+      "confidence_band": "low"
+    },
+    {
+      "position": 759,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 66.56,
+      "confidence_band": "low"
+    },
+    {
+      "position": 760,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 69,
+      "confidence_band": "low"
+    },
+    {
+      "position": 761,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 63.91,
+      "confidence_band": "low"
+    },
+    {
+      "position": 762,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 67.44,
+      "confidence_band": "low"
+    },
+    {
+      "position": 763,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 74.69,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 764,
+      "residue_name": "TYR",
+      "amino_acid": "Y",
+      "plddt": 73.12,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 765,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 71.44,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 766,
+      "residue_name": "MET",
+      "amino_acid": "M",
+      "plddt": 76.81,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 767,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 79.12,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 768,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 74.56,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 769,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 78.75,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 770,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 81.44,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 771,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 88.38,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 772,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 90.88,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 773,
+      "residue_name": "HIS",
+      "amino_acid": "H",
+      "plddt": 94.44,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 774,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 91.12,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 775,
+      "residue_name": "CYS",
+      "amino_acid": "C",
+      "plddt": 88.5,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 776,
+      "residue_name": "ARG",
+      "amino_acid": "R",
+      "plddt": 85.75,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 777,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 85.5,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 778,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 85.5,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 779,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 84.44,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 780,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 85.31,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 781,
+      "residue_name": "CYS",
+      "amino_acid": "C",
+      "plddt": 83.62,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 782,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 78.31,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 783,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 73.31,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 784,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 69.5,
+      "confidence_band": "low"
+    },
+    {
+      "position": 785,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 73.25,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 786,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 80,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 787,
+      "residue_name": "GLN",
+      "amino_acid": "Q",
+      "plddt": 85.06,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 788,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 85.56,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 789,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 87.69,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 790,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 88.38,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 791,
+      "residue_name": "GLN",
+      "amino_acid": "Q",
+      "plddt": 86,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 792,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 85.44,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 793,
+      "residue_name": "MET",
+      "amino_acid": "M",
+      "plddt": 86.75,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 794,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 77.44,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 795,
+      "residue_name": "PHE",
+      "amino_acid": "F",
+      "plddt": 84.5,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 796,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 85.12,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 797,
+      "residue_name": "CYS",
+      "amino_acid": "C",
+      "plddt": 89.56,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 798,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 94.44,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 799,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 93.5,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 800,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 89.44,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 801,
+      "residue_name": "TYR",
+      "amino_acid": "Y",
+      "plddt": 91.75,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 802,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 93.06,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 803,
+      "residue_name": "ARG",
+      "amino_acid": "R",
+      "plddt": 91.69,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 804,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 88.62,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 805,
+      "residue_name": "HIS",
+      "amino_acid": "H",
+      "plddt": 87.62,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 806,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 87.94,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 807,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 84.62,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 808,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 84.69,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 809,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 87.81,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 810,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 88.5,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 811,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 91.88,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 812,
+      "residue_name": "GLN",
+      "amino_acid": "Q",
+      "plddt": 90.69,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 813,
+      "residue_name": "TYR",
+      "amino_acid": "Y",
+      "plddt": 92.44,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 814,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 94.88,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 815,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 95.31,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 816,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 95.12,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 817,
+      "residue_name": "TRP",
+      "amino_acid": "W",
+      "plddt": 97.25,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 818,
+      "residue_name": "CYS",
+      "amino_acid": "C",
+      "plddt": 97.81,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 819,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 97.81,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 820,
+      "residue_name": "GLN",
+      "amino_acid": "Q",
+      "plddt": 97.56,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 821,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 98,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 822,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 98.06,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 823,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 97.81,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 824,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 95.38,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 825,
+      "residue_name": "MET",
+      "amino_acid": "M",
+      "plddt": 96.88,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 826,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 96.94,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 827,
+      "residue_name": "TYR",
+      "amino_acid": "Y",
+      "plddt": 94.38,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 828,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 90.75,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 829,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 91.56,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 830,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 89.62,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 831,
+      "residue_name": "ARG",
+      "amino_acid": "R",
+      "plddt": 82.38,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 832,
+      "residue_name": "ARG",
+      "amino_acid": "R",
+      "plddt": 84.5,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 833,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 83.25,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 834,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 87.38,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 835,
+      "residue_name": "HIS",
+      "amino_acid": "H",
+      "plddt": 89.12,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 836,
+      "residue_name": "ARG",
+      "amino_acid": "R",
+      "plddt": 87.62,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 837,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 88.12,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 838,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 94.38,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 839,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 93.88,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 840,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 94.69,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 841,
+      "residue_name": "ARG",
+      "amino_acid": "R",
+      "plddt": 91.25,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 842,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 91.88,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 843,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 94.62,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 844,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 92.62,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 845,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 91.56,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 846,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 86.19,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 847,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 86.81,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 848,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 86.06,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 849,
+      "residue_name": "GLN",
+      "amino_acid": "Q",
+      "plddt": 87.44,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 850,
+      "residue_name": "HIS",
+      "amino_acid": "H",
+      "plddt": 89.81,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 851,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 95.06,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 852,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 94.25,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 853,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 93.69,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 854,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 87.88,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 855,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 76.75,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 856,
+      "residue_name": "PHE",
+      "amino_acid": "F",
+      "plddt": 65.38,
+      "confidence_band": "low"
+    },
+    {
+      "position": 857,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 51.94,
+      "confidence_band": "low"
+    },
+    {
+      "position": 858,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 51.22,
+      "confidence_band": "low"
+    },
+    {
+      "position": 859,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 50.81,
+      "confidence_band": "low"
+    },
+    {
+      "position": 860,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 53.34,
+      "confidence_band": "low"
+    },
+    {
+      "position": 861,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 43.41,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 862,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 40.22,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 863,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 36.69,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 864,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 39.84,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 865,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 41,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 866,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 46.16,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 867,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 50.31,
+      "confidence_band": "low"
+    },
+    {
+      "position": 868,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 45.66,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 869,
+      "residue_name": "TYR",
+      "amino_acid": "Y",
+      "plddt": 40.28,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 870,
+      "residue_name": "HIS",
+      "amino_acid": "H",
+      "plddt": 50.81,
+      "confidence_band": "low"
+    },
+    {
+      "position": 871,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 50.16,
+      "confidence_band": "low"
+    },
+    {
+      "position": 872,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 43.59,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 873,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 40.78,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 874,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 47.78,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 875,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 57.78,
+      "confidence_band": "low"
+    },
+    {
+      "position": 876,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 71.81,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 877,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 85.31,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 878,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 88.44,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 879,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 92.56,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 880,
+      "residue_name": "TRP",
+      "amino_acid": "W",
+      "plddt": 94.31,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 881,
+      "residue_name": "MET",
+      "amino_acid": "M",
+      "plddt": 93.06,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 882,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 94.88,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 883,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 94.06,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 884,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 92.75,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 885,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 91.56,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 886,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 90,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 887,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 88.12,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 888,
+      "residue_name": "HIS",
+      "amino_acid": "H",
+      "plddt": 86.75,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 889,
+      "residue_name": "ARG",
+      "amino_acid": "R",
+      "plddt": 84.06,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 890,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 84.88,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 891,
+      "residue_name": "TYR",
+      "amino_acid": "Y",
+      "plddt": 86.69,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 892,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 91.94,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 893,
+      "residue_name": "HIS",
+      "amino_acid": "H",
+      "plddt": 93.44,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 894,
+      "residue_name": "GLN",
+      "amino_acid": "Q",
+      "plddt": 96.12,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 895,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 94.62,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 896,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 95.81,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 897,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 98.12,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 898,
+      "residue_name": "TRP",
+      "amino_acid": "W",
+      "plddt": 97.75,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 899,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 97.06,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 900,
+      "residue_name": "TYR",
+      "amino_acid": "Y",
+      "plddt": 98.19,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 901,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 97.94,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 902,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 97.88,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 903,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 97.62,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 904,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 98,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 905,
+      "residue_name": "TRP",
+      "amino_acid": "W",
+      "plddt": 97.88,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 906,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 97.38,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 907,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 96.5,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 908,
+      "residue_name": "MET",
+      "amino_acid": "M",
+      "plddt": 95.38,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 909,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 94.81,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 910,
+      "residue_name": "PHE",
+      "amino_acid": "F",
+      "plddt": 93.69,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 911,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 91.81,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 912,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 93.38,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 913,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 89.81,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 914,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 93,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 915,
+      "residue_name": "TYR",
+      "amino_acid": "Y",
+      "plddt": 92.19,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 916,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 88.06,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 917,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 84.38,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 918,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 86.56,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 919,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 80.94,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 920,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 77.88,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 921,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 82.5,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 922,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 88.25,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 923,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 89.62,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 924,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 89.38,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 925,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 89.62,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 926,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 91.56,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 927,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 93.31,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 928,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 90.81,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 929,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 90.88,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 930,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 89.56,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 931,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 91.56,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 932,
+      "residue_name": "ARG",
+      "amino_acid": "R",
+      "plddt": 94.19,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 933,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 95.88,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 934,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 94.94,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 935,
+      "residue_name": "GLN",
+      "amino_acid": "Q",
+      "plddt": 96.38,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 936,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 95.44,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 937,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 91.56,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 938,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 93.31,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 939,
+      "residue_name": "CYS",
+      "amino_acid": "C",
+      "plddt": 94,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 940,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 94.69,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 941,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 93.25,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 942,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 94.19,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 943,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 95.31,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 944,
+      "residue_name": "TYR",
+      "amino_acid": "Y",
+      "plddt": 97.19,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 945,
+      "residue_name": "MET",
+      "amino_acid": "M",
+      "plddt": 96.19,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 946,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 96.5,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 947,
+      "residue_name": "MET",
+      "amino_acid": "M",
+      "plddt": 97.25,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 948,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 96.5,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 949,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 97.06,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 950,
+      "residue_name": "CYS",
+      "amino_acid": "C",
+      "plddt": 97.88,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 951,
+      "residue_name": "TRP",
+      "amino_acid": "W",
+      "plddt": 97.25,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 952,
+      "residue_name": "MET",
+      "amino_acid": "M",
+      "plddt": 95.56,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 953,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 91.75,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 954,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 92.56,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 955,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 92.94,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 956,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 92.12,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 957,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 95.44,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 958,
+      "residue_name": "ARG",
+      "amino_acid": "R",
+      "plddt": 97.38,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 959,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 97.19,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 960,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 96.38,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 961,
+      "residue_name": "PHE",
+      "amino_acid": "F",
+      "plddt": 97.88,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 962,
+      "residue_name": "ARG",
+      "amino_acid": "R",
+      "plddt": 96.62,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 963,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 97.38,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 964,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 97.94,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 965,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 97.69,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 966,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 96.81,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 967,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 96.19,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 968,
+      "residue_name": "PHE",
+      "amino_acid": "F",
+      "plddt": 96.56,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 969,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 95.62,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 970,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 94.94,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 971,
+      "residue_name": "MET",
+      "amino_acid": "M",
+      "plddt": 95.06,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 972,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 91.44,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 973,
+      "residue_name": "ARG",
+      "amino_acid": "R",
+      "plddt": 91.31,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 974,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 91.38,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 975,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 90.31,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 976,
+      "residue_name": "GLN",
+      "amino_acid": "Q",
+      "plddt": 87.81,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 977,
+      "residue_name": "ARG",
+      "amino_acid": "R",
+      "plddt": 91.5,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 978,
+      "residue_name": "TYR",
+      "amino_acid": "Y",
+      "plddt": 94,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 979,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 92.81,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 980,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 90.31,
+      "confidence_band": "very-high"
+    },
+    {
+      "position": 981,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 86.62,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 982,
+      "residue_name": "GLN",
+      "amino_acid": "Q",
+      "plddt": 75.88,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 983,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 74.25,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 984,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 79.06,
+      "confidence_band": "confident"
+    },
+    {
+      "position": 985,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 64.44,
+      "confidence_band": "low"
+    },
+    {
+      "position": 986,
+      "residue_name": "ARG",
+      "amino_acid": "R",
+      "plddt": 59.88,
+      "confidence_band": "low"
+    },
+    {
+      "position": 987,
+      "residue_name": "MET",
+      "amino_acid": "M",
+      "plddt": 63.22,
+      "confidence_band": "low"
+    },
+    {
+      "position": 988,
+      "residue_name": "HIS",
+      "amino_acid": "H",
+      "plddt": 57.53,
+      "confidence_band": "low"
+    },
+    {
+      "position": 989,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 57.69,
+      "confidence_band": "low"
+    },
+    {
+      "position": 990,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 45.69,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 991,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 38.66,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 992,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 44.09,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 993,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 41.03,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 994,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 37.09,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 995,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 40.44,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 996,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 39.81,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 997,
+      "residue_name": "PHE",
+      "amino_acid": "F",
+      "plddt": 40.44,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 998,
+      "residue_name": "TYR",
+      "amino_acid": "Y",
+      "plddt": 44.5,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 999,
+      "residue_name": "ARG",
+      "amino_acid": "R",
+      "plddt": 42.91,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1000,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 45.03,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1001,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 43.97,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1002,
+      "residue_name": "MET",
+      "amino_acid": "M",
+      "plddt": 43.03,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1003,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 44.62,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1004,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 47.16,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1005,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 46.91,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1006,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 46.66,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1007,
+      "residue_name": "MET",
+      "amino_acid": "M",
+      "plddt": 50.16,
+      "confidence_band": "low"
+    },
+    {
+      "position": 1008,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 48.31,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1009,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 56,
+      "confidence_band": "low"
+    },
+    {
+      "position": 1010,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 56.75,
+      "confidence_band": "low"
+    },
+    {
+      "position": 1011,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 60.75,
+      "confidence_band": "low"
+    },
+    {
+      "position": 1012,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 65.31,
+      "confidence_band": "low"
+    },
+    {
+      "position": 1013,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 62.44,
+      "confidence_band": "low"
+    },
+    {
+      "position": 1014,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 62.59,
+      "confidence_band": "low"
+    },
+    {
+      "position": 1015,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 62.78,
+      "confidence_band": "low"
+    },
+    {
+      "position": 1016,
+      "residue_name": "TYR",
+      "amino_acid": "Y",
+      "plddt": 59.19,
+      "confidence_band": "low"
+    },
+    {
+      "position": 1017,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 58.22,
+      "confidence_band": "low"
+    },
+    {
+      "position": 1018,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 50.03,
+      "confidence_band": "low"
+    },
+    {
+      "position": 1019,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 33.62,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1020,
+      "residue_name": "GLN",
+      "amino_acid": "Q",
+      "plddt": 33.88,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1021,
+      "residue_name": "GLN",
+      "amino_acid": "Q",
+      "plddt": 33.88,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1022,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 31.3,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1023,
+      "residue_name": "PHE",
+      "amino_acid": "F",
+      "plddt": 29.11,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1024,
+      "residue_name": "PHE",
+      "amino_acid": "F",
+      "plddt": 28.83,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1025,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 27.42,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1026,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 28.67,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1027,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 27.05,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1028,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 29.48,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1029,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 32.19,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1030,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 26.06,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1031,
+      "residue_name": "ARG",
+      "amino_acid": "R",
+      "plddt": 32.16,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1032,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 29.72,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1033,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 29.48,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1034,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 32.34,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1035,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 30.72,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1036,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 32.66,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1037,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 32.41,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1038,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 30.55,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1039,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 28.98,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1040,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 34.38,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1041,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 30.02,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1042,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 32.47,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1043,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 32.12,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1044,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 32.53,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1045,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 31.23,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1046,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 28.28,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1047,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 31.73,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1048,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 28.84,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1049,
+      "residue_name": "CYS",
+      "amino_acid": "C",
+      "plddt": 25.92,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1050,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 30.06,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1051,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 34.06,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1052,
+      "residue_name": "ARG",
+      "amino_acid": "R",
+      "plddt": 28.23,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1053,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 30.55,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1054,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 27.64,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1055,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 29.69,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1056,
+      "residue_name": "GLN",
+      "amino_acid": "Q",
+      "plddt": 26.11,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1057,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 23.81,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1058,
+      "residue_name": "CYS",
+      "amino_acid": "C",
+      "plddt": 24.5,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1059,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 25.98,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1060,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 26.58,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1061,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 25.14,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1062,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 23.86,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1063,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 24.47,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1064,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 26.12,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1065,
+      "residue_name": "PHE",
+      "amino_acid": "F",
+      "plddt": 28.64,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1066,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 27.47,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1067,
+      "residue_name": "GLN",
+      "amino_acid": "Q",
+      "plddt": 30.78,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1068,
+      "residue_name": "ARG",
+      "amino_acid": "R",
+      "plddt": 35.94,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1069,
+      "residue_name": "TYR",
+      "amino_acid": "Y",
+      "plddt": 28.78,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1070,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 33.25,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1071,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 26.88,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1072,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 31.84,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1073,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 29.45,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1074,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 33.53,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1075,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 27.36,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1076,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 26.08,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1077,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 27.31,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1078,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 26.27,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1079,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 25.97,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1080,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 26.53,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1081,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 26.45,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1082,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 27.28,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1083,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 26.45,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1084,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 27.81,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1085,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 26.36,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1086,
+      "residue_name": "PHE",
+      "amino_acid": "F",
+      "plddt": 26.03,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1087,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 26.56,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1088,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 28.02,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1089,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 29.02,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1090,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 29.39,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1091,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 26.55,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1092,
+      "residue_name": "TYR",
+      "amino_acid": "Y",
+      "plddt": 31.11,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1093,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 28.25,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1094,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 33.56,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1095,
+      "residue_name": "GLN",
+      "amino_acid": "Q",
+      "plddt": 26.69,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1096,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 34.25,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1097,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 31.22,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1098,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 38.16,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1099,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 30.77,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1100,
+      "residue_name": "ARG",
+      "amino_acid": "R",
+      "plddt": 28.67,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1101,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 36.16,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1102,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 26.83,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1103,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 30.48,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1104,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 25.72,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1105,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 29.39,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1106,
+      "residue_name": "GLN",
+      "amino_acid": "Q",
+      "plddt": 28.38,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1107,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 33.69,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1108,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 35.66,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1109,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 31.11,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1110,
+      "residue_name": "TYR",
+      "amino_acid": "Y",
+      "plddt": 33.34,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1111,
+      "residue_name": "HIS",
+      "amino_acid": "H",
+      "plddt": 32.56,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1112,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 33.19,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1113,
+      "residue_name": "GLN",
+      "amino_acid": "Q",
+      "plddt": 29.94,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1114,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 39.97,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1115,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 31.77,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1116,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 30.75,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1117,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 36.44,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1118,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 31.47,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1119,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 39.16,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1120,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 28.12,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1121,
+      "residue_name": "ARG",
+      "amino_acid": "R",
+      "plddt": 33.91,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1122,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 34.53,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1123,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 38.75,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1124,
+      "residue_name": "HIS",
+      "amino_acid": "H",
+      "plddt": 37.84,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1125,
+      "residue_name": "TYR",
+      "amino_acid": "Y",
+      "plddt": 35.41,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1126,
+      "residue_name": "GLN",
+      "amino_acid": "Q",
+      "plddt": 35.44,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1127,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 35.91,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1128,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 36.56,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1129,
+      "residue_name": "HIS",
+      "amino_acid": "H",
+      "plddt": 38.59,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1130,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 31.53,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1131,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 34.41,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1132,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 33.56,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1133,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 32.53,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1134,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 32.28,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1135,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 33.03,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1136,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 36.53,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1137,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 29.39,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1138,
+      "residue_name": "TYR",
+      "amino_acid": "Y",
+      "plddt": 27.72,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1139,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 28.48,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1140,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 27.64,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1141,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 26.42,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1142,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 31.11,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1143,
+      "residue_name": "GLN",
+      "amino_acid": "Q",
+      "plddt": 27.09,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1144,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 34.44,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1145,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 30.11,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1146,
+      "residue_name": "CYS",
+      "amino_acid": "C",
+      "plddt": 25.44,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1147,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 30.31,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1148,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 26.09,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1149,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 30.42,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1150,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 26.5,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1151,
+      "residue_name": "PHE",
+      "amino_acid": "F",
+      "plddt": 31.14,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1152,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 30.28,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1153,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 27.7,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1154,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 32.94,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1155,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 27.05,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1156,
+      "residue_name": "HIS",
+      "amino_acid": "H",
+      "plddt": 26.81,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1157,
+      "residue_name": "TRP",
+      "amino_acid": "W",
+      "plddt": 26.02,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1158,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 26.19,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1159,
+      "residue_name": "GLN",
+      "amino_acid": "Q",
+      "plddt": 26.16,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1160,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 26.78,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1161,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 27.98,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1162,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 27.89,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1163,
+      "residue_name": "HIS",
+      "amino_acid": "H",
+      "plddt": 27.08,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1164,
+      "residue_name": "GLN",
+      "amino_acid": "Q",
+      "plddt": 29.09,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1165,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 30.81,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1166,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 31.78,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1167,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 30.61,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1168,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 32,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1169,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 34.84,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1170,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 29.72,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1171,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 33.09,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1172,
+      "residue_name": "TYR",
+      "amino_acid": "Y",
+      "plddt": 36.75,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1173,
+      "residue_name": "GLN",
+      "amino_acid": "Q",
+      "plddt": 28,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1174,
+      "residue_name": "GLN",
+      "amino_acid": "Q",
+      "plddt": 28.41,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1175,
+      "residue_name": "ASP",
+      "amino_acid": "D",
+      "plddt": 27.62,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1176,
+      "residue_name": "PHE",
+      "amino_acid": "F",
+      "plddt": 27.14,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1177,
+      "residue_name": "PHE",
+      "amino_acid": "F",
+      "plddt": 25.33,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1178,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 29.16,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1179,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 27.33,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1180,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 29.92,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1181,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 29,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1182,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 29.98,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1183,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 34.22,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1184,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 33.97,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1185,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 30.72,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1186,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 30.7,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1187,
+      "residue_name": "PHE",
+      "amino_acid": "F",
+      "plddt": 26.97,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1188,
+      "residue_name": "LYS",
+      "amino_acid": "K",
+      "plddt": 27.31,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1189,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 25.34,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1190,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 25.56,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1191,
+      "residue_name": "THR",
+      "amino_acid": "T",
+      "plddt": 25.44,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1192,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 28.92,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1193,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 28.17,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1194,
+      "residue_name": "ASN",
+      "amino_acid": "N",
+      "plddt": 31.03,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1195,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 27.72,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1196,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 32.41,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1197,
+      "residue_name": "TYR",
+      "amino_acid": "Y",
+      "plddt": 29.11,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1198,
+      "residue_name": "LEU",
+      "amino_acid": "L",
+      "plddt": 26.81,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1199,
+      "residue_name": "ARG",
+      "amino_acid": "R",
+      "plddt": 29.89,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1200,
+      "residue_name": "VAL",
+      "amino_acid": "V",
+      "plddt": 29.61,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1201,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 29.62,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1202,
+      "residue_name": "PRO",
+      "amino_acid": "P",
+      "plddt": 32.12,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1203,
+      "residue_name": "GLN",
+      "amino_acid": "Q",
+      "plddt": 29.22,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1204,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 32.69,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1205,
+      "residue_name": "SER",
+      "amino_acid": "S",
+      "plddt": 36.16,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1206,
+      "residue_name": "GLU",
+      "amino_acid": "E",
+      "plddt": 35.03,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1207,
+      "residue_name": "PHE",
+      "amino_acid": "F",
+      "plddt": 34.03,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1208,
+      "residue_name": "ILE",
+      "amino_acid": "I",
+      "plddt": 45.81,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1209,
+      "residue_name": "GLY",
+      "amino_acid": "G",
+      "plddt": 35.66,
+      "confidence_band": "very-low"
+    },
+    {
+      "position": 1210,
+      "residue_name": "ALA",
+      "amino_acid": "A",
+      "plddt": 34.84,
+      "confidence_band": "very-low"
+    }
+  ]
+}

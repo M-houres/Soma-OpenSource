@@ -1,0 +1,11 @@
+{
+  "skillId": "pathway-enrichment-scaffold-replace",
+  "catalogNumber": "SOMA-SK-0361",
+  "sourceId": "pathway-enrichment-scaffold-replace",
+  "sourcePackage": "08 代谢组学",
+  "group": "转录组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "08 代谢组学",
+  "sourceHash": "8e1a852fb3be83f3e1b4f16965a215ad5b3ec8d24c70a5da3270ac71b6223df5"
+}

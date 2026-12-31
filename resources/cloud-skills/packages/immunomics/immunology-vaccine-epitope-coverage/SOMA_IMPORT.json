@@ -1,0 +1,12 @@
+{
+  "skillId": "immunology-vaccine-epitope-coverage",
+  "catalogNumber": "SOMA-SK-0748",
+  "sourceId": "immunology-vaccine-epitope-coverage",
+  "legacyId": "codar-immunomics-skill-ef98e44cf176",
+  "sourcePackage": "16 免疫组学",
+  "group": "免疫组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "16 免疫组学",
+  "sourceHash": "c26724f558f208588dc9b7454ab5a3f2f06cc221a44b7dd5860bc926b0a80fa6"
+}

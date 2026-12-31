@@ -1,0 +1,11 @@
+{
+  "skillId": "01-genome-fastqc",
+  "catalogNumber": "SOMA-SK-0143",
+  "sourceId": "01-genome-fastqc",
+  "sourcePackage": "01 基因组学",
+  "group": "测序质控",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "01 基因组学",
+  "sourceHash": "4313912bd55414642c04a6717d0bcdc506a42d90f651a3291459da165529916f"
+}

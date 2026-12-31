@@ -1,0 +1,11 @@
+{
+  "skillId": "09-metagenomics-amr-gene-analysis",
+  "catalogNumber": "SOMA-SK-0711",
+  "sourceId": "09-metagenomics-amr-gene-analysis",
+  "sourcePackage": "09 宏基因组与微生物组",
+  "group": "宏基因组与微生物组",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "09 宏基因组与微生物组",
+  "sourceHash": "938d2e428dc837fb4678406ac8dc827283227f93ec6545b5ce0cdd25b12bfab6"
+}

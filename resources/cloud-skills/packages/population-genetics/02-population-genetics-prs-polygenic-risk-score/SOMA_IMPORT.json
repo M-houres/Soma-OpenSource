@@ -1,0 +1,11 @@
+{
+  "skillId": "02-population-genetics-prs-polygenic-risk-score",
+  "catalogNumber": "SOMA-SK-0265",
+  "sourceId": "02-population-genetics-prs-polygenic-risk-score",
+  "sourcePackage": "02 群体遗传学",
+  "group": "群体遗传学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "02 群体遗传学",
+  "sourceHash": "37502c68551f7bcc4161851d4eaca762a033d8cef30ab61eb804458fa8860a01"
+}

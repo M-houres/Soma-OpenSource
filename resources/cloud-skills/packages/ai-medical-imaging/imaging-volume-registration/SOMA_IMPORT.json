@@ -1,0 +1,12 @@
+{
+  "skillId": "imaging-volume-registration",
+  "catalogNumber": "SOMA-SK-0977",
+  "sourceId": "imaging-volume-registration",
+  "legacyId": "codar-ai-medical-imaging-skill-7fe83ad0dc2c",
+  "sourcePackage": "20 AI医学影像",
+  "group": "医学影像与智能",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "20 AI医学影像",
+  "sourceHash": "1f49bd6519aa9aa52f3d25bc84cbd57622d3662b1eadea5bad72a35bdbd1bb2a"
+}

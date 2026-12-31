@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "slug": "record-statement",
+  "provenanceKind": "soma-original",
+  "upstreamRepo": "M-houres/Soma",
+  "upstreamRepoUrl": "https://github.com/M-houres/Soma",
+  "upstreamCommit": "36c92688066f695cc4b17a0e4b3934c25674fd14",
+  "sourcePath": "resources/skills/record-statement",
+  "license": "Apache-2.0",
+  "sourceLicenseDeclared": "Apache-2.0",
+  "rootRepositoryLicense": "Apache-2.0",
+  "licenseFallback": false,
+  "licenseFiles": [
+    "LICENSE"
+  ],
+  "importedAt": "2026-11-14T00:00:00+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "record-statement",
+    "descriptionSha256": "c70f9c92389a5b70873ede14f6d59e161b6908ed4b6e0c35147437617e58e3f8",
+    "descriptionLength": 41
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "d42f557b788c96cbf7cbb5c120c88a1afc336d074821072f398aa81be01081ac",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "d42f557b788c96cbf7cbb5c120c88a1afc336d074821072f398aa81be01081ac",
+        "bytes": 2499
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false,
+  "references": [
+    {
+      "name": "RECORD statement",
+      "url": "https://www.record-statement.org/",
+      "license": "CC-BY-4.0"
+    }
+  ],
+  "verification": {
+    "asOf": "2026-11-14",
+    "level": "syntax-ok",
+    "evidenceKind": "soma-original",
+    "workflowPassed": false,
+    "note": "Soma-authored first-batch Skill. Structure and frontmatter validated; end-to-end workflow not yet executed."
+  }
+}

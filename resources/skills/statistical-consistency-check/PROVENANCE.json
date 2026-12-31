@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "slug": "statistical-consistency-check",
+  "upstreamRepo": "KalarisLabs/research-agent-skills",
+  "upstreamRepoUrl": "https://github.com/KalarisLabs/research-agent-skills",
+  "upstreamCommit": "84acb5137f649ff827a72b30f7da1c0a45bf37e7",
+  "sourcePath": "skills/statistical-consistency-check",
+  "sourceUrl": "https://github.com/KalarisLabs/research-agent-skills/tree/84acb5137f649ff827a72b30f7da1c0a45bf37e7/skills/statistical-consistency-check",
+  "license": "MIT",
+  "sourceLicenseDeclared": "MIT",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [
+    "LICENSE"
+  ],
+  "licenseSource": "upstream LICENSE",
+  "importedAt": "2026-12-28T00:00:00Z",
+  "runtimeClass": "python-scripts",
+  "windowsNativeAvailable": "yes",
+  "dependencies": {
+    "files": [],
+    "requirements": [
+      "Python>=3.10（标准库）"
+    ],
+    "pythonImports": [
+      "__future__",
+      "_dist",
+      "argparse",
+      "decimal",
+      "json",
+      "math",
+      "os",
+      "pathlib",
+      "re",
+      "sys"
+    ]
+  },
+  "sourceArchive": {
+    "url": "https://codeload.github.com/KalarisLabs/research-agent-skills/zip/84acb5137f649ff827a72b30f7da1c0a45bf37e7",
+    "sha256": "9fe9225c0a2a90d68957f3d2936e3c4823705cdc9ce7e044c85f8d4da93c0841",
+    "bytes": 16274970
+  },
+  "g9": {
+    "focusGroup": "学术打假",
+    "curation": "Second curated batch of research-integrity skills with explicit MIT or Apache-2.0 licences; Soma metadata and boundary-preserving adaptations applied.",
+    "fileCounts": {
+      "python": 4,
+      "r": 0,
+      "shell": 0,
+      "node": 0
+    },
+    "totalBytes": 29708,
+    "fileCount": 7
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "a6642e9548ff683bccfc632e2e7b374bb0cc7b4a34452575e721e789564cd2ad",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "6aff3a45c6aa4af693bb905b4d1875cab7e0900b288cde5a888c99c23a8549f1",
+        "bytes": 8338
+      }
+    ]
+  },
+  "verification": {
+    "recordedAt": "2026-12-28T00:00:00Z",
+    "workflowPassed": false,
+    "executionStatus": "syntax-ok",
+    "level": "syntax-ok",
+    "python": {
+      "fileCount": 4,
+      "runtimeAvailable": true,
+      "smokeStatus": "help-ok",
+      "note": "Bundled Python files compile and selected --help smoke checks pass; no end-to-end scientific workflow was executed for this import."
+    },
+    "note": "A syntax or help check is not a passed scientific/integrity workflow. Final misconduct determinations require human and institutional review."
+  },
+  "soma": {
+    "groupId": "academic-fraud-review",
+    "groupName": "学术打假",
+    "adaptations": [
+      "Frontmatter converted to Soma metadata schema; scripts and reference facts retained.",
+      "Upstream verification-gate reference to an unbundled pytest test was replaced with an explicit statement that tests are not bundled.",
+      "Scripts are standard-library-only; the import smoke check covers --help, not a full manuscript audit."
+    ]
+  }
+}

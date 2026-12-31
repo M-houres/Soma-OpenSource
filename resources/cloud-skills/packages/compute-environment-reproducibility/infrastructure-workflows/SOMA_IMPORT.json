@@ -1,0 +1,11 @@
+{
+  "skillId": "infrastructure-workflows",
+  "catalogNumber": "SOMA-SK-0040",
+  "sourceId": "infrastructure-workflows",
+  "sourcePackage": "00 通用科研与数据服务",
+  "group": "计算环境与可复现",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "00 通用科研与数据服务",
+  "sourceHash": "ea5e2caf71e7a31986305638ac1c10faba6f326ff121c41b08ddb791c5086c41"
+}

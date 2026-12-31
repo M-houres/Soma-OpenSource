@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "aliases": {
+    "bio-single-cell-markers-annotation": ["细胞类型注释"],
+    "bio-structural-biology-structure-validation": ["预测结构验证"],
+    "bio-causal-genomics-proteome-mr-drug-target": [
+      "药物重定位",
+      "老药新用",
+      "drug repurposing",
+      "target nomination"
+    ],
+    "12-structural-biology-molecular-docking": ["分子对接", "docking", "virtual screening"],
+    "variant-annotation": ["致病突变"],
+    "bio-variant-clinical-interpretation": ["致病突变"]
+  }
+}

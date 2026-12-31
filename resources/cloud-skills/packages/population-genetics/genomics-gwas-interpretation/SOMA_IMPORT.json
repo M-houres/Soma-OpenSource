@@ -1,0 +1,12 @@
+{
+  "skillId": "genomics-gwas-interpretation",
+  "catalogNumber": "SOMA-SK-0224",
+  "sourceId": "genomics-gwas-interpretation",
+  "legacyId": "codar-population-genetics-skill-af20751abdaa",
+  "sourcePackage": "02 群体遗传学",
+  "group": "群体遗传学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "02 群体遗传学",
+  "sourceHash": "9b03ed3bc961fa2984971be83f70d2f6667a669520dce6ac29533f1c2c084487"
+}

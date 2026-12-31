@@ -1,0 +1,12 @@
+{
+  "skillId": "microbiology-community-metabolism",
+  "catalogNumber": "SOMA-SK-0529",
+  "sourceId": "microbiology-community-metabolism",
+  "legacyId": "codar-network-systems-biology-skill-2f6098b9f026",
+  "sourcePackage": "11 网络与系统生物学",
+  "group": "网络与系统生物学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "11 网络与系统生物学",
+  "sourceHash": "f4715383e827d2b076a27b4e44cadd5c6417b230be315ff2a3ffdd84f7c973dc"
+}

@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-dartseq",
+  "catalogNumber": "SOMA-SK-0406",
+  "sourceId": "nfcore-dartseq",
+  "sourcePackage": "04 转录组学",
+  "group": "转录组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "04 转录组学",
+  "sourceHash": "d3730cc029c09778072adde38bbb1e885e0cda123c69bcb5b40d5935b24c309e"
+}

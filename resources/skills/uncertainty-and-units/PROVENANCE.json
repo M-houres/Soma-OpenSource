@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "uncertainty-and-units",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/uncertainty-and-units",
+  "license": "MIT",
+  "sourceLicenseDeclared": "MIT",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "uncertainty-and-units",
+    "descriptionSha256": "7cd55ec4f4bee1109e8674025f2b8c9ebf82511684dd2830f6919a70b72719ef",
+    "descriptionLength": 847
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "08f8e961dc14284eb6e1357f4c3c2b4d7d4c49b6785e4f123d9152ecc619da3f",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "08f8e961dc14284eb6e1357f4c3c2b4d7d4c49b6785e4f123d9152ecc619da3f",
+        "bytes": 22617
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false
+}

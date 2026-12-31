@@ -1,0 +1,11 @@
+{
+  "skillId": "22-ai-ai-drug-discovery-dti-prediction",
+  "catalogNumber": "SOMA-SK-0658",
+  "sourceId": "22-ai-ai-drug-discovery-dti-prediction",
+  "sourcePackage": "22 AI药物发现",
+  "group": "AI 药物发现",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "22 AI药物发现",
+  "sourceHash": "77ac1e24d96620bfabbe80bcfffdec601a990d9902b445ced7007bc7aa8ce8cb"
+}

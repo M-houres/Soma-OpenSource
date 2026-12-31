@@ -1,0 +1,11 @@
+{
+  "skillId": "clinical-statistics-survival",
+  "catalogNumber": "SOMA-SK-0081",
+  "sourceId": "clinical-statistics-survival",
+  "sourcePackage": "00 通用科研与数据服务",
+  "group": "统计、设计与实验自动化",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "00 通用科研与数据服务",
+  "sourceHash": "5d9431232234b4332c789958b4b31732d2d4c378f5523c936c4dd1172f56063f"
+}

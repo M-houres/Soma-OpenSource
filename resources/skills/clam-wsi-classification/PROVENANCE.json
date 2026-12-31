@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "slug": "clam-wsi-classification",
+  "provenanceKind": "soma-original",
+  "upstreamRepo": "M-houres/Soma",
+  "upstreamRepoUrl": "https://github.com/M-houres/Soma",
+  "upstreamCommit": "36c92688066f695cc4b17a0e4b3934c25674fd14",
+  "sourcePath": "resources/skills/clam-wsi-classification",
+  "license": "Apache-2.0",
+  "sourceLicenseDeclared": "Apache-2.0",
+  "rootRepositoryLicense": "Apache-2.0",
+  "licenseFallback": false,
+  "licenseFiles": [
+    "LICENSE"
+  ],
+  "importedAt": "2026-11-14T00:00:00+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "clam-wsi-classification",
+    "descriptionSha256": "d30f7f3a1a43f7a968f67039451536c6fe8a8e0a0f3bb1da20370ae05765796b",
+    "descriptionLength": 58
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "6da3f06e340793566ac3771f80ec05040a17ef8fb7c0191e9fe018a9fdbd6568",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "6da3f06e340793566ac3771f80ec05040a17ef8fb7c0191e9fe018a9fdbd6568",
+        "bytes": 2546
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false,
+  "references": [
+    {
+      "name": "CLAM",
+      "url": "https://github.com/mahmoodlab/CLAM",
+      "license": "GPL-3.0"
+    }
+  ],
+  "verification": {
+    "asOf": "2026-11-14",
+    "level": "syntax-ok",
+    "evidenceKind": "soma-original",
+    "workflowPassed": false,
+    "note": "Soma-authored first-batch Skill. Structure and frontmatter validated; end-to-end workflow not yet executed."
+  }
+}

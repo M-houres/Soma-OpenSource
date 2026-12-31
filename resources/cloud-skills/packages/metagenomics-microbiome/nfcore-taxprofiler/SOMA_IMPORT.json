@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-taxprofiler",
+  "catalogNumber": "SOMA-SK-0723",
+  "sourceId": "nfcore-taxprofiler",
+  "sourcePackage": "09 宏基因组与微生物组",
+  "group": "宏基因组与微生物组",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "09 宏基因组与微生物组",
+  "sourceHash": "b92680ec00e8ebf7d84132bb6564005b2342edbee65f44456d24bf0d65f29855"
+}

@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "cobrapy",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/cobrapy",
+  "license": "GPL-2.0",
+  "sourceLicenseDeclared": "GPL-2.0 license",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "cobrapy",
+    "descriptionSha256": "0de8a2c503b29b0adac4d29b9cd886d891dff0f4b7583909a403e35054efe5d7",
+    "descriptionLength": 237
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "0fc3e4dcf827d24f6e1498c6eabf1fec79be8d1991d60375dd4c5ce240e582b2",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "0fc3e4dcf827d24f6e1498c6eabf1fec79be8d1991d60375dd4c5ce240e582b2",
+        "bytes": 12388
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": true
+}

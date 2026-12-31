@@ -1,0 +1,12 @@
+{
+  "skillId": "imaging-multimodal-model-evaluation",
+  "catalogNumber": "SOMA-SK-0987",
+  "sourceId": "imaging-multimodal-model-evaluation",
+  "legacyId": "codar-ai-medical-imaging-skill-691a6cadf29b",
+  "sourcePackage": "20 AI医学影像",
+  "group": "医学影像与智能",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "20 AI医学影像",
+  "sourceHash": "59ecd53a2193e22a3358175e457464a30e1c39686d57b3e11fbc453832945efd"
+}

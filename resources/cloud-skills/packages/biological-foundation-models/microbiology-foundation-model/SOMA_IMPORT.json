@@ -1,0 +1,12 @@
+{
+  "skillId": "microbiology-foundation-model",
+  "catalogNumber": "SOMA-SK-0076",
+  "sourceId": "microbiology-foundation-model",
+  "legacyId": "codar-biological-foundation-models-skill-b3e81cd907bf",
+  "sourcePackage": "21 生物基础模型",
+  "group": "生物基础模型",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "21 生物基础模型",
+  "sourceHash": "6fdfeaf546d49c9855e07188cd6ab1f88e1161d13c3e5c53b18ba5634a52f63b"
+}

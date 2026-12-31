@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>泛癌免疫分型与生存 · 研究案例 · Soma</title>
+  <meta name="description" content="2,798 名患者、889 个死亡事件。SKCM 与 BRCA 中免疫评分越高预后越好，KIRC 方向相反；LUAD 与 OV 的置信区间跨 1。" />
+  <meta name="author" content="Soma" />
+  <meta name="theme-color" content="#fbfbf9" />
+  <meta name="soma:catalog" content="canonical=1072;userSelectable=1068;preinstalled=25;local=590;cloud=482;installable=1047;groups=37" />
+  <link rel="canonical" href="https://soma.restin.top/research-case-pancancer.html" />
+  <link rel="alternate" type="text/plain" href="https://soma.restin.top/llms.txt" title="Soma LLM index" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="assets/site.css?v=20261212al" />
+  <link rel="stylesheet" href="assets/site-v4.css?v=20261212al" />
+  <link rel="stylesheet" href="assets/site-v6.css?v=20261212al" />
+  <link rel="stylesheet" href="assets/research-cases.css?v=20261212al" />
+  <link rel="stylesheet" href="assets/site-v7.css?v=20261212al" />
+  <link rel="stylesheet" href="assets/aipoch-shared.css?v=20261212al" />
+  <link rel="stylesheet" href="assets/case-detail-aipoch.css?v=20261212al" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Soma" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:title" content="泛癌免疫分型与生存 · 研究案例 · Soma" />
+  <meta property="og:description" content="2,798 名患者、889 个死亡事件。SKCM 与 BRCA 中免疫评分越高预后越好，KIRC 方向相反；LUAD 与 OV 的置信区间跨 1。" />
+  <meta property="og:url" content="https://soma.restin.top/research-case-pancancer.html" />
+  <meta property="og:image" content="https://soma.restin.top/assets/research-cases/pancancer-cover.webp" />
+  <meta property="og:image:alt" content="五种 TCGA 癌种的免疫评分与总生存森林图" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="泛癌免疫分型与生存 · 研究案例 · Soma" />
+  <meta name="twitter:description" content="2,798 名患者、889 个死亡事件。SKCM 与 BRCA 中免疫评分越高预后越好，KIRC 方向相反；LUAD 与 OV 的置信区间跨 1。" />
+  <meta name="twitter:image" content="https://soma.restin.top/assets/research-cases/pancancer-cover.webp" />
+  <meta name="twitter:image:alt" content="五种 TCGA 癌种的免疫评分与总生存森林图" />
+  <meta property="article:modified_time" content="2026-12-27T17:59:05.701Z" />
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://soma.restin.top/#organization",
+      "name": "Soma",
+      "legalName": "西安市高新区格物致知广告部（个体工商户）",
+      "url": "https://soma.restin.top/",
+      "logo": "https://soma.restin.top/assets/logo-mark.svg",
+      "email": "mailto:1036395054@qq.com",
+      "description": "Soma 是面向生命医学研究的本地 AI 科研工作台，帮助研究者从问题、文献和公共数据出发，完成分析、核对结果并保留可复现过程。",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "CN",
+        "addressRegion": "陕西省",
+        "addressLocality": "西安市",
+        "streetAddress": "高新区丈八街办枫林路2号创新数码时空A211室"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "mailto:1036395054@qq.com",
+        "availableLanguage": [
+          "zh-CN"
+        ]
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://soma.restin.top/#website",
+      "url": "https://soma.restin.top/",
+      "name": "Soma",
+      "inLanguage": "zh-CN",
+      "publisher": {
+        "@id": "https://soma.restin.top/#organization"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://soma.restin.top/#software",
+      "name": "Soma",
+      "alternateName": "Soma AI for Science Workbench",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "Biomedical research",
+      "operatingSystem": "Windows 10, Windows 11",
+      "softwareVersion": "4.6.20",
+      "url": "https://soma.restin.top/",
+      "downloadUrl": "https://soma.restin.top/app/stable/releases/4.6.20/90ae3c29592c6c65/Soma-4.6.20-win-x64-setup.exe",
+      "image": "https://soma.restin.top/assets/screenshots/new-research-1440.webp?v=20261119j",
+      "inLanguage": "zh-CN",
+      "description": "面向生物医学研究的本地科研工作台，支持文献与公共数据检索、研究设计、生信分析、结果核对和可复现记录。",
+      "featureList": [
+        "公共数据检索与版本核对",
+        "单细胞与空间转录组分析",
+        "生存分析与统计复核",
+        "文献综述与证据整理",
+        "本机执行与运行记录"
+      ],
+      "publisher": {
+        "@id": "https://soma.restin.top/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://soma.restin.top/research-case-pancancer.html#webpage",
+      "url": "https://soma.restin.top/research-case-pancancer.html",
+      "name": "泛癌免疫分型与生存 · 研究案例 · Soma",
+      "description": "2,798 名患者、889 个死亡事件。SKCM 与 BRCA 中免疫评分越高预后越好，KIRC 方向相反；LUAD 与 OV 的置信区间跨 1。",
+      "inLanguage": "zh-CN",
+      "isPartOf": {
+        "@id": "https://soma.restin.top/#website"
+      },
+      "about": {
+        "@id": "https://soma.restin.top/#software"
+      },
+      "publisher": {
+        "@id": "https://soma.restin.top/#organization"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://soma.restin.top/assets/research-cases/pancancer-cover.webp",
+        "caption": "五种 TCGA 癌种的免疫评分与总生存森林图"
+      },
+      "dateModified": "2026-12-27T17:59:05.701Z",
+      "mainEntity": {
+        "@id": "https://soma.restin.top/research-case-pancancer.html#article"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://soma.restin.top/research-case-pancancer.html#article",
+      "headline": "泛癌免疫分型与生存",
+      "description": "2,798 名患者、889 个死亡事件。SKCM 与 BRCA 中免疫评分越高预后越好，KIRC 方向相反；LUAD 与 OV 的置信区间跨 1。",
+      "image": "https://soma.restin.top/assets/research-cases/pancancer-cover.webp",
+      "inLanguage": "zh-CN",
+      "isPartOf": {
+        "@id": "https://soma.restin.top/#website"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://soma.restin.top/research-case-pancancer.html#webpage"
+      },
+      "author": {
+        "@id": "https://soma.restin.top/#organization"
+      },
+      "publisher": {
+        "@id": "https://soma.restin.top/#organization"
+      },
+      "dateModified": "2026-12-27T17:59:05.701Z"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://soma.restin.top/research-case-pancancer.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首页",
+          "item": "https://soma.restin.top/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "研究案例",
+          "item": "https://soma.restin.top/research-cases.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "泛癌免疫分型与生存",
+          "item": "https://soma.restin.top/research-case-pancancer.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://soma.restin.top/research-case-pancancer.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "“泛癌免疫分型与生存”这个案例回答什么问题？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "免疫浸润高低，和五种癌的总生存有什么关联？"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "这个案例用了哪些数据？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "TCGA PanCancer Atlas · cBioPortal；2,798 名患者 · 889 个事件。数据来自公开来源，使用时仍需核对来源许可、版本和访问条件。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "用了什么方法，主要结果是什么？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "22 基因评分 · Cox · BH FDR。2,798 名患者、889 个死亡事件。SKCM 与 BRCA 中免疫评分越高预后越好，KIRC 方向相反；LUAD 与 OV 的置信区间跨 1。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "这个结果能直接用于临床吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不能。案例用于展示研究方法和可复现流程，结果来自公开数据的单次运行，不构成临床诊断、用药、预后或治疗建议。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "可以换成自己的数据吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以先核对数据许可、字段和格式是否与案例一致，再按同一流程运行。不同队列、染色条件、缺失模式或随访定义都可能改变结果，不能把本案例的指标直接当作新数据的预期表现。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "怎样在 Soma 中复现这个案例？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "从官网下载 Soma，打开案例后按页面列出的数据来源、参数和步骤运行；先核对输入版本与权限，再检查结果文件、统计量和运行记录。"
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+</head>
+<body class="market-page rc-page case-detail-aipoch aipoch-site">
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="index.html" aria-label="Soma 首页">
+        <img src="assets/logo-mark.svg" alt="" width="30" height="30" />
+        <span>Soma</span>
+      </a>
+      <nav class="nav" aria-label="主导航"><a class="nav-link" href="index.html">产品</a><a class="nav-link is-active" href="research-cases.html" aria-current="page">案例</a><a class="nav-link" href="skills.html">技能库</a><a class="nav-link" href="databases.html">科研数据</a><a class="nav-link" href="docs.html">指南</a></nav>
+      <div class="topbar-actions">
+        <a class="btn btn-ink btn-sm nav-download" href="https://soma.restin.top/app/stable/releases/4.6.20/90ae3c29592c6c65/Soma-4.6.20-win-x64-setup.exe?src=website" data-soma-installer-link="win-x64">下载 Soma</a>
+        <button class="icon-btn menu-btn" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="打开菜单"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" data-menu-panel aria-label="移动端导航">
+      <a href="index.html">产品</a><a href="research-cases.html" class="is-active">案例</a><a href="skills.html">技能库</a><a href="databases.html">科研数据</a><a href="docs.html">指南</a>
+    </nav>
+  </header>
+  <main id="main">
+<section class="rcd-hero">
+  <div class="rcd-wrap">
+    <a class="rcd-back" href="research-cases.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg> 研究案例</a>
+    <h1>泛癌免疫分型与生存</h1>
+    <p class="rcd-summary">免疫浸润高低，和五种癌的总生存有什么关联？</p>
+    <div class="rcd-actions">
+      <a class="rcd-button rcd-button-primary" href="soma://case/undefined?version=undefined">在 Soma 中打开 <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="rcd-button" href="https://soma.restin.top/app/stable/releases/4.6.20/90ae3c29592c6c65/Soma-4.6.20-win-x64-setup.exe?src=website" data-soma-installer-link="win-x64">下载 Soma</a>
+      <a class="rcd-button" href="#data-source">查看数据来源</a>
+    </div>
+    <figure class="rcd-cover">
+      <img src="assets/research-cases/pancancer-cover.webp" alt="五种 TCGA 癌种的免疫评分与总生存森林图" width="1600" height="879" loading="eager" decoding="async" fetchpriority="high" />
+      <figcaption><span>泛癌 · 生存分析 · Soma 运行记录</span><span>2,798 名患者 · 889 个事件</span></figcaption>
+    </figure>
+  </div>
+</section>
+<section class="rcd-facts"><div class="rcd-wrap rcd-fact-grid"><div><span>数据</span><b>TCGA PanCancer Atlas · cBioPortal</b></div><div><span>样本量</span><b>2,798 名患者 · 889 个事件</b></div><div><span>方法</span><b>22 基因评分 · Cox · BH FDR</b></div><div><span>结果</span><b>SKCM/BRCA 保护，KIRC 相反</b></div></div></section>
+<div class="rcd-wrap"><section class="rcd-key-finding"><span>关键发现</span><p>2,798 名患者、889 个死亡事件。SKCM 与 BRCA 中免疫评分越高预后越好，KIRC 方向相反；LUAD 与 OV 的置信区间跨 1。</p></section></div>
+<div class="rcd-wrap rcd-body"><article class="rcd-article rc-article"><section id="question"><h2>案例目标</h2><p>把同一套 22 基因免疫评分放进五个 TCGA 队列，使用相同的标准化、Cox 模型和 FDR 规则重复一次，比较关联方向和不确定性，而不是把某个癌种的结论直接推到其他癌种。</p></section><section id="background"><h2>研究背景</h2><p>免疫浸润常被当作预后标志，但癌种、评分口径和分组方式都会改变结论。连续评分保留剂量信息，中位数二分把患者切成两组，两者不能直接互换。</p>
+<p>五个癌种覆盖不同的免疫微环境和预后方向，适合检验同一套评分能否跨癌种复用。</p></section><section id="method"><h2>研究方法</h2><ol class="rc-method"><li><b>免疫评分。</b>取 22 个免疫相关基因的可用 z-score 算术均值，要求至少 80% 的基因有值；再在每个癌种内部做 z-score 标准化。</li><li><b>生存模型。</b>以每增加 1 SD 的免疫评分为连续暴露，拟合单变量 Cox 模型，报告 HR 与 95% CI；五个癌种做 Benjamini-Hochberg FDR 校正。</li><li><b>可视化。</b>按癌种中位数分为 immune-high / immune-low，绘制 KM 曲线与 log-rank 检验；森林图使用连续评分，作为剂量-风险的主证据。</li><li><b>独立复核。</b>用 statsmodels PHReg 重拟合 Cox，自行实现 Mantel-Cox log-rank 与 BH 重算；12 项检查全部通过。</li></ol></section><section id="objectives"><h2>研究目标</h2><div class="rc-goals"><ul><li>在五个癌种中估计免疫评分与总生存的关联。</li><li>用 BH 校正判断哪些结果在多重检验后仍然稳健。</li><li>比较连续评分与中位数二分的差异，避免只看 KM 的 p 值。</li></ul></div></section><section id="questions"><h2>拟解决的关键问题</h2><div class="rc-goals"><ul><li>22 基因免疫评分与五种癌的总生存如何关联？</li><li>哪些癌种在 FDR 校正后仍稳健？</li><li>连续评分与中位数二分，为什么会给出不同结论？</li></ul></div></section><section id="flow"><h2>分析流程</h2><p>五个队列使用同一套评分、模型和校正规则。</p><ol class="rc-flow"><li>读取五个 TCGA 队列的表达和患者级生存，每名患者只保留一个样本，优先原发灶。</li><li>计算 22 个免疫基因的平均 z-score，要求至少 80% 的基因有值，再在癌种内标准化。</li><li>以每增加 1 SD 为连续暴露拟合单变量 Cox，报告 HR 与 95% CI。</li><li>五个癌种一起做 BH 校正；按中位数分组绘制 KM，作为辅助视图。</li><li>独立重拟合 Cox、重算 log-rank 和 BH，核对图表与报告是否一致。</li></ol></section><section id="data"><h2>数据准备</h2><h3 class="rc-subhead" id="data-source">数据来源</h3><p>数据来自 cBioPortal 的 TCGA PanCancer Atlas 2018。使用 RNA-seq V2 median z-score 和患者级总生存期（OS_MONTHS / OS_STATUS）；每个患者只保留一个样本，优先原发灶，其次转移灶。</p>
+<div class="rc-data-grid"><div><b>2,798</b><span>名患者</span></div><div><b>889</b><span>个死亡事件</span></div><div><b>5</b><span>个癌种</span></div><div><b>22</b><span>个免疫基因</span></div></div>
+<p class="rc-note">队列：SKCM 425、BRCA 1,069、LUAD 497、KIRC 508、OV 299。</p></section><section id="run"><h2>用户操作教程</h2><p>按下面步骤复现时，先核对五个队列、基因和生存字段，再按同一套口径运行。</p>
+<div class="rc-run-steps"><article><span>01</span><h3>新建研究</h3><p>新建泛癌生存研究，载入五个队列的表达、临床信息和样本映射。</p></article><article><span>02</span><h3>核对输入</h3><p>确认 2,798 名患者、889 个事件，每名患者只保留一个样本。</p></article><article><span>03</span><h3>执行分析</h3><p>按 22 基因面板计算评分，完成 Cox、BH 校正、森林图和 KM。</p></article><article><span>04</span><h3>检查交付</h3><p>打开逐患者评分、Cox 结果、三张图和完整报告，再检查适用范围。</p></article></div><figure class="rc-run-window"><a class="rc-run-window-open" href="assets/research-cases/soma-pancancer-window.webp" target="_blank" rel="noopener" title="查看完整窗口原图"><img src="assets/research-cases/soma-pancancer-window.webp" alt="Soma 项目窗口：左侧为项目列表，中间为泛癌生存案例的会话与运行结论，右侧为结果文件" width="1600" height="1167" loading="lazy" decoding="async" /></a><figcaption>Soma 项目窗口。五个队列的关联方向、不确定性和交付文件放在同一个项目里。<a href="assets/research-cases/soma-pancancer-window.webp" target="_blank" rel="noopener">查看原图</a></figcaption></figure></section><section id="results"><h2>数据分析与结果</h2><p>五个队列的 HR、95% CI 和 FDR 结果如下。先看方向，再看置信区间和 q 值。</p>
+<figure class="rc-figure rc-figure-wide"><img src="assets/research-cases/pancancer-cover.webp" alt="五种癌种的免疫评分与总生存森林图" width="1600" height="879" loading="lazy" decoding="async" /><figcaption>每行一个癌种，圆点为 HR，横线为 95% CI。SKCM、BRCA 偏向保护，KIRC 偏向风险；LUAD 与 OV 跨 1。</figcaption></figure>
+<div class="rc-metrics"><div><b>0.62</b><span>SKCM HR / 1 SD</span><small>q=9.05e-05</small></div><div><b>0.77</b><span>BRCA HR / 1 SD</span><small>q=0.0317</small></div><div><b>1.20</b><span>KIRC HR / 1 SD</span><small>q=0.0066</small></div><div><b>0.92 / 0.87</b><span>LUAD / OV HR</span><small>置信区间跨 1</small></div></div>
+<div class="rc-table-wrap"><table class="rc-table"><thead><tr><th>队列</th><th>患者数</th><th>事件数</th><th>HR / 1 SD (95% CI)</th><th>q (BH)</th></tr></thead><tbody><tr><td class="rc-table-key">SKCM · 黑色素瘤</td><td>425</td><td>210</td><td>0.62 (0.50–0.77)</td><td>9.05e-05</td></tr><tr><td class="rc-table-key">BRCA · 乳腺癌</td><td>1,069</td><td>151</td><td>0.77 (0.63–0.96)</td><td>0.0317</td></tr><tr><td class="rc-table-key">LUAD · 肺腺癌</td><td>497</td><td>180</td><td>0.92 (0.79–1.08)</td><td>0.292</td></tr><tr><td class="rc-table-key">KIRC · 肾透明细胞癌</td><td>508</td><td>168</td><td>1.20 (1.07–1.36)</td><td>0.0066</td></tr><tr><td class="rc-table-key">OV · 卵巢癌</td><td>299</td><td>180</td><td>0.87 (0.74–1.02)</td><td>0.105</td></tr></tbody></table></div>
+<div class="rc-figure-pair rc-figure-stack"><figure class="rc-figure"><img src="assets/research-cases/pancancer-km.webp" alt="五种癌种的 KM 生存曲线" width="1900" height="424" loading="lazy" decoding="async" /><figcaption>按癌种中位数分为 immune-high / immune-low。SKCM 分离最明显；KIRC 的二分 log-rank 不显著（p=0.376）。</figcaption></figure><figure class="rc-figure"><img src="assets/research-cases/pancancer-heatmap.webp" alt="22 个免疫 marker 的表达热图" width="1500" height="693" loading="lazy" decoding="async" /><figcaption>high 组整体偏红、low 组整体偏蓝，说明分组由预期免疫程序驱动，而不是单个基因。</figcaption></figure></div>
+<div class="rc-findings"><h3 class="rc-subhead">结果解读</h3><ul><li>SKCM 的关联最强：免疫评分每增加 1 SD，死亡风险降低约 38%（HR 0.62，q=9.05e-05）。</li><li>BRCA 方向一致但幅度较小；KIRC 方向相反（HR 1.20，q=0.0066），说明免疫浸润与生存的关系具有癌种特异性。</li><li>LUAD 与 OV 的置信区间跨 1，数据不足以排除无关联。KIRC 连续评分显著、二分 log-rank 不显著，提示二分法丢失了剂量信息。</li></ul></div></section><section id="files"><h2>结果文件</h2><p>逐患者评分、Cox 结果、KM、森林图、热图和运行记录都留在项目中。</p><ul class="rc-files"><li><code>results/cox_results.csv</code><span>逐癌种 HR、95% CI、p、q 与 log-rank p</span></li><li><code>results/sample_scores.csv</code><span>逐患者免疫评分与分组</span></li><li><code>results/summary.json</code><span>队列、基因、随访与 Cox 结果汇总</span></li><li><code>results/run-manifest.json</code><span>输入、输出与运行环境记录</span></li><li><code>results/soma-run-report.md</code><span>完整报告、统计口径与边界</span></li></ul></section><section id="conclusion"><h2>结果总结</h2><p>五个 TCGA 队列没有给出同一个方向：SKCM 和 BRCA 偏向保护，KIRC 偏向风险，LUAD 和 OV 不明确。免疫浸润不能用一个方向概括所有癌种。</p></section><section id="limits"><h2>使用建议与局限</h2><h3 class="rc-subhead" id="usage">使用建议</h3><ul class="rc-goals"><li>用于假设生成、癌种间比较和后续多变量建模。</li><li>换到真实项目时，校正年龄、分期、治疗和组织学亚型，并检查 PH 假设。</li><li>不要把单变量 HR 或 KM 曲线直接用于临床预后判断。</li></ul><h3 class="rc-subhead">局限</h3><ul class="rc-limits"><li>这是回顾性、观察性分析，只能描述关联，不能推断免疫浸润对生存的因果作用。</li><li>单变量模型没有校正年龄、分期、治疗和组织学亚型，也没有做比例风险（PH）假设检验。</li><li>评分是队列内相对量，跨癌种的绝对值不能直接比较，只在癌种内部解释 HR。</li><li>22 基因评分由本案例自定义，不是 Thorsson 亚型，也没有经过外部验证。</li><li>中位数分组会损失剂量信息；连续评分的森林图是主证据，KM 只作辅助。</li></ul></section><section id="faq"><h2>常见问题</h2><div class="rc-faq"><details open><summary>“泛癌免疫分型与生存”这个案例回答什么问题？</summary><p>免疫浸润高低，和五种癌的总生存有什么关联？</p></details><details><summary>这个案例用了哪些数据？</summary><p>TCGA PanCancer Atlas · cBioPortal；2,798 名患者 · 889 个事件。数据来自公开来源，使用时仍需核对来源许可、版本和访问条件。</p></details><details><summary>用了什么方法，主要结果是什么？</summary><p>22 基因评分 · Cox · BH FDR。2,798 名患者、889 个死亡事件。SKCM 与 BRCA 中免疫评分越高预后越好，KIRC 方向相反；LUAD 与 OV 的置信区间跨 1。</p></details><details><summary>这个结果能直接用于临床吗？</summary><p>不能。案例用于展示研究方法和可复现流程，结果来自公开数据的单次运行，不构成临床诊断、用药、预后或治疗建议。</p></details><details><summary>可以换成自己的数据吗？</summary><p>可以先核对数据许可、字段和格式是否与案例一致，再按同一流程运行。不同队列、染色条件、缺失模式或随访定义都可能改变结果，不能把本案例的指标直接当作新数据的预期表现。</p></details><details><summary>怎样在 Soma 中复现这个案例？</summary><p>从官网下载 Soma，打开案例后按页面列出的数据来源、参数和步骤运行；先核对输入版本与权限，再检查结果文件、统计量和运行记录。</p></details></div></section></article></div>
+<section class="rcd-related"><div class="rcd-wrap"><div class="rcd-related-head"><h2>相关研究</h2><a href="research-cases.html">查看全部案例 <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div><div class="rcd-related-grid"><a class="rc-related-card" href="research-case-single-cell.html"><span>单细胞</span><b>肿瘤单细胞免疫图谱</b></a><a class="rc-related-card" href="research-case-pathology.html"><span>病理 · 空间组学</span><b>病理切片 AI 分区</b></a><a class="rc-related-card" href="research-case-spatial.html"><span>空间转录组</span><b>空间转录组肿瘤微环境</b></a></div></div></section>
+<section class="rcd-final"><div class="rcd-wrap"><span class="rcd-final-kicker">RUN THIS RESEARCH IN SOMA</span><h2>把这个研究换成你的问题。</h2><div class="rcd-actions"><a class="rcd-button rcd-button-primary" href="https://soma.restin.top/app/stable/releases/4.6.20/90ae3c29592c6c65/Soma-4.6.20-win-x64-setup.exe?src=website" data-soma-installer-link="win-x64">下载 Soma <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 20h16"/></svg></a><a class="rcd-button" href="research-cases.html">浏览其他案例</a></div></div></section></main>
+  <footer class="footer aipoch-footer">
+  <div class="af-wrap">
+    <div class="af-main">
+      <div class="af-brand-column">
+        <a class="af-brand" href="index.html" aria-label="Soma 首页">
+          <img src="assets/logo-mark.svg" alt="" width="34" height="34" />
+          <span>Soma</span>
+        </a>
+        <p class="af-brand-copy">面向生命医学研究的本地 AI 科研工作台。研究问题、技能、数据与结果记录放在同一条可复核路径里。</p>
+        <a class="af-contact" href="mailto:1036395054@qq.com">支持与反馈 · 1036395054@qq.com</a>
+      </div>
+      <nav class="af-column" aria-label="产品">
+        <span class="af-column-label">产品</span>
+        <a href="index.html">Soma 工作台</a>
+        <a href="skills.html">科研技能</a>
+        <a href="databases.html">科研数据</a>
+      </nav>
+      <nav class="af-column" aria-label="资源">
+        <span class="af-column-label">资源</span>
+        <a href="research-cases.html">研究案例</a>
+        <a href="docs.html">使用指南</a>
+        <a href="tutorials.html">教程</a>
+      </nav>
+      <nav class="af-column" aria-label="支持">
+        <span class="af-column-label">支持</span>
+        <a href="docs-install.html">安装说明</a>
+        <a href="docs-troubleshooting.html">故障处理</a>
+        <a href="integrity.html">版本与校验</a>
+        <a href="about.html">关于 Soma</a>
+      </nav>
+      <nav class="af-column" aria-label="协议">
+        <span class="af-column-label">协议</span>
+        <a href="terms.html">使用条款</a>
+        <a href="privacy.html">隐私说明</a>
+        <a href="refund.html">退款与取消</a>
+        <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">备案信息</a>
+      </nav>
+    </div>
+    <div class="af-bottom">
+      <span>© 2026 Soma · 陕ICP备2026008254号-1</span>
+      <span class="af-bottom-meta"><span>AI FOR LIFE SCIENCE RESEARCH</span><span>BUILT FOR TRACEABLE WORK</span></span>
+    </div>
+  </div>
+</footer>
+  <dialog class="compatibility-dialog" data-soma-compatibility-dialog aria-labelledby="compatibility-dialog-title">
+    <form method="dialog" class="compatibility-dialog-card">
+      <span class="kicker">系统要求</span>
+      <h2 id="compatibility-dialog-title">这台电脑无法运行当前安装包。</h2>
+      <p data-soma-compatibility-detail>当前安装包需要 Windows 10 build 19041 或更高版本、Windows 11 x64，或 Windows 11 ARM64 的 x64 模拟环境。</p>
+      <div class="compatibility-dialog-requirement"><b>支持范围</b><span>Windows 10 19041+ / Windows 11 x64 / Windows 11 ARM64 模拟运行</span></div>
+      <p class="compatibility-dialog-help">可在 Windows 的“设置 > 系统 > 关于”中核对 Windows 版本、系统类型和处理器架构。安装尚未开始，不会留下未完成的 Soma 文件。</p>
+      <button class="btn btn-ink" type="submit" data-soma-compatibility-close>知道了</button>
+    </form>
+  </dialog>
+  <script src="assets/site.js?v=20261212al" defer></script>
+  <script type="module" src="assets/windows-compatibility.js?v=20261212al"></script>
+</body>
+</html>

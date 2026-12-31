@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "helpers": [
+    {
+      "id": "meta-analysis",
+      "language": "python",
+      "interfaceRevision": 1,
+      "implementation": "kernel.py",
+      "exports": [
+        "ma_measures",
+        "ma_effect_from_2x2",
+        "ma_effect_from_means",
+        "ma_effect_from_correlation",
+        "ma_effect",
+        "ma_pool",
+        "ma_exp",
+        "ma_forest_rows",
+        "ma_leave_one_out",
+        "ma_subgroup",
+        "ma_meta_regression",
+        "ma_egger",
+        "ma_funnel_points",
+        "ma_heterogeneity_label",
+        "ma_report",
+        "prisma_counts"
+      ],
+      "dependencies": []
+    }
+  ]
+}

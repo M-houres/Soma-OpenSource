@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-lsmquant",
+  "catalogNumber": "SOMA-SK-1010",
+  "sourceId": "nfcore-lsmquant",
+  "sourcePackage": "20 AI医学影像",
+  "group": "计算病理",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "20 AI医学影像",
+  "sourceHash": "1afdde8df1fca301e3718421973bc943fd3b9ac3e3b27c3338c0dc9eedc85192"
+}

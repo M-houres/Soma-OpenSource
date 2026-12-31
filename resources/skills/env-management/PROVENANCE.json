@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "slug": "env-management",
+  "provenanceKind": "bundled-inherited",
+  "upstreamRepo": "M-houres/Soma",
+  "upstreamRepoUrl": "https://github.com/M-houres/Soma",
+  "upstreamCommit": "36c92688066f695cc4b17a0e4b3934c25674fd14",
+  "sourcePath": "bundled/env-management",
+  "license": "Apache-2.0",
+  "sourceLicenseDeclared": "Apache-2.0",
+  "rootRepositoryLicense": null,
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T09:40:00+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "env-management",
+    "descriptionSha256": "6dd996a8a55340383aa261f58c556a181c66e2e37a4bc00650a28d689ac9acc3",
+    "descriptionLength": 27
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "a54fa5e1306ec3e5a5eee9480415ed2fa6177615ce7478952fbb26d8f70b3992",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "a54fa5e1306ec3e5a5eee9480415ed2fa6177615ce7478952fbb26d8f70b3992",
+        "bytes": 7451
+      }
+    ]
+  },
+  "verification": {
+    "asOf": "2026-10-22",
+    "level": "reference-only",
+    "evidenceKind": "bundled-inherited",
+    "workflowPassed": false,
+    "note": "Inherited from the Soma/Open-Science bundled skill set. No upstream commit binding or end-to-end workflow was recorded in this workspace."
+  },
+  "originalUpstreamRepo": "aipoch/open-science",
+  "upstreamKind": "soma-bundled"
+}

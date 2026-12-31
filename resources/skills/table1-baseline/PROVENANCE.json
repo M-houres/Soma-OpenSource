@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "slug": "table1-baseline",
+  "provenanceKind": "soma-original",
+  "upstreamRepo": "M-houres/Soma",
+  "upstreamRepoUrl": "https://github.com/M-houres/Soma",
+  "upstreamCommit": "36c92688066f695cc4b17a0e4b3934c25674fd14",
+  "sourcePath": "resources/skills/table1-baseline",
+  "license": "Apache-2.0",
+  "sourceLicenseDeclared": "Apache-2.0",
+  "rootRepositoryLicense": "Apache-2.0",
+  "licenseFallback": false,
+  "licenseFiles": [
+    "LICENSE"
+  ],
+  "importedAt": "2026-11-14T00:00:00+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "table1-baseline",
+    "descriptionSha256": "ec1fb3cbd11ce911d7f7cadd6e8f13350e4c6a7e4e73c19ef4970b3a0be35996",
+    "descriptionLength": 46
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "a6e91e14d8f408bfb883fee2c001058b96bb662dfeba6ee6f6d0a3881f8cfc4c",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "a6e91e14d8f408bfb883fee2c001058b96bb662dfeba6ee6f6d0a3881f8cfc4c",
+        "bytes": 2471
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false,
+  "references": [
+    {
+      "name": "gtsummary",
+      "url": "https://github.com/ddsjoberg/gtsummary",
+      "license": "MIT"
+    }
+  ],
+  "verification": {
+    "asOf": "2026-11-14",
+    "level": "syntax-ok",
+    "evidenceKind": "soma-original",
+    "workflowPassed": false,
+    "note": "Soma-authored first-batch Skill. Structure and frontmatter validated; end-to-end workflow not yet executed."
+  }
+}

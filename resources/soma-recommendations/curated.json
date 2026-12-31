@@ -1,0 +1,1309 @@
+{
+  "version": 1,
+  "candidates": [
+    {
+      "id": "compute-env-setup",
+      "type": "skill",
+      "scenarios": [
+        "课题组的服务器要跑生信分析，想先把 Python 和依赖环境固定下来",
+        "换机器以后想复现之前那套运行环境"
+      ],
+      "description": "为远程计算主机准备可复现的软件环境、依赖和激活方式。",
+      "priority": 300,
+      "requires": [],
+      "statusHint": "安装后即可使用"
+    },
+    {
+      "id": "env-management",
+      "type": "skill",
+      "scenarios": [
+        "不知道本机环境里缺了哪个依赖，想检查并修好",
+        "同一个分析换台电脑就跑不起来，想复用原来的环境"
+      ],
+      "description": "检查、修复和复用本机运行环境与依赖，避免重复配置。",
+      "priority": 300,
+      "requires": [],
+      "statusHint": "安装后即可使用"
+    },
+    {
+      "id": "reproducibility-check",
+      "type": "skill",
+      "scenarios": [
+        "担心结果不可复现，想把同一份输入连跑两次比较哈希",
+        "投稿前想检查随机种子、输入和环境锁有没有记录"
+      ],
+      "description": "在隔离副本中把项目命令跑两次，比较声明输出的哈希，检查种子、输入与环境锁，输出可审计的复现报告。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "安装后即可使用"
+    },
+    {
+      "id": "polars",
+      "type": "skill",
+      "scenarios": [
+        "几十 GB 的表格内存放不下，想分块并行做聚合",
+        "想用 Polars 把一份大 CSV 快速做 ETL"
+      ],
+      "description": "用 Polars 对流式/超内存表格做 ETL、聚合、窗口和 Arrow 互操作，产出清洗/聚合结果、惰性查询与性能报告。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "安装后即可使用"
+    },
+    {
+      "id": "polars-bio",
+      "type": "skill",
+      "scenarios": [
+        "想统计 BAM 和 VCF 在目标区域的覆盖深度",
+        "把基因组区间转成 BED 并做区间连接"
+      ],
+      "description": "用 Polars 完成 BED/VCF/BAM/GFF 等基因组区间连接、覆盖和格式读写，产出区间结果、覆盖统计与格式转换。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "安装后即可使用"
+    },
+    {
+      "id": "dask",
+      "type": "skill",
+      "scenarios": [
+        "表达矩阵太大，pandas 撑不住，想分区并行计算",
+        "想把超内存的 NumPy 任务丢到多核集群上跑"
+      ],
+      "description": "把超内存 pandas/NumPy 和生信任务分区到多核或集群执行，产出并行结果、任务图、诊断与资源记录。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "安装后即可使用"
+    },
+    {
+      "id": "machine-learning-evaluation",
+      "type": "skill",
+      "scenarios": [
+        "临床预测模型内部 AUC 很高，外部验证掉得很厉害，怀疑数据泄漏",
+        "想知道模型评估该怎么做交叉验证和校准"
+      ],
+      "description": "当用户想用疾病或基因数据做预测、筛标志物、比较模型、检查论文里的高准确率，或发现换样本结果不变、验证失败、怀疑泄漏时使用；根据特征、标签和实际切分主动检查有效性，不要求用户知道AUROC、图神经网络或审计方法。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "安装后即可使用"
+    },
+    {
+      "id": "shap",
+      "type": "skill",
+      "scenarios": [
+        "想用 SHAP 解释随机森林为什么把这个病人判成高风险",
+        "检查模型解释在不同样本上稳不稳定"
+      ],
+      "description": "计算局部和全局 SHAP 归因，检查解释稳定性并审计机器学习预测依据。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "安装后即可使用"
+    },
+    {
+      "id": "umap-tsne-analysis",
+      "type": "skill",
+      "scenarios": [
+        "表达谱想先做 UMAP 和 t-SNE 看看结构",
+        "降维参数和随机种子都要记录下来"
+      ],
+      "description": "生成 UMAP 或 t-SNE 嵌入，记录参数和随机种子，并检查邻域结构解释风险。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "安装后即可使用"
+    },
+    {
+      "id": "scientific-visualization",
+      "type": "skill",
+      "scenarios": [
+        "把三个队列的生存曲线合成一张多面板图，要符合期刊投稿要求",
+        "想检查图里的不确定性、色觉友好和导出格式"
+      ],
+      "description": "生成并审计可发表的 Matplotlib/Seaborn/Plotly 图表，检查不确定性、色觉和导出，产出多面板图、配色/可读性审计与出版导出。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "安装后即可使用"
+    },
+    {
+      "id": "figure-style",
+      "type": "skill",
+      "scenarios": [
+        "统一组里所有图表的配色、字号和标注规范",
+        "投稿前想把图调整成期刊要求的样式"
+      ],
+      "description": "统一科研图表的配色、字号、标注和期刊格式规范。",
+      "priority": 300,
+      "requires": [],
+      "statusHint": "安装后即可使用"
+    },
+    {
+      "id": "complexheatmap-r",
+      "type": "skill",
+      "scenarios": [
+        "bulk RNA-seq 差异表达做完想画带注释的聚类热图",
+        "想用 ComplexHeatmap 做行列表拆分和注释条"
+      ],
+      "description": "用 ComplexHeatmap 做可复现的聚类热图、注释条、行/列拆分与显著性标记，避免视觉误导。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "安装后即可使用"
+    },
+    {
+      "id": "clinical-statistics-survival",
+      "type": "skill",
+      "scenarios": [
+        "想比较两个治疗组的生存曲线并报告风险比",
+        "生存分析要检查比例风险假设和处理竞争风险"
+      ],
+      "description": "当用户需要设计或检查临床数据的描述统计、生存分析、回归模型和敏感性分析时使用。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "安装后即可使用"
+    },
+    {
+      "id": "statistical-power",
+      "type": "skill",
+      "scenarios": [
+        "课题开始前想估算需要多少样本才有统计功效",
+        "审稿人问样本量依据，想补做功效分析"
+      ],
+      "description": "为 t 检验、ANOVA、比例、回归、混合模型、生存和复杂设计计算样本量与功效，产出样本量、功效曲线、MDE 与报告文本。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "安装后即可使用"
+    },
+    {
+      "id": "multiple-imputation",
+      "type": "skill",
+      "scenarios": [
+        "数据有不少缺失，想用多重插补并做敏感性分析",
+        "不知道缺失值该删还是该插补"
+      ],
+      "description": "按缺失机制选择插补模型，生成多重插补数据集并汇总效应，报告缺失比例与敏感性。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "安装后即可使用"
+    },
+    {
+      "id": "01-genome-fastqc",
+      "type": "skill",
+      "scenarios": [
+        "刚拿到双端 FASTQ，想先看碱基质量和接头",
+        "原始读段里过度代表序列很多，想确认要不要修剪"
+      ],
+      "description": "当用户需要检查 FASTQ 原始读段质量、接头、碱基组成和过度代表序列，并决定后续处理时使用。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "安装后即可使用"
+    },
+    {
+      "id": "sequencing-coverage-efficiency",
+      "type": "skill",
+      "scenarios": [
+        "外显子捕获测序想评估目标区域的覆盖均一性和可调用区间",
+        "想算 WES 面板的捕获效率和深度分布"
+      ],
+      "description": "当用户需要评估 WGS、WES 或面板测序的覆盖深度、均一性、可调用区域和捕获效率时使用。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "安装后即可使用"
+    },
+    {
+      "id": "01-genome-reads-trimming",
+      "type": "skill",
+      "scenarios": [
+        "确认了接头污染，想把低质量尾部和接头去掉",
+        "修剪前后想比较有效读段有没有丢失"
+      ],
+      "description": "当用户需要去除已确认的接头或低质量尾部，并尽量避免无理由丢失有效读段时使用。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "安装后即可使用"
+    },
+    {
+      "id": "bio-genome-assembly-hifi-assembly",
+      "type": "skill",
+      "scenarios": [
+        "PacBio HiFi 数据想做从头基因组组装",
+        "组装结果想去冗余并检查连续性"
+      ],
+      "description": "输入 PacBio HiFi reads 和预估基因组大小，完成组装、去冗余与质量评估，输出 contig 级基因组。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "安装后即可使用"
+    },
+    {
+      "id": "bio-genome-assembly-assembly-qc",
+      "type": "skill",
+      "scenarios": [
+        "组装完想用 QUAST 和 BUSCO 评价完整性和连续性",
+        "想确认组装里有没有污染序列"
+      ],
+      "description": "用 QUAST、BUSCO、Merqury 和结构一致性检查，从连续性、基因空间完整性和碱基正确性评估组装，输出多指标报告。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "安装后即可使用"
+    },
+    {
+      "id": "bio-variant-joint-calling",
+      "type": "skill",
+      "scenarios": [
+        "有一批 WGS gVCF，想做多样本联合分型",
+        "联合分型后想评估位点质量"
+      ],
+      "description": "输入多个样本的 gVCF 和样本元数据，执行联合基因分型与位点质量评估，输出批次一致的联合变异集。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "安装后即可使用"
+    },
+    {
+      "id": "bio-variant-filtering-best-practices",
+      "type": "skill",
+      "scenarios": [
+        "拿到原始 VCF，想按 GATK 最佳实践过滤出高置信变异",
+        "过滤规则和阈值需要留档"
+      ],
+      "description": "输入原始变异调用和质控指标，按深度、质量、基因型与范围过滤并记录规则，输出可复现的高置信变异集。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "安装后即可使用"
+    },
+    {
+      "id": "bio-variant-annotation",
+      "type": "skill",
+      "scenarios": [
+        "注释 VCF 时同一个位点不同转录本后果不一样",
+        "想固定转录本并保留数据库版本"
+      ],
+      "description": "用 VEP、SnpEff 或 bcftools csq 注释变异后果、群体频率和致病性评分，并固定转录本、基因组版本与合并规则，输出可审计的注释表。",
+      "priority": 200,
+      "requires": [
+        "variants"
+      ],
+      "statusHint": "安装后即可使用"
+    },
+    {
+      "id": "bio-workflow-gwas",
+      "type": "skill",
+      "scenarios": [
+        "病例对照芯片数据想做 GWAS，先看 QQ 图有没有膨胀",
+        "GWAS 结果想校正群体结构并做曼哈顿图"
+      ],
+      "description": "输入基因型、表型和协变量，完成质控、关联检验、群体结构校正和结果汇总，输出可复现的关联分析结果。",
+      "priority": 200,
+      "requires": [
+        "genomes"
+      ],
+      "statusHint": "安装后即可使用"
+    },
+    {
+      "id": "bio-causal-genomics-colocalization-analysis",
+      "type": "skill",
+      "scenarios": [
+        "同一个 GWAS 位点和 eQTL 信号，想判断是不是共享因果变异",
+        "想用 coloc 做多信号共定位"
+      ],
+      "description": "输入 GWAS 与 eQTL/pQTL 汇总统计，估计共享因果变异后验，输出共定位证据和敏感性问题。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "安装后即可使用"
+    },
+    {
+      "id": "mendelian-randomization",
+      "type": "skill",
+      "scenarios": [
+        "想用遗传变异做工具变量，评估某个暴露对结局的因果效应",
+        "MR 分析要做敏感性分析和多效性检查"
+      ],
+      "description": "当用户需要从观察性转录组或多组学数据寻找候选因果驱动因子，并区分预测、干预效应与相关性时使用。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "安装后即可使用"
+    },
+    {
+      "id": "bio-clinical-polygenic-risk",
+      "type": "skill",
+      "scenarios": [
+        "想构建一个疾病的多基因风险评分并做外部验证",
+        "PRS 在不同祖源人群里效果差，想检查迁移性"
+      ],
+      "description": "输入 GWAS 汇总统计和目标人群基因型，构建、校准并验证多基因风险评分，输出分层结果和适用边界。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "安装后即可使用"
+    },
+    {
+      "id": "bulk-rnaseq",
+      "type": "skill",
+      "scenarios": [
+        "从原始 FASTQ 做一套 bulk RNA-seq 定量流程",
+        "想得到基因表达矩阵并检查链特异性"
+      ],
+      "description": "从 FASTQ 或定量结果构建基因计数矩阵，并处理链特异性、参考版本和质控，产出计数矩阵、QC 记录与 PyDESeq2 交接。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "安装后即可使用"
+    },
+    {
+      "id": "04-transcriptomics-deseq2",
+      "type": "skill",
+      "scenarios": [
+        "两组处理的 bulk RNA-seq 计数矩阵想做差异表达",
+        "差异分析结果想按效应量和 FDR 排序"
+      ],
+      "description": "当用户已有bulk RNA-seq基因计数或差异分析结果，想知道两组哪些基因不同、制作差异基因热图，或遇到低表达、批次、配对、重复测量和结果冲突时使用；核查数据与设计后选择DESeq2、edgeR或limma-voom，已有结果从对应阶段继续，不因美化图件重跑检验。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "安装后即可使用"
+    },
+    {
+      "id": "bio-single-cell-trajectory-inference",
+      "type": "skill",
+      "scenarios": [
+        "单细胞聚类后想推断发育轨迹和伪时间",
+        "想结合 RNA 速率判断细胞命运"
+      ],
+      "description": "从单细胞表达或剪接计数构建细胞状态轨迹，比较 Monocle3 与 scVelo 等路径，检查根节点、方向和速率一致性，输出轨迹与驱动基因。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "安装后即可使用"
+    },
+    {
+      "id": "bio-single-cell-markers-annotation",
+      "type": "skill",
+      "scenarios": [
+        "单细胞聚类后想知道每一群是什么细胞",
+        "自动注释结果不可靠，想人工核对标记基因"
+      ],
+      "description": "计算簇特异标记、检查表达比例与效应量，结合参考图谱和人工标记表完成细胞类型注释，输出注释依据与不确定标签。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "安装后即可使用"
+    },
+    {
+      "id": "bio-single-cell-batch-integration",
+      "type": "skill",
+      "scenarios": [
+        "三个批次的单细胞数据合在一起，担心批次和疾病分组混杂",
+        "整合后想检查有没有过度校正"
+      ],
+      "description": "评估样本批次与生物条件是否混杂，使用 Harmony 等方法整合嵌入并检查过度校正，输出整合后的降维空间和批次诊断。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "安装后即可使用"
+    },
+    {
+      "id": "spatial-transcriptomics",
+      "type": "skill",
+      "scenarios": [
+        "Visium 空间转录组想识别组织区域和邻域",
+        "想看哪些基因在空间区域边界富集"
+      ],
+      "description": "当用户想知道组织中基因或细胞在哪里、哪些细胞相邻、换半径或分割后结论是否可靠，或交付Visium、Xenium、MERFISH文件及EISTA/SpatialRobust请求时使用；自主识别平台、坐标和阶段，保留spot、bin与细胞边界，不要求用户选择算法。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "安装后即可使用"
+    },
+    {
+      "id": "alphafold2",
+      "type": "skill",
+      "scenarios": [
+        "只有蛋白序列，想预测三维结构并看 pLDDT",
+        "想评估 AlphaFold2 模型能不能支持后续分析"
+      ],
+      "description": "从蛋白或复合物序列预测三维结构，并整理 pLDDT、ipTM 与一致性等可信度信息。",
+      "priority": 300,
+      "requires": [],
+      "statusHint": "安装后即可使用"
+    },
+    {
+      "id": "12-structural-biology-molecular-docking",
+      "type": "skill",
+      "scenarios": [
+        "蛋白和小分子对接后想检查结合姿态是否合理",
+        "想筛一批化合物并看有没有原子冲突"
+      ],
+      "description": "用于Vina等经典方法的蛋白质—小分子对接、姿势筛选和相互作用复核；当用户有受体结构、配体和候选结合位点时使用。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "安装后即可使用"
+    },
+    {
+      "id": "chemistry-molecule-normalization",
+      "type": "skill",
+      "scenarios": [
+        "一批 SMILES 需要统一盐型、互变异构和电荷状态",
+        "想清洗分子结构并在 SMILES 和 SDF 之间转换"
+      ],
+      "description": "当用户需要清洗盐、溶剂、价态、互变异构体和立体化学，或在SMILES、InChI、SDF、MOL2、PDB等分子格式间转换时使用。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "安装后即可使用"
+    },
+    {
+      "id": "bio-chemo-virtual-screening",
+      "type": "skill",
+      "scenarios": [
+        "有一个靶点结构，想从化合物库里做虚拟筛选",
+        "筛完想检查命中分子的结合模式和成药性"
+      ],
+      "description": "输入靶点结构和化合物库，执行构象生成、对接与打分过滤，输出优先实验验证的候选分子。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "安装后即可使用"
+    },
+    {
+      "id": "metabolomics-differential-statistics",
+      "type": "skill",
+      "scenarios": [
+        "非靶向 LC-MS 提峰对齐后想筛组间差异代谢物",
+        "代谢组矩阵想做 PCA 和多变量统计"
+      ],
+      "description": "当用户需要对质控后的代谢矩阵进行样本级差异、PCA 和监督建模，并用正确验证识别批次驱动或过拟合结果时使用。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "安装后即可使用"
+    },
+    {
+      "id": "metagenomics-analysis",
+      "type": "skill",
+      "scenarios": [
+        "宏基因组 shotgun 测序想估计物种丰度",
+        "同时想筛查耐药基因和功能通路"
+      ],
+      "description": "用于把宏基因组研究从原始读段质控串联到物种、功能、耐药和统计解释；当用户需要完整而非单点流程时使用。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "安装后即可使用"
+    },
+    {
+      "id": "09-metagenomics-16s-analysis",
+      "type": "skill",
+      "scenarios": [
+        "16S 双端数据想生成 ASV 表和物种注释",
+        "扩增子数据想比较不同分组的菌群组成"
+      ],
+      "description": "用于从扩增子原始测序数据完成16S或ITS去噪、特征表构建、物种注释和基础质控；当用户提供FASTQ、样本表或询问扩增子分析流程时使用。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "安装后即可使用"
+    },
+    {
+      "id": "cibersort-immune-infiltration-analysis",
+      "type": "skill",
+      "scenarios": [
+        "肿瘤表达矩阵想估计免疫细胞浸润比例",
+        "想比较不同亚型的免疫浸润差异"
+      ],
+      "description": "从表达矩阵估计免疫细胞组成，输出细胞比例、模型质量和解释边界。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "安装后即可使用"
+    },
+    {
+      "id": "bio-epi-phylodynamics",
+      "type": "skill",
+      "scenarios": [
+        "有一批病毒基因组和采样日期，想重建传播链",
+        "想估计传播速率和时间尺度系统树"
+      ],
+      "description": "输入带采样时间的病原序列，重建时间尺度系统树并估计传播速率，输出疫情演化与不确定性区间。",
+      "priority": 200,
+      "requires": [
+        "genomes"
+      ],
+      "statusHint": "安装后即可使用"
+    },
+    {
+      "id": "clinical-prediction-validation",
+      "type": "skill",
+      "scenarios": [
+        "临床预测模型想换一家医院的数据做外部验证",
+        "外部验证想报告校准和决策曲线"
+      ],
+      "description": "当用户需要审核或验证生物医学预测模型的数据泄漏、区分度、校准、临床净获益和可迁移性时使用。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "安装后即可使用"
+    },
+    {
+      "id": "literature-review",
+      "type": "skill",
+      "scenarios": [
+        "想系统检索 PubMed 并写一篇证据可追溯的综述",
+        "想做文献筛选、去重和证据表"
+      ],
+      "description": "检索、筛选并综合多来源文献，形成可追溯的综述证据材料。",
+      "priority": 300,
+      "requires": [
+        "pubmed"
+      ],
+      "statusHint": "安装后即可使用"
+    },
+    {
+      "id": "literature-evidence-writing",
+      "type": "skill",
+      "scenarios": [
+        "想把检索到的文献整理成带准确引用的综述段落",
+        "投稿前想检查每一句引用是否支持原文"
+      ],
+      "description": "当用户需要系统检索生物医学文献、整理证据并撰写带准确引用的科研文本时使用。",
+      "priority": 200,
+      "requires": [
+        "pubmed"
+      ],
+      "statusHint": "安装后即可使用"
+    },
+    {
+      "id": "14-cancer-genomics-somatic-mutation",
+      "type": "skill",
+      "scenarios": [
+        "肿瘤和正常配对测序想检测体细胞 SNV/Indel",
+        "想过滤方向偏倚造成的假阳性"
+      ],
+      "description": "用于肿瘤—正常配对WES/WGS或靶向测序的体细胞SNV/Indel检测；当用户从BAM或FASTQ开展肿瘤突变分析时使用。",
+      "priority": 200,
+      "requires": [
+        "gdc"
+      ],
+      "statusHint": "安装后即可使用"
+    },
+    {
+      "id": "single-cell-public-data",
+      "type": "skill",
+      "scenarios": [
+        "想找公开的单细胞图谱数据做二次分析",
+        "想按组织、疾病和细胞类型筛选公共单细胞数据"
+      ],
+      "description": "当用户需要在 CELLxGENE 等公共图谱中查找符合组织、疾病、细胞类型和供体条件的数据，并判断其能否用于再分析或参考映射时使用。",
+      "priority": 200,
+      "requires": [
+        "cellxgene-discover"
+      ],
+      "statusHint": "安装后即可使用"
+    },
+    {
+      "id": "cellxgene-census",
+      "type": "skill",
+      "scenarios": [
+        "想从 CELLxGENE 里取一批特定细胞类型的数据",
+        "需要跨数据集构建单细胞队列"
+      ],
+      "description": "查询 CZ CELLxGENE Census 的版本化单细胞与空间转录组数据，按物种、组织、疾病、检测和细胞类型筛选，用于人群尺度图谱研究，产出可追溯的元数据、表达切片和参考比较结果。",
+      "priority": 200,
+      "requires": [
+        "cellxgene-discover"
+      ],
+      "statusHint": "安装后即可使用"
+    },
+    {
+      "id": "survival-r",
+      "type": "skill",
+      "scenarios": [
+        "想用 R 的 survival 包做 KM 曲线和 Cox 回归",
+        "生存分析结果想画森林图"
+      ],
+      "description": "用 survival 做 KM、Cox、时间依赖协变量与比例风险检验，报告绝对风险与校准。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "安装后即可使用"
+    },
+    {
+      "id": "pathway-enrichment-scaffold-replace",
+      "type": "skill",
+      "scenarios": [
+        "差异基因想做 GO 和 KEGG 富集",
+        "富集结果想按通路层级和 FDR 整理"
+      ],
+      "description": "当用户需要把带证据等级的代谢物及效应映射到物种匹配的通路，并控制 ID 歧义、检测背景和重复特征造成的偏倚时使用。",
+      "priority": 200,
+      "requires": [
+        "genes"
+      ],
+      "statusHint": "安装后即可使用"
+    },
+    {
+      "id": "bio-proteomics-differential-abundance",
+      "type": "skill",
+      "scenarios": [
+        "蛋白组定量矩阵想找组间差异蛋白",
+        "想做缺失值处理和差异丰度统计"
+      ],
+      "description": "输入蛋白定量矩阵、样本分组和缺失模式，执行校正检验并控制假发现率，输出差异蛋白与效应量。",
+      "priority": 200,
+      "requires": [
+        "SOMA-DB-0031"
+      ],
+      "statusHint": "安装后即可使用"
+    },
+    {
+      "id": "bio-genome-engineering-base-editing-design",
+      "type": "skill",
+      "scenarios": [
+        "想为某个突变设计碱基编辑 guide",
+        "需要评估编辑窗口和脱靶风险"
+      ],
+      "description": "根据碱基编辑窗口、PAM 和目标碱基转换枚举 guide，评估 bystander 编辑、脱靶和修复结果，输出候选与风险分层。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "安装后即可使用"
+    },
+    {
+      "id": "pubmed",
+      "type": "connector",
+      "scenarios": [
+        "想按关键词检索 PubMed 并取回摘要",
+        "想批量拉取某个主题的文献元数据"
+      ],
+      "description": "检索生物医学文献、全文和引用信息，覆盖 PubMed、PMC 与 Europe PMC。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "一键连接"
+    },
+    {
+      "id": "literature",
+      "type": "connector",
+      "scenarios": [
+        "想跨多个文献库做一次检索",
+        "想按 DOI 取回全文元数据"
+      ],
+      "description": "连接论文、预印本、引用影响力与研究数据记录，覆盖五个开放学术来源。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "一键连接"
+    },
+    {
+      "id": "clinical-trials",
+      "type": "connector",
+      "scenarios": [
+        "想查某个适应症正在招募的临床试验",
+        "想按干预和分期筛选试验"
+      ],
+      "description": "检索临床试验注册、方案、状态和地点信息。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "一键连接"
+    },
+    {
+      "id": "chembl",
+      "type": "connector",
+      "scenarios": [
+        "想查一个化合物在 ChEMBL 里的活性和靶点",
+        "想按靶点找已知抑制剂"
+      ],
+      "description": "查询化合物、生物活性、靶点与药物关系数据。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "一键连接"
+    },
+    {
+      "id": "gdc",
+      "type": "connector",
+      "scenarios": [
+        "想下载 TCGA 的体细胞变异和表达数据",
+        "想按癌种和样本类型筛选 GDC 文件"
+      ],
+      "description": "访问肿瘤基因组项目、样本和文件数据。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "一键连接"
+    },
+    {
+      "id": "cancer-models",
+      "type": "connector",
+      "scenarios": [
+        "想查某个基因在细胞系里的依赖性和表达",
+        "想找适合做敲除实验的癌细胞系"
+      ],
+      "description": "查询肿瘤基因组研究、样本与变异记录。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "一键连接"
+    },
+    {
+      "id": "cellxgene-discover",
+      "type": "connector",
+      "scenarios": [
+        "想检索公开单细胞数据集的细胞类型组成",
+        "想下载某个组织的单细胞表达矩阵"
+      ],
+      "description": "发现 CELLxGENE 与 Broad Single Cell Portal 的公共单细胞数据集与研究元数据。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "一键连接"
+    },
+    {
+      "id": "genomes",
+      "type": "connector",
+      "scenarios": [
+        "想查一个基因在基因组上的坐标和转录本",
+        "想把变异位点映射到参考基因组"
+      ],
+      "description": "访问基因组、序列检索、BLAST 与多物种注释服务。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "一键连接"
+    },
+    {
+      "id": "variants",
+      "type": "connector",
+      "scenarios": [
+        "想查某个变异在数据库里的频率和临床意义",
+        "想批量注释 VCF 里的 rsID"
+      ],
+      "description": "查询变异频率、临床解释和功能评分。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "一键连接"
+    },
+    {
+      "id": "structures",
+      "type": "connector",
+      "scenarios": [
+        "想按 PDB ID 下载蛋白结构",
+        "想找一个蛋白的实验结构做对接"
+      ],
+      "description": "访问实验结构、预测结构、冷冻电镜、复合物和分子互作数据。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "一键连接"
+    },
+    {
+      "id": "genes",
+      "type": "connector",
+      "scenarios": [
+        "想查一个基因的功能、别名和通路",
+        "想把基因列表映射成标准符号"
+      ],
+      "description": "连接基因、蛋白、本体、通路与富集分析数据。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "一键连接"
+    },
+    {
+      "id": "expression",
+      "type": "connector",
+      "scenarios": [
+        "想查一个基因在不同组织里的表达",
+        "想比较肿瘤和正常样本的表达差异"
+      ],
+      "description": "查询组织、发育阶段和细胞类型表达谱。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "一键连接"
+    },
+    {
+      "id": "pathway-commons",
+      "type": "connector",
+      "scenarios": [
+        "想查一个通路里包含哪些基因",
+        "想做通路层面的富集分析"
+      ],
+      "description": "查询通路、分子互作、基因邻域和网络关系。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "一键连接"
+    },
+    {
+      "id": "biorxiv",
+      "type": "connector",
+      "scenarios": [
+        "想找某个方向最新的预印本",
+        "想跟踪 bioRxiv 上新出的方法论文"
+      ],
+      "description": "检索 bioRxiv 与 medRxiv 预印本，并读取 DOI、分类和出版关联信息。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "一键连接"
+    },
+    {
+      "id": "zenodo",
+      "type": "connector",
+      "scenarios": [
+        "想给论文找一个可引用的数据 DOI",
+        "想下载别人上传的分析代码和数据"
+      ],
+      "description": "访问公开研究记录、版本与文件元数据。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "一键连接"
+    },
+    {
+      "id": "research-browser",
+      "type": "connector",
+      "scenarios": [
+        "想在官方网站上检索并保存表格",
+        "数据库没有 API，只能打开官网查询"
+      ],
+      "description": "在隔离浏览器中打开获批的公开科研网站，检索页面与表格、操作站点查询页，并保存带来源与哈希的数据文件。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "一键连接"
+    },
+    {
+      "id": "molecule",
+      "type": "connector",
+      "scenarios": [
+        "想校验一个 SMILES 并生成二维结构图",
+        "想从 SDF 里读取分子式和分子量"
+      ],
+      "description": "读取并展示常见分子结构格式，用于检查化学结构。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "一键连接"
+    },
+    {
+      "id": "omics-archives",
+      "type": "connector",
+      "scenarios": [
+        "想找 GEO 或 ArrayExpress 里的公开数据集",
+        "想按物种和平台筛选组学数据"
+      ],
+      "description": "检索公共表达、序列、蛋白与代谢组学数据和可复用数据集。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "一键连接"
+    },
+    {
+      "id": "SOMA-DB-0001",
+      "type": "database",
+      "scenarios": [
+        "想做 NHANES 的复杂抽样和加权分析",
+        "想用美国人群调查数据做营养和疾病关联"
+      ],
+      "description": "National Health and Nutrition Examination Survey，属于临床与人群领域的人群调查/队列/登记库。目录记录的主要访问方式为文件下载，规划能力包括列出官方文件、下载文件。",
+      "priority": 300,
+      "requires": [
+        "research-browser"
+      ],
+      "statusHint": "打开官网检索"
+    },
+    {
+      "id": "SOMA-DB-0006",
+      "type": "database",
+      "scenarios": [
+        "想申请 UK Biobank 做大规模队列分析",
+        "想知道 UK Biobank 的数据访问要多少钱"
+      ],
+      "description": "UK Biobank，属于临床与人群领域的人群调查/队列/登记库。目录记录的主要访问方式为申请制，规划能力包括打开官方网页。",
+      "priority": 300,
+      "requires": [],
+      "statusHint": "查看订阅与授权方式"
+    },
+    {
+      "id": "SOMA-DB-0007",
+      "type": "database",
+      "scenarios": [
+        "想用 All of Us 的队列数据做精准医学研究",
+        "想了解 All of Us 的申请流程"
+      ],
+      "description": "All of Us Research Program，属于临床与人群领域的人群调查/队列/登记库。目录记录的主要访问方式为申请制，规划能力包括打开官方网页。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "申请访问后使用"
+    },
+    {
+      "id": "SOMA-DB-0012",
+      "type": "database",
+      "scenarios": [
+        "想查某个药正在做哪些临床试验",
+        "想按疾病和分期筛选注册试验"
+      ],
+      "description": "ClinicalTrials.gov，属于临床与人群领域的人群调查/队列/登记库。目录记录的主要访问方式为公开API，规划能力包括检索、按 ID 获取。",
+      "priority": 300,
+      "requires": [
+        "clinical-trials"
+      ],
+      "statusHint": "连接后可直连取数"
+    },
+    {
+      "id": "SOMA-DB-0017",
+      "type": "database",
+      "scenarios": [
+        "想系统检索某个疾病的文献",
+        "想按作者和年份查 PubMed 记录"
+      ],
+      "description": "PubMed，属于文献与仓储领域的文献索引/研究数据仓储。目录记录的主要访问方式为公开API（可选Key），规划能力包括检索、按 ID 获取。",
+      "priority": 300,
+      "requires": [
+        "pubmed"
+      ],
+      "statusHint": "申请访问后使用"
+    },
+    {
+      "id": "SOMA-DB-0027",
+      "type": "database",
+      "scenarios": [
+        "想找公开的 RNA-seq 数据集做复现",
+        "想下载 GSE 的表达矩阵和样本信息"
+      ],
+      "description": "Gene Expression Omnibus，属于基因组与组学领域的基因组/变异/表达/组学。目录记录的主要访问方式为混合，规划能力包括检索、按 ID 获取、列出官方文件。",
+      "priority": 300,
+      "requires": [
+        "omics-archives"
+      ],
+      "statusHint": "查看来源说明"
+    },
+    {
+      "id": "SOMA-DB-0028",
+      "type": "database",
+      "scenarios": [
+        "想拿 TCGA 的癌种表达和临床数据",
+        "想下载体细胞突变和拷贝数"
+      ],
+      "description": "Genomic Data Commons / TCGA，属于基因组与组学领域的基因组/变异/表达/组学。目录记录的主要访问方式为混合，规划能力包括检索、按 ID 获取、列出官方文件。",
+      "priority": 300,
+      "requires": [
+        "gdc"
+      ],
+      "statusHint": "申请访问后使用"
+    },
+    {
+      "id": "SOMA-DB-0029",
+      "type": "database",
+      "scenarios": [
+        "想查一个基因在正常组织里的表达",
+        "想做 eQTL 和组织特异性分析"
+      ],
+      "description": "Genotype-Tissue Expression，属于基因组与组学领域的基因组/变异/表达/组学。目录记录的主要访问方式为公开API，规划能力包括检索、按 ID 获取。",
+      "priority": 300,
+      "requires": [
+        "expression"
+      ],
+      "statusHint": "连接后可直连取数"
+    },
+    {
+      "id": "SOMA-DB-0032",
+      "type": "database",
+      "scenarios": [
+        "想找某个组织的单细胞图谱",
+        "想按细胞类型下载公开单细胞数据"
+      ],
+      "description": "CELLxGENE Discover，属于基因组与组学领域的基因组/变异/表达/组学。目录记录的主要访问方式为公开API，规划能力包括检索、按 ID 获取、列出官方文件。",
+      "priority": 200,
+      "requires": [
+        "cellxgene-discover"
+      ],
+      "statusHint": "连接后可直连取数"
+    },
+    {
+      "id": "SOMA-DB-0033",
+      "type": "database",
+      "scenarios": [
+        "想找某个细胞系的 ChIP-seq 数据",
+        "想下载调控元件和染色质状态"
+      ],
+      "description": "Encyclopedia of DNA Elements，属于基因组与组学领域的基因组/变异/表达/组学。目录记录的主要访问方式为公开API，规划能力包括检索、按 ID 获取、列出官方文件。",
+      "priority": 200,
+      "requires": [
+        "regulation"
+      ],
+      "statusHint": "连接后可直连取数"
+    },
+    {
+      "id": "SOMA-DB-0034",
+      "type": "database",
+      "scenarios": [
+        "想查基因坐标、转录本和同源基因",
+        "想把变异注释到 Ensembl 转录本"
+      ],
+      "description": "Ensembl，属于基因组与组学领域的基因组/变异/表达/组学。目录记录的主要访问方式为公开API，规划能力包括检索、按 ID 获取。",
+      "priority": 200,
+      "requires": [
+        "genomes"
+      ],
+      "statusHint": "连接后可直连取数"
+    },
+    {
+      "id": "SOMA-DB-0035",
+      "type": "database",
+      "scenarios": [
+        "想查一个变异是不是致病",
+        "想批量看 VCF 位点的临床解释"
+      ],
+      "description": "ClinVar，属于基因组与组学领域的基因组/变异/表达/组学。目录记录的主要访问方式为混合，规划能力包括检索、按 ID 获取。",
+      "priority": 300,
+      "requires": [
+        "variants"
+      ],
+      "statusHint": "查看来源说明"
+    },
+    {
+      "id": "SOMA-DB-0036",
+      "type": "database",
+      "scenarios": [
+        "想查一个变异的群体频率",
+        "想按人群分层看变异携带率"
+      ],
+      "description": "Genome Aggregation Database，属于基因组与组学领域的基因组/变异/表达/组学。目录记录的主要访问方式为公开API，规划能力包括GraphQL/结构化查询。",
+      "priority": 300,
+      "requires": [
+        "variants"
+      ],
+      "statusHint": "查看来源说明"
+    },
+    {
+      "id": "SOMA-DB-0038",
+      "type": "database",
+      "scenarios": [
+        "想查某个性状已发表的 GWAS 位点",
+        "想把我的 GWAS 结果和公共位点比对"
+      ],
+      "description": "GWAS Catalog，属于基因组与组学领域的基因组/变异/表达/组学。目录记录的主要访问方式为公开API，规划能力包括检索、按 ID 获取。",
+      "priority": 300,
+      "requires": [
+        "human-genetics"
+      ],
+      "statusHint": "连接后可直连取数"
+    },
+    {
+      "id": "SOMA-DB-0040",
+      "type": "database",
+      "scenarios": [
+        "想评估一个靶点的遗传证据和成药性",
+        "想找某个疾病的潜在药物靶点"
+      ],
+      "description": "Open Targets Platform，属于基因组与组学领域的基因组/变异/表达/组学。目录记录的主要访问方式为公开API，规划能力包括GraphQL/结构化查询。",
+      "priority": 300,
+      "requires": [
+        "clinical-genomics"
+      ],
+      "statusHint": "查看来源说明"
+    },
+    {
+      "id": "SOMA-DB-0041",
+      "type": "database",
+      "scenarios": [
+        "想查一个基因参与哪些通路",
+        "想做 KEGG 通路富集"
+      ],
+      "description": "Kyoto Encyclopedia of Genes and Genomes，属于化学与知识库领域的化学/药物/毒理。目录记录的主要访问方式为公开API（受限），规划能力包括按 ID 获取。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "查看来源说明"
+    },
+    {
+      "id": "SOMA-DB-0042",
+      "type": "database",
+      "scenarios": [
+        "想查一个反应或通路的成员基因",
+        "想做 Reactome 通路富集"
+      ],
+      "description": "Reactome，属于化学与知识库领域的化学/药物/毒理。目录记录的主要访问方式为公开API，规划能力包括检索、按 ID 获取。",
+      "priority": 200,
+      "requires": [
+        "genes"
+      ],
+      "statusHint": "连接后可直连取数"
+    },
+    {
+      "id": "SOMA-DB-0043",
+      "type": "database",
+      "scenarios": [
+        "想查一个蛋白的功能、结构域和修饰",
+        "想把蛋白列表映射成 UniProt 登录号"
+      ],
+      "description": "UniProt，属于蛋白与结构领域的蛋白/结构/互作/通路。目录记录的主要访问方式为公开API，规划能力包括检索、按 ID 获取。",
+      "priority": 300,
+      "requires": [
+        "genes"
+      ],
+      "statusHint": "连接后可直连取数"
+    },
+    {
+      "id": "SOMA-DB-0044",
+      "type": "database",
+      "scenarios": [
+        "想下载一个蛋白的实验结构",
+        "想找蛋白-配体复合物做对接"
+      ],
+      "description": "Protein Data Bank，属于蛋白与结构领域的蛋白/结构/互作/通路。目录记录的主要访问方式为公开API，规划能力包括按 ID 获取、检索。",
+      "priority": 300,
+      "requires": [
+        "structures"
+      ],
+      "statusHint": "连接后可直连取数"
+    },
+    {
+      "id": "SOMA-DB-0046",
+      "type": "database",
+      "scenarios": [
+        "想查一个化合物的靶点和活性",
+        "想按靶点找已知抑制剂"
+      ],
+      "description": "ChEMBL，属于化学与知识库领域的化学/药物/毒理。目录记录的主要访问方式为公开API，规划能力包括检索、按 ID 获取。",
+      "priority": 300,
+      "requires": [
+        "chembl"
+      ],
+      "statusHint": "连接后可直连取数"
+    },
+    {
+      "id": "SOMA-DB-0048",
+      "type": "database",
+      "scenarios": [
+        "想查蛋白-蛋白相互作用网络",
+        "想把基因列表做成 PPI 网络"
+      ],
+      "description": "STRING，属于蛋白与结构领域的蛋白/结构/互作/通路。目录记录的主要访问方式为公开API，规划能力包括检索、按 ID 获取。",
+      "priority": 200,
+      "requires": [
+        "protein-annotation"
+      ],
+      "statusHint": "连接后可直连取数"
+    },
+    {
+      "id": "SOMA-DB-0245",
+      "type": "database",
+      "scenarios": [
+        "想查一个药的靶点、代谢和相互作用",
+        "想了解 DrugBank 的订阅方式"
+      ],
+      "description": "DrugBank Knowledge Base，属于药物与毒理领域的化学/药物/毒理。目录记录的主要访问方式为API/网页，规划能力包括检索、按 ID 获取。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "查看订阅与授权方式"
+    },
+    {
+      "id": "auto-research-specialist",
+      "type": "expert",
+      "scenarios": [
+        "想把一个科研问题从检索做到分析和写作",
+        "希望有人端到端带我走完一个研究项目"
+      ],
+      "description": "从证据检索、数据获取、研究设计到分析验证与写作，端到端执行可复核的生物医学研究。",
+      "priority": 300,
+      "requires": [],
+      "statusHint": "安装专家后使用"
+    },
+    {
+      "id": "public-clinical-survey-specialist",
+      "type": "expert",
+      "scenarios": [
+        "想用 NHANES 做加权队列分析",
+        "公共调查数据的复杂抽样不知道怎么处理"
+      ],
+      "description": "基于 NHANES、CHARLS 等公共调查，完成复杂抽样、加权估计、队列构建与可复核的流行病学分析。",
+      "priority": 300,
+      "requires": [],
+      "statusHint": "安装专家后使用"
+    },
+    {
+      "id": "evidence-synthesis-meta-analysis-specialist",
+      "type": "expert",
+      "scenarios": [
+        "想做一个系统综述和 Meta 分析",
+        "文献筛选和偏倚评估想按规范流程做"
+      ],
+      "description": "从 PubMed、Europe PMC 等来源完成检索、去重、纳排、证据图谱、偏倚评估和 Meta 合并。",
+      "priority": 300,
+      "requires": [],
+      "statusHint": "安装专家后使用"
+    },
+    {
+      "id": "cancer-registry-rwe-specialist",
+      "type": "expert",
+      "scenarios": [
+        "想用肿瘤登记数据做真实世界生存分析",
+        "肿瘤登记库的变量和随访规则不清楚"
+      ],
+      "description": "围绕肿瘤登记、真实世界队列与生存结局，设计登记数据分析、趋势比较和预测模型验证。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "安装专家后使用"
+    },
+    {
+      "id": "clinical-prediction-model-specialist",
+      "type": "expert",
+      "scenarios": [
+        "想开发并验证一个临床预测模型",
+        "模型外部验证和校准不知道怎么写"
+      ],
+      "description": "覆盖预测模型开发、内部验证、外部验证、校准、决策曲线和 TRIPOD 报告，避免只看 AUC。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "安装专家后使用"
+    },
+    {
+      "id": "single-cell-spatial-atlas-specialist",
+      "type": "expert",
+      "scenarios": [
+        "想做单细胞和空间转录组的联合图谱",
+        "单细胞图谱的批次和注释想找专家把关"
+      ],
+      "description": "利用 CELLxGENE、HCA 与空间组学数据，完成细胞注释、整合、轨迹、通讯和空间域分析。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "安装专家后使用"
+    },
+    {
+      "id": "protein-structure-function-specialist",
+      "type": "expert",
+      "scenarios": [
+        "想分析一个蛋白的结构和功能关系",
+        "结构预测结果不知道该怎么验证"
+      ],
+      "description": "整合 PDB、AlphaFold、UniProt 与互作通路数据，开展结构证据、口袋、对接和功能注释分析。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "安装专家后使用"
+    },
+    {
+      "id": "microbiome-public-sequencing-specialist",
+      "type": "expert",
+      "scenarios": [
+        "想用公共测序数据做微生物组分析",
+        "16S 和宏基因组的公共数据不知道怎么整合"
+      ],
+      "description": "从 SRA、ENA、MGnify 等公共测序数据完成扩增子/宏基因组 QC、分类、差异丰度和功能分析。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "安装专家后使用"
+    },
+    {
+      "id": "pharmacogenomics-precision-dosing-specialist",
+      "type": "expert",
+      "scenarios": [
+        "想根据基因型给患者调整用药剂量",
+        "药物基因组证据不知道怎么落到临床"
+      ],
+      "description": "把 CPIC/PharmGKB 证据、HLA 风险、CYP 表型与药物暴露转化为可审计的基因导向用药建议。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "安装专家后使用"
+    },
+    {
+      "id": "neuroimaging-connectomics-architect",
+      "type": "expert",
+      "scenarios": [
+        "想设计一个脑影像连接组分析",
+        "影像预处理和统计模型想找专家"
+      ],
+      "description": "设计结构 MRI、功能 MRI、弥散 MRI 与电生理的多模态连接组分析，重点控制头动、站点效应和多重比较。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "安装专家后使用"
+    },
+    {
+      "id": "scientific-writing-reporting-specialist",
+      "type": "expert",
+      "scenarios": [
+        "论文写作和投稿回复想找专家改",
+        "想按期刊规范整理统计报告"
+      ],
+      "description": "按 CONSORT、STROBE、PRISMA、TRIPOD 等规范组织结果、图表、摘要与投稿材料，守住证据边界。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "安装专家后使用"
+    },
+    {
+      "id": "computational-pathology-specialist",
+      "type": "expert",
+      "scenarios": [
+        "想用病理切片做 AI 分析",
+        "病理图像的分割和验证不知道怎么设计"
+      ],
+      "description": "面向 TCGA/IDC 全切片病理，完成组织检测、瓦片化、特征提取、空间分析与生存关联。",
+      "priority": 200,
+      "requires": [],
+      "statusHint": "安装专家后使用"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "pathml",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/pathml",
+  "license": "MIT; PathML dependency GPL-2.0",
+  "sourceLicenseDeclared": "MIT",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "native-windows-conditional",
+  "windowsNativeAvailable": "conditional",
+  "sourceMetadata": {
+    "name": "pathml",
+    "descriptionSha256": "05a9fe8ea22beaa6c6beff989d4203f7d4277e4831d1bb42653b1bb3acbfb700",
+    "descriptionLength": 277
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "4df4e11f4644e54404fda64dbb5070fc29a79e67be1dac96b00858ab99e5b9cf",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "4df4e11f4644e54404fda64dbb5070fc29a79e67be1dac96b00858ab99e5b9cf",
+        "bytes": 13834
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": true
+}

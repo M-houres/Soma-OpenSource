@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "slug": "bio-rna-structure-structure-probing",
+  "upstreamRepo": "GPTomics/bioSkills",
+  "upstreamRepoUrl": "https://github.com/GPTomics/bioSkills",
+  "upstreamCommit": "d91ed3d563019e649dc854c56ccd62551359488a",
+  "sourcePath": "bioSkills-d91ed3d563019e649dc854c56ccd62551359488a/rna-structure/structure-probing",
+  "license": "MIT",
+  "sourceLicenseDeclared": "",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": true,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T00:00:00.000Z",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "bio-rna-structure-structure-probing",
+    "descriptionSha256": "6cc97475bacce850a93c1d5b4f19221835b0eb51bae1a1ea76fe7862f7b8d41f",
+    "descriptionLength": 678
+  },
+  "dependencies": {
+    "files": [],
+    "requirements": [],
+    "pythonImports": [
+      "RNA",
+      "matplotlib",
+      "numpy",
+      "pandas"
+    ]
+  },
+  "sourceArchive": {
+    "url": "https://codeload.github.com/GPTomics/bioSkills/zip/d91ed3d563019e649dc854c56ccd62551359488a",
+    "sha256": "e5bd378770f3738c12260a286a3474bd97c41e4dfab0790eee21631e7818016f",
+    "bytes": 7944515,
+    "repositoryLicenseFile": {
+      "path": "LICENSE",
+      "sha256": "b6438355ac356d6b2dad8a3a0fafa76d5b8d371ee5fb457d97811132899b986f",
+      "bytes": 1065
+    }
+  },
+  "g9": {
+    "focusGroup": "转录与RNA",
+    "curation": "high-value medical/life-science workflow; writing, presentation, job-search, fake-data and generic-assistant skills excluded",
+    "fileCounts": {
+      "python": 1,
+      "r": 0,
+      "shell": 1
+    },
+    "totalBytes": 31626
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "f9d1952a90e841a057e85245ed17cc67683a9a5372c362c42d3c6f16fb0563ce",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "f9d1952a90e841a057e85245ed17cc67683a9a5372c362c42d3c6f16fb0563ce",
+        "bytes": 18746
+      }
+    ]
+  }
+}

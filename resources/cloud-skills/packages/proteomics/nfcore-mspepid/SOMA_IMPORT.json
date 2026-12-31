@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-mspepid",
+  "catalogNumber": "SOMA-SK-0543",
+  "sourceId": "nfcore-mspepid",
+  "sourcePackage": "07 蛋白质组学",
+  "group": "蛋白质组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "07 蛋白质组学",
+  "sourceHash": "7aeb17a0b15d19368ca8f00fc96261c07e2a9586bc76d5a69c2235f094f6039d"
+}

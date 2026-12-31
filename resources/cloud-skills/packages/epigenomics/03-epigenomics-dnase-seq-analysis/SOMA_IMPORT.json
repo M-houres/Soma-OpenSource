@@ -1,0 +1,11 @@
+{
+  "skillId": "03-epigenomics-dnase-seq-analysis",
+  "catalogNumber": "SOMA-SK-0325",
+  "sourceId": "03-epigenomics-dnase-seq-analysis",
+  "sourcePackage": "03 表观基因组学",
+  "group": "表观基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "03 表观基因组学",
+  "sourceHash": "3998f1abe7177da0fa0f70e50a973c76739aef7daad2419e8ddb8b573d1121cd"
+}

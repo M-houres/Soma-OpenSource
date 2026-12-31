@@ -1,0 +1,12 @@
+{
+  "skillId": "structure-pocket-detection",
+  "catalogNumber": "SOMA-SK-0614",
+  "sourceId": "structure-pocket-detection",
+  "legacyId": "codar-structural-biology-skill-8a509f648fcf",
+  "sourcePackage": "12 结构生物学",
+  "group": "结构生物学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "12 结构生物学",
+  "sourceHash": "a527fdaffac24469ccea02308b93f05543d441366329336e80413cf0f3800a39"
+}

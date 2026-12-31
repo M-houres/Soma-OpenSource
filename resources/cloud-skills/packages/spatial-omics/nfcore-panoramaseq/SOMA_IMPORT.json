@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-panoramaseq",
+  "catalogNumber": "SOMA-SK-0490",
+  "sourceId": "nfcore-panoramaseq",
+  "sourcePackage": "06 空间组学",
+  "group": "空间组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "06 空间组学",
+  "sourceHash": "c818f1bdaabcad46d996850acc6cdcd495d56ee1c354e7576af7da1a65e1131c"
+}

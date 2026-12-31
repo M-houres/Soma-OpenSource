@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "slug": "trial-registration-disclosure",
+  "provenanceKind": "soma-original",
+  "upstreamRepo": "M-houres/Soma",
+  "upstreamRepoUrl": "https://github.com/M-houres/Soma",
+  "upstreamCommit": "36c92688066f695cc4b17a0e4b3934c25674fd14",
+  "sourcePath": "resources/skills/trial-registration-disclosure",
+  "license": "Apache-2.0",
+  "sourceLicenseDeclared": "Apache-2.0",
+  "rootRepositoryLicense": "Apache-2.0",
+  "licenseFallback": false,
+  "licenseFiles": [
+    "LICENSE"
+  ],
+  "importedAt": "2026-11-14T00:00:00+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "trial-registration-disclosure",
+    "descriptionSha256": "fb27144ecc04079aa33a59dddbad87a1c31ab003a9642c6baf86ee8056f870d9",
+    "descriptionLength": 54
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "b98ea3464b9ba0064d59755602b29cae03d63cfd1d75e3c122c3ab984d9ca44d",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "b98ea3464b9ba0064d59755602b29cae03d63cfd1d75e3c122c3ab984d9ca44d",
+        "bytes": 2597
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false,
+  "references": [
+    {
+      "name": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/",
+      "license": "public-domain"
+    },
+    {
+      "name": "WHO ICTRP",
+      "url": "https://www.who.int/ictrp/en/",
+      "license": "CC-BY-NC-SA-3.0"
+    }
+  ],
+  "verification": {
+    "asOf": "2026-11-14",
+    "level": "syntax-ok",
+    "evidenceKind": "soma-original",
+    "workflowPassed": false,
+    "note": "Soma-authored first-batch Skill. Structure and frontmatter validated; end-to-end workflow not yet executed."
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "slug": "rob2-assessment",
+  "provenanceKind": "soma-original",
+  "upstreamRepo": "M-houres/Soma",
+  "upstreamRepoUrl": "https://github.com/M-houres/Soma",
+  "upstreamCommit": "36c92688066f695cc4b17a0e4b3934c25674fd14",
+  "sourcePath": "resources/skills/rob2-assessment",
+  "license": "Apache-2.0",
+  "sourceLicenseDeclared": "Apache-2.0",
+  "rootRepositoryLicense": "Apache-2.0",
+  "licenseFallback": false,
+  "licenseFiles": [
+    "LICENSE"
+  ],
+  "importedAt": "2026-11-14T00:00:00+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "rob2-assessment",
+    "descriptionSha256": "ca4d40122037e5b5948b7664cbba2ccdbd0eeae26dfc6aa7df26fddf21751964",
+    "descriptionLength": 40
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "e83aefe4f7bdd991f47dc13011366caf8351f4dd2cb88e476f5bd48cd5221999",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "e83aefe4f7bdd991f47dc13011366caf8351f4dd2cb88e476f5bd48cd5221999",
+        "bytes": 3330
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false,
+  "references": [
+    {
+      "name": "RoB 2",
+      "url": "https://www.riskofbias.info/",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "name": "robvis",
+      "url": "https://github.com/mcguinlu/robvis",
+      "license": "GPL-3.0"
+    }
+  ],
+  "verification": {
+    "asOf": "2026-11-14",
+    "level": "workflow-verified",
+    "evidenceKind": "windows-deterministic-workflow",
+    "workflowPassed": true,
+    "checksPassed": 4,
+    "checksFailed": 0,
+    "environment": "Windows 10.0.22631; R 4.4.3; metafor 5.0.1; jsonlite 2.0.0",
+    "evidencePath": "docs/evidence/Soma_R_Evidence_Synthesis_20261114.md",
+    "machineReadableEvidencePath": "resources/skill-audit-evidence/workflows/2026-11-14/r-evidence-synthesis/r-evidence-synthesis.json",
+    "workflowSmoke": "Rscript scripts/rob2.R --help",
+    "note": "RoB 2 five-domain and overall algorithm executed on a deterministic 3-study fixture; CSV and traffic-light outputs were reproduced. Not a live trial assessment."
+  }
+}

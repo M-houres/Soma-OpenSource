@@ -1,0 +1,12 @@
+{
+  "skillId": "genomics-restriction-enzyme-map",
+  "catalogNumber": "SOMA-SK-0690",
+  "sourceId": "genomics-restriction-enzyme-map",
+  "legacyId": "codar-synthetic-biology-skill-fe647817ee01",
+  "sourcePackage": "26 合成生物学",
+  "group": "合成生物学与基因编辑",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "26 合成生物学",
+  "sourceHash": "3220c67626442afbfb256b938849b22983fe5c497f496a241f35bcab5fc4b8ec"
+}

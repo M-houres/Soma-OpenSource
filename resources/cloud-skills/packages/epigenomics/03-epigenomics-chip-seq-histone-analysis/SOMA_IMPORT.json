@@ -1,0 +1,11 @@
+{
+  "skillId": "03-epigenomics-chip-seq-histone-analysis",
+  "catalogNumber": "SOMA-SK-0316",
+  "sourceId": "03-epigenomics-chip-seq-histone-analysis",
+  "sourcePackage": "03 表观基因组学",
+  "group": "表观基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "03 表观基因组学",
+  "sourceHash": "c6d7ac60fb23adb7733d0c8694ea93194d097fcaf2e8bce27d6aa94879395f36"
+}

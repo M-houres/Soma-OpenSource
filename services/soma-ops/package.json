@@ -1,0 +1,62 @@
+{
+  "name": "@soma/ops",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Self-contained Soma commercial operations service",
+  "license": "Apache-2.0",
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env --import tsx --watch src/server.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node --env-file-if-exists=.env dist/src/server.js",
+    "start:docker": "sh scripts/docker-entrypoint.sh",
+    "db:migrate": "node --env-file-if-exists=.env --import tsx scripts/migrate.ts",
+    "db:seed": "node --env-file-if-exists=.env --import tsx scripts/seed.ts",
+    "db:seed:credit-catalog": "node --env-file-if-exists=.env --import tsx scripts/seed-credit-catalog.ts",
+    "db:backup": "node --env-file-if-exists=.env --import tsx scripts/postgres-backup.ts --action backup",
+    "db:backup:drill": "node --import tsx scripts/postgres-backup.ts --action drill",
+    "db:backup:verify": "node --import tsx scripts/postgres-backup.ts --action verify",
+    "db:backup:restore-verify": "node --env-file-if-exists=.env --import tsx scripts/postgres-backup.ts --action restore-verify",
+    "db:backup:check": "node --env-file-if-exists=.env --import tsx scripts/postgres-backup.ts --action check",
+    "admin:create": "node --env-file-if-exists=.env --import tsx scripts/create-admin.ts",
+    "admin:mfa:reset": "node --env-file-if-exists=.env --import tsx scripts/reset-admin-mfa.ts",
+    "preflight:wechat": "node --env-file-if-exists=.env --import tsx scripts/provider-preflight.ts wechat",
+    "preflight:sms": "node --env-file-if-exists=.env --import tsx scripts/provider-preflight.ts sms",
+    "check:admin": "node --check admin/app.js",
+    "typecheck": "tsc --noEmit -p tsconfig.json && tsc --noEmit -p tsconfig.test.json",
+    "test": "vitest run --config vitest.config.ts",
+    "test:unit": "vitest run test/unit --config vitest.config.ts",
+    "test:integration": "vitest run test/integration --config vitest.config.ts",
+    "check": "npm run check:admin && npm run typecheck && npm test",
+    "settings:apply": "node --env-file-if-exists=.env --import tsx scripts/apply-site-settings.ts",
+    "catalog:apply-paid": "node --env-file-if-exists=.env --import tsx scripts/apply-paid-catalog.ts"
+  },
+  "dependencies": {
+    "@fastify/cookie": "^11.1.3",
+    "@fastify/helmet": "^13.2.0",
+    "@fastify/rate-limit": "^11.2.1",
+    "@fastify/static": "^10.1.7",
+    "fastify": "^5.12.7",
+    "js-tiktoken": "^1.0.21",
+    "pg": "^8.23.1",
+    "pino": "^10.4.0",
+    "zod": "^4.6.7"
+  },
+  "overrides": {
+    "@fastify/static": {
+      "glob": "14.0.6"
+    },
+    "minimatch": "11.0.12"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.5",
+    "@types/pg": "^8.23.1",
+    "pino-pretty": "^13.2.0",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.0.5"
+  }
+}

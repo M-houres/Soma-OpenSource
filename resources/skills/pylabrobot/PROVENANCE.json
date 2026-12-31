@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "pylabrobot",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/pylabrobot",
+  "license": "MIT",
+  "sourceLicenseDeclared": "MIT",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "physical-hardware",
+  "windowsNativeAvailable": "conditional",
+  "sourceMetadata": {
+    "name": "pylabrobot",
+    "descriptionSha256": "a838509e0b113c31a40f64dcdcf8a112030a2c1ba4332f1327780847e6228017",
+    "descriptionLength": 250
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "9c2360c3fbf1673e334d01ebaef2d16fec836783a24b4838fce9e1bd6aaa2588",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "9c2360c3fbf1673e334d01ebaef2d16fec836783a24b4838fce9e1bd6aaa2588",
+        "bytes": 12633
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false
+}

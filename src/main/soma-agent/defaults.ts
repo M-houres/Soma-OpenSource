@@ -1,0 +1,1 @@
+export const SOMA_AGENT_DEFAULT_MAX_STEPS = 64

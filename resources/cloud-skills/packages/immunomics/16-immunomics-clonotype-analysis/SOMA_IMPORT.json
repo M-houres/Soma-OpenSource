@@ -1,0 +1,11 @@
+{
+  "skillId": "16-immunomics-clonotype-analysis",
+  "catalogNumber": "SOMA-SK-0759",
+  "sourceId": "16-immunomics-clonotype-analysis",
+  "sourcePackage": "16 免疫组学",
+  "group": "免疫组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "16 免疫组学",
+  "sourceHash": "b4c085ee899a552465917a4dca3e4da9d71b72100f794504a03b9382e1c00cd1"
+}

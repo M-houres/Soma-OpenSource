@@ -1,0 +1,11 @@
+{
+  "skillId": "18-precision-medicine-predictive-biomarker",
+  "catalogNumber": "SOMA-SK-0950",
+  "sourceId": "18-precision-medicine-predictive-biomarker",
+  "sourcePackage": "18 精准医学",
+  "group": "精准医学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "18 精准医学",
+  "sourceHash": "fe105799deddba1bb2d0b5cd050511d388a64d6518ffd8724173c81944f969fd"
+}

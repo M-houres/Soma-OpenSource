@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "slug": "gene-protein-expression-matrix-normalization",
+  "upstreamRepo": "aipoch/skills",
+  "upstreamRepoUrl": "https://github.com/aipoch/skills",
+  "upstreamCommit": "686e09dfdb45d9fa1a08664f06bb93769b3c9d91",
+  "sourcePath": "medical-research-skills-686e09dfdb45d9fa1a08664f06bb93769b3c9d91/awesome-med-research-skills/Data Analysis/gene-protein-expression-matrix-normalization",
+  "license": "MIT",
+  "sourceLicenseDeclared": "MIT",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T00:00:00Z",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "gene-protein-expression-matrix-normalization",
+    "descriptionSha256": "41d61464a67b15819e14b53f5c4ca5264f7a5f0b24526d14a439a1d6ee3af692",
+    "descriptionLength": 298
+  },
+  "dependencies": {
+    "files": [],
+    "requirements": [],
+    "pythonImports": []
+  },
+  "sourceArchive": {
+    "url": "https://codeload.github.com/aipoch/skills/zip/686e09dfdb45d9fa1a08664f06bb93769b3c9d91",
+    "sha256": "847db735adb10b05a16fdfd9490dbd2e0216621ba8616b1ce6569095707c21f5",
+    "bytes": 296229686,
+    "repositoryLicenseFile": {
+      "path": "LICENSE",
+      "sha256": "92cd32f3b4857f97a3ad6bf276c42dea2e93fd2bb714b08d75a558c9f215f596",
+      "bytes": 1063
+    }
+  },
+  "g9": {
+    "focusGroup": "多组学",
+    "curation": "high-value medical/life-science workflow; writing, presentation, job-search, fake-data and generic-assistant skills excluded",
+    "fileCounts": {
+      "python": 0,
+      "r": 8,
+      "shell": 0
+    },
+    "totalBytes": 1079089
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "8dad5478a3267e2e98a6d9ed035d505f6175ed25d2d52337a829c269febe88a1",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "8dad5478a3267e2e98a6d9ed035d505f6175ed25d2d52337a829c269febe88a1",
+        "bytes": 6678
+      }
+    ]
+  },
+  "verification": {
+    "recordedAt": "2026-10-22T00:00:00Z",
+    "workflowPassed": false,
+    "executionStatus": "r-runtime-unavailable",
+    "python": {
+      "fileCount": 0,
+      "runtimeAvailable": true,
+      "smokeStatus": "reference-only",
+      "reportedSmokeStatus": "reference-only",
+      "helpStatus": "not-applicable",
+      "evidenceKind": "reference-only"
+    },
+    "r": {
+      "fileCount": 8,
+      "runtimeAvailable": false,
+      "executed": false,
+      "note": "Rscript is unavailable in the audit environment; no R workflow was executed."
+    },
+    "shell": {
+      "fileCount": 0,
+      "executed": false
+    },
+    "note": "A successful help or syntax check is not a passed scientific workflow."
+  },
+  "somaAudit": {
+    "upstreamEvalReportDisposition": "moved-to-audit-evidence",
+    "reason": "Upstream report claimed Production Ready/deployable=true while PROVENANCE.workflowPassed=false",
+    "movedTo": "resources/skill-audit-evidence/upstream-eval-reports/gene-protein-expression-matrix-normalization/eval_report_gene-protein-expression-matrix-normalization_result.json",
+    "movedAt": "2026-10-22"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "skillId": "08-metabolomics-exposomics",
+  "catalogNumber": "SOMA-SK-0586",
+  "sourceId": "08-metabolomics-exposomics",
+  "sourcePackage": "08 代谢组学",
+  "group": "代谢组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "08 代谢组学",
+  "sourceHash": "d50bcb450088fb948c99b596ca35414d1d3f09bb0fa43085fd97c7b3b4ca8e32"
+}

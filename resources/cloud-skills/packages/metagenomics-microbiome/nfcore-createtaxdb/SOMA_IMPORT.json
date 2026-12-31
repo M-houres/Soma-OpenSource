@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-createtaxdb",
+  "catalogNumber": "SOMA-SK-0717",
+  "sourceId": "nfcore-createtaxdb",
+  "sourcePackage": "09 宏基因组与微生物组",
+  "group": "宏基因组与微生物组",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "09 宏基因组与微生物组",
+  "sourceHash": "1d83d5a13173a595d64aab926cdec0c3c51f047fe5223aa9ef9977b75d833039"
+}

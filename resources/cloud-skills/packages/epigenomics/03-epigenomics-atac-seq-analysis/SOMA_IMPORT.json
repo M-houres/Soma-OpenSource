@@ -1,0 +1,11 @@
+{
+  "skillId": "03-epigenomics-atac-seq-analysis",
+  "catalogNumber": "SOMA-SK-0321",
+  "sourceId": "03-epigenomics-atac-seq-analysis",
+  "sourcePackage": "03 表观基因组学",
+  "group": "表观基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "03 表观基因组学",
+  "sourceHash": "ef0a47ba07dd48e94213b33d9b97c2a9ac0e36aad0775e7f748f835f4f591508"
+}

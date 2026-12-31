@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "slug": "immortal-time-bias",
+  "provenanceKind": "soma-original",
+  "upstreamRepo": "M-houres/Soma",
+  "upstreamRepoUrl": "https://github.com/M-houres/Soma",
+  "upstreamCommit": "36c92688066f695cc4b17a0e4b3934c25674fd14",
+  "sourcePath": "resources/skills/immortal-time-bias",
+  "license": "Apache-2.0",
+  "sourceLicenseDeclared": "Apache-2.0",
+  "rootRepositoryLicense": "Apache-2.0",
+  "licenseFallback": false,
+  "licenseFiles": [
+    "LICENSE"
+  ],
+  "importedAt": "2026-11-14T00:00:00+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "immortal-time-bias",
+    "descriptionSha256": "ed0466adb0c8317796e2e9746a85aa42ec6c99286978a82157d767852cdc02ce",
+    "descriptionLength": 61
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "9f0d358dd39b4be0eb8f82b87f3a5a50110502fe4c00e01a1741f7545b2d9030",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "9f0d358dd39b4be0eb8f82b87f3a5a50110502fe4c00e01a1741f7545b2d9030",
+        "bytes": 2566
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false,
+  "references": [
+    {
+      "name": "RECORD",
+      "url": "https://www.record-statement.org/",
+      "license": "CC-BY-4.0"
+    }
+  ],
+  "verification": {
+    "asOf": "2026-11-14",
+    "level": "syntax-ok",
+    "evidenceKind": "soma-original",
+    "workflowPassed": false,
+    "note": "Soma-authored first-batch Skill. Structure and frontmatter validated; end-to-end workflow not yet executed."
+  }
+}

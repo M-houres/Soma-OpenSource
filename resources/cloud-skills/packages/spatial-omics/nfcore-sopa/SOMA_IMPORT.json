@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-sopa",
+  "catalogNumber": "SOMA-SK-0492",
+  "sourceId": "nfcore-sopa",
+  "sourcePackage": "06 空间组学",
+  "group": "空间组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "06 空间组学",
+  "sourceHash": "b8bca48fbc9a55297b45d5066840f0d084fd5c373e49ebb75173b563876a39af"
+}

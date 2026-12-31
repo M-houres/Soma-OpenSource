@@ -1,0 +1,12 @@
+{
+  "skillId": "imaging-microscopy-quantification",
+  "catalogNumber": "SOMA-SK-1001",
+  "sourceId": "imaging-microscopy-quantification",
+  "legacyId": "codar-ai-medical-imaging-skill-822421b455be",
+  "sourcePackage": "20 AI医学影像",
+  "group": "计算病理",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "20 AI医学影像",
+  "sourceHash": "8a50c3fa4d922016a8345ac135df69b7f28721b95b3127298474da2091276c8e"
+}

@@ -1,0 +1,11 @@
+{
+  "skillId": "01-genome-single-cell-cnv",
+  "catalogNumber": "SOMA-SK-0466",
+  "sourceId": "01-genome-single-cell-cnv",
+  "sourcePackage": "05 单细胞与虚拟细胞",
+  "group": "单细胞与虚拟细胞",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "05 单细胞与虚拟细胞",
+  "sourceHash": "3f6fec3e626eab59cd5516d5e9a00054a2aeb617df4825667f6ce63a5d324043"
+}

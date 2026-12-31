@@ -1,0 +1,12 @@
+{
+  "skillId": "proteomics-peptide-protein-inference",
+  "catalogNumber": "SOMA-SK-0540",
+  "sourceId": "proteomics-peptide-protein-inference",
+  "legacyId": "codar-proteomics-skill-b71591a7fdfe",
+  "sourcePackage": "07 蛋白质组学",
+  "group": "蛋白质组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "07 蛋白质组学",
+  "sourceHash": "253e89249030efb7bb96993d12971015739747820516510f26a15dcb43d06f9b"
+}

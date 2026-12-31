@@ -1,0 +1,11 @@
+{
+  "skillId": "mendelian-randomization",
+  "catalogNumber": "SOMA-SK-0251",
+  "sourceId": "mendelian-randomization",
+  "sourcePackage": "11 网络与系统生物学",
+  "group": "群体遗传学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "11 网络与系统生物学",
+  "sourceHash": "16f5343193fd54d9c33e4101dc7863e49f09c40dd509492068e6e0776b5b2b93"
+}

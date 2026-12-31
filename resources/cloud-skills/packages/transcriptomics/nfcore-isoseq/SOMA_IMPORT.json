@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-isoseq",
+  "catalogNumber": "SOMA-SK-0385",
+  "sourceId": "nfcore-isoseq",
+  "sourcePackage": "01 基因组学",
+  "group": "转录组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "01 基因组学",
+  "sourceHash": "0616566f0e1134bb93ba7d7d562fe45f4a22a5f0d3716ff3a7277710719df86a"
+}

@@ -1,0 +1,12 @@
+{
+  "skillId": "genomics-long-read-alignment",
+  "catalogNumber": "SOMA-SK-0142",
+  "sourceId": "genomics-long-read-alignment",
+  "legacyId": "codar-genomics-skill-9fa27c62ad98",
+  "sourcePackage": "01 基因组学",
+  "group": "测序质控",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "01 基因组学",
+  "sourceHash": "ea89e0bb8a2c150318d46c74583054704e3f93ca7a72bd40039468cf9a1a9863"
+}

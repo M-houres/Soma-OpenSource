@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "slug": "quadas-2-assessment",
+  "provenanceKind": "soma-original",
+  "upstreamRepo": "M-houres/Soma",
+  "upstreamRepoUrl": "https://github.com/M-houres/Soma",
+  "upstreamCommit": "36c92688066f695cc4b17a0e4b3934c25674fd14",
+  "sourcePath": "resources/skills/quadas-2-assessment",
+  "license": "Apache-2.0",
+  "sourceLicenseDeclared": "Apache-2.0",
+  "rootRepositoryLicense": "Apache-2.0",
+  "licenseFallback": false,
+  "licenseFiles": [
+    "LICENSE"
+  ],
+  "importedAt": "2026-11-14T00:00:00+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "quadas-2-assessment",
+    "descriptionSha256": "14d0caced10fa5534f8bd5e6e91ca6f1f37d0b1452d76f90201fb341b4761617",
+    "descriptionLength": 51
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "cf897169089d181ec66c221cdd1255ca015f97aabfece7e9d7277a05b0be39b8",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "cf897169089d181ec66c221cdd1255ca015f97aabfece7e9d7277a05b0be39b8",
+        "bytes": 2521
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false,
+  "references": [
+    {
+      "name": "QUADAS-2",
+      "url": "https://www.bristol.ac.uk/population-health-sciences/projects/quadas/quadas-2/",
+      "license": "CC-BY-4.0"
+    }
+  ],
+  "verification": {
+    "asOf": "2026-11-14",
+    "level": "syntax-ok",
+    "evidenceKind": "soma-original",
+    "workflowPassed": false,
+    "note": "Soma-authored first-batch Skill. Structure and frontmatter validated; end-to-end workflow not yet executed."
+  }
+}

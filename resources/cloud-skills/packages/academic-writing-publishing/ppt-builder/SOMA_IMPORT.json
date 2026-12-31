@@ -1,0 +1,11 @@
+{
+  "skillId": "ppt-builder",
+  "catalogNumber": "SOMA-SK-1050",
+  "sourceId": "ppt-builder",
+  "sourcePackage": "00 通用科研与数据服务",
+  "group": "学术写作与投稿",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "00 通用科研与数据服务",
+  "sourceHash": "22fad25634892dc1d5a4f670b56c3460abe508b7f418d7c32d5284981efbb454"
+}

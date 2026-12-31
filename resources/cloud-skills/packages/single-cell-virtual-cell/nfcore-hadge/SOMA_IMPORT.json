@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-hadge",
+  "catalogNumber": "SOMA-SK-0425",
+  "sourceId": "nfcore-hadge",
+  "sourcePackage": "05 单细胞与虚拟细胞",
+  "group": "单细胞与虚拟细胞",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "05 单细胞与虚拟细胞",
+  "sourceHash": "17adebd0de5930f6fc7fcc403763af5667c8d2e5d96c757231cc2935c2bdd9e2"
+}

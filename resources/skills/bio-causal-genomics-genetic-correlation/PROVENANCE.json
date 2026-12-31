@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "slug": "bio-causal-genomics-genetic-correlation",
+  "upstreamRepo": "GPTomics/bioSkills",
+  "upstreamRepoUrl": "https://github.com/GPTomics/bioSkills",
+  "upstreamCommit": "d91ed3d563019e649dc854c56ccd62551359488a",
+  "sourcePath": "bioSkills-d91ed3d563019e649dc854c56ccd62551359488a/causal-genomics/genetic-correlation",
+  "license": "MIT",
+  "sourceLicenseDeclared": "",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": true,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T00:00:00.000Z",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "bio-causal-genomics-genetic-correlation",
+    "descriptionSha256": "9f58453f24eb0f9d097774a2e91c9c5c448bd49407b2bcdf1c3c2a0aa82ba667",
+    "descriptionLength": 713
+  },
+  "dependencies": {
+    "files": [],
+    "requirements": [],
+    "pythonImports": []
+  },
+  "sourceArchive": {
+    "url": "https://codeload.github.com/GPTomics/bioSkills/zip/d91ed3d563019e649dc854c56ccd62551359488a",
+    "sha256": "e5bd378770f3738c12260a286a3474bd97c41e4dfab0790eee21631e7818016f",
+    "bytes": 7944515,
+    "repositoryLicenseFile": {
+      "path": "LICENSE",
+      "sha256": "b6438355ac356d6b2dad8a3a0fafa76d5b8d371ee5fb457d97811132899b986f",
+      "bytes": 1065
+    }
+  },
+  "g9": {
+    "focusGroup": "精准医学",
+    "curation": "high-value medical/life-science workflow; writing, presentation, job-search, fake-data and generic-assistant skills excluded",
+    "fileCounts": {
+      "python": 0,
+      "r": 1,
+      "shell": 1
+    },
+    "totalBytes": 52499
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "5b611f4c05fcf2cc9a0929f34a145dc2292b1ecd5c25b513137c5aaebf6069dc",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "5b611f4c05fcf2cc9a0929f34a145dc2292b1ecd5c25b513137c5aaebf6069dc",
+        "bytes": 36894
+      }
+    ]
+  },
+  "verification": {
+    "asOf": "2026-10-22",
+    "level": "reference-only",
+    "evidenceKind": "reference-review",
+    "workflowPassed": false,
+    "pythonFileCount": 1,
+    "compileFailureCount": 0,
+    "helpStatus": "not-run",
+    "note": "Static import, Python syntax and CLI help smoke only; end-to-end scientific workflow execution was not verified."
+  }
+}

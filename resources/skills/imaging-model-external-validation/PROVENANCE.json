@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "slug": "imaging-model-external-validation",
+  "provenanceKind": "soma-original",
+  "upstreamRepo": "M-houres/Soma",
+  "upstreamRepoUrl": "https://github.com/M-houres/Soma",
+  "upstreamCommit": "36c92688066f695cc4b17a0e4b3934c25674fd14",
+  "sourcePath": "resources/skills/imaging-model-external-validation",
+  "license": "Apache-2.0",
+  "sourceLicenseDeclared": "Apache-2.0",
+  "rootRepositoryLicense": "Apache-2.0",
+  "licenseFallback": false,
+  "licenseFiles": [
+    "LICENSE"
+  ],
+  "importedAt": "2026-11-14T00:00:00+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "imaging-model-external-validation",
+    "descriptionSha256": "1f0f8514806b0b6a2977cf2e6b7b401c9dedb0c40dc3f957c8309fe60f921d70",
+    "descriptionLength": 36
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "1736180a3873ca172296110e0479cb05aa4b83a6910bd660d02c842964be9116",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "1736180a3873ca172296110e0479cb05aa4b83a6910bd660d02c842964be9116",
+        "bytes": 2508
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false,
+  "references": [
+    {
+      "name": "TRIPOD+AI",
+      "url": "https://www.tripod-statement.org/",
+      "license": "CC-BY-4.0"
+    }
+  ],
+  "verification": {
+    "asOf": "2026-11-14",
+    "level": "syntax-ok",
+    "evidenceKind": "soma-original",
+    "workflowPassed": false,
+    "note": "Soma-authored first-batch Skill. Structure and frontmatter validated; end-to-end workflow not yet executed."
+  }
+}

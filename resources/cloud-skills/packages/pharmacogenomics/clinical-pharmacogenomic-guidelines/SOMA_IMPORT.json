@@ -1,0 +1,12 @@
+{
+  "skillId": "clinical-pharmacogenomic-guidelines",
+  "catalogNumber": "SOMA-SK-0864",
+  "sourceId": "clinical-pharmacogenomic-guidelines",
+  "legacyId": "codar-pharmacogenomics-skill-7de8bb563b88",
+  "sourcePackage": "17 药物基因组学",
+  "group": "药物基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "17 药物基因组学",
+  "sourceHash": "9517f530258ec9ef79d9e0e20ebb62db4b7f7cf74a34cd3fe58f9347ba0185c2"
+}

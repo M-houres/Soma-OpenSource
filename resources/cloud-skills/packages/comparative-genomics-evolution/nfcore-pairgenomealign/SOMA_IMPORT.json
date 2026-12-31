@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-pairgenomealign",
+  "catalogNumber": "SOMA-SK-0281",
+  "sourceId": "nfcore-pairgenomealign",
+  "sourcePackage": "01 基因组学",
+  "group": "比较基因组与进化",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "01 基因组学",
+  "sourceHash": "1b2cfc66d4d9826c2a57fb0d6b287ab4ab679107f9567ecee02b00f7a3261ae3"
+}

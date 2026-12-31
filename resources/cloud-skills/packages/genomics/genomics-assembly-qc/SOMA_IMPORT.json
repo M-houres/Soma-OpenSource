@@ -1,0 +1,12 @@
+{
+  "skillId": "genomics-assembly-qc",
+  "catalogNumber": "SOMA-SK-0155",
+  "sourceId": "genomics-assembly-qc",
+  "legacyId": "codar-genomics-skill-60dabe524e2d",
+  "sourcePackage": "01 基因组学",
+  "group": "基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "01 基因组学",
+  "sourceHash": "a361ab0f5f051af0b6c9a25d91f5990c187f68af9ce6f12a7ca4a529d9e5b03d"
+}

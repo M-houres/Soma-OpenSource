@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-scnanoseq",
+  "catalogNumber": "SOMA-SK-0428",
+  "sourceId": "nfcore-scnanoseq",
+  "sourcePackage": "05 单细胞与虚拟细胞",
+  "group": "单细胞与虚拟细胞",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "05 单细胞与虚拟细胞",
+  "sourceHash": "e110186eed3e59ab504ad422bda5cee25c61d4546846b896a3911bf13991909b"
+}

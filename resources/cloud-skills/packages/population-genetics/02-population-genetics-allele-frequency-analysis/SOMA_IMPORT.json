@@ -1,0 +1,11 @@
+{
+  "skillId": "02-population-genetics-allele-frequency-analysis",
+  "catalogNumber": "SOMA-SK-0220",
+  "sourceId": "02-population-genetics-allele-frequency-analysis",
+  "sourcePackage": "02 群体遗传学",
+  "group": "群体遗传学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "02 群体遗传学",
+  "sourceHash": "7e75437d8019fa6b546d34e86e3b06888330b9c7623f5e0e36f43ecac2f6fa3c"
+}

@@ -1,0 +1,11 @@
+{
+  "skillId": "metagenomics-analysis",
+  "catalogNumber": "SOMA-SK-0704",
+  "sourceId": "metagenomics-analysis",
+  "sourcePackage": "09 宏基因组与微生物组",
+  "group": "宏基因组与微生物组",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "09 宏基因组与微生物组",
+  "sourceHash": "1adc75e759ed1ffe2652949ee44393086f69270096792ff99e5b8118bc86c687"
+}

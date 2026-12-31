@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "slug": "bio-expression-count-qc",
+  "upstreamRepo": "GPTomics/bioSkills",
+  "upstreamRepoUrl": "https://github.com/GPTomics/bioSkills",
+  "upstreamCommit": "d91ed3d563019e649dc854c56ccd62551359488a",
+  "sourcePath": "bioSkills-d91ed3d563019e649dc854c56ccd62551359488a/rna-quantification/count-matrix-qc",
+  "license": "MIT",
+  "sourceLicenseDeclared": "",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": true,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T00:00:00.000Z",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "bio-rna-quantification-count-matrix-qc",
+    "descriptionSha256": "537c5fbeea6631bf61cc2d3f7a7e265180fe38d0c98d73a8622208be54b2e308",
+    "descriptionLength": 404
+  },
+  "dependencies": {
+    "files": [],
+    "requirements": [],
+    "pythonImports": [
+      "matplotlib",
+      "numpy",
+      "pandas",
+      "seaborn",
+      "sklearn"
+    ]
+  },
+  "sourceArchive": {
+    "url": "https://codeload.github.com/GPTomics/bioSkills/zip/d91ed3d563019e649dc854c56ccd62551359488a",
+    "sha256": "e5bd378770f3738c12260a286a3474bd97c41e4dfab0790eee21631e7818016f",
+    "bytes": 7944515,
+    "repositoryLicenseFile": {
+      "path": "LICENSE",
+      "sha256": "b6438355ac356d6b2dad8a3a0fafa76d5b8d371ee5fb457d97811132899b986f",
+      "bytes": 1065
+    }
+  },
+  "g9": {
+    "focusGroup": "转录与RNA",
+    "curation": "high-value medical/life-science workflow; writing, presentation, job-search, fake-data and generic-assistant skills excluded",
+    "fileCounts": {
+      "python": 1,
+      "r": 1,
+      "shell": 0
+    },
+    "totalBytes": 19139
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "74e298b7b0ea3a4774915de3aefe3a43b67d42a9899257ffdc95f783468bfefb",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "74e298b7b0ea3a4774915de3aefe3a43b67d42a9899257ffdc95f783468bfefb",
+        "bytes": 11008
+      }
+    ]
+  },
+  "verification": {
+    "asOf": "2026-10-22",
+    "level": "syntax-ok",
+    "evidenceKind": "compile-only",
+    "workflowPassed": false,
+    "pythonFileCount": 1,
+    "compileFailureCount": 0,
+    "helpStatus": "not-applicable",
+    "note": "Static import, Python syntax and CLI help smoke only; end-to-end scientific workflow execution was not verified."
+  }
+}

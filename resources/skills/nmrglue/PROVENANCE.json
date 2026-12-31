@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "nmrglue",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/nmrglue",
+  "license": "MIT",
+  "sourceLicenseDeclared": "MIT",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "nmrglue",
+    "descriptionSha256": "f354d8cf6dc9c588a5b08a347027e806971a8e9593ea8585c78741f62391394f",
+    "descriptionLength": 319
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "57d390d8960ac92a60d7452cfd2c587393048aac9dc577cc7f1d43c4b175df82",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "57d390d8960ac92a60d7452cfd2c587393048aac9dc577cc7f1d43c4b175df82",
+        "bytes": 9038
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false
+}

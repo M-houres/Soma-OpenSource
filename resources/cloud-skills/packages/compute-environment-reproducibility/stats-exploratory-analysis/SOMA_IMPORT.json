@@ -1,0 +1,12 @@
+{
+  "skillId": "stats-exploratory-analysis",
+  "catalogNumber": "SOMA-SK-0018",
+  "sourceId": "stats-exploratory-analysis",
+  "legacyId": "codar-science-core-skill-5783cf040033",
+  "sourcePackage": "00 通用科研与数据服务",
+  "group": "计算环境与可复现",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "00 通用科研与数据服务",
+  "sourceHash": "e2187f429d616c590bfee56b3939f1ca4160c74e58bf70c66d5273be3476dfd6"
+}

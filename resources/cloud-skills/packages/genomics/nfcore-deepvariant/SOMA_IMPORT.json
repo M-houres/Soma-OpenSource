@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-deepvariant",
+  "catalogNumber": "SOMA-SK-0199",
+  "sourceId": "nfcore-deepvariant",
+  "sourcePackage": "01 基因组学",
+  "group": "基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "01 基因组学",
+  "sourceHash": "55296ab30778502a752a5aafdfe872d94f8c3a8e9a09f9dcc41ab481bb5d924d"
+}

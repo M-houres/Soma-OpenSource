@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-airrflow",
+  "catalogNumber": "SOMA-SK-0133",
+  "sourceId": "nfcore-airrflow",
+  "sourcePackage": "16 免疫组学",
+  "group": "流式与质谱成像",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "16 免疫组学",
+  "sourceHash": "16653d1faba177035c8cebac78ad38022e9ed068b4de482c3907522c2af9d4ae"
+}

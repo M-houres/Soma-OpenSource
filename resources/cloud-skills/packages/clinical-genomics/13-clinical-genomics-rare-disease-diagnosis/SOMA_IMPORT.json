@@ -1,0 +1,11 @@
+{
+  "skillId": "13-clinical-genomics-rare-disease-diagnosis",
+  "catalogNumber": "SOMA-SK-0928",
+  "sourceId": "13-clinical-genomics-rare-disease-diagnosis",
+  "sourcePackage": "13 临床基因组学",
+  "group": "临床基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "13 临床基因组学",
+  "sourceHash": "5fdb225f8e415c629bb5cbb6d08814c8bd24fa574658587e86f6210ef1f9912c"
+}

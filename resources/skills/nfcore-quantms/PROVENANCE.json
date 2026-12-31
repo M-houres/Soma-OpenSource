@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "slug": "nfcore-quantms",
+  "provenanceKind": "soma-original",
+  "upstreamRepo": "M-houres/Soma",
+  "upstreamRepoUrl": "https://github.com/M-houres/Soma",
+  "upstreamCommit": "36c92688066f695cc4b17a0e4b3934c25674fd14",
+  "sourcePath": "resources/skills/nfcore-quantms",
+  "license": "Apache-2.0",
+  "sourceLicenseDeclared": "Apache-2.0",
+  "rootRepositoryLicense": "Apache-2.0",
+  "licenseFallback": false,
+  "licenseFiles": [
+    "LICENSE"
+  ],
+  "importedAt": "2026-11-14T00:00:00+08:00",
+  "runtimeClass": "wsl-or-linux",
+  "windowsNativeAvailable": "no",
+  "sourceMetadata": {
+    "name": "nfcore-quantms",
+    "descriptionSha256": "0c93543708f528a490119db57d6be4225e284237d8531860f3b6861199a5826b",
+    "descriptionLength": 57
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "e1dc4d602c57fb0ce8a1789d90e4775f904a64e52f394241af1e48358f2840c5",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "e1dc4d602c57fb0ce8a1789d90e4775f904a64e52f394241af1e48358f2840c5",
+        "bytes": 2630
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false,
+  "references": [
+    {
+      "name": "nf-core/quantms",
+      "url": "https://github.com/nf-core/quantms",
+      "license": "MIT"
+    }
+  ],
+  "verification": {
+    "asOf": "2026-11-14",
+    "level": "syntax-ok",
+    "evidenceKind": "soma-original",
+    "workflowPassed": false,
+    "note": "Soma-authored first-batch Skill. Structure and frontmatter validated; end-to-end workflow not yet executed."
+  }
+}

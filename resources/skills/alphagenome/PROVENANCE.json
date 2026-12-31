@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "alphagenome",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/alphagenome",
+  "license": "MIT; AlphaGenome API non-commercial terms",
+  "sourceLicenseDeclared": "MIT",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "native-windows-service",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "alphagenome",
+    "descriptionSha256": "79c94d15e20dc1be72eda012be5d463c6cdcb5a5e7295295954ab03ed29ab9d5",
+    "descriptionLength": 845
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "f1f29c62f755d3b23533f41971235cbebc8b3f77da95a5d809993ad978281100",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "f1f29c62f755d3b23533f41971235cbebc8b3f77da95a5d809993ad978281100",
+        "bytes": 18180
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": true
+}

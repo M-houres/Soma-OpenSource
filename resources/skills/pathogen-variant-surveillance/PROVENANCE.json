@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "pathogen-variant-surveillance",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/pathogen-variant-surveillance",
+  "license": "MIT",
+  "sourceLicenseDeclared": "MIT",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "native-windows-service",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "pathogen-variant-surveillance",
+    "descriptionSha256": "d1d06d4b1fcd9c17dc86861b945e585d2a6ea6a5abbe5a0a1dd248c623053721",
+    "descriptionLength": 563
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "da9d00e49f5bed4336e55c6f96cf8e2f0fd3d9763046ebeb17d729be7843de03",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "da9d00e49f5bed4336e55c6f96cf8e2f0fd3d9763046ebeb17d729be7843de03",
+        "bytes": 11478
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false
+}

@@ -1,0 +1,12 @@
+{
+  "skillId": "genomics-long-read-assembly",
+  "catalogNumber": "SOMA-SK-0160",
+  "sourceId": "genomics-long-read-assembly",
+  "legacyId": "codar-genomics-skill-621e40d260ec",
+  "sourcePackage": "01 基因组学",
+  "group": "基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "01 基因组学",
+  "sourceHash": "151722706f526e4e2a775bec4c5583f5b284e9cc54574e6471c44bc364204b2a"
+}

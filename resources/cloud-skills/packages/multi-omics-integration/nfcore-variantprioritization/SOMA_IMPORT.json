@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-variantprioritization",
+  "catalogNumber": "SOMA-SK-0822",
+  "sourceId": "nfcore-variantprioritization",
+  "sourcePackage": "14 肿瘤基因组学",
+  "group": "多组学整合",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "14 肿瘤基因组学",
+  "sourceHash": "e9b90f3df1a414169f4448d93d4810fc0702638d7f41b6e50b38d904b9d18fed"
+}

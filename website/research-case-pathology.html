@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>病理切片 AI 分区 · 研究案例 · Soma</title>
+  <meta name="description" content="3,795 个 spot、402 维形态特征、5 类组织区域。模型对肿瘤上皮的排序能力最好，免疫区域几乎无法从形态区分。结果按五类区域分别报告。" />
+  <meta name="author" content="Soma" />
+  <meta name="theme-color" content="#fbfbf9" />
+  <meta name="soma:catalog" content="canonical=1072;userSelectable=1068;preinstalled=25;local=590;cloud=482;installable=1047;groups=37" />
+  <link rel="canonical" href="https://soma.restin.top/research-case-pathology.html" />
+  <link rel="alternate" type="text/plain" href="https://soma.restin.top/llms.txt" title="Soma LLM index" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="assets/site.css?v=20261212al" />
+  <link rel="stylesheet" href="assets/site-v4.css?v=20261212al" />
+  <link rel="stylesheet" href="assets/site-v6.css?v=20261212al" />
+  <link rel="stylesheet" href="assets/research-cases.css?v=20261212al" />
+  <link rel="stylesheet" href="assets/site-v7.css?v=20261212al" />
+  <link rel="stylesheet" href="assets/aipoch-shared.css?v=20261212al" />
+  <link rel="stylesheet" href="assets/case-detail-aipoch.css?v=20261212al" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Soma" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:title" content="病理切片 AI 分区 · 研究案例 · Soma" />
+  <meta property="og:description" content="3,795 个 spot、402 维形态特征、5 类组织区域。模型对肿瘤上皮的排序能力最好，免疫区域几乎无法从形态区分。结果按五类区域分别报告。" />
+  <meta property="og:url" content="https://soma.restin.top/research-case-pathology.html" />
+  <meta property="og:image" content="https://soma.restin.top/assets/research-cases/pathology-cover.webp" />
+  <meta property="og:image:alt" content="乳腺癌 H&amp;E 切片中五类组织区域的代表性 tile" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="病理切片 AI 分区 · 研究案例 · Soma" />
+  <meta name="twitter:description" content="3,795 个 spot、402 维形态特征、5 类组织区域。模型对肿瘤上皮的排序能力最好，免疫区域几乎无法从形态区分。结果按五类区域分别报告。" />
+  <meta name="twitter:image" content="https://soma.restin.top/assets/research-cases/pathology-cover.webp" />
+  <meta name="twitter:image:alt" content="乳腺癌 H&amp;E 切片中五类组织区域的代表性 tile" />
+  <meta property="article:modified_time" content="2026-12-27T17:59:05.701Z" />
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://soma.restin.top/#organization",
+      "name": "Soma",
+      "legalName": "西安市高新区格物致知广告部（个体工商户）",
+      "url": "https://soma.restin.top/",
+      "logo": "https://soma.restin.top/assets/logo-mark.svg",
+      "email": "mailto:1036395054@qq.com",
+      "description": "Soma 是面向生命医学研究的本地 AI 科研工作台，帮助研究者从问题、文献和公共数据出发，完成分析、核对结果并保留可复现过程。",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "CN",
+        "addressRegion": "陕西省",
+        "addressLocality": "西安市",
+        "streetAddress": "高新区丈八街办枫林路2号创新数码时空A211室"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "mailto:1036395054@qq.com",
+        "availableLanguage": [
+          "zh-CN"
+        ]
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://soma.restin.top/#website",
+      "url": "https://soma.restin.top/",
+      "name": "Soma",
+      "inLanguage": "zh-CN",
+      "publisher": {
+        "@id": "https://soma.restin.top/#organization"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://soma.restin.top/#software",
+      "name": "Soma",
+      "alternateName": "Soma AI for Science Workbench",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "Biomedical research",
+      "operatingSystem": "Windows 10, Windows 11",
+      "softwareVersion": "4.6.20",
+      "url": "https://soma.restin.top/",
+      "downloadUrl": "https://soma.restin.top/app/stable/releases/4.6.20/90ae3c29592c6c65/Soma-4.6.20-win-x64-setup.exe",
+      "image": "https://soma.restin.top/assets/screenshots/new-research-1440.webp?v=20261119j",
+      "inLanguage": "zh-CN",
+      "description": "面向生物医学研究的本地科研工作台，支持文献与公共数据检索、研究设计、生信分析、结果核对和可复现记录。",
+      "featureList": [
+        "公共数据检索与版本核对",
+        "单细胞与空间转录组分析",
+        "生存分析与统计复核",
+        "文献综述与证据整理",
+        "本机执行与运行记录"
+      ],
+      "publisher": {
+        "@id": "https://soma.restin.top/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://soma.restin.top/research-case-pathology.html#webpage",
+      "url": "https://soma.restin.top/research-case-pathology.html",
+      "name": "病理切片 AI 分区 · 研究案例 · Soma",
+      "description": "3,795 个 spot、402 维形态特征、5 类组织区域。模型对肿瘤上皮的排序能力最好，免疫区域几乎无法从形态区分。结果按五类区域分别报告。",
+      "inLanguage": "zh-CN",
+      "isPartOf": {
+        "@id": "https://soma.restin.top/#website"
+      },
+      "about": {
+        "@id": "https://soma.restin.top/#software"
+      },
+      "publisher": {
+        "@id": "https://soma.restin.top/#organization"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://soma.restin.top/assets/research-cases/pathology-cover.webp",
+        "caption": "乳腺癌 H&E 切片中五类组织区域的代表性 tile"
+      },
+      "dateModified": "2026-12-27T17:59:05.701Z",
+      "mainEntity": {
+        "@id": "https://soma.restin.top/research-case-pathology.html#article"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://soma.restin.top/research-case-pathology.html#article",
+      "headline": "病理切片 AI 分区",
+      "description": "3,795 个 spot、402 维形态特征、5 类组织区域。模型对肿瘤上皮的排序能力最好，免疫区域几乎无法从形态区分。结果按五类区域分别报告。",
+      "image": "https://soma.restin.top/assets/research-cases/pathology-cover.webp",
+      "inLanguage": "zh-CN",
+      "isPartOf": {
+        "@id": "https://soma.restin.top/#website"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://soma.restin.top/research-case-pathology.html#webpage"
+      },
+      "author": {
+        "@id": "https://soma.restin.top/#organization"
+      },
+      "publisher": {
+        "@id": "https://soma.restin.top/#organization"
+      },
+      "dateModified": "2026-12-27T17:59:05.701Z"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://soma.restin.top/research-case-pathology.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首页",
+          "item": "https://soma.restin.top/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "研究案例",
+          "item": "https://soma.restin.top/research-cases.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "病理切片 AI 分区",
+          "item": "https://soma.restin.top/research-case-pathology.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://soma.restin.top/research-case-pathology.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "“病理切片 AI 分区”这个案例回答什么问题？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "只看一张 H&E 切片，模型能在多大程度上复现空间转录组定义的组织区域？"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "这个案例用了哪些数据？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "10x Visium 人乳腺癌 Block A Section 1；3,795 个 spot · 5 类组织区域。数据来自公开来源，使用时仍需核对来源许可、版本和访问条件。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "用了什么方法，主要结果是什么？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "402 维 H&E 特征 · 空间块交叉验证。3,795 个 spot、402 维形态特征、5 类组织区域。模型对肿瘤上皮的排序能力最好，免疫区域几乎无法从形态区分。结果按五类区域分别报告。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "这个结果能直接用于临床吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不能。案例用于展示研究方法和可复现流程，结果来自公开数据的单次运行，不构成临床诊断、用药、预后或治疗建议。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "可以换成自己的数据吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以先核对数据许可、字段和格式是否与案例一致，再按同一流程运行。不同队列、染色条件、缺失模式或随访定义都可能改变结果，不能把本案例的指标直接当作新数据的预期表现。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "怎样在 Soma 中复现这个案例？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "从官网下载 Soma，打开案例后按页面列出的数据来源、参数和步骤运行；先核对输入版本与权限，再检查结果文件、统计量和运行记录。"
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+</head>
+<body class="market-page rc-page case-detail-aipoch aipoch-site">
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="index.html" aria-label="Soma 首页">
+        <img src="assets/logo-mark.svg" alt="" width="30" height="30" />
+        <span>Soma</span>
+      </a>
+      <nav class="nav" aria-label="主导航"><a class="nav-link" href="index.html">产品</a><a class="nav-link is-active" href="research-cases.html" aria-current="page">案例</a><a class="nav-link" href="skills.html">技能库</a><a class="nav-link" href="databases.html">科研数据</a><a class="nav-link" href="docs.html">指南</a></nav>
+      <div class="topbar-actions">
+        <a class="btn btn-ink btn-sm nav-download" href="https://soma.restin.top/app/stable/releases/4.6.20/90ae3c29592c6c65/Soma-4.6.20-win-x64-setup.exe?src=website" data-soma-installer-link="win-x64">下载 Soma</a>
+        <button class="icon-btn menu-btn" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="打开菜单"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" data-menu-panel aria-label="移动端导航">
+      <a href="index.html">产品</a><a href="research-cases.html" class="is-active">案例</a><a href="skills.html">技能库</a><a href="databases.html">科研数据</a><a href="docs.html">指南</a>
+    </nav>
+  </header>
+  <main id="main">
+<section class="rcd-hero">
+  <div class="rcd-wrap">
+    <a class="rcd-back" href="research-cases.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg> 研究案例</a>
+    <h1>病理切片 AI 分区</h1>
+    <p class="rcd-summary">只看一张 H&amp;E 切片，模型能在多大程度上复现空间转录组定义的组织区域？</p>
+    <div class="rcd-actions">
+      <a class="rcd-button rcd-button-primary" href="soma://case/undefined?version=undefined">在 Soma 中打开 <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="rcd-button" href="https://soma.restin.top/app/stable/releases/4.6.20/90ae3c29592c6c65/Soma-4.6.20-win-x64-setup.exe?src=website" data-soma-installer-link="win-x64">下载 Soma</a>
+      <a class="rcd-button" href="#data-source">查看数据来源</a>
+    </div>
+    <figure class="rcd-cover">
+      <img src="assets/research-cases/pathology-cover.webp" alt="乳腺癌 H&amp;E 切片中五类组织区域的代表性 tile" width="1700" height="1102" loading="eager" decoding="async" fetchpriority="high" />
+      <figcaption><span>病理 · 空间组学 · Soma 运行记录</span><span>3,795 个 spot · 5 类组织区域</span></figcaption>
+    </figure>
+  </div>
+</section>
+<section class="rcd-facts"><div class="rcd-wrap rcd-fact-grid"><div><span>数据</span><b>10x Visium 人乳腺癌 Block A Section 1</b></div><div><span>样本量</span><b>3,795 个 spot · 5 类组织区域</b></div><div><span>方法</span><b>402 维 H&amp;E 特征 · 空间块交叉验证</b></div><div><span>结果</span><b>准确率 52.5% · 宏平均 AUC 0.729</b></div></div></section>
+<div class="rcd-wrap"><section class="rcd-key-finding"><span>关键发现</span><p>3,795 个 spot、402 维形态特征、5 类组织区域。模型对肿瘤上皮的排序能力最好，免疫区域几乎无法从形态区分。结果按五类区域分别报告。</p></section></div>
+<div class="rcd-wrap rcd-body"><article class="rcd-article rc-article"><section id="question"><h2>案例目标</h2><p>这张切片来自 10x Genomics 人乳腺癌 Visium。数据里既有 H&E 图像，也有每个 spot 的空间表达标签。我们只从 H&E 提取形态特征，再把预测放回同一张切片，看看哪些区域能从形态上认出来，哪些不能。</p></section><section id="background"><h2>研究背景</h2><p>空间转录组能给出分子层面的组织分区，但成本高、通量有限。H&E 是病理科的常规流程，几乎每个项目都会留下切片。如果形态特征能稳定找回一部分区域，就可以先做切片初筛，再决定把分子检测放在哪里。</p>
+<p>难点在于不同区域的可分性并不一样。肿瘤和基质往往有清楚的形态边界，免疫细胞在 64×64 tile 内不一定形成可辨结构。总体准确率会把这种差异平均掉，所以这里逐类报告。</p></section><section id="method"><h2>研究方法</h2><ol class="rc-method"><li><b>特征提取。</b>每个 spot 取 64×64 tile，提取 RGB 网格统计、灰度缩略图、梯度与熵、H&E 染色分离、连通域形态和 LBP 纹理，共 402 维。表达量、空间坐标和标签都不进入特征。</li><li><b>空间块交叉验证。</b>按 420×420 像素空间块分组，做 5 折 GroupKFold，保证同一空间块的 spot 不跨训练与测试；每折再剔除距离测试 spot 34 像素以内的训练样本，降低相邻 tile 重叠带来的信息泄漏。</li><li><b>模型与评估。</b>使用 HistGradientBoosting，按类别频率反比加权。五折折外概率拼接后，一次性计算准确率、宏平均 AUC、逐类 AUC、召回率和混淆矩阵。</li><li><b>空间复核。</b>把预测概率和区域标签放回 H&E 坐标，检查大尺度结构是否被复现，并用最高置信度的 tile 检查模型关注的组织特征。</li></ol></section><section id="objectives"><h2>研究目标</h2><div class="rc-goals"><ul><li>建立从 64×64 H&E tile 到五类组织区域的分类基线。</li><li>用空间块交叉验证，避免相邻 tile 把答案泄露给模型。</li><li>按区域报告排序能力与召回率，明确哪些结果可以用于后续筛选。</li></ul></div></section><section id="questions"><h2>拟解决的关键问题</h2><div class="rc-goals"><ul><li>不看表达量，只凭 H&E 形态，能区分哪几类组织区域？</li><li>模型在哪些区域可靠，哪些区域接近随机？</li><li>单切片和推导标签，会把结论限制在哪里？</li></ul></div></section><section id="flow"><h2>分析流程</h2><p>整条流程只使用 H&E 和原始区域标签，表达量不进入模型。</p><ol class="rc-flow"><li>按 spot 坐标从 H&E 中裁出 64×64 tile，并与五类区域标签逐一对齐。</li><li>提取颜色、纹理、边缘、连通域和染色分离等 402 维形态特征。</li><li>按 420×420 像素空间块做五折交叉验证，同一块的 spot 不跨训练集和测试集。</li><li>每折剔除与测试 spot 相距 34 像素以内的训练样本，降低相邻 tile 的信息泄漏。</li><li>拼接五折折外概率，计算逐类 AUC、召回率和混淆矩阵，再把预测放回切片检查空间结构。</li></ol></section><section id="data"><h2>数据准备</h2><h3 class="rc-subhead" id="data-source">数据来源</h3><p>数据来自 10x Genomics 公共 Visium 人乳腺癌 Block A Section 1。高分辨率 H&E 为 2000×2000 像素，spot 坐标、scalefactors 和区域标签都来自同一张芯片。区域标签由表达 signature 加置信门槛推导，并不是病理学家逐区勾画。</p>
+<div class="rc-data-grid"><div><b>3,795</b><span>个 spot 全部进入分析</span></div><div><b>402</b><span>维形态特征</span></div><div><b>5</b><span>类组织区域</span></div><div><b>19</b><span>个 420×420 像素空间块</span></div></div>
+<p class="rc-note">区域构成：肿瘤上皮 1,250（32.9%）、免疫 210（5.5%）、基质 633（16.7%）、内皮 215（5.7%）、混合/无主导程序 1,487（39.2%）。</p></section><section id="run"><h2>用户操作教程</h2><p>案例已经准备好输入和参数。打开项目后，先核对切片、坐标和标签是否来自同一张芯片，再开始运行。</p>
+<div class="rc-run-steps"><article><span>01</span><h3>新建研究</h3><p>在 Soma 中新建研究，按下面的数据清单载入 H&E、spot 坐标和区域标签，确认三者已经对齐。</p></article><article><span>02</span><h3>核对输入</h3><p>检查 64×64 tile、3,795 个 spot 和五类标签；39.2% 的混合区域会保留，不强行分配。</p></article><article><span>03</span><h3>执行分析</h3><p>按空间块完成五折训练与预测，同时生成 ROC、混淆矩阵和空间域图。</p></article><article><span>04</span><h3>检查交付</h3><p>逐项打开指标、逐 spot 概率、图件和完整报告；需要复核时直接查看原图。</p></article></div><figure class="rc-run-window"><a class="rc-run-window-open" href="assets/research-cases/soma-pathology-window.webp" target="_blank" rel="noopener" title="查看完整窗口原图"><img src="assets/research-cases/soma-pathology-window.webp" alt="Soma 项目窗口：左侧为项目列表，中间为病理切片案例的会话与运行结论，右侧为结果文件" width="1600" height="1167" loading="lazy" decoding="async" /></a><figcaption>Soma 项目窗口。项目、运行结论和结果文件都留在同一次运行里。<a href="assets/research-cases/soma-pathology-window.webp" target="_blank" rel="noopener">查看原图</a></figcaption></figure></section><section id="results"><h2>数据分析与结果</h2><p>先看每一类，再看总体。肿瘤上皮的排序能力最好；免疫区域几乎无法从形态上区分。总体准确率只作为辅助指标。</p>
+<figure class="rc-figure rc-figure-wide"><img src="assets/research-cases/pathology-domains.webp" alt="真实空间域与模型预测的空间域对照" width="1700" height="870" loading="lazy" decoding="async" /><figcaption>真实区域（左）与模型预测（右）共用同一张 H&E 背景。大尺度肿瘤块被复现，但预测的肿瘤区向上方扩展，内皮也被过量标注。</figcaption></figure>
+<div class="rc-metrics"><div><b>52.5%</b><span>总体准确率</span><small>1,994 / 3,795</small></div><div><b>0.729</b><span>宏平均 AUC</span><small>one-vs-rest</small></div><div><b>+13.4</b><span>高于多数类基线</span><small>基线 39.2%</small></div><div><b>0.836</b><span>肿瘤上皮 AUC</span><small>表现最好</small></div></div>
+<div class="rc-table-wrap"><table class="rc-table"><thead><tr><th>空间域</th><th>spot 数</th><th>每类 AUC</th><th>召回率</th><th>解释</th></tr></thead><tbody><tr><td class="rc-table-key">肿瘤上皮</td><td>1,250</td><td>0.836</td><td>69.9%</td><td>大尺度癌区能被形态学复现</td></tr><tr><td class="rc-table-key">基质</td><td>633</td><td>0.749</td><td>40.6%</td><td>有排序能力，但与内皮混淆</td></tr><tr><td class="rc-table-key">内皮</td><td>215</td><td>0.797</td><td>30.7%</td><td>排序尚可，召回偏低</td></tr><tr><td class="rc-table-key">混合/无主导</td><td>1,487</td><td>0.762</td><td>53.0%</td><td>形态上本就不对应单一类型</td></tr><tr><td class="rc-table-key">免疫</td><td>210</td><td>0.504</td><td>4.3%</td><td>接近随机，不能用于筛查</td></tr></tbody></table></div>
+<div class="rc-figure-pair"><figure class="rc-figure"><img src="assets/research-cases/pathology-roc.webp" alt="五类组织区域的 ROC 曲线" width="1400" height="1222" loading="lazy" decoding="async" /><figcaption>五条 one-vs-rest ROC。肿瘤上皮 0.84 明显高于其他类；免疫 0.50 几乎贴住对角线。</figcaption></figure><figure class="rc-figure"><img src="assets/research-cases/pathology-confusion.webp" alt="行归一化的混淆矩阵" width="1200" height="1008" loading="lazy" decoding="async" /><figcaption>免疫行对角线仅 0.04；内皮有 34.4% 被判为基质，是准确率只有约一半的直观来源。</figcaption></figure></div>
+<div class="rc-findings"><h3 class="rc-subhead">结果解读</h3><ul><li>肿瘤上皮：AUC 0.836、召回 69.9%。大尺度癌区能被形态学找回，适合做切片初筛。</li><li>免疫：AUC 0.504、召回 4.3%，与随机排序没有实质差别，不应进入下游判断。</li><li>基质和内皮有一定排序能力，但彼此容易混淆；模型给出的是区域倾向，不是病理诊断。</li></ul></div></section><section id="files"><h2>结果文件</h2><p>运行结束后，逐 spot 概率、指标、图件和报告都留在项目里。</p><ul class="rc-files"><li><code>results/metrics.json</code><span>总体准确率、宏平均 AUC、逐类指标与混淆矩阵</span></li><li><code>results/predictions.csv</code><span>3,795 个 spot 的折外概率与预测标签</span></li><li><code>results/figures/</code><span>5 张图 × SVG/PNG，共 10 个文件</span></li><li><code>results/soma-run-report.md</code><span>数据、方法、指标、图件说明与边界</span></li></ul></section><section id="conclusion"><h2>结果总结</h2><p>这组结果说明，H&E 形态足以找回一部分肿瘤和基质区域，但还不足以识别免疫区域。更合适的用法是先缩小需要分子验证的范围，而不是替代病理判读。</p></section><section id="limits"><h2>使用建议与局限</h2><h3 class="rc-subhead" id="usage">使用建议</h3><ul class="rc-goals"><li>用于切片初筛、区域抽样和形态学基线比较。</li><li>换到真实项目时，补充多切片、多中心和染色归一化，并让病理医生复核。</li><li>不要用于诊断、分级、预后或治疗决策。</li></ul><h3 class="rc-subhead">局限</h3><ul class="rc-limits"><li>只有一张切片，没有外部队列或扫描仪批次验证，结果不能外推到乳腺癌总体。</li><li>区域标签由表达 signature 推导，不是病理金标准；39.2% 的混合区域本身就构成性能上限。</li><li>模型只使用单尺度 64×64 tile，没有多尺度、邻域聚合或全切片上下文。</li><li>手工形态特征对不同染色条件敏感，本案例没有做逐切片染色归一化。</li><li>用途限于研究中的形态学基线，不构成临床诊断、分级、预后或治疗建议。</li></ul></section><section id="faq"><h2>常见问题</h2><div class="rc-faq"><details open><summary>“病理切片 AI 分区”这个案例回答什么问题？</summary><p>只看一张 H&amp;E 切片，模型能在多大程度上复现空间转录组定义的组织区域？</p></details><details><summary>这个案例用了哪些数据？</summary><p>10x Visium 人乳腺癌 Block A Section 1；3,795 个 spot · 5 类组织区域。数据来自公开来源，使用时仍需核对来源许可、版本和访问条件。</p></details><details><summary>用了什么方法，主要结果是什么？</summary><p>402 维 H&amp;E 特征 · 空间块交叉验证。3,795 个 spot、402 维形态特征、5 类组织区域。模型对肿瘤上皮的排序能力最好，免疫区域几乎无法从形态区分。结果按五类区域分别报告。</p></details><details><summary>这个结果能直接用于临床吗？</summary><p>不能。案例用于展示研究方法和可复现流程，结果来自公开数据的单次运行，不构成临床诊断、用药、预后或治疗建议。</p></details><details><summary>可以换成自己的数据吗？</summary><p>可以先核对数据许可、字段和格式是否与案例一致，再按同一流程运行。不同队列、染色条件、缺失模式或随访定义都可能改变结果，不能把本案例的指标直接当作新数据的预期表现。</p></details><details><summary>怎样在 Soma 中复现这个案例？</summary><p>从官网下载 Soma，打开案例后按页面列出的数据来源、参数和步骤运行；先核对输入版本与权限，再检查结果文件、统计量和运行记录。</p></details></div></section></article></div>
+<section class="rcd-related"><div class="rcd-wrap"><div class="rcd-related-head"><h2>相关研究</h2><a href="research-cases.html">查看全部案例 <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div><div class="rcd-related-grid"><a class="rc-related-card" href="research-case-spatial.html"><span>空间转录组</span><b>空间转录组肿瘤微环境</b></a><a class="rc-related-card" href="research-case-single-cell.html"><span>单细胞</span><b>肿瘤单细胞免疫图谱</b></a><a class="rc-related-card" href="research-case-pancancer.html"><span>泛癌 · 生存分析</span><b>泛癌免疫分型与生存</b></a></div></div></section>
+<section class="rcd-final"><div class="rcd-wrap"><span class="rcd-final-kicker">RUN THIS RESEARCH IN SOMA</span><h2>把这个研究换成你的问题。</h2><div class="rcd-actions"><a class="rcd-button rcd-button-primary" href="https://soma.restin.top/app/stable/releases/4.6.20/90ae3c29592c6c65/Soma-4.6.20-win-x64-setup.exe?src=website" data-soma-installer-link="win-x64">下载 Soma <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 20h16"/></svg></a><a class="rcd-button" href="research-cases.html">浏览其他案例</a></div></div></section></main>
+  <footer class="footer aipoch-footer">
+  <div class="af-wrap">
+    <div class="af-main">
+      <div class="af-brand-column">
+        <a class="af-brand" href="index.html" aria-label="Soma 首页">
+          <img src="assets/logo-mark.svg" alt="" width="34" height="34" />
+          <span>Soma</span>
+        </a>
+        <p class="af-brand-copy">面向生命医学研究的本地 AI 科研工作台。研究问题、技能、数据与结果记录放在同一条可复核路径里。</p>
+        <a class="af-contact" href="mailto:1036395054@qq.com">支持与反馈 · 1036395054@qq.com</a>
+      </div>
+      <nav class="af-column" aria-label="产品">
+        <span class="af-column-label">产品</span>
+        <a href="index.html">Soma 工作台</a>
+        <a href="skills.html">科研技能</a>
+        <a href="databases.html">科研数据</a>
+      </nav>
+      <nav class="af-column" aria-label="资源">
+        <span class="af-column-label">资源</span>
+        <a href="research-cases.html">研究案例</a>
+        <a href="docs.html">使用指南</a>
+        <a href="tutorials.html">教程</a>
+      </nav>
+      <nav class="af-column" aria-label="支持">
+        <span class="af-column-label">支持</span>
+        <a href="docs-install.html">安装说明</a>
+        <a href="docs-troubleshooting.html">故障处理</a>
+        <a href="integrity.html">版本与校验</a>
+        <a href="about.html">关于 Soma</a>
+      </nav>
+      <nav class="af-column" aria-label="协议">
+        <span class="af-column-label">协议</span>
+        <a href="terms.html">使用条款</a>
+        <a href="privacy.html">隐私说明</a>
+        <a href="refund.html">退款与取消</a>
+        <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">备案信息</a>
+      </nav>
+    </div>
+    <div class="af-bottom">
+      <span>© 2026 Soma · 陕ICP备2026008254号-1</span>
+      <span class="af-bottom-meta"><span>AI FOR LIFE SCIENCE RESEARCH</span><span>BUILT FOR TRACEABLE WORK</span></span>
+    </div>
+  </div>
+</footer>
+  <dialog class="compatibility-dialog" data-soma-compatibility-dialog aria-labelledby="compatibility-dialog-title">
+    <form method="dialog" class="compatibility-dialog-card">
+      <span class="kicker">系统要求</span>
+      <h2 id="compatibility-dialog-title">这台电脑无法运行当前安装包。</h2>
+      <p data-soma-compatibility-detail>当前安装包需要 Windows 10 build 19041 或更高版本、Windows 11 x64，或 Windows 11 ARM64 的 x64 模拟环境。</p>
+      <div class="compatibility-dialog-requirement"><b>支持范围</b><span>Windows 10 19041+ / Windows 11 x64 / Windows 11 ARM64 模拟运行</span></div>
+      <p class="compatibility-dialog-help">可在 Windows 的“设置 > 系统 > 关于”中核对 Windows 版本、系统类型和处理器架构。安装尚未开始，不会留下未完成的 Soma 文件。</p>
+      <button class="btn btn-ink" type="submit" data-soma-compatibility-close>知道了</button>
+    </form>
+  </dialog>
+  <script src="assets/site.js?v=20261212al" defer></script>
+  <script type="module" src="assets/windows-compatibility.js?v=20261212al"></script>
+</body>
+</html>

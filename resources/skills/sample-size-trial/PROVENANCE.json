@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "slug": "sample-size-trial",
+  "provenanceKind": "soma-original",
+  "upstreamRepo": "M-houres/Soma",
+  "upstreamRepoUrl": "https://github.com/M-houres/Soma",
+  "upstreamCommit": "36c92688066f695cc4b17a0e4b3934c25674fd14",
+  "sourcePath": "resources/skills/sample-size-trial",
+  "license": "Apache-2.0",
+  "sourceLicenseDeclared": "Apache-2.0",
+  "rootRepositoryLicense": "Apache-2.0",
+  "licenseFallback": false,
+  "licenseFiles": [
+    "LICENSE"
+  ],
+  "importedAt": "2026-11-14T00:00:00+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "sample-size-trial",
+    "descriptionSha256": "e96773cce10ec968f70b2642fa24f3f1a53781a2ea7c5efb784072c33a6b8a74",
+    "descriptionLength": 35
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "49a5848bb8b5743e43baefcfdf4ebbc1d13b1f6b7beba6c757bdffb4a1b59bd5",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "49a5848bb8b5743e43baefcfdf4ebbc1d13b1f6b7beba6c757bdffb4a1b59bd5",
+        "bytes": 2661
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false,
+  "references": [
+    {
+      "name": "pwr",
+      "url": "https://cran.r-project.org/package=pwr",
+      "license": "GPL-2.0"
+    },
+    {
+      "name": "gsDesign",
+      "url": "https://github.com/keaven/gsDesign",
+      "license": "GPL-3.0"
+    }
+  ],
+  "verification": {
+    "asOf": "2026-11-14",
+    "level": "syntax-ok",
+    "evidenceKind": "soma-original",
+    "workflowPassed": false,
+    "note": "Soma-authored first-batch Skill. Structure and frontmatter validated; end-to-end workflow not yet executed."
+  }
+}

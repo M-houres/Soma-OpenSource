@@ -1,0 +1,36 @@
+{
+  "ownerPaths": [
+    "src/main/scheduled-tasks/application-commands.ts",
+    "src/main/scheduled-tasks/mcp-server.test.ts",
+    "src/main/scheduled-tasks/mcp-server.ts",
+    "src/main/scheduled-tasks/repository.ts",
+    "src/main/scheduled-tasks/schedule.test.ts",
+    "src/main/scheduled-tasks/schedule.ts",
+    "src/main/scheduled-tasks/service.test.ts",
+    "src/main/scheduled-tasks/service.ts",
+    "src/shared/cron-expression.test.ts",
+    "src/shared/cron-expression.ts",
+    "src/shared/renderer-contracts/scheduled-tasks.ts",
+    "src/shared/schedule-time.ts",
+    "src/shared/scheduled-tasks.ts"
+  ],
+  "interfacePaths": [
+    "src/main/scheduled-tasks/service.ts",
+    "src/main/scheduled-tasks/repository.ts",
+    "src/main/scheduled-tasks/application-commands.ts",
+    "src/shared/scheduled-tasks.ts"
+  ],
+  "consumerModules": [],
+  "testFiles": {
+    "owner": [
+      "src/main/scheduled-tasks/mcp-server.test.ts",
+      "src/main/scheduled-tasks/schedule.test.ts",
+      "src/main/scheduled-tasks/service.test.ts",
+      "src/shared/cron-expression.test.ts"
+    ],
+    "contract": [],
+    "consumer": []
+  },
+  "capabilityOverlays": [],
+  "fallbackCapability": "main_runtime"
+}

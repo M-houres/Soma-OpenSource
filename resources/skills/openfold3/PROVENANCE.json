@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "slug": "openfold3",
+  "provenanceKind": "bundled-inherited",
+  "upstreamRepo": "M-houres/Soma",
+  "upstreamRepoUrl": "https://github.com/M-houres/Soma",
+  "upstreamCommit": "36c92688066f695cc4b17a0e4b3934c25674fd14",
+  "sourcePath": "bundled/openfold3",
+  "license": "Apache-2.0",
+  "sourceLicenseDeclared": "Apache-2.0",
+  "rootRepositoryLicense": null,
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T09:40:00+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "openfold3",
+    "descriptionSha256": "0d9af86f616facd1ea9a244d4062f550dfb5137e233860e6ea4bf922ae5446cc",
+    "descriptionLength": 27
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "849ed6336fdd3362237b1e9e631d822269f55dbcb359ffcb45222d0a28d44f6f",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "849ed6336fdd3362237b1e9e631d822269f55dbcb359ffcb45222d0a28d44f6f",
+        "bytes": 10536
+      }
+    ]
+  },
+  "verification": {
+    "asOf": "2026-10-22",
+    "level": "reference-only",
+    "evidenceKind": "bundled-inherited",
+    "workflowPassed": false,
+    "note": "Inherited from the Soma/Open-Science bundled skill set. No upstream commit binding or end-to-end workflow was recorded in this workspace."
+  },
+  "originalUpstreamRepo": "aipoch/open-science",
+  "upstreamKind": "soma-bundled"
+}

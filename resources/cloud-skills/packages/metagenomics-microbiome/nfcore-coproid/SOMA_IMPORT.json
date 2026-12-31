@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-coproid",
+  "catalogNumber": "SOMA-SK-0740",
+  "sourceId": "nfcore-coproid",
+  "sourcePackage": "09 宏基因组与微生物组",
+  "group": "宏基因组与微生物组",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "09 宏基因组与微生物组",
+  "sourceHash": "9d6a6b4c3379f536f945fd87ebde92e96a9f8d47e4e817f94666b02355e43d92"
+}

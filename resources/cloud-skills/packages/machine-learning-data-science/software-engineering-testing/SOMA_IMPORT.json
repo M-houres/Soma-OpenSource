@@ -1,0 +1,11 @@
+{
+  "skillId": "software-engineering-testing",
+  "catalogNumber": "SOMA-SK-0021",
+  "sourceId": "software-engineering-testing",
+  "sourcePackage": "00 通用科研与数据服务",
+  "group": "机器学习与数据科学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "00 通用科研与数据服务",
+  "sourceHash": "802699c0688344408919b5b756b8bd05b2ed49d09232e04ca6a7d446081ad603"
+}

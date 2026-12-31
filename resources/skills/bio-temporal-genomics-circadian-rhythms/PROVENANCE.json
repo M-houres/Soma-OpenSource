@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "slug": "bio-temporal-genomics-circadian-rhythms",
+  "upstreamRepo": "GPTomics/bioSkills",
+  "upstreamRepoUrl": "https://github.com/GPTomics/bioSkills",
+  "upstreamCommit": "d91ed3d563019e649dc854c56ccd62551359488a",
+  "sourcePath": "bioSkills-d91ed3d563019e649dc854c56ccd62551359488a/temporal-genomics/circadian-rhythms",
+  "license": "MIT",
+  "sourceLicenseDeclared": "",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": true,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T00:00:00.000Z",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "bio-temporal-genomics-circadian-rhythms",
+    "descriptionSha256": "cac9f00efb084f899d134bca3e8fa130897cf51475d68d882365418090348020",
+    "descriptionLength": 743
+  },
+  "dependencies": {
+    "files": [],
+    "requirements": [],
+    "pythonImports": [
+      "CosinorPy",
+      "matplotlib",
+      "numpy",
+      "pandas",
+      "statsmodels"
+    ]
+  },
+  "sourceArchive": {
+    "url": "https://codeload.github.com/GPTomics/bioSkills/zip/d91ed3d563019e649dc854c56ccd62551359488a",
+    "sha256": "e5bd378770f3738c12260a286a3474bd97c41e4dfab0790eee21631e7818016f",
+    "bytes": 7944515,
+    "repositoryLicenseFile": {
+      "path": "LICENSE",
+      "sha256": "b6438355ac356d6b2dad8a3a0fafa76d5b8d371ee5fb457d97811132899b986f",
+      "bytes": 1065
+    }
+  },
+  "g9": {
+    "focusGroup": "转录与RNA",
+    "curation": "high-value medical/life-science workflow; writing, presentation, job-search, fake-data and generic-assistant skills excluded",
+    "fileCounts": {
+      "python": 1,
+      "r": 1,
+      "shell": 0
+    },
+    "totalBytes": 36514
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "dd761d924fa0a4d6df35ab1f8dfafa3a9cda553d4066aa1abdd44c2a62de648b",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "dd761d924fa0a4d6df35ab1f8dfafa3a9cda553d4066aa1abdd44c2a62de648b",
+        "bytes": 22332
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "skillId": "oncology-somatic-variant-calling",
+  "catalogNumber": "SOMA-SK-0794",
+  "sourceId": "oncology-somatic-variant-calling",
+  "legacyId": "codar-cancer-genomics-skill-8d1334cb7465",
+  "sourcePackage": "14 肿瘤基因组学",
+  "group": "肿瘤基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "14 肿瘤基因组学",
+  "sourceHash": "c5113a745867b5d4f49281f985b9c20fdee3947612b80fe9da0b59436e2e710f"
+}

@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-proteinannotator",
+  "catalogNumber": "SOMA-SK-0561",
+  "sourceId": "nfcore-proteinannotator",
+  "sourcePackage": "07 蛋白质组学",
+  "group": "蛋白质组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "07 蛋白质组学",
+  "sourceHash": "4799565b6fae07d33df6841864ab87b367d6a1c20b1d0587c73dbe48b58421a8"
+}

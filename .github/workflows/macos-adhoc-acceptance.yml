@@ -1,0 +1,96 @@
+name: macOS ad-hoc acceptance
+
+# Repeatable, no-publish acceptance for both macOS architectures. This builds unsigned/ad-hoc
+# packages (or reuses an existing build run), installs the DMG, launches the packaged app headlessly,
+# verifies the native shell, and records uninstall/reinstall data retention. It never signs,
+# notarizes, uploads to the CDN, or changes the stable channel.
+on:
+  workflow_dispatch:
+    inputs:
+      artifact_run_id:
+        description: Existing build run ID to validate; leave empty to build fresh
+        required: false
+        type: string
+        default: ''
+      expected_version:
+        description: Optional expected app version for an existing artifact
+        required: false
+        type: string
+        default: ''
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: macos-adhoc-acceptance-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: inputs.artifact_run_id == ''
+    uses: ./.github/workflows/build.yml
+    permissions:
+      contents: read
+      actions: read
+      id-token: write
+    with:
+      nightly: true
+      mac_only: true
+      skip_verify: true
+
+  accept:
+    name: Accept macOS ${{ matrix.arch }}
+    needs: build
+    if: always() && (inputs.artifact_run_id != '' || needs.build.result == 'success')
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - arch: arm64
+            os: macos-26
+            artifact: macos-arm64
+          - arch: x64
+            os: macos-26-intel
+            artifact: macos-x64
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+
+      - name: Setup Node
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+        with:
+          node-version: 24
+
+      - name: Download macOS candidate
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8
+        with:
+          name: ${{ matrix.artifact }}
+          path: artifacts/${{ matrix.arch }}
+          run-id: ${{ inputs.artifact_run_id || github.run_id }}
+          github-token: ${{ github.token }}
+
+      - name: Install and accept the ad-hoc candidate
+        env:
+          ARCH: ${{ matrix.arch }}
+          EXPECT_VERSION: ${{ inputs.expected_version }}
+        run: |
+          set -euo pipefail
+          args=(--artifact-dir "artifacts/$ARCH" --evidence-dir "evidence/$ARCH" --arch "$ARCH")
+          if [ -n "$EXPECT_VERSION" ]; then
+            args+=(--expect-version "$EXPECT_VERSION")
+          fi
+          bash scripts/ci/macos-adhoc-acceptance.sh "${args[@]}"
+
+      - name: Upload acceptance evidence
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: macos-adhoc-evidence-${{ matrix.arch }}
+          path: evidence/${{ matrix.arch }}
+          retention-days: 7
+          if-no-files-found: warn

@@ -1,0 +1,11 @@
+{
+  "skillId": "13-clinical-genomics-trio-analysis",
+  "catalogNumber": "SOMA-SK-0933",
+  "sourceId": "13-clinical-genomics-trio-analysis",
+  "sourcePackage": "13 临床基因组学",
+  "group": "临床基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "13 临床基因组学",
+  "sourceHash": "d79973bcf122ba40c06c51a978f0b2bd63342d9f88670c8a9cec222721069bfc"
+}

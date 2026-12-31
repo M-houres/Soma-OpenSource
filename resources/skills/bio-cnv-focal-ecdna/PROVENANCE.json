@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "slug": "bio-cnv-focal-ecdna",
+  "upstreamRepo": "GPTomics/bioSkills",
+  "upstreamRepoUrl": "https://github.com/GPTomics/bioSkills",
+  "upstreamCommit": "d91ed3d563019e649dc854c56ccd62551359488a",
+  "sourcePath": "bioSkills-d91ed3d563019e649dc854c56ccd62551359488a/copy-number/focal-amplification-ecdna",
+  "license": "MIT",
+  "sourceLicenseDeclared": "",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": true,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T00:00:00.000Z",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "bio-copy-number-focal-amplification-ecdna",
+    "descriptionSha256": "1df7c5517f40387e3d0d82b0c9d34a69664e6fcca2f5a272510ac55cd4392ef5",
+    "descriptionLength": 718
+  },
+  "dependencies": {
+    "files": [],
+    "requirements": [],
+    "pythonImports": []
+  },
+  "sourceArchive": {
+    "url": "https://codeload.github.com/GPTomics/bioSkills/zip/d91ed3d563019e649dc854c56ccd62551359488a",
+    "sha256": "e5bd378770f3738c12260a286a3474bd97c41e4dfab0790eee21631e7818016f",
+    "bytes": 7944515,
+    "repositoryLicenseFile": {
+      "path": "LICENSE",
+      "sha256": "b6438355ac356d6b2dad8a3a0fafa76d5b8d371ee5fb457d97811132899b986f",
+      "bytes": 1065
+    }
+  },
+  "g9": {
+    "focusGroup": "肿瘤与精准医学",
+    "curation": "high-value medical/life-science workflow; writing, presentation, job-search, fake-data and generic-assistant skills excluded",
+    "fileCounts": {
+      "python": 0,
+      "r": 0,
+      "shell": 1
+    },
+    "totalBytes": 18276
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "2e66919fd85985a4f88ea3d84ad733d6bad8b1b95d0e4279056b81f1dd214578",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "2e66919fd85985a4f88ea3d84ad733d6bad8b1b95d0e4279056b81f1dd214578",
+        "bytes": 11721
+      }
+    ]
+  },
+  "verification": {
+    "asOf": "2026-10-22",
+    "level": "reference-only",
+    "evidenceKind": "reference-only",
+    "workflowPassed": false,
+    "pythonFileCount": 0,
+    "compileFailureCount": 0,
+    "helpStatus": "not-applicable",
+    "note": "Static import, Python syntax and CLI help smoke only; end-to-end scientific workflow execution was not verified."
+  }
+}

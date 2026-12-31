@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "slug": "clinical-deidentification",
+  "provenanceKind": "soma-original",
+  "upstreamRepo": "M-houres/Soma",
+  "upstreamRepoUrl": "https://github.com/M-houres/Soma",
+  "upstreamCommit": "36c92688066f695cc4b17a0e4b3934c25674fd14",
+  "sourcePath": "resources/skills/clinical-deidentification",
+  "license": "Apache-2.0",
+  "sourceLicenseDeclared": "Apache-2.0",
+  "rootRepositoryLicense": "Apache-2.0",
+  "licenseFallback": false,
+  "licenseFiles": [
+    "LICENSE"
+  ],
+  "importedAt": "2026-11-14T00:00:00+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "clinical-deidentification",
+    "descriptionSha256": "c023ebae4b0701a4f1ae284ee4f810f2dd67098ae284dfda1f4cf336349e2aaa",
+    "descriptionLength": 40
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "f90c47179e94fcc551c163d549f16b9b92580dd280d59629b8467da39ee4df07",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "f90c47179e94fcc551c163d549f16b9b92580dd280d59629b8467da39ee4df07",
+        "bytes": 2988
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false,
+  "references": [
+    {
+      "name": "Microsoft Presidio",
+      "url": "https://github.com/microsoft/presidio",
+      "license": "MIT"
+    },
+    {
+      "name": "HIPAA Safe Harbor",
+      "url": "https://www.hhs.gov/hipaa/for-professionals/privacy/special-topics/de-identification/",
+      "license": "public-domain"
+    }
+  ],
+  "verification": {
+    "asOf": "2026-11-14",
+    "level": "syntax-ok",
+    "evidenceKind": "soma-original",
+    "workflowPassed": false,
+    "note": "Soma-authored first-batch Skill. Structure and frontmatter validated; end-to-end workflow not yet executed."
+  }
+}

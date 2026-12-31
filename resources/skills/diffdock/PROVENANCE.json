@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "slug": "diffdock",
+  "provenanceKind": "bundled-inherited",
+  "upstreamRepo": "M-houres/Soma",
+  "upstreamRepoUrl": "https://github.com/M-houres/Soma",
+  "upstreamCommit": "36c92688066f695cc4b17a0e4b3934c25674fd14",
+  "sourcePath": "bundled/diffdock",
+  "license": "Apache-2.0",
+  "sourceLicenseDeclared": "Apache-2.0",
+  "rootRepositoryLicense": null,
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T09:40:00+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "diffdock",
+    "descriptionSha256": "4b661802051226a721a793a2b233d59038dcf021494562706935e7b89b09a829",
+    "descriptionLength": 29
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "1fb5443c24a4c76586bf17af57fb2b882f84ba1310814729c0f1707b74bddcee",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "1fb5443c24a4c76586bf17af57fb2b882f84ba1310814729c0f1707b74bddcee",
+        "bytes": 5405
+      }
+    ]
+  },
+  "verification": {
+    "asOf": "2026-10-22",
+    "level": "reference-only",
+    "evidenceKind": "bundled-inherited",
+    "workflowPassed": false,
+    "note": "Inherited from the Soma/Open-Science bundled skill set. No upstream commit binding or end-to-end workflow was recorded in this workspace."
+  },
+  "originalUpstreamRepo": "aipoch/open-science",
+  "upstreamKind": "soma-bundled"
+}

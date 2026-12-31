@@ -1,0 +1,11 @@
+{
+  "skillId": "qsar-modeling-scaffold-replace",
+  "catalogNumber": "SOMA-SK-0675",
+  "sourceId": "qsar-modeling-scaffold-replace",
+  "sourcePackage": "22 AI药物发现",
+  "group": "AI 药物发现",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "22 AI药物发现",
+  "sourceHash": "eca959426e7219e6efd21a06ca4f8742f68a83a11a1f3a6c0ad191120d3c4bfb"
+}

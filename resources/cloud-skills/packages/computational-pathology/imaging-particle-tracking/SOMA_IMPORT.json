@@ -1,0 +1,12 @@
+{
+  "skillId": "imaging-particle-tracking",
+  "catalogNumber": "SOMA-SK-0998",
+  "sourceId": "imaging-particle-tracking",
+  "legacyId": "codar-ai-medical-imaging-skill-fee1b9af9ecf",
+  "sourcePackage": "20 AI医学影像",
+  "group": "计算病理",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "20 AI医学影像",
+  "sourceHash": "5866a162c56246d73dfd6989d0205946ee3ac1e305c1ad3a6d5b6ffde9b2b1b7"
+}

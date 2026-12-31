@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "slug": "pharmacogenomic-cds",
+  "provenanceKind": "soma-original",
+  "upstreamRepo": "M-houres/Soma",
+  "upstreamRepoUrl": "https://github.com/M-houres/Soma",
+  "upstreamCommit": "36c92688066f695cc4b17a0e4b3934c25674fd14",
+  "sourcePath": "resources/skills/pharmacogenomic-cds",
+  "license": "Apache-2.0",
+  "sourceLicenseDeclared": "Apache-2.0",
+  "rootRepositoryLicense": "Apache-2.0",
+  "licenseFallback": false,
+  "licenseFiles": [
+    "LICENSE"
+  ],
+  "importedAt": "2026-11-14T00:00:00+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "pharmacogenomic-cds",
+    "descriptionSha256": "c5e11a420a86b32b04a37fa0704055fb63ec79ba18676c4012b80cb12a94f14b",
+    "descriptionLength": 47
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "3624d70476d139e76c6268c451788934f50e2841567ecc09f703d488e7769497",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "3624d70476d139e76c6268c451788934f50e2841567ecc09f703d488e7769497",
+        "bytes": 2633
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false,
+  "references": [
+    {
+      "name": "CPIC",
+      "url": "https://cpicpgx.org/",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "name": "HL7 CDS Hooks",
+      "url": "https://cds-hooks.hl7.org/",
+      "license": "CC0-1.0"
+    }
+  ],
+  "verification": {
+    "asOf": "2026-11-14",
+    "level": "syntax-ok",
+    "evidenceKind": "soma-original",
+    "workflowPassed": false,
+    "note": "Soma-authored first-batch Skill. Structure and frontmatter validated; end-to-end workflow not yet executed."
+  }
+}

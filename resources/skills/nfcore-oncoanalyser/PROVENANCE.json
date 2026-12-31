@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "slug": "nfcore-oncoanalyser",
+  "provenanceKind": "soma-original",
+  "upstreamRepo": "M-houres/Soma",
+  "upstreamRepoUrl": "https://github.com/M-houres/Soma",
+  "upstreamCommit": "36c92688066f695cc4b17a0e4b3934c25674fd14",
+  "sourcePath": "resources/skills/nfcore-oncoanalyser",
+  "license": "Apache-2.0",
+  "sourceLicenseDeclared": "Apache-2.0",
+  "rootRepositoryLicense": "Apache-2.0",
+  "licenseFallback": false,
+  "licenseFiles": [
+    "LICENSE"
+  ],
+  "importedAt": "2026-11-14T00:00:00+08:00",
+  "runtimeClass": "wsl-or-linux",
+  "windowsNativeAvailable": "no",
+  "sourceMetadata": {
+    "name": "nfcore-oncoanalyser",
+    "descriptionSha256": "e920e8b2702ae41d693d4f125dff60bb8361d59eceddc5ece69328371965cea9",
+    "descriptionLength": 50
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "7ecb06f77f54c0ec42405a180d3518383229ad407333858d32dade7398ce9c5f",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "7ecb06f77f54c0ec42405a180d3518383229ad407333858d32dade7398ce9c5f",
+        "bytes": 2537
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false,
+  "references": [
+    {
+      "name": "nf-core/oncoanalyser",
+      "url": "https://github.com/nf-core/oncoanalyser",
+      "license": "MIT"
+    }
+  ],
+  "verification": {
+    "asOf": "2026-11-14",
+    "level": "syntax-ok",
+    "evidenceKind": "soma-original",
+    "workflowPassed": false,
+    "note": "Soma-authored first-batch Skill. Structure and frontmatter validated; end-to-end workflow not yet executed."
+  }
+}

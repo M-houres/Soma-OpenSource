@@ -1,0 +1,12 @@
+{
+  "skillId": "proteomics-public-data",
+  "catalogNumber": "SOMA-SK-0553",
+  "sourceId": "proteomics-public-data",
+  "legacyId": "codar-proteomics-skill-da00a1a58fbf",
+  "sourcePackage": "07 蛋白质组学",
+  "group": "蛋白质组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "07 蛋白质组学",
+  "sourceHash": "7c70617db64165dfd1432ff52a204c2ccf2a9224d8b069be9c4da6550255153a"
+}

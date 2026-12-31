@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-magmap",
+  "catalogNumber": "SOMA-SK-0720",
+  "sourceId": "nfcore-magmap",
+  "sourcePackage": "09 宏基因组与微生物组",
+  "group": "宏基因组与微生物组",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "09 宏基因组与微生物组",
+  "sourceHash": "3e0295ff47917ea5f179e85e498b8b4c1dd5de1b7806d179a18025b48557c379"
+}

@@ -1,0 +1,11 @@
+{
+  "skillId": "01-genome-repeat-expansion-analysis",
+  "catalogNumber": "SOMA-SK-0183",
+  "sourceId": "01-genome-repeat-expansion-analysis",
+  "sourcePackage": "01 基因组学",
+  "group": "基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "01 基因组学",
+  "sourceHash": "5a32396017e8a35c109b293c353dfbaeb1af17e199ab6e023721c0f87eeffcb9"
+}

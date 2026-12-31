@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>遇到问题怎么排查 · Soma 教程</title>
+  <meta name="description" content="按登录、运行环境、托管模型、数据权限和执行步骤分层排查，保留现场并用最小任务复现。" />
+  <meta name="author" content="Soma" />
+  <meta name="theme-color" content="#fbfbf9" />
+  <meta name="soma:catalog" content="canonical=1072;userSelectable=1068;preinstalled=25;local=590;cloud=482;installable=1047;groups=37" />
+  <link rel="canonical" href="https://soma.restin.top/tutorial-troubleshooting.html" />
+  <link rel="alternate" type="text/plain" href="https://soma.restin.top/llms.txt" title="Soma LLM index" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="assets/site.css?v=20261212al" />
+  <link rel="stylesheet" href="assets/site-v4.css?v=20261212al" />
+  <link rel="stylesheet" href="assets/site-v7.css?v=20261212al" />
+  <link rel="stylesheet" href="assets/aipoch-shared.css?v=20261212al" />
+  <link rel="stylesheet" href="assets/editorial-aipoch.css?v=20261212al" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Soma" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:title" content="遇到问题怎么排查 · Soma 教程" />
+  <meta property="og:description" content="按登录、运行环境、托管模型、数据权限和执行步骤分层排查，保留现场并用最小任务复现。" />
+  <meta property="og:url" content="https://soma.restin.top/tutorial-troubleshooting.html" />
+  <meta property="og:image" content="https://soma.restin.top/assets/screenshots/new-research-1440.webp?v=20261119j" />
+  <meta property="og:image:alt" content="Soma 本地科研工作台界面" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="遇到问题怎么排查 · Soma 教程" />
+  <meta name="twitter:description" content="按登录、运行环境、托管模型、数据权限和执行步骤分层排查，保留现场并用最小任务复现。" />
+  <meta name="twitter:image" content="https://soma.restin.top/assets/screenshots/new-research-1440.webp?v=20261119j" />
+  <meta name="twitter:image:alt" content="Soma 本地科研工作台界面" />
+  <meta property="article:modified_time" content="2026-12-27T17:59:05.701Z" />
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://soma.restin.top/#organization",
+      "name": "Soma",
+      "legalName": "西安市高新区格物致知广告部（个体工商户）",
+      "url": "https://soma.restin.top/",
+      "logo": "https://soma.restin.top/assets/logo-mark.svg",
+      "email": "mailto:1036395054@qq.com",
+      "description": "Soma 是面向生命医学研究的本地 AI 科研工作台，帮助研究者从问题、文献和公共数据出发，完成分析、核对结果并保留可复现过程。",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "CN",
+        "addressRegion": "陕西省",
+        "addressLocality": "西安市",
+        "streetAddress": "高新区丈八街办枫林路2号创新数码时空A211室"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "mailto:1036395054@qq.com",
+        "availableLanguage": [
+          "zh-CN"
+        ]
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://soma.restin.top/#website",
+      "url": "https://soma.restin.top/",
+      "name": "Soma",
+      "inLanguage": "zh-CN",
+      "publisher": {
+        "@id": "https://soma.restin.top/#organization"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://soma.restin.top/#software",
+      "name": "Soma",
+      "alternateName": "Soma AI for Science Workbench",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "Biomedical research",
+      "operatingSystem": "Windows 10, Windows 11",
+      "softwareVersion": "4.6.20",
+      "url": "https://soma.restin.top/",
+      "downloadUrl": "https://soma.restin.top/app/stable/releases/4.6.20/90ae3c29592c6c65/Soma-4.6.20-win-x64-setup.exe",
+      "image": "https://soma.restin.top/assets/screenshots/new-research-1440.webp?v=20261119j",
+      "inLanguage": "zh-CN",
+      "description": "面向生物医学研究的本地科研工作台，支持文献与公共数据检索、研究设计、生信分析、结果核对和可复现记录。",
+      "featureList": [
+        "公共数据检索与版本核对",
+        "单细胞与空间转录组分析",
+        "生存分析与统计复核",
+        "文献综述与证据整理",
+        "本机执行与运行记录"
+      ],
+      "publisher": {
+        "@id": "https://soma.restin.top/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://soma.restin.top/tutorial-troubleshooting.html#webpage",
+      "url": "https://soma.restin.top/tutorial-troubleshooting.html",
+      "name": "遇到问题怎么排查 · Soma 教程",
+      "description": "按登录、运行环境、托管模型、数据权限和执行步骤分层排查，保留现场并用最小任务复现。",
+      "inLanguage": "zh-CN",
+      "isPartOf": {
+        "@id": "https://soma.restin.top/#website"
+      },
+      "about": {
+        "@id": "https://soma.restin.top/#software"
+      },
+      "publisher": {
+        "@id": "https://soma.restin.top/#organization"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://soma.restin.top/assets/screenshots/new-research-1440.webp?v=20261119j",
+        "caption": "Soma 本地科研工作台界面"
+      },
+      "dateModified": "2026-12-27T17:59:05.701Z",
+      "mainEntity": {
+        "@id": "https://soma.restin.top/tutorial-troubleshooting.html#article"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://soma.restin.top/tutorial-troubleshooting.html#article",
+      "headline": "遇到问题怎么排查",
+      "description": "按登录、运行环境、托管模型、数据权限和执行步骤分层排查，保留现场并用最小任务复现。",
+      "image": "https://soma.restin.top/assets/screenshots/new-research-1440.webp?v=20261119j",
+      "inLanguage": "zh-CN",
+      "isPartOf": {
+        "@id": "https://soma.restin.top/#website"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://soma.restin.top/tutorial-troubleshooting.html#webpage"
+      },
+      "author": {
+        "@id": "https://soma.restin.top/#organization"
+      },
+      "publisher": {
+        "@id": "https://soma.restin.top/#organization"
+      },
+      "dateModified": "2026-12-27T17:59:05.701Z"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://soma.restin.top/tutorial-troubleshooting.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首页",
+          "item": "https://soma.restin.top/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "教程",
+          "item": "https://soma.restin.top/tutorials.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "遇到问题怎么排查",
+          "item": "https://soma.restin.top/tutorial-troubleshooting.html"
+        }
+      ]
+    }
+  ]
+}</script>
+</head>
+<body class="tutorial-detail-page editorial-aipoch aipoch-site">
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="index.html" aria-label="Soma 首页">
+        <img src="assets/logo-mark.svg" alt="" width="30" height="30" />
+        <span>Soma</span>
+      </a>
+      <nav class="nav" aria-label="主导航"><a class="nav-link" href="index.html">产品</a><a class="nav-link" href="research-cases.html">案例</a><a class="nav-link" href="skills.html">技能库</a><a class="nav-link" href="databases.html">科研数据</a><a class="nav-link" href="docs.html">指南</a></nav>
+      <div class="topbar-actions">
+        <a class="btn btn-ink btn-sm nav-download" href="https://soma.restin.top/app/stable/releases/4.6.20/90ae3c29592c6c65/Soma-4.6.20-win-x64-setup.exe?src=website" data-soma-installer-link="win-x64">下载 Soma</a>
+        <button class="icon-btn menu-btn" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="打开菜单"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" data-menu-panel aria-label="移动端导航">
+      <a href="index.html">产品</a><a href="research-cases.html">案例</a><a href="skills.html">技能库</a><a href="databases.html">科研数据</a><a href="docs.html">指南</a>
+    </nav>
+  </header>
+  <main id="main">
+<section class="tutorial-detail-hero"><div class="wrap tutorial-detail-hero-grid"><div class="tutorial-detail-copy"><a class="tutorial-back" href="tutorials.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg> 返回教程中心</a><span class="kicker">路径 06 / 故障排查</span><h1>先判断卡在哪一层<br>再决定要不要重试。</h1><p>同一个“没有结果”可能来自登录过期、默认科研引擎未就绪、模型不可用、数据库权限不足或执行步骤失败。逐层缩小问题，比连续重试更快，也不会破坏原始现场。</p></div><div class="tutorial-detail-meta"><div><span>预计用时</span><b>20 分钟</b></div><div><span>难度</span><b>入门到进阶</b></div><div><span>课程形式</span><b>步骤 + 图示 + 检查表</b></div></div></div></section>
+<div class="wrap tutorial-detail-layout"><aside class="tutorial-toc" aria-label="课程目录"><span>本页目录</span><a href="#classify"><span>01</span>先把问题分到五层</a><a href="#reproduce"><span>02</span>先用最小任务复现</a><a href="#capture"><span>03</span>保留能复核的现场</a><a href="#environment"><span>04</span>环境与引擎问题按状态处理</a><a href="#escalate"><span>05</span>什么时候停止重试并交给支持</a></aside><article class="tutorial-article"><div class="doc-table"><div><b>本课目标</b><span>把一个模糊故障缩小到单一层，保留错误、时间和任务标识，并用最小任务验证是否恢复。</span></div><div><b>开始前准备</b><span>记录问题发生时间与当前操作；保留原研究和错误截图；准备一条只读的最小测试问题；确认本机网络和磁盘空间正常</span></div><div><b>完成后交付</b><span>一份包含故障层级、复现步骤、错误原文、任务标识和验证结果的问题记录。</span></div><div><b>失败时先检查</b><span>登录是否已过期；默认科研引擎是否就绪；托管模型与点数是否可用；数据来源是否需要账号或配额；结果文件是否通过校验</span></div></div>
+<div class="tutorial-prompt"><span>本课第一个可复制提示词</span><code>请帮我排查这次研究没有完成的原因。先不要修改文件或重跑长任务；按登录、运行环境、托管模型、数据权限和执行步骤分层检查，并列出你已经确认和仍无法确认的项目。</code></div><section class="tutorial-section" id="classify"><span class="tutorial-section-index">01</span><h2>先把问题分到五层</h2><p>从外到内依次检查：账号登录、运行环境、托管模型与点数、数据来源权限、具体任务执行。前一层没有通过时，不要用重跑后一层来碰运气。</p>
+<div class="doc-table"><div><b>账号</b><span>验证码、会话过期、设备登录状态或账号切换</span></div><div><b>环境</b><span>默认科研引擎、科研环境、磁盘、网络或系统检查</span></div><div><b>模型</b><span>模型可用性、上下文、思考强度、点数预留与结算</span></div><div><b>来源</b><span>第三方账号、许可、速率限制、字段变更或数据集下线</span></div><div><b>任务</b><span>输入文件、参数、权限确认和某一步真实失败</span></div></div></section><section class="tutorial-section" id="reproduce"><span class="tutorial-section-index">02</span><h2>先用最小任务复现</h2><p>保留原研究，另建一个只读小任务。先不调用大型数据或写入文件，确认登录、模型和基本检索正常。若最小任务通过，再把原任务拆成“取数、处理、分析、交付”逐段验证。</p>
+<div class="callout"><b>一次只改变一个条件</b><p>不要同时换模型、换数据、改参数和重装环境。否则即使恢复，也无法知道是哪一步修复了问题。</p></div></section><section class="tutorial-section" id="capture"><span class="tutorial-section-index">03</span><h2>保留能复核的现场</h2><p>记录发生时间、研究名称、任务状态、错误原文、所用模型和数据来源编号。截图时遮挡手机号、令牌、个人路径和第三方密钥。失败的任务不要删除，也不要手工把状态改成完成。</p>
+<ul class="check-list"><li>错误原文和错误码已保存。</li><li>任务属于哪个账号、项目和研究已经确认。</li><li>失败前最后一次成功步骤可以回看。</li><li>日志和截图不包含密码、令牌或完整手机号。</li><li>是否已尝试过最小任务和一次有限重试已经记录。</li></ul></section><section class="tutorial-section" id="environment"><span class="tutorial-section-index">04</span><h2>环境与引擎问题按状态处理</h2><p>默认科研引擎在后台准备，客户不需要查看厂商安装器或手工选择包。设置页显示准备中时先等待当前任务完成；显示不可用时查看原因，再按界面提供的更新或检查动作处理。</p>
+<div class="doc-table"><div><b>执行入口</b><span>设置页显示当前科研执行入口是否可用。</span></div><div><b>准备状态</b><span>首次启动或升级后，环境会在后台准备；未完成时不要反复触发安装。</span></div><div><b>失败排查</b><span>先看状态和原因，再用一条只读小任务复现。</span></div></div>
+<div class="callout warning"><b>不要从第三方页面补装运行组件</b><p>需要更新或修复时使用应用内入口。自行替换二进制、修改安装目录或安装来源不明的包，会破坏版本校验并扩大故障范围。</p></div></section><section class="tutorial-section" id="escalate"><span class="tutorial-section-index">05</span><h2>什么时候停止重试并交给支持</h2><p>如果最小任务连续失败、登录或支付状态与账号页不一致、结果文件哈希异常，或错误涉及数据损坏和账号安全，停止重试并保留现场。应用内的 Help Center（帮助中心）可以提供支持入口。</p>
+<ol class="doc-steps"><li><b>停止继续消耗。</b><span>不要反复发起会扣点数或下载大文件的任务。</span></li><li><b>整理证据。</b><span>附上时间、任务标识、错误原文、已做检查和复现结果。</span></li><li><b>说明影响范围。</b><span>是单条研究、某个来源、某个模型，还是整个账号都不可用。</span></li><li><b>等待可操作结论。</b><span>在明确修复前，不把失败任务当成已验证结果继续写作。</span></li></ol>
+<p>特定的安装、登录、模型、数据和网络问题，可以分别查阅<a href="docs-troubleshooting.html">故障处理文档</a>、<a href="docs-install.html">安装说明</a>和<a href="docs-models.html">模型与点数</a>。</p></section><div class="tutorial-next"><span class="kicker">继续学习</span><h2>把方法放进一次真实研究。</h2><p>读完不等于跑通。回到 Soma 新建一个只读小任务，按本页检查表确认数据、步骤和结果都能回看。</p><div class="cta-actions"><a class="btn btn-ink" href="https://soma.restin.top/app/stable/releases/4.6.20/90ae3c29592c6c65/Soma-4.6.20-win-x64-setup.exe?src=website" data-soma-installer-link="win-x64">获取 Soma <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="text-link" href="tutorials.html">查看其他课程 <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div></article></div></main>
+  <footer class="footer aipoch-footer">
+  <div class="af-wrap">
+    <div class="af-main">
+      <div class="af-brand-column">
+        <a class="af-brand" href="index.html" aria-label="Soma 首页">
+          <img src="assets/logo-mark.svg" alt="" width="34" height="34" />
+          <span>Soma</span>
+        </a>
+        <p class="af-brand-copy">面向生命医学研究的本地 AI 科研工作台。研究问题、技能、数据与结果记录放在同一条可复核路径里。</p>
+        <a class="af-contact" href="mailto:1036395054@qq.com">支持与反馈 · 1036395054@qq.com</a>
+      </div>
+      <nav class="af-column" aria-label="产品">
+        <span class="af-column-label">产品</span>
+        <a href="index.html">Soma 工作台</a>
+        <a href="skills.html">科研技能</a>
+        <a href="databases.html">科研数据</a>
+      </nav>
+      <nav class="af-column" aria-label="资源">
+        <span class="af-column-label">资源</span>
+        <a href="research-cases.html">研究案例</a>
+        <a href="docs.html">使用指南</a>
+        <a href="tutorials.html">教程</a>
+      </nav>
+      <nav class="af-column" aria-label="支持">
+        <span class="af-column-label">支持</span>
+        <a href="docs-install.html">安装说明</a>
+        <a href="docs-troubleshooting.html">故障处理</a>
+        <a href="integrity.html">版本与校验</a>
+        <a href="about.html">关于 Soma</a>
+      </nav>
+      <nav class="af-column" aria-label="协议">
+        <span class="af-column-label">协议</span>
+        <a href="terms.html">使用条款</a>
+        <a href="privacy.html">隐私说明</a>
+        <a href="refund.html">退款与取消</a>
+        <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">备案信息</a>
+      </nav>
+    </div>
+    <div class="af-bottom">
+      <span>© 2026 Soma · 陕ICP备2026008254号-1</span>
+      <span class="af-bottom-meta"><span>AI FOR LIFE SCIENCE RESEARCH</span><span>BUILT FOR TRACEABLE WORK</span></span>
+    </div>
+  </div>
+</footer>
+  <dialog class="compatibility-dialog" data-soma-compatibility-dialog aria-labelledby="compatibility-dialog-title">
+    <form method="dialog" class="compatibility-dialog-card">
+      <span class="kicker">系统要求</span>
+      <h2 id="compatibility-dialog-title">这台电脑无法运行当前安装包。</h2>
+      <p data-soma-compatibility-detail>当前安装包需要 Windows 10 build 19041 或更高版本、Windows 11 x64，或 Windows 11 ARM64 的 x64 模拟环境。</p>
+      <div class="compatibility-dialog-requirement"><b>支持范围</b><span>Windows 10 19041+ / Windows 11 x64 / Windows 11 ARM64 模拟运行</span></div>
+      <p class="compatibility-dialog-help">可在 Windows 的“设置 > 系统 > 关于”中核对 Windows 版本、系统类型和处理器架构。安装尚未开始，不会留下未完成的 Soma 文件。</p>
+      <button class="btn btn-ink" type="submit" data-soma-compatibility-close>知道了</button>
+    </form>
+  </dialog>
+  <script src="assets/site.js?v=20261212al" defer></script>
+  <script type="module" src="assets/windows-compatibility.js?v=20261212al"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "skillId": "27-aging-longevity-protein-aging-clock",
+  "catalogNumber": "SOMA-SK-0563",
+  "sourceId": "27-aging-longevity-protein-aging-clock",
+  "sourcePackage": "27 衰老与长寿生物学",
+  "group": "衰老与长寿",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "27 衰老与长寿生物学",
+  "sourceHash": "ff176bfda4df160004589ee7407e9239af95a9e0790010077a853c273e8d0227"
+}

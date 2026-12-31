@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-metatdenovo",
+  "catalogNumber": "SOMA-SK-0721",
+  "sourceId": "nfcore-metatdenovo",
+  "sourcePackage": "09 宏基因组与微生物组",
+  "group": "宏基因组与微生物组",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "09 宏基因组与微生物组",
+  "sourceHash": "d7b823e31fd68941b9ad7440940e0d0a0f1687894145822c6debb902b30664af"
+}

@@ -1,0 +1,11 @@
+{
+  "skillId": "19-forensic-genomics-y-snp",
+  "catalogNumber": "SOMA-SK-0974",
+  "sourceId": "19-forensic-genomics-y-snp",
+  "sourcePackage": "19 法医基因组学",
+  "group": "法医基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "19 法医基因组学",
+  "sourceHash": "28d043bde531ae6912a8bd9a7b27e14ef6f8c097d35356b7849bf21cd2de3116"
+}

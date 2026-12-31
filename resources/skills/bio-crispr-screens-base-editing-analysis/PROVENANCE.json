@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "slug": "bio-crispr-screens-base-editing-analysis",
+  "upstreamRepo": "GPTomics/bioSkills",
+  "upstreamRepoUrl": "https://github.com/GPTomics/bioSkills",
+  "upstreamCommit": "d91ed3d563019e649dc854c56ccd62551359488a",
+  "sourcePath": "bioSkills-d91ed3d563019e649dc854c56ccd62551359488a/crispr-screens/base-editing-analysis",
+  "license": "MIT",
+  "sourceLicenseDeclared": "",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": true,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T00:00:00.000Z",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "bio-crispr-screens-base-editing-analysis",
+    "descriptionSha256": "139370c37b33d981ce2b792c7780b788398357feb5ca49d86801c38587165edb",
+    "descriptionLength": 851
+  },
+  "dependencies": {
+    "files": [],
+    "requirements": [],
+    "pythonImports": [
+      "Bio",
+      "pandas"
+    ]
+  },
+  "sourceArchive": {
+    "url": "https://codeload.github.com/GPTomics/bioSkills/zip/d91ed3d563019e649dc854c56ccd62551359488a",
+    "sha256": "e5bd378770f3738c12260a286a3474bd97c41e4dfab0790eee21631e7818016f",
+    "bytes": 7944515,
+    "repositoryLicenseFile": {
+      "path": "LICENSE",
+      "sha256": "b6438355ac356d6b2dad8a3a0fafa76d5b8d371ee5fb457d97811132899b986f",
+      "bytes": 1065
+    }
+  },
+  "g9": {
+    "focusGroup": "基因组与基因编辑",
+    "curation": "high-value medical/life-science workflow; writing, presentation, job-search, fake-data and generic-assistant skills excluded",
+    "fileCounts": {
+      "python": 0,
+      "r": 0,
+      "shell": 1
+    },
+    "totalBytes": 36441
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "a3f5baca6e85585fc9f1fefbf8e034cf70a9e2adaa1e9a6adae131bffbf1ebb0",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "a3f5baca6e85585fc9f1fefbf8e034cf70a9e2adaa1e9a6adae131bffbf1ebb0",
+        "bytes": 23737
+      }
+    ]
+  }
+}

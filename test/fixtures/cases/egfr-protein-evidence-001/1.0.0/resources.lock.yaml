@@ -1,0 +1,12 @@
+schemaVersion: 1
+caseId: egfr-protein-evidence-001
+caseVersion: 1.0.0
+resources: []
+resourceRationale: 本案例通过包内脚本直接访问固定公开快照并完成分析，不调用 Soma Skill 或 Connector。
+runtimes:
+  - name: node
+    version: 24.15.0
+    target: windows-x64
+modelPolicy:
+  executionDependency: false
+  rationale: 证据分级、结构映射和敏感性分析均由确定性脚本生成，不依赖 LLM 文本。

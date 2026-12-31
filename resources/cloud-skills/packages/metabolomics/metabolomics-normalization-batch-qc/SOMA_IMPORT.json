@@ -1,0 +1,12 @@
+{
+  "skillId": "metabolomics-normalization-batch-qc",
+  "catalogNumber": "SOMA-SK-0567",
+  "sourceId": "metabolomics-normalization-batch-qc",
+  "legacyId": "codar-metabolomics-skill-6576bc6ebfc6",
+  "sourcePackage": "08 代谢组学",
+  "group": "代谢组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "08 代谢组学",
+  "sourceHash": "2495044c21d5fb74cff2b987b4b91ec27d1b7fb69c80d4dd7ea9615fc48cec69"
+}

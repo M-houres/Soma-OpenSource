@@ -1,0 +1,11 @@
+{
+  "skillId": "26-synthetic-biology-metabolic-engineering",
+  "catalogNumber": "SOMA-SK-0687",
+  "sourceId": "26-synthetic-biology-metabolic-engineering",
+  "sourcePackage": "26 合成生物学",
+  "group": "合成生物学与基因编辑",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "26 合成生物学",
+  "sourceHash": "5c014dc0190a92de765d1bfa25b4cedb5d9cf4aafaa042db5d23f5e44d13cbc3"
+}

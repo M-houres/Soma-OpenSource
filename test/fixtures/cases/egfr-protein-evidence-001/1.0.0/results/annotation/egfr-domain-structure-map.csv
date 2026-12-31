@@ -1,0 +1,7 @@
+domain_id,domain_name,provenance,start,end,length,experimental_residue_count,experimental_coverage_fraction,experimental_structure_count,experimental_structures
+signal-peptide,信号肽,UniProt Signal,1,24,24,0,0,0,
+extracellular,胞外域,UniProt Topological domain,25,645,621,511,0.8229,1,1IVO
+transmembrane,跨膜螺旋,UniProt Transmembrane,646,668,23,0,0,0,
+juxtamembrane,近膜/激活区,UniProt Region,688,704,17,17,1,2,1M14;3GOP
+kinase,蛋白激酶域,UniProt Domain,712,979,268,268,1,2,1M14;3GOP
+disordered-ctd,C 端无序区,UniProt Region,1097,1137,41,0,0,0,

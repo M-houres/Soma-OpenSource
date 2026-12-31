@@ -1,0 +1,20 @@
+[Unit]
+Description=Soma off-host encrypted backup retention
+Documentation=file:/opt/soma-ops-backup/deploy/README.md
+After=local-fs.target
+
+[Service]
+Type=oneshot
+User=root
+Group=root
+UMask=0077
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+ReadWritePaths=/var/backups/soma-offsite
+Nice=10
+IOSchedulingClass=best-effort
+IOSchedulingPriority=7
+Environment=SOMA_OFFSITE_BACKUP_KEEP=168
+ExecStart=/usr/local/sbin/soma-ops-offsite-retention

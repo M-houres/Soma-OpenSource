@@ -1,0 +1,12 @@
+{
+  "skillId": "imaging-trustworthy-models",
+  "catalogNumber": "SOMA-SK-0988",
+  "sourceId": "imaging-trustworthy-models",
+  "legacyId": "codar-ai-medical-imaging-skill-f11068c4ce70",
+  "sourcePackage": "20 AI医学影像",
+  "group": "医学影像与智能",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "20 AI医学影像",
+  "sourceHash": "2bf2e017e32ad23fa9a1fef7b6e117d1655c57606ce182f7d4e47a820419f0c9"
+}

@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-abotyper",
+  "catalogNumber": "SOMA-SK-0763",
+  "sourceId": "nfcore-abotyper",
+  "sourcePackage": "16 免疫组学",
+  "group": "免疫组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "16 免疫组学",
+  "sourceHash": "f23989065beb198e6e6c0a243830fbf4209415f6d8c4035170a6db886802f247"
+}

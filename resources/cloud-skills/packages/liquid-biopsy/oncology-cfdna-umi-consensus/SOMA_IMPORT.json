@@ -1,0 +1,12 @@
+{
+  "skillId": "oncology-cfdna-umi-consensus",
+  "catalogNumber": "SOMA-SK-0960",
+  "sourceId": "oncology-cfdna-umi-consensus",
+  "legacyId": "codar-liquid-biopsy-skill-9e3ea67c5824",
+  "sourcePackage": "15 液体活检",
+  "group": "液体活检",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "15 液体活检",
+  "sourceHash": "cda6c51a9d5b58473971fb236fd0b5399db7e374c2b2ae5249cfe6822ea60852"
+}

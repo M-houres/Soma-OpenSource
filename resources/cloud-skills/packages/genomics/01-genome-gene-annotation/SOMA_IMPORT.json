@@ -1,0 +1,11 @@
+{
+  "skillId": "01-genome-gene-annotation",
+  "catalogNumber": "SOMA-SK-0173",
+  "sourceId": "01-genome-gene-annotation",
+  "sourcePackage": "01 基因组学",
+  "group": "基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "01 基因组学",
+  "sourceHash": "83358e833e009e3ec70a5c5099712a3e638c9d3a96a3e1376c56560b92aa0622"
+}

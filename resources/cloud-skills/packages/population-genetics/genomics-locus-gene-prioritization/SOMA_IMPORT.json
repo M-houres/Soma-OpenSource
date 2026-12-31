@@ -1,0 +1,12 @@
+{
+  "skillId": "genomics-locus-gene-prioritization",
+  "catalogNumber": "SOMA-SK-0263",
+  "sourceId": "genomics-locus-gene-prioritization",
+  "legacyId": "codar-population-genetics-skill-c907656b2bbb",
+  "sourcePackage": "02 群体遗传学",
+  "group": "群体遗传学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "02 群体遗传学",
+  "sourceHash": "c0c9ac764ca2350e2f6fbb3de8d740d40e7436cbdc949189be9cd0285c428865"
+}

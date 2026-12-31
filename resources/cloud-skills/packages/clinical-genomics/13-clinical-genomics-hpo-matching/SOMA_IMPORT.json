@@ -1,0 +1,11 @@
+{
+  "skillId": "13-clinical-genomics-hpo-matching",
+  "catalogNumber": "SOMA-SK-0938",
+  "sourceId": "13-clinical-genomics-hpo-matching",
+  "sourcePackage": "13 临床基因组学",
+  "group": "临床基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "13 临床基因组学",
+  "sourceHash": "1a7a0c709b650567168637557149486b761e45192c413923b77b9b36448f17c9"
+}

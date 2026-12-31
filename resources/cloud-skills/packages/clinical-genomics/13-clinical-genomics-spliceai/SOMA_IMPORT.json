@@ -1,0 +1,11 @@
+{
+  "skillId": "13-clinical-genomics-spliceai",
+  "catalogNumber": "SOMA-SK-0926",
+  "sourceId": "13-clinical-genomics-spliceai",
+  "sourcePackage": "13 临床基因组学",
+  "group": "临床基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "13 临床基因组学",
+  "sourceHash": "419060173027a30c41b8b0b1a20f7df5c4aae6270cc022548eaa847a482595b0"
+}

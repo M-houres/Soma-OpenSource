@@ -1,0 +1,20 @@
+Soma Case Package License v1
+
+Case package: egfr-protein-evidence-001, version 1.0.0
+Package author and commercial distributor: Soma
+
+Soma-authored documentation, research protocol, derived tables, reports, figures, verification records and export instructions may be used, modified and executed by a purchaser for personal or internal research. A purchaser may not resell, publicly redistribute, or include the package as-is in another paid product without written permission from Soma. Soma retains the right to distribute and sell this package.
+
+Workflow and download scripts are licensed under Apache-2.0:
+https://www.apache.org/licenses/LICENSE-2.0
+
+Raw source data is not bundled. The package downloads fixed public snapshots and preserves the following source terms:
+
+- UniProt data is available under CC BY 4.0. Commercial reuse is permitted with attribution:
+  https://www.uniprot.org/help/license
+- PDB archive data files are available under CC0 1.0:
+  https://www.rcsb.org/pages/policies
+- AlphaFold DB data is available for academic and commercial use under CC BY 4.0:
+  https://alphafold.ebi.ac.uk/faq
+
+Users must preserve attribution to UniProt, RCSB PDB, AlphaFold DB/EMBL-EBI, and the original structure authors. Third-party names and trademarks remain the property of their respective owners. This package does not grant rights to third-party figures or content that is not included in the package.

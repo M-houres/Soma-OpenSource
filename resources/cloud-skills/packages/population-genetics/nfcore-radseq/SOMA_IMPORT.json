@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-radseq",
+  "catalogNumber": "SOMA-SK-0245",
+  "sourceId": "nfcore-radseq",
+  "sourcePackage": "02 群体遗传学",
+  "group": "群体遗传学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "02 群体遗传学",
+  "sourceHash": "9b5d2c0408efe52b491cf8e953101f7495d6e5e41b44e8fa8e8a02278ea3ed97"
+}

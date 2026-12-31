@@ -1,0 +1,12 @@
+{
+  "skillId": "sequencing-coverage-efficiency",
+  "catalogNumber": "SOMA-SK-0137",
+  "sourceId": "sequencing-coverage-efficiency",
+  "legacyId": "codar-genomics-skill-34a85dd44d83",
+  "sourcePackage": "01 基因组学",
+  "group": "测序质控",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "01 基因组学",
+  "sourceHash": "a62d39e71e645a73e55cc4e7d607a2d5cb1360cc769587f132ed0e6c3b77acf1"
+}

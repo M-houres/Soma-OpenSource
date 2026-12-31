@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "slug": "pgx-report",
+  "provenanceKind": "soma-original",
+  "upstreamRepo": "M-houres/Soma",
+  "upstreamRepoUrl": "https://github.com/M-houres/Soma",
+  "upstreamCommit": "36c92688066f695cc4b17a0e4b3934c25674fd14",
+  "sourcePath": "resources/skills/pgx-report",
+  "license": "Apache-2.0",
+  "sourceLicenseDeclared": "Apache-2.0",
+  "rootRepositoryLicense": "Apache-2.0",
+  "licenseFallback": false,
+  "licenseFiles": [
+    "LICENSE"
+  ],
+  "importedAt": "2026-11-14T00:00:00+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "pgx-report",
+    "descriptionSha256": "f875295449cd6f7eb58b71df90de59e86d9bb8793a4011bcad62741ece68f38e",
+    "descriptionLength": 45
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "d0805a63ad201575a042d5a64983f164b9b4e891088841f9a5b685f1917162c0",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "d0805a63ad201575a042d5a64983f164b9b4e891088841f9a5b685f1917162c0",
+        "bytes": 2608
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false,
+  "references": [
+    {
+      "name": "CPIC",
+      "url": "https://cpicpgx.org/",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "name": "PharmGKB",
+      "url": "https://www.pharmgkb.org/",
+      "license": "CC-BY-SA-4.0"
+    }
+  ],
+  "verification": {
+    "asOf": "2026-11-14",
+    "level": "syntax-ok",
+    "evidenceKind": "soma-original",
+    "workflowPassed": false,
+    "note": "Soma-authored first-batch Skill. Structure and frontmatter validated; end-to-end workflow not yet executed."
+  }
+}

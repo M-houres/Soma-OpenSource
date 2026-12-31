@@ -1,0 +1,15 @@
+[Unit]
+Description=Close the current Soma PostgreSQL WAL segment
+Documentation=file:/opt/soma-pitr/README.md
+After=soma-ops.service
+Requires=docker.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/soma-pitr switch
+Nice=10
+IOSchedulingClass=best-effort
+IOSchedulingPriority=7
+TimeoutStartSec=5min
+StandardOutput=journal
+StandardError=journal

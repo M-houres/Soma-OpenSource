@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-tbanalyzer",
+  "catalogNumber": "SOMA-SK-0785",
+  "sourceId": "nfcore-tbanalyzer",
+  "sourcePackage": "09 宏基因组与微生物组",
+  "group": "宏基因组与微生物组",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "09 宏基因组与微生物组",
+  "sourceHash": "3f412f80555501341b44e473eda59173526935166d5bdd2164d811475b7f14a2"
+}

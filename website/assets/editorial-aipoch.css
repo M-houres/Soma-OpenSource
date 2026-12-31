@@ -1,0 +1,586 @@
+body.editorial-aipoch {
+  --ed-bg: #f7f7f5;
+  --ed-ink: #111;
+  --ed-muted: #5d5d58;
+  --ed-line: #e7e4db;
+  --ed-display: Georgia, 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', serif;
+  background: var(--ed-bg);
+  color: var(--ed-ink);
+  font-family: Inter, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+}
+
+.editorial-aipoch .topbar {
+  position: fixed;
+  z-index: 100;
+  top: 0;
+  right: 0;
+  left: 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  background: rgba(247, 247, 245, 0.82);
+  color: var(--ed-ink);
+  backdrop-filter: blur(20px) saturate(180%);
+}
+
+.editorial-aipoch .topbar-inner {
+  position: relative;
+  display: flex;
+  width: min(1440px, 100%);
+  min-height: 72px;
+  align-items: center;
+  margin-inline: auto;
+  padding: 0 clamp(16px, 4vw, 40px);
+}
+
+.editorial-aipoch .brand {
+  gap: 8px;
+  color: var(--ed-ink);
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+}
+
+.editorial-aipoch .brand img {
+  width: 32px;
+  height: 32px;
+}
+
+.editorial-aipoch .nav {
+  position: absolute;
+  left: 50%;
+  display: flex;
+  align-items: center;
+  gap: 1px;
+  transform: translateX(-50%);
+}
+
+.editorial-aipoch .nav-link {
+  padding: 9px 11px;
+  border-radius: 8px;
+  color: rgba(0, 0, 0, 0.6);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.editorial-aipoch .nav-link:hover,
+.editorial-aipoch .nav-link.is-active {
+  background: rgba(0, 0, 0, 0.05);
+  color: var(--ed-ink);
+}
+
+.editorial-aipoch .nav-link::after {
+  display: none;
+}
+
+.editorial-aipoch .topbar-actions {
+  position: absolute;
+  top: 50%;
+  right: clamp(16px, 4vw, 40px);
+  margin-left: 0;
+  transform: translateY(-50%);
+}
+
+.editorial-aipoch .nav-download {
+  min-height: 36px;
+  padding: 0 16px;
+  border-radius: 0;
+  background: #000;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.editorial-aipoch main {
+  padding-top: 72px;
+  background: var(--ed-bg);
+}
+
+.editorial-aipoch .wrap {
+  width: min(1280px, 100%);
+  max-width: none;
+  margin-inline: auto;
+  padding-inline: 32px;
+}
+
+.docs-hero,
+.tutorial-detail-hero,
+.tutorials-hero {
+  padding: 84px 0 58px;
+  border-bottom: 1px solid var(--ed-line);
+  text-align: left;
+}
+
+body.editorial-aipoch.docs-page .docs-hero,
+body.editorial-aipoch.tutorials-page .tutorials-hero {
+  text-align: left;
+}
+
+body.editorial-aipoch.docs-page .docs-hero .kicker {
+  display: inline-flex;
+  margin-inline: 0;
+}
+
+body.editorial-aipoch.docs-page .docs-hero p {
+  margin-right: 0;
+  margin-left: 0;
+}
+
+body.editorial-aipoch.docs-page .docs-hero .wrap {
+  width: min(1280px, 100%);
+  max-width: none;
+}
+
+.docs-hero .wrap > span,
+.tutorial-detail-copy > .kicker {
+  color: var(--ed-muted);
+  font-family: 'IBM Plex Mono', Consolas, monospace;
+  font-size: 12px;
+  letter-spacing: 0.06em;
+}
+
+body.editorial-aipoch .docs-hero h1,
+body.editorial-aipoch .tutorial-detail-hero h1,
+body.editorial-aipoch .tutorials-hero h1 {
+  max-width: 880px;
+  margin: 18px 0 0;
+  font-family: var(--ed-display);
+  font-size: 64px;
+  font-weight: 400;
+  letter-spacing: -0.04em;
+  line-height: 1.08;
+}
+
+.docs-hero p,
+.tutorial-detail-copy > p,
+.tutorials-hero .page-hero-grid > div:first-child > p {
+  max-width: 760px;
+  margin: 24px 0 0;
+  color: var(--ed-muted);
+  font-size: 16px;
+  line-height: 1.72;
+}
+
+.docs-layout,
+.tutorial-detail-layout {
+  display: grid;
+  align-items: start;
+  gap: 56px;
+  padding-top: 72px;
+  padding-bottom: 96px;
+  grid-template-columns: 218px minmax(0, 900px);
+  justify-content: start;
+}
+
+.docs-nav,
+.tutorial-toc {
+  position: sticky;
+  top: 94px;
+  display: grid;
+  padding: 0;
+  border: 1px solid var(--ed-line);
+  background: #fff;
+}
+
+.docs-nav > span,
+.tutorial-toc > span {
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--ed-line);
+  color: var(--ed-muted);
+  font-size: 12px;
+  font-weight: 650;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.docs-nav a,
+.tutorial-toc a {
+  padding: 11px 16px;
+  border-bottom: 1px solid #f0eee8;
+  color: var(--ed-muted);
+  font-size: 13px;
+  line-height: 1.45;
+  text-decoration: none;
+}
+
+.docs-nav a:last-child,
+.tutorial-toc a:last-child {
+  border-bottom: 0;
+}
+
+.docs-nav a:hover,
+.docs-nav a.is-active,
+.tutorial-toc a:hover {
+  background: #f1f0eb;
+  color: var(--ed-ink);
+}
+
+.docs-nav a.is-active {
+  box-shadow: inset 3px 0 0 var(--ed-ink);
+  font-weight: 650;
+}
+
+.docs-article,
+.tutorial-article {
+  width: min(900px, 100%);
+  min-width: 0;
+}
+
+body.editorial-aipoch .docs-article h2,
+body.editorial-aipoch .tutorial-article h2,
+body.editorial-aipoch .tutorial-section h2 {
+  margin: 48px 0 18px;
+  color: var(--ed-ink);
+  font-family: var(--ed-display);
+  font-size: 30px;
+  font-weight: 400;
+  letter-spacing: -0.025em;
+  line-height: 1.22;
+}
+
+.docs-article > h2:first-child,
+.tutorial-article > h2:first-child {
+  margin-top: 0;
+}
+
+body.editorial-aipoch .docs-article h3,
+body.editorial-aipoch .tutorial-article h3 {
+  margin: 30px 0 10px;
+  color: var(--ed-ink);
+  font-family: var(--ed-display);
+  font-size: 21px;
+  font-weight: 400;
+}
+
+body.editorial-aipoch .docs-article p,
+body.editorial-aipoch .docs-article li,
+body.editorial-aipoch .tutorial-article p,
+body.editorial-aipoch .tutorial-article li {
+  color: #393a37;
+  font-size: 15px;
+  line-height: 1.85;
+}
+
+.docs-article a,
+.tutorial-article a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.doc-index-grid {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.doc-index-grid a {
+  min-height: 220px;
+  padding: 24px;
+  border: 1px solid var(--ed-line);
+  border-radius: 0;
+  background: #fff;
+  color: var(--ed-ink);
+  text-decoration: none;
+}
+
+.doc-index-grid a:hover {
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
+}
+
+.doc-index-grid a > span {
+  color: var(--ed-muted);
+  font-family: 'IBM Plex Mono', Consolas, monospace;
+  font-size: 12px;
+}
+
+body.editorial-aipoch.docs-page .docs-article .doc-index-grid h2 {
+  margin: 24px 0 10px;
+  font-family: var(--ed-display);
+  font-size: 23px;
+  font-weight: 400;
+}
+
+.doc-index-grid p {
+  display: -webkit-box;
+  overflow: hidden;
+  margin: 0;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+
+.doc-index-grid b {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 20px;
+  font-size: 12px;
+}
+
+.editorial-aipoch .doc-table {
+  border: 1px solid var(--ed-line);
+  background: #fff;
+}
+
+.editorial-aipoch .doc-table > div {
+  padding: 15px 18px;
+  border-bottom: 1px solid var(--ed-line);
+}
+
+.editorial-aipoch .doc-table > div:last-child {
+  border-bottom: 0;
+}
+
+.editorial-aipoch .doc-table b {
+  color: var(--ed-ink);
+}
+
+.editorial-aipoch .callout,
+.editorial-aipoch .truth-note {
+  border: 1px solid var(--ed-line);
+  border-left: 3px solid var(--ed-ink);
+  background: #fff;
+  box-shadow: none;
+}
+
+.editorial-aipoch pre {
+  overflow-x: auto;
+  padding: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: #1e1e1e;
+  color: rgba(255, 255, 255, 0.84);
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.editorial-aipoch code {
+  font-family: 'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace;
+}
+
+.editorial-aipoch .doc-callout {
+  margin-top: 44px;
+  padding: 28px;
+  border: 1px solid var(--ed-line);
+  background: #fff;
+}
+
+.editorial-aipoch .page-hero-grid {
+  display: grid;
+  align-items: center;
+  gap: 64px;
+  grid-template-columns: minmax(0, 1fr) 400px;
+}
+
+.editorial-aipoch .hero-metrics {
+  display: flex;
+  gap: 36px;
+  margin-top: 30px;
+}
+
+.editorial-aipoch .hero-metrics b {
+  font-family: var(--ed-display);
+  font-size: 30px;
+  font-weight: 400;
+}
+
+.editorial-aipoch .hero-metrics span {
+  color: var(--ed-muted);
+  font-size: 12px;
+}
+
+.editorial-aipoch .page-hero-art {
+  border: 1px solid var(--ed-line);
+  background: #fff;
+}
+
+.editorial-aipoch .tutorial-grid {
+  display: grid;
+  gap: 24px;
+  margin-top: 28px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.editorial-aipoch .tutorial-card {
+  min-height: 310px;
+  padding: 24px;
+  border: 1px solid var(--ed-line);
+  border-radius: 0;
+  background: #fff;
+  box-shadow: none;
+}
+
+.editorial-aipoch .tutorial-card:hover {
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
+}
+
+.editorial-aipoch .tutorial-card h2 {
+  margin: 20px 0 8px;
+  font-family: var(--ed-display);
+  font-size: 24px;
+  font-weight: 400;
+}
+
+.editorial-aipoch .tutorial-number,
+.editorial-aipoch .tutorial-section-index,
+.editorial-aipoch .tutorial-card-meta,
+.editorial-aipoch .tutorial-status {
+  color: var(--ed-muted);
+  font-family: 'IBM Plex Mono', Consolas, monospace;
+  font-size: 12px;
+}
+
+.editorial-aipoch .tutorial-card p,
+.editorial-aipoch .tutorial-card li {
+  color: var(--ed-muted);
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.editorial-aipoch .tutorial-detail-copy {
+  max-width: 900px;
+}
+
+.editorial-aipoch .tutorial-detail-hero-grid {
+  display: block;
+  width: min(1280px, 100%);
+}
+
+.editorial-aipoch .tutorial-detail-meta {
+  display: grid;
+  width: min(760px, 100%);
+  margin-top: 36px;
+  border-top: 1px solid var(--ed-line);
+  border-bottom: 1px solid var(--ed-line);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.editorial-aipoch .tutorial-detail-meta > div {
+  padding: 16px 18px;
+  border-right: 1px solid var(--ed-line);
+}
+
+.editorial-aipoch .tutorial-detail-meta > div:last-child {
+  border-right: 0;
+}
+
+.editorial-aipoch .tutorial-detail-meta span {
+  display: block;
+  color: var(--ed-muted);
+  font-size: 12px;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+.editorial-aipoch .tutorial-detail-meta b {
+  display: block;
+  margin-top: 4px;
+  font-size: 14px;
+}
+
+.editorial-aipoch .tutorial-section {
+  padding: 0 0 54px;
+  border-bottom: 1px solid var(--ed-line);
+}
+
+.editorial-aipoch .tutorial-section + .tutorial-section {
+  padding-top: 48px;
+}
+
+.editorial-aipoch .tutorial-next {
+  margin-top: 48px;
+  padding: 28px;
+  border: 1px solid var(--ed-line);
+  background: #fff;
+}
+
+@media (max-width: 900px) {
+  .editorial-aipoch .topbar-inner {
+    min-height: 64px;
+  }
+
+  .editorial-aipoch .nav {
+    display: none;
+  }
+
+  .editorial-aipoch .menu-btn {
+    display: flex;
+  }
+
+  .editorial-aipoch main {
+    padding-top: 64px;
+  }
+
+  .editorial-aipoch .wrap {
+    padding-inline: 20px;
+  }
+
+  .docs-hero,
+  .tutorial-detail-hero,
+  .tutorials-hero {
+    padding: 54px 0 40px;
+  }
+
+  body.editorial-aipoch .docs-hero h1,
+  body.editorial-aipoch .tutorial-detail-hero h1,
+  body.editorial-aipoch .tutorials-hero h1 {
+    font-size: 44px;
+  }
+
+  .docs-layout,
+  .tutorial-detail-layout {
+    gap: 34px;
+    padding-top: 48px;
+    padding-bottom: 68px;
+    grid-template-columns: 1fr;
+  }
+
+  .docs-nav,
+  .tutorial-toc {
+    position: static;
+  }
+
+  .doc-index-grid,
+  .editorial-aipoch .tutorial-grid,
+  .editorial-aipoch .page-hero-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .editorial-aipoch .page-hero-art {
+    display: none;
+  }
+}
+
+@media (max-width: 560px) {
+  body.editorial-aipoch .docs-hero h1,
+  body.editorial-aipoch .tutorial-detail-hero h1,
+  body.editorial-aipoch .tutorials-hero h1 {
+    font-size: 38px;
+  }
+
+  body.editorial-aipoch .docs-article h2,
+  body.editorial-aipoch .tutorial-article h2,
+  body.editorial-aipoch .tutorial-section h2 {
+    font-size: 27px;
+  }
+
+  .editorial-aipoch .tutorial-detail-meta {
+    grid-template-columns: 1fr;
+  }
+
+  .editorial-aipoch .tutorial-detail-meta > div {
+    border-right: 0;
+    border-bottom: 1px solid var(--ed-line);
+  }
+
+  .editorial-aipoch .tutorial-detail-meta > div:last-child {
+    border-bottom: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .editorial-aipoch *,
+  .editorial-aipoch *::before,
+  .editorial-aipoch *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

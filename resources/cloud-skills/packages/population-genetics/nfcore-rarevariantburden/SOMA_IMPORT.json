@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-rarevariantburden",
+  "catalogNumber": "SOMA-SK-0246",
+  "sourceId": "nfcore-rarevariantburden",
+  "sourcePackage": "02 群体遗传学",
+  "group": "群体遗传学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "02 群体遗传学",
+  "sourceHash": "ca948aa8a97ee36d4c6647ad2cac4a752e3ebcf49eec6ad254abaebb13c7f6e9"
+}

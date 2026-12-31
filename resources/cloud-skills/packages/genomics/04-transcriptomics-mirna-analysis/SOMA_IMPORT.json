@@ -1,0 +1,11 @@
+{
+  "skillId": "04-transcriptomics-mirna-analysis",
+  "catalogNumber": "SOMA-SK-0182",
+  "sourceId": "04-transcriptomics-mirna-analysis",
+  "sourcePackage": "04 转录组学",
+  "group": "基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "04 转录组学",
+  "sourceHash": "4a25814ff03888230318b2ac88059950760a84d5e059b1b5bf9810280ce2d1ff"
+}

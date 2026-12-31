@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-epitopeprediction",
+  "catalogNumber": "SOMA-SK-0754",
+  "sourceId": "nfcore-epitopeprediction",
+  "sourcePackage": "16 免疫组学",
+  "group": "免疫组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "16 免疫组学",
+  "sourceHash": "5d457c125fe23f6bc328f6dee44779a5988a559156655903e9b3855b61119902"
+}

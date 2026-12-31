@@ -1,0 +1,12 @@
+{
+  "skillId": "compute-differential-regulation",
+  "catalogNumber": "SOMA-SK-0511",
+  "sourceId": "compute-differential-regulation",
+  "legacyId": "codar-network-systems-biology-skill-8f502e94e312",
+  "sourcePackage": "11 网络与系统生物学",
+  "group": "网络与系统生物学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "11 网络与系统生物学",
+  "sourceHash": "02f6045615ba33ae10c84c587daa04dd050ce7981e8e85e0da38943f041eae59"
+}

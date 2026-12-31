@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-vipr",
+  "catalogNumber": "SOMA-SK-0724",
+  "sourceId": "nfcore-vipr",
+  "sourcePackage": "09 宏基因组与微生物组",
+  "group": "宏基因组与微生物组",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "09 宏基因组与微生物组",
+  "sourceHash": "0ba4d37c53964eef4e31b1d1938f4ed18069e9f598f29d21559ab9a1ecbe9e22"
+}

@@ -1,0 +1,11 @@
+{
+  "skillId": "plant-long-context-genome-modeling",
+  "catalogNumber": "SOMA-SK-0070",
+  "sourceId": "plant-long-context-genome-modeling",
+  "sourcePackage": "21 生物基础模型",
+  "group": "生物基础模型",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "21 生物基础模型",
+  "sourceHash": "24c67bf0240999e1a0d30b3bf0eb8237d24a5d07763a37bc273b3c4e403920b0"
+}

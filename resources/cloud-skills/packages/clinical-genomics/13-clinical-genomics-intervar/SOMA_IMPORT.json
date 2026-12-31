@@ -1,0 +1,11 @@
+{
+  "skillId": "13-clinical-genomics-intervar",
+  "catalogNumber": "SOMA-SK-0935",
+  "sourceId": "13-clinical-genomics-intervar",
+  "sourcePackage": "13 临床基因组学",
+  "group": "临床基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "13 临床基因组学",
+  "sourceHash": "387cd1b564552281e10ebc124e7dabcf2f0e9cd232eda3ae4db5c485ddbb93f1"
+}

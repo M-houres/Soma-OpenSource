@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-omicsgenetraitassociation",
+  "catalogNumber": "SOMA-SK-0509",
+  "sourceId": "nfcore-omicsgenetraitassociation",
+  "sourcePackage": "10 多组学整合",
+  "group": "多组学整合",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "10 多组学整合",
+  "sourceHash": "be2976e3ab385032b0e4b844864cc36f3743fa5865db17425d88e41814620c14"
+}

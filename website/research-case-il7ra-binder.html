@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>IL-7Rα 迷你结合蛋白设计 · 研究案例 · Soma</title>
+  <meta name="description" content="BindCraft 四阶段流程，从靶点热点出发生成骨架、序列和复合物，再按 pLDDT、iPTM、结合能、形状互补和界面氢键过滤，最后留下 4 个候选。全部为计算预测，尚无实验验证。" />
+  <meta name="author" content="Soma" />
+  <meta name="theme-color" content="#fbfbf9" />
+  <meta name="soma:catalog" content="canonical=1072;userSelectable=1068;preinstalled=25;local=590;cloud=482;installable=1047;groups=37" />
+  <link rel="canonical" href="https://soma.restin.top/research-case-il7ra-binder.html" />
+  <link rel="alternate" type="text/plain" href="https://soma.restin.top/llms.txt" title="Soma LLM index" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="assets/site.css?v=20261212al" />
+  <link rel="stylesheet" href="assets/site-v4.css?v=20261212al" />
+  <link rel="stylesheet" href="assets/site-v6.css?v=20261212al" />
+  <link rel="stylesheet" href="assets/research-cases.css?v=20261212al" />
+  <link rel="stylesheet" href="assets/site-v7.css?v=20261212al" />
+  <link rel="stylesheet" href="assets/aipoch-shared.css?v=20261212al" />
+  <link rel="stylesheet" href="assets/case-detail-aipoch.css?v=20261212al" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Soma" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:title" content="IL-7Rα 迷你结合蛋白设计 · 研究案例 · Soma" />
+  <meta property="og:description" content="BindCraft 四阶段流程，从靶点热点出发生成骨架、序列和复合物，再按 pLDDT、iPTM、结合能、形状互补和界面氢键过滤，最后留下 4 个候选。全部为计算预测，尚无实验验证。" />
+  <meta property="og:url" content="https://soma.restin.top/research-case-il7ra-binder.html" />
+  <meta property="og:image" content="https://soma.restin.top/assets/research-cases/il7ra-cover.webp" />
+  <meta property="og:image:alt" content="四个 IL-7Rα 迷你结合蛋白候选的指标对比" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="IL-7Rα 迷你结合蛋白设计 · 研究案例 · Soma" />
+  <meta name="twitter:description" content="BindCraft 四阶段流程，从靶点热点出发生成骨架、序列和复合物，再按 pLDDT、iPTM、结合能、形状互补和界面氢键过滤，最后留下 4 个候选。全部为计算预测，尚无实验验证。" />
+  <meta name="twitter:image" content="https://soma.restin.top/assets/research-cases/il7ra-cover.webp" />
+  <meta name="twitter:image:alt" content="四个 IL-7Rα 迷你结合蛋白候选的指标对比" />
+  <meta property="article:modified_time" content="2026-12-27T17:59:05.701Z" />
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://soma.restin.top/#organization",
+      "name": "Soma",
+      "legalName": "西安市高新区格物致知广告部（个体工商户）",
+      "url": "https://soma.restin.top/",
+      "logo": "https://soma.restin.top/assets/logo-mark.svg",
+      "email": "mailto:1036395054@qq.com",
+      "description": "Soma 是面向生命医学研究的本地 AI 科研工作台，帮助研究者从问题、文献和公共数据出发，完成分析、核对结果并保留可复现过程。",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "CN",
+        "addressRegion": "陕西省",
+        "addressLocality": "西安市",
+        "streetAddress": "高新区丈八街办枫林路2号创新数码时空A211室"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "mailto:1036395054@qq.com",
+        "availableLanguage": [
+          "zh-CN"
+        ]
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://soma.restin.top/#website",
+      "url": "https://soma.restin.top/",
+      "name": "Soma",
+      "inLanguage": "zh-CN",
+      "publisher": {
+        "@id": "https://soma.restin.top/#organization"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://soma.restin.top/#software",
+      "name": "Soma",
+      "alternateName": "Soma AI for Science Workbench",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "Biomedical research",
+      "operatingSystem": "Windows 10, Windows 11",
+      "softwareVersion": "4.6.20",
+      "url": "https://soma.restin.top/",
+      "downloadUrl": "https://soma.restin.top/app/stable/releases/4.6.20/90ae3c29592c6c65/Soma-4.6.20-win-x64-setup.exe",
+      "image": "https://soma.restin.top/assets/screenshots/new-research-1440.webp?v=20261119j",
+      "inLanguage": "zh-CN",
+      "description": "面向生物医学研究的本地科研工作台，支持文献与公共数据检索、研究设计、生信分析、结果核对和可复现记录。",
+      "featureList": [
+        "公共数据检索与版本核对",
+        "单细胞与空间转录组分析",
+        "生存分析与统计复核",
+        "文献综述与证据整理",
+        "本机执行与运行记录"
+      ],
+      "publisher": {
+        "@id": "https://soma.restin.top/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://soma.restin.top/research-case-il7ra-binder.html#webpage",
+      "url": "https://soma.restin.top/research-case-il7ra-binder.html",
+      "name": "IL-7Rα 迷你结合蛋白设计 · 研究案例 · Soma",
+      "description": "BindCraft 四阶段流程，从靶点热点出发生成骨架、序列和复合物，再按 pLDDT、iPTM、结合能、形状互补和界面氢键过滤，最后留下 4 个候选。全部为计算预测，尚无实验验证。",
+      "inLanguage": "zh-CN",
+      "isPartOf": {
+        "@id": "https://soma.restin.top/#website"
+      },
+      "about": {
+        "@id": "https://soma.restin.top/#software"
+      },
+      "publisher": {
+        "@id": "https://soma.restin.top/#organization"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://soma.restin.top/assets/research-cases/il7ra-cover.webp",
+        "caption": "四个 IL-7Rα 迷你结合蛋白候选的指标对比"
+      },
+      "dateModified": "2026-12-27T17:59:05.701Z",
+      "mainEntity": {
+        "@id": "https://soma.restin.top/research-case-il7ra-binder.html#article"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://soma.restin.top/research-case-il7ra-binder.html#article",
+      "headline": "IL-7Rα 迷你结合蛋白设计",
+      "description": "BindCraft 四阶段流程，从靶点热点出发生成骨架、序列和复合物，再按 pLDDT、iPTM、结合能、形状互补和界面氢键过滤，最后留下 4 个候选。全部为计算预测，尚无实验验证。",
+      "image": "https://soma.restin.top/assets/research-cases/il7ra-cover.webp",
+      "inLanguage": "zh-CN",
+      "isPartOf": {
+        "@id": "https://soma.restin.top/#website"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://soma.restin.top/research-case-il7ra-binder.html#webpage"
+      },
+      "author": {
+        "@id": "https://soma.restin.top/#organization"
+      },
+      "publisher": {
+        "@id": "https://soma.restin.top/#organization"
+      },
+      "dateModified": "2026-12-27T17:59:05.701Z"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://soma.restin.top/research-case-il7ra-binder.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首页",
+          "item": "https://soma.restin.top/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "研究案例",
+          "item": "https://soma.restin.top/research-cases.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "IL-7Rα 迷你结合蛋白设计",
+          "item": "https://soma.restin.top/research-case-il7ra-binder.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://soma.restin.top/research-case-il7ra-binder.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "“IL-7Rα 迷你结合蛋白设计”这个案例回答什么问题？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "针对 IL-7Rα，能不能设计出长度不到 90 个残基、界面合理的迷你结合蛋白？"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "这个案例用了哪些数据？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "。数据来自公开来源，使用时仍需核对来源许可、版本和访问条件。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "用了什么方法，主要结果是什么？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "BindCraft 四阶段设计。BindCraft 四阶段流程，从靶点热点出发生成骨架、序列和复合物，再按 pLDDT、iPTM、结合能、形状互补和界面氢键过滤，最后留下 4 个候选。全部为计算预测，尚无实验验证。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "这个结果能直接用于临床吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不能。案例用于展示研究方法和可复现流程，结果来自公开数据的单次运行，不构成临床诊断、用药、预后或治疗建议。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "可以换成自己的数据吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以先核对数据许可、字段和格式是否与案例一致，再按同一流程运行。不同队列、染色条件、缺失模式或随访定义都可能改变结果，不能把本案例的指标直接当作新数据的预期表现。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "怎样在 Soma 中复现这个案例？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "从官网下载 Soma，打开案例后按页面列出的数据来源、参数和步骤运行；先核对输入版本与权限，再检查结果文件、统计量和运行记录。"
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+</head>
+<body class="market-page rc-page case-detail-aipoch aipoch-site">
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="index.html" aria-label="Soma 首页">
+        <img src="assets/logo-mark.svg" alt="" width="30" height="30" />
+        <span>Soma</span>
+      </a>
+      <nav class="nav" aria-label="主导航"><a class="nav-link" href="index.html">产品</a><a class="nav-link is-active" href="research-cases.html" aria-current="page">案例</a><a class="nav-link" href="skills.html">技能库</a><a class="nav-link" href="databases.html">科研数据</a><a class="nav-link" href="docs.html">指南</a></nav>
+      <div class="topbar-actions">
+        <a class="btn btn-ink btn-sm nav-download" href="https://soma.restin.top/app/stable/releases/4.6.20/90ae3c29592c6c65/Soma-4.6.20-win-x64-setup.exe?src=website" data-soma-installer-link="win-x64">下载 Soma</a>
+        <button class="icon-btn menu-btn" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="打开菜单"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" data-menu-panel aria-label="移动端导航">
+      <a href="index.html">产品</a><a href="research-cases.html" class="is-active">案例</a><a href="skills.html">技能库</a><a href="databases.html">科研数据</a><a href="docs.html">指南</a>
+    </nav>
+  </header>
+  <main id="main">
+<section class="rcd-hero">
+  <div class="rcd-wrap">
+    <a class="rcd-back" href="research-cases.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg> 研究案例</a>
+    <h1>IL-7Rα 迷你结合蛋白设计</h1>
+    <p class="rcd-summary">针对 IL-7Rα，能不能设计出长度不到 90 个残基、界面合理的迷你结合蛋白？</p>
+    <div class="rcd-actions">
+      <a class="rcd-button rcd-button-primary" href="soma://case/undefined?version=undefined">在 Soma 中打开 <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="rcd-button" href="https://soma.restin.top/app/stable/releases/4.6.20/90ae3c29592c6c65/Soma-4.6.20-win-x64-setup.exe?src=website" data-soma-installer-link="win-x64">下载 Soma</a>
+      <a class="rcd-button" href="#data-source">查看数据来源</a>
+    </div>
+    <figure class="rcd-cover">
+      <img src="assets/research-cases/il7ra-cover.webp" alt="四个 IL-7Rα 迷你结合蛋白候选的指标对比" width="1800" height="1240" loading="eager" decoding="async" fetchpriority="high" />
+      <figcaption><span>蛋白设计 · 结合剂 · Soma 运行记录</span><span>BindCraft 四阶段设计</span></figcaption>
+    </figure>
+  </div>
+</section>
+<section class="rcd-facts"><div class="rcd-wrap rcd-fact-grid"><div><span>靶点</span><b>IL-7Rα（IL7RA）</b></div><div><span>方法</span><b>BindCraft 四阶段设计</b></div><div><span>候选</span><b>4 个 · 长度 80–85 aa</b></div><div><span>最优</span><b>dG −51.83 · pLDDT 0.90 · iPTM 0.81</b></div></div></section>
+<div class="rcd-wrap"><section class="rcd-key-finding"><span>关键发现</span><p>BindCraft 四阶段流程，从靶点热点出发生成骨架、序列和复合物，再按 pLDDT、iPTM、结合能、形状互补和界面氢键过滤，最后留下 4 个候选。全部为计算预测，尚无实验验证。</p></section></div>
+<div class="rcd-wrap rcd-body"><article class="rcd-article rc-article"><section id="question"><h2>案例目标</h2><p>迷你结合蛋白的优势是尺寸小、可表达、易改造，难点是界面小、亲和力不容易做上去。这个案例把设计流程完整跑一遍，输出的是可复核的结构和指标，而不是一句「设计成功」。</p></section><section id="method"><h2>研究方法</h2><ol class="rc-method"><li><b>骨架生成。</b>在热点周围生成大量候选骨架，只保留能与靶点形成连续界面的构型。</li><li><b>序列设计。</b>用 ProteinMPNN 为每个骨架生成多条序列，控制螺旋含量与疏水暴露。</li><li><b>复合物预测。</b>用 AlphaFold2 预测结合剂-靶点复合物，得到 pLDDT、iPTM、PAE 和界面指标。</li><li><b>过滤。</b>按 pLDDT、iPTM、结合能、形状互补、界面氢键和热点 RMSD 设阈值，逐轮淘汰。</li><li><b>输出。</b>保留 4 个候选的序列、结构、逐项指标和排名。</li></ol></section><section id="objectives"><h2>研究目标</h2><div class="rc-goals"></div></section><section id="questions"><h2>拟解决的关键问题</h2><div class="rc-goals"></div></section><section id="data"><h2>数据准备</h2><h3 class="rc-subhead" id="data-source">数据来源</h3><p>输入是 IL-7Rα 的靶点结构和指定热点（A58、A77、A80、A82）。设计流程只在这些热点附近生成结合界面，避免盲目对接。</p>
+<div class="rc-table-wrap"><table class="rc-table"><thead><tr><th>项目</th><th>设置</th><th>说明</th></tr></thead><tbody><tr><td class="rc-table-key">靶点</td><td>IL-7Rα</td><td>单链靶点结构</td></tr><tr><td class="rc-table-key">热点</td><td>A58 / A77 / A80 / A82</td><td>界面生成的约束位置</td></tr><tr><td class="rc-table-key">骨架长度</td><td>80–85 aa</td><td>迷你结合蛋白</td></tr><tr><td class="rc-table-key">流程</td><td>BindCraft 四阶段</td><td>骨架生成、序列设计、复合物预测、过滤</td></tr></tbody></table></div></section><section id="results"><h2>数据分析与结果</h2><p>四个候选长度 80 到 85 个残基，pLDDT 都在 0.89 以上，iPTM 0.79 到 0.81。排名第一的候选结合能最低，界面氢键 3 个，热点 RMSD 1.11 Å。</p>
+<figure class="rc-figure rc-figure-wide"><img src="assets/research-cases/il7ra-cover.webp" alt="四个候选的指标对比" width="1800" height="1240" loading="lazy" decoding="async" /><figcaption>原始设计输出的指标汇总。四个候选在置信度上接近，差异主要在结合能与形状互补。</figcaption></figure>
+<div class="rc-table-wrap"><table class="rc-table"><thead><tr><th>排名</th><th>长度</th><th>pLDDT</th><th>iPTM</th><th>dG (kcal/mol)</th><th>界面残基</th><th>氢键</th></tr></thead><tbody><tr><td class="rc-table-key">1</td><td>85</td><td>0.90</td><td>0.81</td><td>−51.83</td><td>18</td><td>3</td></tr><tr><td class="rc-table-key">2</td><td>85</td><td>0.89</td><td>0.80</td><td>−47.28</td><td>17</td><td>3.5</td></tr><tr><td class="rc-table-key">3</td><td>80</td><td>0.91</td><td>0.79</td><td>−41.87</td><td>19.5</td><td>3.5</td></tr><tr><td class="rc-table-key">4</td><td>80</td><td>0.91</td><td>0.79</td><td>−47.73</td><td>17.5</td><td>3.5</td></tr></tbody></table></div>
+<figure class="rc-figure"><img src="assets/research-cases/il7ra-metrics.webp" alt="结合能与置信度对比" width="1800" height="689" loading="lazy" decoding="async" /><figcaption>左：预测结合能，越负越好；右：pLDDT 与 iPTM。排名 1 的结合能最低，排名 3/4 的置信度略高。</figcaption></figure>
+<div class="rc-findings"><h3 class="rc-subhead">结果解读</h3><ul><li>四个候选都通过了预设过滤，但没有一个在全部指标上同时领先。</li><li>排名 1 的结合能最好，排名 3/4 的 pLDDT 更高，选哪个取决于后续实验更看重亲和力还是稳定性。</li><li>这些都是预测值，不能替代表达、结合和亲和力实验。</li></ul></div></section><section id="files"><h2>结果文件</h2><p>每个候选的序列、指标和结构都在同一目录，可以直接进入下一轮筛选。</p><ul class="rc-files"><li><code>results/candidates.csv</code><span>4 个候选的序列与逐项指标</span></li><li><code>results/candidates.md</code><span>候选对比表</span></li><li><code>results/rank1_complex.pdb</code><span>排名 1 的结合剂-靶点复合物</span></li><li><code>results/p12_final_design_stats.csv</code><span>设计与过滤阶段的完整统计</span></li></ul></section><section id="conclusion"><h2>结果总结</h2><p>这份结果说明流程能产出结构合理、指标达标的候选，但离「能用」还差表达、纯化、结合测定和亲和力优化。</p></section><section id="limits"><h2>使用建议与局限</h2><h3 class="rc-subhead" id="usage">使用建议</h3><ul class="rc-goals"><li>优先合成排名 1 和排名 3，一个看亲和力，一个看稳定性。</li><li>先做小规模表达与结合筛选，再谈亲和力成熟。</li><li>把预测指标当作筛选依据，不要当作结论。</li></ul><h3 class="rc-subhead">局限</h3><ul class="rc-limits"><li>全部为计算预测，没有表达、结合或亲和力实验。</li><li>AlphaFold2 的置信度不等于真实结构，界面预测尤其如此。</li><li>没有做分子动力学，界面稳定性未知。</li><li>没有评估免疫原性和可开发性。</li><li>候选数量少，不能用来估计设计成功率。</li></ul></section><section id="faq"><h2>常见问题</h2><div class="rc-faq"><details open><summary>“IL-7Rα 迷你结合蛋白设计”这个案例回答什么问题？</summary><p>针对 IL-7Rα，能不能设计出长度不到 90 个残基、界面合理的迷你结合蛋白？</p></details><details><summary>这个案例用了哪些数据？</summary><p>。数据来自公开来源，使用时仍需核对来源许可、版本和访问条件。</p></details><details><summary>用了什么方法，主要结果是什么？</summary><p>BindCraft 四阶段设计。BindCraft 四阶段流程，从靶点热点出发生成骨架、序列和复合物，再按 pLDDT、iPTM、结合能、形状互补和界面氢键过滤，最后留下 4 个候选。全部为计算预测，尚无实验验证。</p></details><details><summary>这个结果能直接用于临床吗？</summary><p>不能。案例用于展示研究方法和可复现流程，结果来自公开数据的单次运行，不构成临床诊断、用药、预后或治疗建议。</p></details><details><summary>可以换成自己的数据吗？</summary><p>可以先核对数据许可、字段和格式是否与案例一致，再按同一流程运行。不同队列、染色条件、缺失模式或随访定义都可能改变结果，不能把本案例的指标直接当作新数据的预期表现。</p></details><details><summary>怎样在 Soma 中复现这个案例？</summary><p>从官网下载 Soma，打开案例后按页面列出的数据来源、参数和步骤运行；先核对输入版本与权限，再检查结果文件、统计量和运行记录。</p></details></div></section></article></div>
+<section class="rcd-related"><div class="rcd-wrap"><div class="rcd-related-head"><h2>相关研究</h2><a href="research-cases.html">查看全部案例 <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div><div class="rcd-related-grid"><a class="rc-related-card" href="research-case-protein-interface.html"><span>结构生物 · 蛋白设计</span><b>结合剂界面，稳不稳</b></a><a class="rc-related-card" href="research-case-hypertension-targets.html"><span>遗传学 · 靶点</span><b>血压遗传证据，落到成药靶点</b></a><a class="rc-related-card" href="research-case-geo-feasibility.html"><span>公共数据 · 质量控制</span><b>一个公共数据集，能不能用</b></a></div></div></section>
+<section class="rcd-final"><div class="rcd-wrap"><span class="rcd-final-kicker">RUN THIS RESEARCH IN SOMA</span><h2>把这个研究换成你的问题。</h2><div class="rcd-actions"><a class="rcd-button rcd-button-primary" href="https://soma.restin.top/app/stable/releases/4.6.20/90ae3c29592c6c65/Soma-4.6.20-win-x64-setup.exe?src=website" data-soma-installer-link="win-x64">下载 Soma <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 20h16"/></svg></a><a class="rcd-button" href="research-cases.html">浏览其他案例</a></div></div></section></main>
+  <footer class="footer aipoch-footer">
+  <div class="af-wrap">
+    <div class="af-main">
+      <div class="af-brand-column">
+        <a class="af-brand" href="index.html" aria-label="Soma 首页">
+          <img src="assets/logo-mark.svg" alt="" width="34" height="34" />
+          <span>Soma</span>
+        </a>
+        <p class="af-brand-copy">面向生命医学研究的本地 AI 科研工作台。研究问题、技能、数据与结果记录放在同一条可复核路径里。</p>
+        <a class="af-contact" href="mailto:1036395054@qq.com">支持与反馈 · 1036395054@qq.com</a>
+      </div>
+      <nav class="af-column" aria-label="产品">
+        <span class="af-column-label">产品</span>
+        <a href="index.html">Soma 工作台</a>
+        <a href="skills.html">科研技能</a>
+        <a href="databases.html">科研数据</a>
+      </nav>
+      <nav class="af-column" aria-label="资源">
+        <span class="af-column-label">资源</span>
+        <a href="research-cases.html">研究案例</a>
+        <a href="docs.html">使用指南</a>
+        <a href="tutorials.html">教程</a>
+      </nav>
+      <nav class="af-column" aria-label="支持">
+        <span class="af-column-label">支持</span>
+        <a href="docs-install.html">安装说明</a>
+        <a href="docs-troubleshooting.html">故障处理</a>
+        <a href="integrity.html">版本与校验</a>
+        <a href="about.html">关于 Soma</a>
+      </nav>
+      <nav class="af-column" aria-label="协议">
+        <span class="af-column-label">协议</span>
+        <a href="terms.html">使用条款</a>
+        <a href="privacy.html">隐私说明</a>
+        <a href="refund.html">退款与取消</a>
+        <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">备案信息</a>
+      </nav>
+    </div>
+    <div class="af-bottom">
+      <span>© 2026 Soma · 陕ICP备2026008254号-1</span>
+      <span class="af-bottom-meta"><span>AI FOR LIFE SCIENCE RESEARCH</span><span>BUILT FOR TRACEABLE WORK</span></span>
+    </div>
+  </div>
+</footer>
+  <dialog class="compatibility-dialog" data-soma-compatibility-dialog aria-labelledby="compatibility-dialog-title">
+    <form method="dialog" class="compatibility-dialog-card">
+      <span class="kicker">系统要求</span>
+      <h2 id="compatibility-dialog-title">这台电脑无法运行当前安装包。</h2>
+      <p data-soma-compatibility-detail>当前安装包需要 Windows 10 build 19041 或更高版本、Windows 11 x64，或 Windows 11 ARM64 的 x64 模拟环境。</p>
+      <div class="compatibility-dialog-requirement"><b>支持范围</b><span>Windows 10 19041+ / Windows 11 x64 / Windows 11 ARM64 模拟运行</span></div>
+      <p class="compatibility-dialog-help">可在 Windows 的“设置 > 系统 > 关于”中核对 Windows 版本、系统类型和处理器架构。安装尚未开始，不会留下未完成的 Soma 文件。</p>
+      <button class="btn btn-ink" type="submit" data-soma-compatibility-close>知道了</button>
+    </form>
+  </dialog>
+  <script src="assets/site.js?v=20261212al" defer></script>
+  <script type="module" src="assets/windows-compatibility.js?v=20261212al"></script>
+</body>
+</html>

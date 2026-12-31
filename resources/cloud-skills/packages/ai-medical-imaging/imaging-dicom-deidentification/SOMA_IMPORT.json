@@ -1,0 +1,12 @@
+{
+  "skillId": "imaging-dicom-deidentification",
+  "catalogNumber": "SOMA-SK-0984",
+  "sourceId": "imaging-dicom-deidentification",
+  "legacyId": "codar-ai-medical-imaging-skill-8cb56489672c",
+  "sourcePackage": "20 AI医学影像",
+  "group": "医学影像与智能",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "20 AI医学影像",
+  "sourceHash": "c1f7b2ca3306d1bc595c209d058679c58190c3a90711210803b1e29a8ab23fb2"
+}

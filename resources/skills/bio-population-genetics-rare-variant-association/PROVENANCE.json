@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "slug": "bio-population-genetics-rare-variant-association",
+  "upstreamRepo": "GPTomics/bioSkills",
+  "upstreamRepoUrl": "https://github.com/GPTomics/bioSkills",
+  "upstreamCommit": "d91ed3d563019e649dc854c56ccd62551359488a",
+  "sourcePath": "bioSkills-d91ed3d563019e649dc854c56ccd62551359488a/population-genetics/rare-variant-association",
+  "license": "MIT",
+  "sourceLicenseDeclared": "",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": true,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T00:00:00.000Z",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "bio-population-genetics-rare-variant-association",
+    "descriptionSha256": "d7ee89622291c8f1744ee7c711783fd05dbd3c496bb4da2e9c4b6cb788a28d3e",
+    "descriptionLength": 1019
+  },
+  "dependencies": {
+    "files": [],
+    "requirements": [],
+    "pythonImports": []
+  },
+  "sourceArchive": {
+    "url": "https://codeload.github.com/GPTomics/bioSkills/zip/d91ed3d563019e649dc854c56ccd62551359488a",
+    "sha256": "e5bd378770f3738c12260a286a3474bd97c41e4dfab0790eee21631e7818016f",
+    "bytes": 7944515,
+    "repositoryLicenseFile": {
+      "path": "LICENSE",
+      "sha256": "b6438355ac356d6b2dad8a3a0fafa76d5b8d371ee5fb457d97811132899b986f",
+      "bytes": 1065
+    }
+  },
+  "g9": {
+    "focusGroup": "精准医学",
+    "curation": "high-value medical/life-science workflow; writing, presentation, job-search, fake-data and generic-assistant skills excluded",
+    "fileCounts": {
+      "python": 0,
+      "r": 0,
+      "shell": 1
+    },
+    "totalBytes": 28173
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "8e6b36036dba6f8d2c51d6f71048d458ff0b366bb3c1206050f9660402f31c44",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "8e6b36036dba6f8d2c51d6f71048d458ff0b366bb3c1206050f9660402f31c44",
+        "bytes": 19461
+      }
+    ]
+  }
+}

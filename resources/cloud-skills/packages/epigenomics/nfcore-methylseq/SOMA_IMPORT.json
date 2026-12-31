@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-methylseq",
+  "catalogNumber": "SOMA-SK-0308",
+  "sourceId": "nfcore-methylseq",
+  "sourcePackage": "03 表观基因组学",
+  "group": "表观基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "03 表观基因组学",
+  "sourceHash": "395e116752820caff4fc5616a1caa51bd6d819655aac8de3ff05f4d4dccd2ed6"
+}

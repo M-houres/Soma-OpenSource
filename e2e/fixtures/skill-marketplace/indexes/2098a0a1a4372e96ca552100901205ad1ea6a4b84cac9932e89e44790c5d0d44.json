@@ -1,0 +1,497 @@
+{
+  "schema_version": 1,
+  "releases": [
+    {
+      "path": "releases/prognostic-biomarker-protocol-designer/1.0.0.json",
+      "sha256": "5c0e67a5b4ce19fc9a4535f63c190ae3cb497092d083e151517d8d4dcde39e7c"
+    },
+    {
+      "path": "releases/adaptive-trial-simulator/1.0.0.json",
+      "sha256": "b30f7304491921660aeba95c9a1eed0e18512a2bb212ba0f227c80d8a1e9a82d"
+    },
+    {
+      "path": "releases/clinicaltrials-gov-parser/1.0.0.json",
+      "sha256": "a6b908cf3fef0f740415c851e22508569387cbc538e2fe25154ac72cdff2f7cf"
+    },
+    {
+      "path": "releases/protocol-deviation-classifier/1.0.0.json",
+      "sha256": "bf3d4f0f1a46ce8be4449c1f6ff45b5145b916b03c5f432922c1784c1cd8e05e"
+    },
+    {
+      "path": "releases/study-objective-refiner/1.0.0.json",
+      "sha256": "773a944de4a864851fedde382e162bf9d2fdb265feef3ddc9d00ce23cc18c13e"
+    },
+    {
+      "path": "releases/table-1-generator/1.0.0.json",
+      "sha256": "b1efe585cef84bbb7b9f5381fe6b7d06766f4e28fa0723a4beffc2a6213e1343"
+    },
+    {
+      "path": "releases/table-1-generator-advanced/1.0.0.json",
+      "sha256": "6f100420c88994eaaf39e879a927c89f54546d9e7ae50b0200ddfd730a985ea5"
+    },
+    {
+      "path": "releases/scikit-survival/1.0.0.json",
+      "sha256": "024f472615ce4ea2746e6ad44f12c4b9330799e08590f8d9198204bf03e1c80d"
+    },
+    {
+      "path": "releases/reproducibility-check/1.0.0.json",
+      "sha256": "a63ffa2d6fc0d8e3e1abcdc1571e0e64d21ecb2bb7fcc4fff7595065b519a40a"
+    },
+    {
+      "path": "releases/phenotype-introduction/1.0.0.json",
+      "sha256": "e068ea80f669f18a1ab5c020c0d56400c0e54d10af5df02eaacc01facd74d138"
+    },
+    {
+      "path": "releases/shift-handover-summarizer/1.0.0.json",
+      "sha256": "63224f882da47ebc8a3884955d4627a32aac79c1d0ce68267e9479f2b3516478"
+    },
+    {
+      "path": "releases/bianque/1.0.0.json",
+      "sha256": "9079faf94bae424ff15b1588e1e44653e0def6e2839db5586975cdd6cbef645e"
+    },
+    {
+      "path": "releases/active-comparator-single-soc-faers-safety-comparison/1.0.0.json",
+      "sha256": "a16e6f263f8241ad13bce54be5ee96cea027afcf6cb9a9e63a05b42bad91c198"
+    },
+    {
+      "path": "releases/medication-reconciliation/1.0.0.json",
+      "sha256": "974bfe47f6bb2581837489936a653eb8e5d3aba93e45126f7c4a235f78acf781"
+    },
+    {
+      "path": "releases/date-calculator/1.0.0.json",
+      "sha256": "6e262144c91213871dfc04965068a96bc974a25fd38fa6498dd4d7038736de3f"
+    },
+    {
+      "path": "releases/clinical-diagnostic-reasoning/1.0.0.json",
+      "sha256": "95518bf52b57b30ed94ecba92934166d70785056a511427af8c4c9e9ae419a59"
+    },
+    {
+      "path": "releases/acronym-unpacker/1.0.0.json",
+      "sha256": "eb30eec855d08ef96b4801d0c54c38cb5aa8fcc741cbf479aef4c8c613ae3619"
+    },
+    {
+      "path": "releases/clinical-cohort-protocol-designer/1.0.0.json",
+      "sha256": "086ac657044b801cb8c89a5a4a0fa755b3a15d35e29487c071a4c1d07200ce99"
+    },
+    {
+      "path": "releases/case-control-study-planner/1.0.0.json",
+      "sha256": "2b1e55cf54f2a7ad6e7881ab8074a4e217bef3e7b69b13e49e1b0a3ccd8babda"
+    },
+    {
+      "path": "releases/epidemiology/1.0.1.json",
+      "sha256": "32ef9a5bda3cf84e923cbbdcb79f299d0d3ef929f7b257617c22a9496501f7d4"
+    },
+    {
+      "path": "releases/ebm-calculator/1.0.0.json",
+      "sha256": "8533b78862c0dd2ab66e679a5cba101e26b95af4739782f5c3b200e236b546e2"
+    },
+    {
+      "path": "releases/hippocrates/1.0.0.json",
+      "sha256": "6a25f3e326849e90cc483a42aa657f973b05ab391e89d16dcb0a03dacb38ca50"
+    },
+    {
+      "path": "releases/real-world-evidence-study-designer/1.0.0.json",
+      "sha256": "9c09e32a31dc1547fc907a0fc59e59fcf1a584d1c586f8691116dead2204df24"
+    },
+    {
+      "path": "releases/study-design-scale-selector/1.0.0.json",
+      "sha256": "aaf7f3e5a37d0dd36dcf35bd22387bf2aec36115b9f3d61b588488d1ed51dffc"
+    },
+    {
+      "path": "releases/visual-content-desc/1.0.1.json",
+      "sha256": "025ad38ffd8e7d6a631157d0ad82e04f8e7e95efc3565880b953caa6a9f5771f"
+    },
+    {
+      "path": "releases/pyopenms-skill/1.0.0.json",
+      "sha256": "11fdc989b988ff51b48ece3f12b4be2001a537db89b05dc50f57fb08c679d915"
+    },
+    {
+      "path": "releases/matchms/1.0.1.json",
+      "sha256": "84ff7ce3a8233518528fd87a93c2fd2e4fd31830e4d2a86357f4067f663c18ab"
+    },
+    {
+      "path": "releases/microbiome-diversity-reporter/1.0.1.json",
+      "sha256": "ddf8e75567889ac25d8028b76f00aae7773634305121f1152daf1821803f9b6d"
+    },
+    {
+      "path": "releases/bulk-omics-integrative-planner/1.0.0.json",
+      "sha256": "1589e65ef6ab47601fd4ba57450cc8a9930e59ec784be7eb3c78f72df7116a14"
+    },
+    {
+      "path": "releases/multi-omics-clinical-integration-planner/1.0.0.json",
+      "sha256": "b970d8ff26a357a121bf2b1dab918f51bed4ba2961844477f965f5c09d7c25b9"
+    },
+    {
+      "path": "releases/mechanism-to-validation-planner/1.0.0.json",
+      "sha256": "ef3efd052d74f6fb5fc4a37b07902c3f08363eea17fadb62dae994d66bb8a2f2"
+    },
+    {
+      "path": "releases/gene-info/1.0.0.json",
+      "sha256": "bd383d8e4500b6c2577db9acafb7da858b56f60d7dac901a24d9ec9b00aaf0d0"
+    },
+    {
+      "path": "releases/pathway-introduction-expert/1.0.0.json",
+      "sha256": "31fdfa5f02c6a514d0ba8ca120beb5651052ddca6cde45f3f84f39abe1d8e258"
+    },
+    {
+      "path": "releases/phylogenetic-tree-styler/1.0.0.json",
+      "sha256": "20f388b6a09c17c4ad9e2e860218c81d3bb70af15501117ac31d817a20c210e8"
+    },
+    {
+      "path": "releases/sequence-alignment/1.0.0.json",
+      "sha256": "69b12c6cf6e8c16463c1954460bfe9ee83db5cb0d97cc60452681692c5344f21"
+    },
+    {
+      "path": "releases/biopython-alignment/1.0.1.json",
+      "sha256": "ecd502ed27d2b0dee40f6c635d260e83c614792c83249fec67487ad0faa82c1c"
+    },
+    {
+      "path": "releases/adaptyv/1.0.0.json",
+      "sha256": "048ce634f0a73bd71ec3555684d4e54fbf31a6a87418f59a21ab718fc1690224"
+    },
+    {
+      "path": "releases/biopython-structure/1.0.0.json",
+      "sha256": "1b40c8fb95cbba11f2fb405f3ee872376086a7409da45c0157aec6030780116f"
+    },
+    {
+      "path": "releases/pdf-extract-experimental-materials/1.0.0.json",
+      "sha256": "4b885d9de1b4893fa0cf624b6a581664ba6230e9fdd3803522ca5a56902edbf0"
+    },
+    {
+      "path": "releases/neuropixels-analysis/1.0.0.json",
+      "sha256": "e7a69847023365cc3244bd42dd3a6c0bfb96118102d9fca0af5a827627af96a1"
+    },
+    {
+      "path": "releases/esm/1.0.0.json",
+      "sha256": "e9048284c7936eb990eae2f287903eceb384b798f1e2ea1d028a91d3b7d58bb8"
+    },
+    {
+      "path": "releases/scikit-bio/1.0.0.json",
+      "sha256": "f9aca0da274527f0ea9994e359a34e0a475df98e4a5d454e581b80d671f1dc94"
+    },
+    {
+      "path": "releases/gget/1.0.0.json",
+      "sha256": "8215d2934edd924eeeeba71af074d273e416e6efd0d801533d92e93d5d38ae84"
+    },
+    {
+      "path": "releases/lamindb/1.0.0.json",
+      "sha256": "bfadc9a0c9a6800d9e2e504e5552c27f535c41824816a86840ca330c72e24816"
+    },
+    {
+      "path": "releases/cellosaurus-api/1.0.0.json",
+      "sha256": "76c78d8085dbaf0836fe0293048e688ee614ce4e7d3cfa05b46ad79c9269230a"
+    },
+    {
+      "path": "releases/encori-api/1.0.0.json",
+      "sha256": "b8df9245579fa5b9bcc9ed97fe564c6598401c859a4e03f5f86ce58461391a79"
+    },
+    {
+      "path": "releases/singlecell-portal/1.0.0.json",
+      "sha256": "75b35d5dab65121922e01da47a61cb5ee1acb34021162755720eb438e73c6371"
+    },
+    {
+      "path": "releases/geo-search-api/1.0.0.json",
+      "sha256": "a8daf61ba9ec74a4d4a9e8f418be0413a0aa152f3eb146b39ec6d29511233432"
+    },
+    {
+      "path": "releases/pubchem-database-skill/1.0.0.json",
+      "sha256": "8e4757e5651fdba23a1e4b30d9e2ef33abe76d399eaa7090c68b5a930a160e77"
+    },
+    {
+      "path": "releases/reagent-expiry-alert/1.0.0.json",
+      "sha256": "fa4ed1aa35b3750050e9a0c832a2419a49b333eb49c98c0f45a5c0c89192a564"
+    },
+    {
+      "path": "releases/chemical-storage-sorter/1.0.0.json",
+      "sha256": "9551686dc56cc43924fd08ce6c9a1a3a548e4332e7bcb037e210a38b14e6d5da"
+    },
+    {
+      "path": "releases/sds-msds-risk-scanner/1.0.0.json",
+      "sha256": "445c2c06713bd9cc1cace137f95d8bc8d2cdec0a0ad90713f81b468d10eec2a3"
+    },
+    {
+      "path": "releases/single-drug-adverse-effect-hub-first-network-pharmacology/1.0.0.json",
+      "sha256": "bae890fc24698591a951acf8cdf0a1c8d63eeeef042351457177aeeb35dab7c6"
+    },
+    {
+      "path": "releases/single-drug-adverse-effect-pathway-anchored-network-pharmacology/1.0.0.json",
+      "sha256": "98bfd94356aa861f1a82530ce96e765bcce797de14ba255486c52070b8f53fa5"
+    },
+    {
+      "path": "releases/adme-property-predictor/1.0.1.json",
+      "sha256": "b2f19acb311d3195d0c8ea06ecf881ccfbbb98b49b0c3ade8bab2e9446316517"
+    },
+    {
+      "path": "releases/ctd-api/1.0.0.json",
+      "sha256": "8f88269caf6e6025b295e30d86bd661cc372cd8c31144b506866da815f4368da"
+    },
+    {
+      "path": "releases/shap/1.0.0.json",
+      "sha256": "9294d9680e7d6857bf23b8fe257578bbbe17f4415f64db30df7c659e914ec6a8"
+    },
+    {
+      "path": "releases/outlier-detection-handler/1.0.0.json",
+      "sha256": "a5e3f6f5b421c153ded710e601efc0d7018692f31bedc0cc447ef9e52839ca7e"
+    },
+    {
+      "path": "releases/statistical-analysis-advisor/1.0.0.json",
+      "sha256": "adcd78d71f556313dac22c6ce2c42efbc1951f776e374ca84abea1bef1ddafea"
+    },
+    {
+      "path": "releases/animal-and-cell-validation-planner/1.0.0.json",
+      "sha256": "623f4227f9a121aa4b79d45860c14722a8cd6e62e7644faaf53724406877e7d1"
+    },
+    {
+      "path": "releases/buffer-calculator/1.0.0.json",
+      "sha256": "77f59fa0b93731328e2206be9cc348412d251be4f74eb050839f74c9b0d5aaf7"
+    },
+    {
+      "path": "releases/benchling-integration/1.0.0.json",
+      "sha256": "f4868d77e71171f7a8c7f80534e1f9552ebebc30036fa53221c0c7cbd5ec8495"
+    },
+    {
+      "path": "releases/iacuc-protocol-drafter/1.0.1.json",
+      "sha256": "4c1d154ead623cad22170a21e05fcf534e904a6b991a937782040b2788ca731b"
+    },
+    {
+      "path": "releases/spreadsheet-ops/1.0.0.json",
+      "sha256": "eb436e02eaf295a2f195bbeca04fb0efcbcc4f41722ce223dfa7e86c3ce26510"
+    },
+    {
+      "path": "releases/data-transform/1.0.1.json",
+      "sha256": "de99bba8a8a9a3bd110e0cd264993bd2c18daef3f980a340e9a5a0ba039ce094"
+    },
+    {
+      "path": "releases/flowio/1.0.1.json",
+      "sha256": "91bcefa90a4f3213fc3dcdc185a892341cc2e89a5b69d4c926a76c9c0fe7a32d"
+    },
+    {
+      "path": "releases/equipment-maintenance-log/1.0.0.json",
+      "sha256": "b332ba68dacf148f72f55fe1b5557384566206053b6e9ff68012fc2c4ed27791"
+    },
+    {
+      "path": "releases/meta-protocol-writer/1.0.0.json",
+      "sha256": "6b58764824c2a7e826965b961bc25f76a8c91020f12402a94c155a63136f2057"
+    },
+    {
+      "path": "releases/mendelian-randomization-protocol-designer/1.0.0.json",
+      "sha256": "7586bc9e1b22fcbaa2f078bc2367925b6fd8e9eb44113f583cded4a6b217075e"
+    },
+    {
+      "path": "releases/reporting-guideline-compliance-checker/1.0.1.json",
+      "sha256": "a464ca270d831dad97040cc013f4f7014fc8fdf27cb124286cd438fea2c7c2ee"
+    },
+    {
+      "path": "releases/clinic-sample-size/1.0.0.json",
+      "sha256": "05e4447ab97c5ed0b973fb88c257650fef8390af70fcd156724746cfee7f4331"
+    },
+    {
+      "path": "releases/endpoint-definition-designer/1.0.0.json",
+      "sha256": "a7d0cf4154179adb74cb1ad8f5e0693d03622422441090c7b8353d951aadb623"
+    },
+    {
+      "path": "releases/meta-forest-binary-plot/1.0.1.json",
+      "sha256": "1a348d7c2c94ab42d7d94d11fc6f233dcabd06a9452e6973d48148bfaeafff03"
+    },
+    {
+      "path": "releases/meta-baseline-generator/1.0.1.json",
+      "sha256": "0a349850c93a056b4a8f124d90969cd766cded8cf6e654985e01c8afbc5a6e5a"
+    },
+    {
+      "path": "releases/hypogenic/1.0.0.json",
+      "sha256": "4320e1286d2c2683d4c2635f318a8b8abfb2941a19522a711aac61ca74294b14"
+    },
+    {
+      "path": "releases/grant-budget-justification/1.0.1.json",
+      "sha256": "1893378e6db5678be231bdc32531f2df4b2af5d91fd82961eb3b101a4d6a7bb9"
+    },
+    {
+      "path": "releases/grant-proposal-assistant/1.0.1.json",
+      "sha256": "c274669f610c743dfdb8afbcb025cd1f18203caee8c595f8cc397f1996aafa17"
+    },
+    {
+      "path": "releases/nsfc-grant-writer/1.0.1.json",
+      "sha256": "7011e8cede6f715fda43ce1116a9e6d4aa5caa6a1b2df5fb8c8cb526102c96a7"
+    },
+    {
+      "path": "releases/research-grants/1.0.0.json",
+      "sha256": "8dff7c3c13f9b1f1a7e2729f652404b40b9b708f796ea425fac3b1c7fed3bedc"
+    },
+    {
+      "path": "releases/jaspar-api/1.0.0.json",
+      "sha256": "b64fe893a3d3a7adcd70e29746dc930da6f6e6b078ac92f9b8b1fd9902e8a054"
+    },
+    {
+      "path": "releases/qtl-colocalization-study-planner/1.0.0.json",
+      "sha256": "cbde41ab325b24ced810caff4e632fc08ce23ca02356be89b3ebea4ef4a87f5c"
+    },
+    {
+      "path": "releases/automated-soap-note-generator/1.0.1.json",
+      "sha256": "86d03aa7798222aeeea0c59829d10d58a1e0778dc12662303d21fe914f19500a"
+    },
+    {
+      "path": "releases/medication-adherence-message-gen/1.0.1.json",
+      "sha256": "86f6690ec43b75bcf54d0af5011048952338df4eb87405b852fe991de987d38c"
+    },
+    {
+      "path": "releases/patent-assistant/1.0.1.json",
+      "sha256": "be75cf7e110161fd38f548a72ac1bdece2b328b6e5519048f1fab90be3aa6571"
+    },
+    {
+      "path": "releases/regulatory-submission/1.0.1.json",
+      "sha256": "73d3414ade216615f2aaf8ec46cf110a03d9a75269a40a3304c5278839560bab"
+    },
+    {
+      "path": "releases/medical-research-literature-reader-pro/1.0.0.json",
+      "sha256": "02ce70906d9a1e2d6cb01092acda8eb0a5405bbcaaabb41c59190db7430e747a"
+    },
+    {
+      "path": "releases/fulltext-fetcher/1.0.0.json",
+      "sha256": "b822567f68206f3d3174d8606a01244b10aa7233b5b20b9701e14b3348f75743"
+    },
+    {
+      "path": "releases/literature-close-read/1.0.0.json",
+      "sha256": "7ae259e3f86f4a017e999a278e8a0bcb1ed21d497d5c01f969ecb68d9b8b118b"
+    },
+    {
+      "path": "releases/literatureimages-interpretation/1.0.0.json",
+      "sha256": "0c7496f73415b1b642444dd5fb0104f9807c671d89c78012986cd59771782f6d"
+    },
+    {
+      "path": "releases/results-section-writer/1.0.1.json",
+      "sha256": "b3e079b0a18ededeb79c87ab4b8b73e8a49053685362a0361e55eced108f473d"
+    },
+    {
+      "path": "releases/results-section-structurer/1.0.1.json",
+      "sha256": "b4227531d1de6e1619df1a6a1d15e5be8018829866970d89dd356fcd5815269a"
+    },
+    {
+      "path": "releases/academic-abstract-refiner/1.0.1.json",
+      "sha256": "9dd33243863e1a786ede473ecb8662eba302406ba7fd6f06199d125605b27240"
+    },
+    {
+      "path": "releases/conference-abstract-adaptor/1.0.1.json",
+      "sha256": "21eda0c179e88070056ffe064f7322607a2c342da426f6ec2e75e1f882dda969"
+    },
+    {
+      "path": "releases/paper-sprint-review/1.0.0.json",
+      "sha256": "2574826fff58d9380f13982b8d5fd26db244009be19ce0b8f74419a7a969b858"
+    },
+    {
+      "path": "releases/blind-review-sanitizer/1.0.1.json",
+      "sha256": "78ece4a5e024d559d68472f86727eaae53a3b0004b7397b21aee9e6a094bd389"
+    },
+    {
+      "path": "releases/journal-skills/1.0.0.json",
+      "sha256": "c8039bff3adc24ee8612112e79fea4eb25d88a67178fd4d7e950ee23dccf2ab9"
+    },
+    {
+      "path": "releases/medical-english-precision-editor/1.0.1.json",
+      "sha256": "cba946c7fe24f8b9f42cbcffe4e0f386d3aec6ba8e396471facb4d2ae798c417"
+    },
+    {
+      "path": "releases/experimental-data-analysis/1.0.1.json",
+      "sha256": "91fce786af3279f0d486b0bbfefeba9617866ec60537a6d886d39656454b377c"
+    },
+    {
+      "path": "releases/exploratory-data-analysis/1.0.0.json",
+      "sha256": "b4a16e9997bf55337aeedd4d198506c94d47a878c3466194f6f77a07d39c84b7"
+    },
+    {
+      "path": "releases/pdf-extract/1.0.0.json",
+      "sha256": "a08a10b0df5af070f486a68edee4092f0f24f87bc8fab484925f955ff46bdaaa"
+    },
+    {
+      "path": "releases/mechanism-flowchart/1.0.1.json",
+      "sha256": "ae00ffcf8ee034535bca58058ef1aca280e907e0e400e813943ee34d2ca26909"
+    },
+    {
+      "path": "releases/microscopy-scale-bar-adder/1.0.0.json",
+      "sha256": "806e773a585fec5792faf658987d52d4173dbfcec29dbd4da83d10c6f9787c70"
+    },
+    {
+      "path": "releases/chart-style-unifier/1.0.0.json",
+      "sha256": "b6df244a2d334ebb7db033e048f3e78e023a6105eb1b036b3cb17c48ac49a8c4"
+    },
+    {
+      "path": "releases/sample-group-sankey-plot/1.0.0.json",
+      "sha256": "f9ac61654ef89275d2c6a7b18d685089a78d113883c3b5fd7e9aed079da2fc70"
+    },
+    {
+      "path": "releases/figure-legend-gen/1.0.1.json",
+      "sha256": "fbe5f0934e03c361c865508ac4675f9e957205aa1a5cf91b4be45b5a0bc499f7"
+    },
+    {
+      "path": "releases/plotly/1.0.0.json",
+      "sha256": "2ba072ca9f647f7cc67f437e7f6c845971d9088d1172506e6b94d33b20ef9b0f"
+    },
+    {
+      "path": "releases/arxiv-preflight/1.0.1.json",
+      "sha256": "247d79644c2888f6486971d5f288cf63110c03f0fd82c07d14d88d9c0c9f601e"
+    },
+    {
+      "path": "releases/clinical-question-clarifier/1.0.0.json",
+      "sha256": "16821d9b822f43fe76276abbb0ddcea736d82c295a4ab4336ec637b3523dae6a"
+    },
+    {
+      "path": "releases/medical-vector-search/1.0.0.json",
+      "sha256": "694ff6f725a07738624a2ce322190870110afd64c8b2123eede1678668f9843d"
+    },
+    {
+      "path": "releases/meta-picos-generator/1.0.1.json",
+      "sha256": "c8c9d7bc775411ffcbd9e7027006c72df200b1597ddde22cabd54c82dfc1b6da"
+    },
+    {
+      "path": "releases/systematic-review-screener/1.0.0.json",
+      "sha256": "c4c2d6826cfa5123541c354f02735a028d941ebfc49b44e4420501b64c77b6be"
+    },
+    {
+      "path": "releases/medical-research-gap-to-study-planner/1.0.0.json",
+      "sha256": "b7ddfee6a352c7ffa6d8131d00a54f524d9c2979d717fcac1bcefecf79cd3655"
+    },
+    {
+      "path": "releases/openalex-db/1.0.0.json",
+      "sha256": "1fcb3a511ef5d5734ff74aad02eda0e9ffa4ff9a93c2cc752d7e9815a0fb5ae4"
+    },
+    {
+      "path": "releases/research-hotspot-analysis/1.0.0.json",
+      "sha256": "efb69f8286b444952465c60f9377b09ca48ba30a685b20f35e33ec4e195d950c"
+    },
+    {
+      "path": "releases/figure-reference-checker/1.0.1.json",
+      "sha256": "53b839ee8bdb966a8c6521bea109e049f6345c32302e2b201a8d7b925f7c8ef2"
+    },
+    {
+      "path": "releases/crossref-database/1.0.0.json",
+      "sha256": "de0b3de0cf9d777699b1b1022b5abcad55fec51a24ee2a3f3a90aa64b2055442"
+    },
+    {
+      "path": "releases/reference-finder/1.0.0.json",
+      "sha256": "daf6c4333f42142483bf394024689ebda07859bb2ba96e601dbf982cea01e7d5"
+    },
+    {
+      "path": "releases/meta-analysis-methods-generator/1.0.1.json",
+      "sha256": "f9b2a5fc41abb1ef8ecf0239ccb283661c1a69b4e5cca4701b13f2f3d4c4c364"
+    },
+    {
+      "path": "releases/encode-api/1.0.0.json",
+      "sha256": "b176a1c40117afb61d737f82976aebb066fdf04b24e68bfcffa89bae09792e47"
+    },
+    {
+      "path": "releases/article-format-adjustment/1.0.0.json",
+      "sha256": "83ebbe9080680308fff37ccb37fde3f8e8bd20c1bdc1e4ea65be0c092d2eaa83"
+    },
+    {
+      "path": "releases/markitdown/1.0.0.json",
+      "sha256": "85cca6a6dec258cdcde45e52e252c8b0acc5fa1d5828b78347185fbf2934cb0f"
+    },
+    {
+      "path": "releases/image-ocr/1.0.0.json",
+      "sha256": "fbdddc6c18e311ed118daade9345bf62907561b7a16706fc096c544abd14dc9a"
+    },
+    {
+      "path": "releases/phi-prompt-guard/1.0.0.json",
+      "sha256": "eee69f034fef2833d488e99f863e272d4d6ecfa8d04ab450bcec9a22d0be22e1"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-clipseq",
+  "catalogNumber": "SOMA-SK-0405",
+  "sourceId": "nfcore-clipseq",
+  "sourcePackage": "04 转录组学",
+  "group": "转录组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "04 转录组学",
+  "sourceHash": "de09e42a5c49acd54312c8057337b02fa4c6d302870eb6ec501afb7a0a7631ed"
+}

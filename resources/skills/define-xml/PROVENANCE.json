@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "slug": "define-xml",
+  "provenanceKind": "soma-original",
+  "upstreamRepo": "M-houres/Soma",
+  "upstreamRepoUrl": "https://github.com/M-houres/Soma",
+  "upstreamCommit": "36c92688066f695cc4b17a0e4b3934c25674fd14",
+  "sourcePath": "resources/skills/define-xml",
+  "license": "Apache-2.0",
+  "sourceLicenseDeclared": "Apache-2.0",
+  "rootRepositoryLicense": "Apache-2.0",
+  "licenseFallback": false,
+  "licenseFiles": [
+    "LICENSE"
+  ],
+  "importedAt": "2026-11-14T00:00:00+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "define-xml",
+    "descriptionSha256": "8f202c2150df438898d6af57eba9fc37001970d7bf1f34598c5a3b1713ff5e0f",
+    "descriptionLength": 62
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "03c9dc93d44129a1055f488be35066f7f4a7d38431e4904d86ac347cb794c039",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "03c9dc93d44129a1055f488be35066f7f4a7d38431e4904d86ac347cb794c039",
+        "bytes": 2676
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false,
+  "references": [
+    {
+      "name": "CDISC define-XML",
+      "url": "https://github.com/cdisc-org/define-XML",
+      "license": "Apache-2.0"
+    }
+  ],
+  "verification": {
+    "asOf": "2026-11-14",
+    "level": "syntax-ok",
+    "evidenceKind": "soma-original",
+    "workflowPassed": false,
+    "note": "Soma-authored first-batch Skill. Structure and frontmatter validated; end-to-end workflow not yet executed."
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "skillId": "oncology-focal-amplification",
+  "catalogNumber": "SOMA-SK-0805",
+  "sourceId": "oncology-focal-amplification",
+  "legacyId": "codar-cancer-genomics-skill-1c6b4862ef35",
+  "sourcePackage": "14 肿瘤基因组学",
+  "group": "肿瘤基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "14 肿瘤基因组学",
+  "sourceHash": "54c64e3e2343a84b583704825e60bba79d42ee8291a09df912a05206c5654bef"
+}

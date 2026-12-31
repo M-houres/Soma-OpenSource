@@ -1,0 +1,12 @@
+{
+  "skillId": "clinical-prognostic-survival",
+  "catalogNumber": "SOMA-SK-0948",
+  "sourceId": "clinical-prognostic-survival",
+  "legacyId": "codar-precision-medicine-skill-65e7adb188af",
+  "sourcePackage": "18 精准医学",
+  "group": "精准医学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "18 精准医学",
+  "sourceHash": "0344aa3695e5b75d1483be815b49f3d96493271d641d74eb964761100da90be8"
+}

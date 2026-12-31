@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "slug": "platform-trial",
+  "provenanceKind": "soma-original",
+  "upstreamRepo": "M-houres/Soma",
+  "upstreamRepoUrl": "https://github.com/M-houres/Soma",
+  "upstreamCommit": "36c92688066f695cc4b17a0e4b3934c25674fd14",
+  "sourcePath": "resources/skills/platform-trial",
+  "license": "Apache-2.0",
+  "sourceLicenseDeclared": "Apache-2.0",
+  "rootRepositoryLicense": "Apache-2.0",
+  "licenseFallback": false,
+  "licenseFiles": [
+    "LICENSE"
+  ],
+  "importedAt": "2026-11-14T00:00:00+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "platform-trial",
+    "descriptionSha256": "a3c65890970d450ba1ccadf3ec910259b14f30867fd85fe7d91326060a3cad57",
+    "descriptionLength": 42
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "ee2ee567fdef13c0dafd6ab2b2ef1dd0631437afe6dc780504197d2d69e43bd4",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "ee2ee567fdef13c0dafd6ab2b2ef1dd0631437afe6dc780504197d2d69e43bd4",
+        "bytes": 2652
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false,
+  "references": [
+    {
+      "name": "FDA platform trial guidance",
+      "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents",
+      "license": "public-domain"
+    }
+  ],
+  "verification": {
+    "asOf": "2026-11-14",
+    "level": "syntax-ok",
+    "evidenceKind": "soma-original",
+    "workflowPassed": false,
+    "note": "Soma-authored first-batch Skill. Structure and frontmatter validated; end-to-end workflow not yet executed."
+  }
+}

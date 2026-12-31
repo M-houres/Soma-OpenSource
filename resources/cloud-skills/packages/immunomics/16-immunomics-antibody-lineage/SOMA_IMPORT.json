@@ -1,0 +1,11 @@
+{
+  "skillId": "16-immunomics-antibody-lineage",
+  "catalogNumber": "SOMA-SK-0761",
+  "sourceId": "16-immunomics-antibody-lineage",
+  "sourcePackage": "16 免疫组学",
+  "group": "免疫组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "16 免疫组学",
+  "sourceHash": "117f158bb23b4db3b054e5bb1fe0f034e522d709a3c842128c6acebb1a57319d"
+}

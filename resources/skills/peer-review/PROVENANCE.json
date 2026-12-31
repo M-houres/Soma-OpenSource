@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "peer-review",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/peer-review",
+  "license": "MIT",
+  "sourceLicenseDeclared": "MIT",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "peer-review",
+    "descriptionSha256": "5fee8c6fa9fef3a64d37b4b4518dbe20cc2ef72c1f1977c46721f74e90bab476",
+    "descriptionLength": 364
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "4f8a8c5b9f5e870659e26f8ed189cff80c337a4961b63dbece1ddb39393facbf",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "4f8a8c5b9f5e870659e26f8ed189cff80c337a4961b63dbece1ddb39393facbf",
+        "bytes": 14630
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false
+}

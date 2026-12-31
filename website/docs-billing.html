@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>点数与计费 · Soma 使用指南</title>
+  <meta name="description" content="Soma 点数来源、免费范围、模型消耗、余额不足和账单核对说明。" />
+  <meta name="author" content="Soma" />
+  <meta name="theme-color" content="#fbfbf9" />
+  <meta name="soma:catalog" content="canonical=1072;userSelectable=1068;preinstalled=25;local=590;cloud=482;installable=1047;groups=37" />
+  <link rel="canonical" href="https://soma.restin.top/docs-billing.html" />
+  <link rel="alternate" type="text/plain" href="https://soma.restin.top/llms.txt" title="Soma LLM index" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="assets/site.css?v=20261212al" />
+  <link rel="stylesheet" href="assets/site-v4.css?v=20261212al" />
+  <link rel="stylesheet" href="assets/site-v7.css?v=20261212al" />
+  <link rel="stylesheet" href="assets/aipoch-shared.css?v=20261212al" />
+  <link rel="stylesheet" href="assets/editorial-aipoch.css?v=20261212al" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Soma" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:title" content="点数与计费 · Soma 使用指南" />
+  <meta property="og:description" content="Soma 点数来源、免费范围、模型消耗、余额不足和账单核对说明。" />
+  <meta property="og:url" content="https://soma.restin.top/docs-billing.html" />
+  <meta property="og:image" content="https://soma.restin.top/assets/screenshots/new-research-1440.webp?v=20261119j" />
+  <meta property="og:image:alt" content="Soma 本地科研工作台界面" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="点数与计费 · Soma 使用指南" />
+  <meta name="twitter:description" content="Soma 点数来源、免费范围、模型消耗、余额不足和账单核对说明。" />
+  <meta name="twitter:image" content="https://soma.restin.top/assets/screenshots/new-research-1440.webp?v=20261119j" />
+  <meta name="twitter:image:alt" content="Soma 本地科研工作台界面" />
+  <meta property="article:modified_time" content="2026-12-27T17:59:05.701Z" />
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://soma.restin.top/#organization",
+      "name": "Soma",
+      "legalName": "西安市高新区格物致知广告部（个体工商户）",
+      "url": "https://soma.restin.top/",
+      "logo": "https://soma.restin.top/assets/logo-mark.svg",
+      "email": "mailto:1036395054@qq.com",
+      "description": "Soma 是面向生命医学研究的本地 AI 科研工作台，帮助研究者从问题、文献和公共数据出发，完成分析、核对结果并保留可复现过程。",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "CN",
+        "addressRegion": "陕西省",
+        "addressLocality": "西安市",
+        "streetAddress": "高新区丈八街办枫林路2号创新数码时空A211室"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "mailto:1036395054@qq.com",
+        "availableLanguage": [
+          "zh-CN"
+        ]
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://soma.restin.top/#website",
+      "url": "https://soma.restin.top/",
+      "name": "Soma",
+      "inLanguage": "zh-CN",
+      "publisher": {
+        "@id": "https://soma.restin.top/#organization"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://soma.restin.top/#software",
+      "name": "Soma",
+      "alternateName": "Soma AI for Science Workbench",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "Biomedical research",
+      "operatingSystem": "Windows 10, Windows 11",
+      "softwareVersion": "4.6.20",
+      "url": "https://soma.restin.top/",
+      "downloadUrl": "https://soma.restin.top/app/stable/releases/4.6.20/90ae3c29592c6c65/Soma-4.6.20-win-x64-setup.exe",
+      "image": "https://soma.restin.top/assets/screenshots/new-research-1440.webp?v=20261119j",
+      "inLanguage": "zh-CN",
+      "description": "面向生物医学研究的本地科研工作台，支持文献与公共数据检索、研究设计、生信分析、结果核对和可复现记录。",
+      "featureList": [
+        "公共数据检索与版本核对",
+        "单细胞与空间转录组分析",
+        "生存分析与统计复核",
+        "文献综述与证据整理",
+        "本机执行与运行记录"
+      ],
+      "publisher": {
+        "@id": "https://soma.restin.top/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://soma.restin.top/docs-billing.html#webpage",
+      "url": "https://soma.restin.top/docs-billing.html",
+      "name": "点数与计费 · Soma 使用指南",
+      "description": "Soma 点数来源、免费范围、模型消耗、余额不足和账单核对说明。",
+      "inLanguage": "zh-CN",
+      "isPartOf": {
+        "@id": "https://soma.restin.top/#website"
+      },
+      "about": {
+        "@id": "https://soma.restin.top/#software"
+      },
+      "publisher": {
+        "@id": "https://soma.restin.top/#organization"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://soma.restin.top/assets/screenshots/new-research-1440.webp?v=20261119j",
+        "caption": "Soma 本地科研工作台界面"
+      },
+      "dateModified": "2026-12-27T17:59:05.701Z",
+      "mainEntity": {
+        "@id": "https://soma.restin.top/docs-billing.html#article"
+      }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://soma.restin.top/docs-billing.html#article",
+      "headline": "点数与计费",
+      "description": "Soma 点数来源、免费范围、模型消耗、余额不足和账单核对说明。",
+      "image": "https://soma.restin.top/assets/screenshots/new-research-1440.webp?v=20261119j",
+      "inLanguage": "zh-CN",
+      "isPartOf": {
+        "@id": "https://soma.restin.top/#website"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://soma.restin.top/docs-billing.html#webpage"
+      },
+      "author": {
+        "@id": "https://soma.restin.top/#organization"
+      },
+      "publisher": {
+        "@id": "https://soma.restin.top/#organization"
+      },
+      "dateModified": "2026-12-27T17:59:05.701Z"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://soma.restin.top/docs-billing.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首页",
+          "item": "https://soma.restin.top/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "使用指南",
+          "item": "https://soma.restin.top/docs.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "点数与计费",
+          "item": "https://soma.restin.top/docs-billing.html"
+        }
+      ]
+    }
+  ]
+}</script>
+</head>
+<body class="docs-page editorial-aipoch aipoch-site">
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="index.html" aria-label="Soma 首页">
+        <img src="assets/logo-mark.svg" alt="" width="30" height="30" />
+        <span>Soma</span>
+      </a>
+      <nav class="nav" aria-label="主导航"><a class="nav-link" href="index.html">产品</a><a class="nav-link" href="research-cases.html">案例</a><a class="nav-link" href="skills.html">技能库</a><a class="nav-link" href="databases.html">科研数据</a><a class="nav-link is-active" href="docs.html" aria-current="page">指南</a></nav>
+      <div class="topbar-actions">
+        <a class="btn btn-ink btn-sm nav-download" href="https://soma.restin.top/app/stable/releases/4.6.20/90ae3c29592c6c65/Soma-4.6.20-win-x64-setup.exe?src=website" data-soma-installer-link="win-x64">下载 Soma</a>
+        <button class="icon-btn menu-btn" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="打开菜单"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" data-menu-panel aria-label="移动端导航">
+      <a href="index.html">产品</a><a href="research-cases.html">案例</a><a href="skills.html">技能库</a><a href="databases.html">科研数据</a><a href="docs.html" class="is-active">指南</a>
+    </nav>
+  </header>
+  <main id="main">
+<section class="docs-hero"><div class="wrap"><span class="kicker">Soma 使用指南</span><h1>先看清点数<br>再决定跑多远。</h1><p>Soma 应用可免费下载，技能市场和数据连接不单独收费；托管模型调用会按实际用量消耗点数。点数余额、来源和每次消耗都可以在产品内核对。</p></div></section>
+<div class="wrap docs-layout"><aside class="docs-nav" aria-label="指南目录"><span>指南目录</span><a href="docs.html">指南总览</a><a href="docs-install.html">安装与首次启动</a><a href="docs-research.html">新建第一个研究</a><a href="docs-resources.html">技能与数据</a><a href="docs-agents.html">科研引擎与科研环境</a><a href="docs-models.html">模型与点数</a><a href="docs-billing.html" class="is-active" aria-current="page">点数与计费</a><a href="docs-results.html">看懂结果</a><a href="docs-troubleshooting.html">遇到问题</a></aside><article class="docs-article">
+<h2>哪些功能免费</h2><div class="doc-table"><div><b>下载与目录</b><span>Soma 应用可免费下载；浏览、选择和更新技能市场与数据连接不单独收费。第三方来源的账号与配额要求仍需自行满足。</span></div><div><b>账户与邀请</b><span>生成邀请码、查看邀请记录和兑换邀请奖励不额外收费。</span></div><div><b>托管模型调用</b><span>按实际输入、输出和模型价格消耗点数。试用或活动点数会在账号页显示。</span></div></div>
+<h2>点数获取</h2><p>账户中的点数可能来自购买、试用、邀请奖励或运营活动。可用点数、到账数量和状态以桌面端账户页当前展示为准。</p>
+<h2>点数从哪里来</h2><p>当前可能出现的来源包括新用户试用、邀请奖励、运营活动和后台人工调整。所有入账和扣减都写入同一套不可变点数流水；活动奖励不会创建另一套独立余额。</p>
+<h2>一次调用怎样结算</h2><ol class="doc-steps"><li><b>先预授权。</b><span>请求开始前，按任务上限预留可用点数，避免执行中途超出余额。</span></li><li><b>再按实际用量结算。</b><span>调用结束后根据输入和输出用量计算实际消耗，释放多余预留。</span></li><li><b>写入记录。</b><span>余额变化、模型、归属和调用标识进入点数与用量记录，方便之后核对。</span></li><li><b>余额不足时停止。</b><span>不会用旧余额继续发起新请求，也不会静默把失败任务标成完成。</span></li></ol>
+<h2>在哪里核对</h2><p>账号页会显示可用点数、点数流水和相关活动记录。研究会话里会显示本次任务使用的模型与归属信息。发现余额与预期不一致时，先记录时间、任务和调用标识，再联系支持；不要反复重试消耗更多点数。</p>
+<div class="callout"><b>充值在桌面端账户页发起</b><p>积分包、点数和可用状态以账户页当前展示为准。支付由桌面端向微信支付发起，官网不收集支付密码、短信验证码或银行卡信息。付款前请核对订单信息，退款按<a href="refund.html">退款与取消政策</a>处理。</p></div>
+<h2>活动与邀请的边界</h2><p>邀请奖励和任务活动可能有时间窗、次数、预算和审核要求。奖励通过后进入点数账户；如果发现重复提交、证据不符或风险聚集，运营可以驳回或撤销奖励。撤销会留下记录，不会悄悄修改历史。</p>
+<h2>发票</h2><p>已支付订单可在支付后 90 天内联系客服申请电子发票，支持个人或单位抬头。申请时请提供订单号、抬头和接收邮箱；开票主体为西安市高新区格物致知广告部（个体工商户），处理结果会通过邮件或客服回复告知。需要增值税专用发票或指定品目时，请在下单前联系客服确认能否开具。</p><h2>需要联系支持时</h2><p>准备好账号手机号后四位、发生时间、研究名称、调用标识和预期余额。不要在公开渠道发送完整手机号、登录令牌、截图中的个人信息或第三方密钥。</p></article></div></main>
+  <footer class="footer aipoch-footer">
+  <div class="af-wrap">
+    <div class="af-main">
+      <div class="af-brand-column">
+        <a class="af-brand" href="index.html" aria-label="Soma 首页">
+          <img src="assets/logo-mark.svg" alt="" width="34" height="34" />
+          <span>Soma</span>
+        </a>
+        <p class="af-brand-copy">面向生命医学研究的本地 AI 科研工作台。研究问题、技能、数据与结果记录放在同一条可复核路径里。</p>
+        <a class="af-contact" href="mailto:1036395054@qq.com">支持与反馈 · 1036395054@qq.com</a>
+      </div>
+      <nav class="af-column" aria-label="产品">
+        <span class="af-column-label">产品</span>
+        <a href="index.html">Soma 工作台</a>
+        <a href="skills.html">科研技能</a>
+        <a href="databases.html">科研数据</a>
+      </nav>
+      <nav class="af-column" aria-label="资源">
+        <span class="af-column-label">资源</span>
+        <a href="research-cases.html">研究案例</a>
+        <a href="docs.html">使用指南</a>
+        <a href="tutorials.html">教程</a>
+      </nav>
+      <nav class="af-column" aria-label="支持">
+        <span class="af-column-label">支持</span>
+        <a href="docs-install.html">安装说明</a>
+        <a href="docs-troubleshooting.html">故障处理</a>
+        <a href="integrity.html">版本与校验</a>
+        <a href="about.html">关于 Soma</a>
+      </nav>
+      <nav class="af-column" aria-label="协议">
+        <span class="af-column-label">协议</span>
+        <a href="terms.html">使用条款</a>
+        <a href="privacy.html">隐私说明</a>
+        <a href="refund.html">退款与取消</a>
+        <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">备案信息</a>
+      </nav>
+    </div>
+    <div class="af-bottom">
+      <span>© 2026 Soma · 陕ICP备2026008254号-1</span>
+      <span class="af-bottom-meta"><span>AI FOR LIFE SCIENCE RESEARCH</span><span>BUILT FOR TRACEABLE WORK</span></span>
+    </div>
+  </div>
+</footer>
+  <dialog class="compatibility-dialog" data-soma-compatibility-dialog aria-labelledby="compatibility-dialog-title">
+    <form method="dialog" class="compatibility-dialog-card">
+      <span class="kicker">系统要求</span>
+      <h2 id="compatibility-dialog-title">这台电脑无法运行当前安装包。</h2>
+      <p data-soma-compatibility-detail>当前安装包需要 Windows 10 build 19041 或更高版本、Windows 11 x64，或 Windows 11 ARM64 的 x64 模拟环境。</p>
+      <div class="compatibility-dialog-requirement"><b>支持范围</b><span>Windows 10 19041+ / Windows 11 x64 / Windows 11 ARM64 模拟运行</span></div>
+      <p class="compatibility-dialog-help">可在 Windows 的“设置 > 系统 > 关于”中核对 Windows 版本、系统类型和处理器架构。安装尚未开始，不会留下未完成的 Soma 文件。</p>
+      <button class="btn btn-ink" type="submit" data-soma-compatibility-close>知道了</button>
+    </form>
+  </dialog>
+  <script src="assets/site.js?v=20261212al" defer></script>
+  <script type="module" src="assets/windows-compatibility.js?v=20261212al"></script>
+</body>
+</html>

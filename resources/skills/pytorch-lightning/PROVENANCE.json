@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "pytorch-lightning",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/pytorch-lightning",
+  "license": "Apache-2.0",
+  "sourceLicenseDeclared": "Apache-2.0 license",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "native-windows-gpu",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "pytorch-lightning",
+    "descriptionSha256": "c0abc117005761ed23ebc0a33209585c8343c724e5332a64f870469a8231edfb",
+    "descriptionLength": 303
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "e65ebf8e802c2e5e7c27bed23c0060ee7ec639f4e19ba2bbd440d402052a99ac",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "e65ebf8e802c2e5e7c27bed23c0060ee7ec639f4e19ba2bbd440d402052a99ac",
+        "bytes": 10936
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false
+}

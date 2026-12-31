@@ -1,0 +1,11 @@
+{
+  "skillId": "virtual-screening-scaffold-replace",
+  "catalogNumber": "SOMA-SK-0654",
+  "sourceId": "virtual-screening-scaffold-replace",
+  "sourcePackage": "22 AI药物发现",
+  "group": "AI 药物发现",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "22 AI药物发现",
+  "sourceHash": "af08a5d30ce75f860b38bd256669046a5b7ca32d63192ef8e36e5814ec0af09c"
+}

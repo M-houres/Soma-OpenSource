@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-atacseq",
+  "catalogNumber": "SOMA-SK-0326",
+  "sourceId": "nfcore-atacseq",
+  "sourcePackage": "03 表观基因组学",
+  "group": "表观基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "03 表观基因组学",
+  "sourceHash": "9158fa00119a321774a37dd26414561e09afdf2c23548eab7f75f719400c1f4b"
+}

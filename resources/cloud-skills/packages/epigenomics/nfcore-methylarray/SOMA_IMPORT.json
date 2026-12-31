@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-methylarray",
+  "catalogNumber": "SOMA-SK-0306",
+  "sourceId": "nfcore-methylarray",
+  "sourcePackage": "03 表观基因组学",
+  "group": "表观基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "03 表观基因组学",
+  "sourceHash": "c2fd95afa69f23657b22d6bd5e2f33e79b6da2a86b874b1e3c75b00d047809f5"
+}

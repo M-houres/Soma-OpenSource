@@ -1,0 +1,12 @@
+{
+  "skillId": "clinical-prediction-validation",
+  "catalogNumber": "SOMA-SK-0947",
+  "sourceId": "clinical-prediction-validation",
+  "legacyId": "codar-precision-medicine-skill-a91e53fcf5a4",
+  "sourcePackage": "18 精准医学",
+  "group": "精准医学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "18 精准医学",
+  "sourceHash": "364baec114940195061a7dbc5e07430f98d8f284c777e8a8d43e4cfd0c4bd363"
+}

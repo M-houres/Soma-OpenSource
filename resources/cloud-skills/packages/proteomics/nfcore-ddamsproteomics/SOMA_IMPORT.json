@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-ddamsproteomics",
+  "catalogNumber": "SOMA-SK-0559",
+  "sourceId": "nfcore-ddamsproteomics",
+  "sourcePackage": "07 蛋白质组学",
+  "group": "蛋白质组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "07 蛋白质组学",
+  "sourceHash": "19e7f231b9a3c7568395797757951e8a2225b09936be0306782e4be3db1fa658"
+}

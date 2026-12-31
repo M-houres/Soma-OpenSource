@@ -1,0 +1,12 @@
+{
+  "skillId": "metabolomics-ion-mobility",
+  "catalogNumber": "SOMA-SK-0579",
+  "sourceId": "metabolomics-ion-mobility",
+  "legacyId": "codar-metabolomics-skill-d16269920d3b",
+  "sourcePackage": "08 代谢组学",
+  "group": "代谢组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "08 代谢组学",
+  "sourceHash": "0f7bd012084c757b0d9b59aca38d3e0c4b448f8ee30fb8b215ad81ce3c5ce250"
+}

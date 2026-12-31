@@ -1,0 +1,11 @@
+{
+  "skillId": "01-genome-loh-analysis",
+  "catalogNumber": "SOMA-SK-0194",
+  "sourceId": "01-genome-loh-analysis",
+  "sourcePackage": "01 基因组学",
+  "group": "基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "01 基因组学",
+  "sourceHash": "c03b6fff983b385df6ab9fc48b400ad6a28b3fbce09cb4f1e032b23ad24ac6e2"
+}

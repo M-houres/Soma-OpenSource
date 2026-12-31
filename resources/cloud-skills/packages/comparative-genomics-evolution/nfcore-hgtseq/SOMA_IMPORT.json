@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-hgtseq",
+  "catalogNumber": "SOMA-SK-0279",
+  "sourceId": "nfcore-hgtseq",
+  "sourcePackage": "09 宏基因组与微生物组",
+  "group": "比较基因组与进化",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "09 宏基因组与微生物组",
+  "sourceHash": "6aecdc9dfbdfd6a8fae344fd8c5dd2c366ea0c14e1d3ecf17619cb882f340f63"
+}

@@ -1,0 +1,12 @@
+{
+  "skillId": "drug-antimicrobial-peptide",
+  "catalogNumber": "SOMA-SK-0668",
+  "sourceId": "drug-antimicrobial-peptide",
+  "legacyId": "codar-ai-drug-discovery-skill-234f2aa1b6af",
+  "sourcePackage": "22 AI药物发现",
+  "group": "AI 药物发现",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "22 AI药物发现",
+  "sourceHash": "c24f086aad5f4e046a8f75bb25aec5428aae913b5ae41d9ad9431820f6b5fb40"
+}

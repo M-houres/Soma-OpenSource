@@ -1,0 +1,12 @@
+{
+  "skillId": "drug-pharmacokinetic-analysis",
+  "catalogNumber": "SOMA-SK-0850",
+  "sourceId": "drug-pharmacokinetic-analysis",
+  "legacyId": "codar-ai-drug-discovery-skill-1d7a2fed2d2f",
+  "sourcePackage": "22 AI药物发现",
+  "group": "药物基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "22 AI药物发现",
+  "sourceHash": "a931bdf8e7d6bf63ad0ad73c831248c33ea2c739deafe6b172bb55bf1c2aaace"
+}

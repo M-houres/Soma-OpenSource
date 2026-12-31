@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "slug": "ohdsi-data-quality",
+  "provenanceKind": "soma-original",
+  "upstreamRepo": "M-houres/Soma",
+  "upstreamRepoUrl": "https://github.com/M-houres/Soma",
+  "upstreamCommit": "36c92688066f695cc4b17a0e4b3934c25674fd14",
+  "sourcePath": "resources/skills/ohdsi-data-quality",
+  "license": "Apache-2.0",
+  "sourceLicenseDeclared": "Apache-2.0",
+  "rootRepositoryLicense": "Apache-2.0",
+  "licenseFallback": false,
+  "licenseFiles": [
+    "LICENSE"
+  ],
+  "importedAt": "2026-11-14T00:00:00+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "ohdsi-data-quality",
+    "descriptionSha256": "56068631f4f2df13fc2e4e41e59ab4fea11a2805bbdbc583b59b3e0db8eaab61",
+    "descriptionLength": 85
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "33ce27e9a672887f205eac26fb81c64bc4453c05217de11e1c3b5bf8ff8b7d68",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "33ce27e9a672887f205eac26fb81c64bc4453c05217de11e1c3b5bf8ff8b7d68",
+        "bytes": 2698
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false,
+  "references": [
+    {
+      "name": "OHDSI DataQualityDashboard",
+      "url": "https://github.com/OHDSI/DataQualityDashboard",
+      "license": "Apache-2.0"
+    }
+  ],
+  "verification": {
+    "asOf": "2026-11-14",
+    "level": "syntax-ok",
+    "evidenceKind": "soma-original",
+    "workflowPassed": false,
+    "note": "Soma-authored first-batch Skill. Structure and frontmatter validated; end-to-end workflow not yet executed."
+  }
+}

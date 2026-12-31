@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "slug": "table-1-generator",
+  "upstreamRepo": "aipoch/skills",
+  "upstreamRepoUrl": "https://github.com/aipoch/skills",
+  "upstreamCommit": "686e09dfdb45d9fa1a08664f06bb93769b3c9d91",
+  "sourcePath": "medical-research-skills-686e09dfdb45d9fa1a08664f06bb93769b3c9d91/scientific-skills/Data Analysis/table-1-generator",
+  "license": "MIT",
+  "sourceLicenseDeclared": "MIT",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T00:00:00Z",
+  "runtimeClass": "native-windows-service",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "table-1-generator",
+    "descriptionSha256": "bfe2dc431a063fc69ee53c2cdc61b439cd214d5bf5e9ff3a04e8c9b286df53dc",
+    "descriptionLength": 95
+  },
+  "dependencies": {
+    "files": [],
+    "requirements": [],
+    "pythonImports": [
+      "numpy",
+      "pandas",
+      "scipy"
+    ]
+  },
+  "sourceArchive": {
+    "url": "https://codeload.github.com/aipoch/skills/zip/686e09dfdb45d9fa1a08664f06bb93769b3c9d91",
+    "sha256": "847db735adb10b05a16fdfd9490dbd2e0216621ba8616b1ce6569095707c21f5",
+    "bytes": 296229686,
+    "repositoryLicenseFile": {
+      "path": "LICENSE",
+      "sha256": "92cd32f3b4857f97a3ad6bf276c42dea2e93fd2bb714b08d75a558c9f215f596",
+      "bytes": 1063
+    }
+  },
+  "g9": {
+    "focusGroup": "临床数据",
+    "curation": "high-value medical/life-science workflow; writing, presentation, job-search, fake-data and generic-assistant skills excluded",
+    "fileCounts": {
+      "python": 1,
+      "r": 0,
+      "shell": 0
+    },
+    "totalBytes": 15120
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "431cc0147fa6d744f53c69667206ecfb47c9e03f002372b136990199feb28cec",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "431cc0147fa6d744f53c69667206ecfb47c9e03f002372b136990199feb28cec",
+        "bytes": 8624
+      }
+    ]
+  },
+  "verification": {
+    "recordedAt": "2026-10-22T00:00:00Z",
+    "workflowPassed": false,
+    "executionStatus": "syntax-ok",
+    "python": {
+      "fileCount": 1,
+      "runtimeAvailable": true,
+      "smokeStatus": "syntax-ok",
+      "reportedSmokeStatus": "syntax-ok",
+      "helpStatus": "help-ok",
+      "evidenceKind": "cli-help-only"
+    },
+    "r": {
+      "fileCount": 0,
+      "runtimeAvailable": false,
+      "executed": false,
+      "note": null
+    },
+    "shell": {
+      "fileCount": 0,
+      "executed": false
+    },
+    "note": "A successful help or syntax check is not a passed scientific workflow."
+  },
+  "somaAudit": {
+    "upstreamEvalReportDisposition": "moved-to-audit-evidence",
+    "reason": "Upstream report claimed Production Ready/deployable=true while PROVENANCE.workflowPassed=false",
+    "movedTo": "resources/skill-audit-evidence/upstream-eval-reports/table-1-generator/eval_report_table-1-generator_result.json",
+    "movedAt": "2026-10-22"
+  }
+}

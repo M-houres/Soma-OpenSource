@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "slug": "pico-endpoint-definition",
+  "provenanceKind": "soma-original",
+  "upstreamRepo": "M-houres/Soma",
+  "upstreamRepoUrl": "https://github.com/M-houres/Soma",
+  "upstreamCommit": "36c92688066f695cc4b17a0e4b3934c25674fd14",
+  "sourcePath": "resources/skills/pico-endpoint-definition",
+  "license": "Apache-2.0",
+  "sourceLicenseDeclared": "Apache-2.0",
+  "rootRepositoryLicense": "Apache-2.0",
+  "licenseFallback": false,
+  "licenseFiles": [
+    "LICENSE"
+  ],
+  "importedAt": "2026-11-14T00:00:00+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "pico-endpoint-definition",
+    "descriptionSha256": "b6827cc2a3f1d1da96f037b06dd4bf1f87d3aee0be8b50ece6f8c944e48d828d",
+    "descriptionLength": 43
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "68d557842146370ff2878cb742d0be94ce555d8f0ad4375020cfc759d9d71b03",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "68d557842146370ff2878cb742d0be94ce555d8f0ad4375020cfc759d9d71b03",
+        "bytes": 2516
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false,
+  "references": [
+    {
+      "name": "SPIRIT",
+      "url": "https://www.spirit-statement.org/",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "name": "COMET",
+      "url": "https://www.comet-initiative.org/",
+      "license": "CC-BY-4.0"
+    }
+  ],
+  "verification": {
+    "asOf": "2026-11-14",
+    "level": "syntax-ok",
+    "evidenceKind": "soma-original",
+    "workflowPassed": false,
+    "note": "Soma-authored first-batch Skill. Structure and frontmatter validated; end-to-end workflow not yet executed."
+  }
+}

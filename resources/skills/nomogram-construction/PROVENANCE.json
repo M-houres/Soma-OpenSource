@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "slug": "nomogram-construction",
+  "upstreamRepo": "aipoch/skills",
+  "upstreamRepoUrl": "https://github.com/aipoch/skills",
+  "upstreamCommit": "686e09dfdb45d9fa1a08664f06bb93769b3c9d91",
+  "sourcePath": "medical-research-skills-686e09dfdb45d9fa1a08664f06bb93769b3c9d91/awesome-med-research-skills/Data Analysis/nomogram-construction",
+  "license": "MIT",
+  "sourceLicenseDeclared": "MIT",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T00:00:00Z",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "nomogram-construction",
+    "descriptionSha256": "c972d633fbeb85c515d170829a990025cb199559fc8f7432ed9457c100ab51c5",
+    "descriptionLength": 325
+  },
+  "dependencies": {
+    "files": [],
+    "requirements": [],
+    "pythonImports": []
+  },
+  "sourceArchive": {
+    "url": "https://codeload.github.com/aipoch/skills/zip/686e09dfdb45d9fa1a08664f06bb93769b3c9d91",
+    "sha256": "847db735adb10b05a16fdfd9490dbd2e0216621ba8616b1ce6569095707c21f5",
+    "bytes": 296229686,
+    "repositoryLicenseFile": {
+      "path": "LICENSE",
+      "sha256": "92cd32f3b4857f97a3ad6bf276c42dea2e93fd2bb714b08d75a558c9f215f596",
+      "bytes": 1063
+    }
+  },
+  "g9": {
+    "focusGroup": "预后建模",
+    "curation": "high-value medical/life-science workflow; writing, presentation, job-search, fake-data and generic-assistant skills excluded",
+    "fileCounts": {
+      "python": 0,
+      "r": 9,
+      "shell": 1
+    },
+    "totalBytes": 123599
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "fea36347bce626cd2fe8564ff5f8830534c395c8a69ebe64d419a81ac24bb89a",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "fea36347bce626cd2fe8564ff5f8830534c395c8a69ebe64d419a81ac24bb89a",
+        "bytes": 11543
+      }
+    ]
+  },
+  "verification": {
+    "recordedAt": "2026-10-22T00:00:00Z",
+    "workflowPassed": false,
+    "executionStatus": "r-runtime-unavailable",
+    "python": {
+      "fileCount": 0,
+      "runtimeAvailable": true,
+      "smokeStatus": "reference-only",
+      "reportedSmokeStatus": "reference-only",
+      "helpStatus": "not-applicable",
+      "evidenceKind": "reference-only"
+    },
+    "r": {
+      "fileCount": 9,
+      "runtimeAvailable": false,
+      "executed": false,
+      "note": "Rscript is unavailable in the audit environment; no R workflow was executed."
+    },
+    "shell": {
+      "fileCount": 1,
+      "executed": false
+    },
+    "note": "A successful help or syntax check is not a passed scientific workflow."
+  },
+  "somaAudit": {
+    "upstreamEvalReportDisposition": "moved-to-audit-evidence",
+    "reason": "Upstream report claimed Production Ready/deployable=true while PROVENANCE.workflowPassed=false",
+    "movedTo": "resources/skill-audit-evidence/upstream-eval-reports/nomogram-construction/eval_report_nomogram-construction_result.json",
+    "movedAt": "2026-10-22"
+  }
+}

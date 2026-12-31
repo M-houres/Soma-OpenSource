@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "slug": "bio-spatial-transcriptomics-spatial-deconvolution",
+  "upstreamRepo": "GPTomics/bioSkills",
+  "upstreamRepoUrl": "https://github.com/GPTomics/bioSkills",
+  "upstreamCommit": "d91ed3d563019e649dc854c56ccd62551359488a",
+  "sourcePath": "bioSkills-d91ed3d563019e649dc854c56ccd62551359488a/spatial-transcriptomics/spatial-deconvolution",
+  "license": "MIT",
+  "sourceLicenseDeclared": "",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": true,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T00:00:00.000Z",
+  "runtimeClass": "native-windows-gpu",
+  "windowsNativeAvailable": "conditional",
+  "sourceMetadata": {
+    "name": "bio-spatial-transcriptomics-spatial-deconvolution",
+    "descriptionSha256": "8e72b451e11f83cd8a66376fc7f413629b1f539a1d94e69cf5a25260301a5e9d",
+    "descriptionLength": 914
+  },
+  "dependencies": {
+    "files": [],
+    "requirements": [],
+    "pythonImports": [
+      "anndata",
+      "cell2location",
+      "numpy",
+      "pandas",
+      "scanpy"
+    ]
+  },
+  "sourceArchive": {
+    "url": "https://codeload.github.com/GPTomics/bioSkills/zip/d91ed3d563019e649dc854c56ccd62551359488a",
+    "sha256": "e5bd378770f3738c12260a286a3474bd97c41e4dfab0790eee21631e7818016f",
+    "bytes": 7944515,
+    "repositoryLicenseFile": {
+      "path": "LICENSE",
+      "sha256": "b6438355ac356d6b2dad8a3a0fafa76d5b8d371ee5fb457d97811132899b986f",
+      "bytes": 1065
+    }
+  },
+  "g9": {
+    "focusGroup": "单细胞与空间组学",
+    "curation": "high-value medical/life-science workflow; writing, presentation, job-search, fake-data and generic-assistant skills excluded",
+    "fileCounts": {
+      "python": 1,
+      "r": 0,
+      "shell": 0
+    },
+    "totalBytes": 29138
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "8dcd59d64bad05297190b570cf85d94bef025c7c9d18c5c3bf5f8b341fae89bd",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "8dcd59d64bad05297190b570cf85d94bef025c7c9d18c5c3bf5f8b341fae89bd",
+        "bytes": 20847
+      }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+domain_id,domain_name,start,end,median_plddt,experimental_coverage_fraction,experimental_structure_count,coverage_pass,confidence_pass,multi_structure_pass,grade,grade_label,variant_count,experimentally_observed_variant_count
+signal-peptide,信号肽,1,24,47.13,0,0,false,false,false,D,结构证据不足,0,0
+extracellular,胞外域,25,645,94,0.8229,1,true,true,false,B,单结构 + 实验覆盖 + 高预测置信,5,5
+transmembrane,跨膜螺旋,646,668,72.06,0,0,false,true,false,C,部分结构证据,0,0
+juxtamembrane,近膜/激活区,688,704,38.94,1,2,true,false,true,C,部分结构证据,0,0
+kinase,蛋白激酶域,712,979,89.03,1,2,true,true,true,A,多结构 + 实验覆盖 + 高预测置信,28,28
+disordered-ctd,C 端无序区,1097,1137,33.19,0,0,false,false,false,D,结构证据不足,0,0

@@ -1,0 +1,11 @@
+{
+  "skillId": "02-population-genetics-qtl-target-prioritization",
+  "catalogNumber": "SOMA-SK-0249",
+  "sourceId": "02-population-genetics-qtl-target-prioritization",
+  "sourcePackage": "02 群体遗传学",
+  "group": "群体遗传学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "02 群体遗传学",
+  "sourceHash": "fafef005d1b006ed7039823ce2b733b5b8fdc25db7b89a48692b2a5d7019506a"
+}

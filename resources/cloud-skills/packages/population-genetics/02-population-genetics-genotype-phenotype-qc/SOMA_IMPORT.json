@@ -1,0 +1,11 @@
+{
+  "skillId": "02-population-genetics-genotype-phenotype-qc",
+  "catalogNumber": "SOMA-SK-0217",
+  "sourceId": "02-population-genetics-genotype-phenotype-qc",
+  "sourcePackage": "02 群体遗传学",
+  "group": "群体遗传学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "02 群体遗传学",
+  "sourceHash": "2c2f4bf77115304585e6242ba4eb4fe52bae51b836c40dcc9eeda25b44352d03"
+}

@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "slug": "faers-disproportionality",
+  "provenanceKind": "soma-original",
+  "upstreamRepo": "M-houres/Soma",
+  "upstreamRepoUrl": "https://github.com/M-houres/Soma",
+  "upstreamCommit": "36c92688066f695cc4b17a0e4b3934c25674fd14",
+  "sourcePath": "resources/skills/faers-disproportionality",
+  "license": "Apache-2.0",
+  "sourceLicenseDeclared": "Apache-2.0",
+  "rootRepositoryLicense": "Apache-2.0",
+  "licenseFallback": false,
+  "licenseFiles": [
+    "LICENSE"
+  ],
+  "importedAt": "2026-11-14T00:00:00+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "faers-disproportionality",
+    "descriptionSha256": "9680ff282fc167daf10193be2a8cf1cc47682d5e02e6d81995e44d1dda1fd030",
+    "descriptionLength": 61
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "9bb9dbad46c351f597740664742fb5939b12b318de33da82c210565f5a6a0f63",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "9bb9dbad46c351f597740664742fb5939b12b318de33da82c210565f5a6a0f63",
+        "bytes": 2697
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false,
+  "references": [
+    {
+      "name": "openFDA FAERS",
+      "url": "https://open.fda.gov/apis/drug/event/",
+      "license": "public-domain"
+    },
+    {
+      "name": "MedDRA",
+      "url": "https://www.meddra.org/",
+      "license": "commercial"
+    }
+  ],
+  "verification": {
+    "asOf": "2026-11-14",
+    "level": "syntax-ok",
+    "evidenceKind": "soma-original",
+    "workflowPassed": false,
+    "note": "Soma-authored first-batch Skill. Structure and frontmatter validated; end-to-end workflow not yet executed."
+  }
+}

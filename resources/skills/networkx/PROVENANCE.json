@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "networkx",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/networkx",
+  "license": "BSD-3-Clause",
+  "sourceLicenseDeclared": "3-clause BSD license",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "networkx",
+    "descriptionSha256": "091a97a0ae2a5bbe9789e184203a0f851192cd5f90f788097d3a6510afa41c9d",
+    "descriptionLength": 450
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "1ae36d030728a9738007ae25242d76c70921b504f1f7d1e1b41975fe3e13a910",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "1ae36d030728a9738007ae25242d76c70921b504f1f7d1e1b41975fe3e13a910",
+        "bytes": 17927
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false
+}

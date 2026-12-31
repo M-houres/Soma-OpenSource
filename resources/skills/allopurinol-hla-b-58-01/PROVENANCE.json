@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "slug": "allopurinol-hla-b-58-01",
+  "provenanceKind": "soma-original",
+  "upstreamRepo": "M-houres/Soma",
+  "upstreamRepoUrl": "https://github.com/M-houres/Soma",
+  "upstreamCommit": "36c92688066f695cc4b17a0e4b3934c25674fd14",
+  "sourcePath": "resources/skills/allopurinol-hla-b-58-01",
+  "license": "Apache-2.0",
+  "sourceLicenseDeclared": "Apache-2.0",
+  "rootRepositoryLicense": "Apache-2.0",
+  "licenseFallback": false,
+  "licenseFiles": [
+    "LICENSE"
+  ],
+  "importedAt": "2026-11-14T00:00:00+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "allopurinol-hla-b-58-01",
+    "descriptionSha256": "c18ca2f13dfe1ad7d524a2bec99154d94c89554019b60eb77e2720ec4377aefe",
+    "descriptionLength": 47
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "0a91fb95ee483efb53614a73b4a0bf0a79860c6f658737e214107574f80326ea",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "0a91fb95ee483efb53614a73b4a0bf0a79860c6f658737e214107574f80326ea",
+        "bytes": 2496
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false,
+  "references": [
+    {
+      "name": "CPIC allopurinol",
+      "url": "https://cpicpgx.org/guidelines/",
+      "license": "CC-BY-4.0"
+    }
+  ],
+  "verification": {
+    "asOf": "2026-11-14",
+    "level": "syntax-ok",
+    "evidenceKind": "soma-original",
+    "workflowPassed": false,
+    "note": "Soma-authored first-batch Skill. Structure and frontmatter validated; end-to-end workflow not yet executed."
+  }
+}

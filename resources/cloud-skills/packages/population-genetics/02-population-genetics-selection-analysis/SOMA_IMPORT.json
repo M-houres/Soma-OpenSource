@@ -1,0 +1,11 @@
+{
+  "skillId": "02-population-genetics-selection-analysis",
+  "catalogNumber": "SOMA-SK-0244",
+  "sourceId": "02-population-genetics-selection-analysis",
+  "sourcePackage": "02 群体遗传学",
+  "group": "群体遗传学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "02 群体遗传学",
+  "sourceHash": "3d3d16752a63bc3a19b59ca949042bc2866560558c60d2e888583f86c4f33f93"
+}

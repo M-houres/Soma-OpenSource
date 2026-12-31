@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "slug": "bio-metabolomics-metabolite-annotation",
+  "upstreamRepo": "GPTomics/bioSkills",
+  "upstreamRepoUrl": "https://github.com/GPTomics/bioSkills",
+  "upstreamCommit": "d91ed3d563019e649dc854c56ccd62551359488a",
+  "sourcePath": "bioSkills-d91ed3d563019e649dc854c56ccd62551359488a/metabolomics/metabolite-annotation",
+  "license": "MIT",
+  "sourceLicenseDeclared": "",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": true,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T00:00:00.000Z",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "bio-metabolomics-metabolite-annotation",
+    "descriptionSha256": "dd401b831ba37577928ff7220b294f53ca0c237c05fd20c50dc4401b4addb148",
+    "descriptionLength": 714
+  },
+  "dependencies": {
+    "files": [],
+    "requirements": [],
+    "pythonImports": [
+      "matchms",
+      "numpy"
+    ]
+  },
+  "sourceArchive": {
+    "url": "https://codeload.github.com/GPTomics/bioSkills/zip/d91ed3d563019e649dc854c56ccd62551359488a",
+    "sha256": "e5bd378770f3738c12260a286a3474bd97c41e4dfab0790eee21631e7818016f",
+    "bytes": 7944515,
+    "repositoryLicenseFile": {
+      "path": "LICENSE",
+      "sha256": "b6438355ac356d6b2dad8a3a0fafa76d5b8d371ee5fb457d97811132899b986f",
+      "bytes": 1065
+    }
+  },
+  "g9": {
+    "focusGroup": "蛋白与代谢组",
+    "curation": "high-value medical/life-science workflow; writing, presentation, job-search, fake-data and generic-assistant skills excluded",
+    "fileCounts": {
+      "python": 1,
+      "r": 0,
+      "shell": 0
+    },
+    "totalBytes": 24926
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "7045526bc8468456647f5f1960c895aaec2bd288385b088a37b056cd42e81331",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "7045526bc8468456647f5f1960c895aaec2bd288385b088a37b056cd42e81331",
+        "bytes": 18072
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "skillId": "single-cell-public-data",
+  "catalogNumber": "SOMA-SK-0438",
+  "sourceId": "single-cell-public-data",
+  "legacyId": "codar-single-cell-virtual-cell-skill-a2220a8d9b3b",
+  "sourcePackage": "05 单细胞与虚拟细胞",
+  "group": "单细胞与虚拟细胞",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "05 单细胞与虚拟细胞",
+  "sourceHash": "cf7447b9ef4f098e88743820c5e071b4b292084b52c874e4bd854ac190aaf48c"
+}

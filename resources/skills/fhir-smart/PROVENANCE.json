@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "slug": "fhir-smart",
+  "provenanceKind": "soma-original",
+  "upstreamRepo": "M-houres/Soma",
+  "upstreamRepoUrl": "https://github.com/M-houres/Soma",
+  "upstreamCommit": "36c92688066f695cc4b17a0e4b3934c25674fd14",
+  "sourcePath": "resources/skills/fhir-smart",
+  "license": "Apache-2.0",
+  "sourceLicenseDeclared": "Apache-2.0",
+  "rootRepositoryLicense": "Apache-2.0",
+  "licenseFallback": false,
+  "licenseFiles": [
+    "LICENSE"
+  ],
+  "importedAt": "2026-11-14T00:00:00+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "fhir-smart",
+    "descriptionSha256": "58de3676f2496a8d64a24bb21d9cfea2bc066bb1ef7dbddacf33a49e93bb0c5d",
+    "descriptionLength": 57
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "b7fa5c95502bee5f600aae01a8bd49df1cc1c4f396d6a1330b5a14fa553e5263",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "b7fa5c95502bee5f600aae01a8bd49df1cc1c4f396d6a1330b5a14fa553e5263",
+        "bytes": 2879
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false,
+  "references": [
+    {
+      "name": "HAPI FHIR",
+      "url": "https://github.com/hapifhir/hapi-fhir",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "SMART App Launch",
+      "url": "https://hl7.org/fhir/smart-app-launch/",
+      "license": "CC0-1.0"
+    }
+  ],
+  "verification": {
+    "asOf": "2026-11-14",
+    "level": "syntax-ok",
+    "evidenceKind": "soma-original",
+    "workflowPassed": false,
+    "note": "Soma-authored first-batch Skill. Structure and frontmatter validated; end-to-end workflow not yet executed."
+  }
+}

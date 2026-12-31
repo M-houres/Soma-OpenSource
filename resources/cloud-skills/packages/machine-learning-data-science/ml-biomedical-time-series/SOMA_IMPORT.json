@@ -1,0 +1,12 @@
+{
+  "skillId": "ml-biomedical-time-series",
+  "catalogNumber": "SOMA-SK-0059",
+  "sourceId": "ml-biomedical-time-series",
+  "legacyId": "codar-biological-foundation-models-skill-968fc835494c",
+  "sourcePackage": "21 生物基础模型",
+  "group": "机器学习与数据科学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "21 生物基础模型",
+  "sourceHash": "9976bd2b84a4ee0b777c96292f0a5185b0edcd94de397f07e3dd88470579bbca"
+}

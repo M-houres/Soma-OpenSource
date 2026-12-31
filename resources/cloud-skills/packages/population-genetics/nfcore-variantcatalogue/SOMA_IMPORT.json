@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-variantcatalogue",
+  "catalogNumber": "SOMA-SK-0238",
+  "sourceId": "nfcore-variantcatalogue",
+  "sourcePackage": "02 群体遗传学",
+  "group": "群体遗传学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "02 群体遗传学",
+  "sourceHash": "70fdcdffdf0082f5595b8a76156b438b2011a2f6cb4b642e299fc791e1efb6fc"
+}

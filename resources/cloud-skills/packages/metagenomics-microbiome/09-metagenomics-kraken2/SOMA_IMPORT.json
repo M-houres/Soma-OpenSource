@@ -1,0 +1,11 @@
+{
+  "skillId": "09-metagenomics-kraken2",
+  "catalogNumber": "SOMA-SK-0709",
+  "sourceId": "09-metagenomics-kraken2",
+  "sourcePackage": "09 宏基因组与微生物组",
+  "group": "宏基因组与微生物组",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "09 宏基因组与微生物组",
+  "sourceHash": "d43e7effd623009602b0a7ec8a6422fd0d661d44026374b171eea7735ba35209"
+}

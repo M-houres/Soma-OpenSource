@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-pangenome",
+  "catalogNumber": "SOMA-SK-0282",
+  "sourceId": "nfcore-pangenome",
+  "sourcePackage": "01 基因组学",
+  "group": "比较基因组与进化",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "01 基因组学",
+  "sourceHash": "007c589bcf6110a15fb4325c79304dce04658bee4769ba254a853ca6abddee34"
+}

@@ -1,0 +1,12 @@
+{
+  "skillId": "drug-network-pharmacology",
+  "catalogNumber": "SOMA-SK-0526",
+  "sourceId": "drug-network-pharmacology",
+  "legacyId": "codar-network-systems-biology-skill-61b4f081a8ba",
+  "sourcePackage": "11 网络与系统生物学",
+  "group": "网络与系统生物学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "11 网络与系统生物学",
+  "sourceHash": "e274d0109efaa46e4069f217cb43603cc9fef058665fed4812e1b5d2c32037ef"
+}

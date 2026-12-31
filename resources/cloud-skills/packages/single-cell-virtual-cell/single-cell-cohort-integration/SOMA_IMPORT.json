@@ -1,0 +1,12 @@
+{
+  "skillId": "single-cell-cohort-integration",
+  "catalogNumber": "SOMA-SK-0439",
+  "sourceId": "single-cell-cohort-integration",
+  "legacyId": "codar-single-cell-virtual-cell-skill-63d78b9e9deb",
+  "sourcePackage": "05 单细胞与虚拟细胞",
+  "group": "单细胞与虚拟细胞",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "05 单细胞与虚拟细胞",
+  "sourceHash": "622c0756f39c08c8137ec3ac0d72408e725915a089de4cad43dadef69960014e"
+}

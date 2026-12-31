@@ -1,0 +1,11 @@
+[Unit]
+Description=Bound Soma PITR RPO by closing one WAL segment every fifteen minutes
+
+[Timer]
+OnCalendar=*-*-* *:01/15:00
+Persistent=false
+AccuracySec=30s
+Unit=soma-pitr-switch.service
+
+[Install]
+WantedBy=timers.target

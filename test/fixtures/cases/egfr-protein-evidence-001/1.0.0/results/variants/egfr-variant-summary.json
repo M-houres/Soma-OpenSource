@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "caseId": "egfr-protein-evidence-001",
+  "generatedAt": "2026-11-15T13:36:46.009Z",
+  "naturalVariantCount": 40,
+  "positionsWithVariants": 29,
+  "experimentallyObservedCount": 36,
+  "predictionOnlyCount": 4,
+  "domainCounts": {
+    "extracellular": 5,
+    "outside-curated-regions": 7,
+    "kinase": 28
+  },
+  "plddtBandCounts": {
+    "confident": 25,
+    "very-high": 5,
+    "low": 5,
+    "very-low": 5
+  },
+  "flagCounts": {
+    "dbsnpReference": 30,
+    "somaticMutationPhrase": 3,
+    "cancerSamplePhrase": 31,
+    "functionalEffectPhrase": 7
+  },
+  "topPositions": [
+    {
+      "position": 719,
+      "count": 4,
+      "plddt": 73.31
+    },
+    {
+      "position": 746,
+      "count": 4,
+      "plddt": 85.31
+    },
+    {
+      "position": 709,
+      "count": 3,
+      "plddt": 81.31
+    },
+    {
+      "position": 747,
+      "count": 3,
+      "plddt": 77.5
+    },
+    {
+      "position": 858,
+      "count": 2,
+      "plddt": 51.22
+    },
+    {
+      "position": 30,
+      "count": 1,
+      "plddt": 84.31
+    },
+    {
+      "position": 98,
+      "count": 1,
+      "plddt": 96.69
+    },
+    {
+      "position": 266,
+      "count": 1,
+      "plddt": 90.19
+    },
+    {
+      "position": 428,
+      "count": 1,
+      "plddt": 87.88
+    },
+    {
+      "position": 521,
+      "count": 1,
+      "plddt": 95.88
+    },
+    {
+      "position": 674,
+      "count": 1,
+      "plddt": 65.56
+    },
+    {
+      "position": 724,
+      "count": 1,
+      "plddt": 72.69
+    }
+  ],
+  "caveat": "Raw UniProt descriptions are retained for provenance. Their cancer, activity or drug wording is not reclassified here and is not evidence of pathogenicity, diagnosis, prognosis or treatment response."
+}

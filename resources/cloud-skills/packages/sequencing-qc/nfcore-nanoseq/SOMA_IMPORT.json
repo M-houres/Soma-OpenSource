@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-nanoseq",
+  "catalogNumber": "SOMA-SK-0149",
+  "sourceId": "nfcore-nanoseq",
+  "sourcePackage": "01 基因组学",
+  "group": "测序质控",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "01 基因组学",
+  "sourceHash": "481ccffc154b07e6dbb0eb0ccc4a2842c7a2c9302e9f6d34b68ac1722cf93b3c"
+}

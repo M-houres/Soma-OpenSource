@@ -1,0 +1,11 @@
+{
+  "skillId": "molecular-drug-discovery",
+  "catalogNumber": "SOMA-SK-0650",
+  "sourceId": "molecular-drug-discovery",
+  "sourcePackage": "22 AI药物发现",
+  "group": "AI 药物发现",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "22 AI药物发现",
+  "sourceHash": "76f544ab8e6e48ea37334b42bcf51e9858781da150159b5ef38ff07e9d2dcbaf"
+}

@@ -1,0 +1,11 @@
+{
+  "skillId": "meta-analysis-suite",
+  "catalogNumber": "SOMA-SK-1057",
+  "sourceId": "meta-analysis-suite",
+  "sourcePackage": "OpenScience",
+  "group": "文献与证据综合",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "OpenScience",
+  "sourceHash": "f70bb68de7f7bda524608dedc2aeb1d3cb6acfc7ee35e046701f4668307c18f3"
+}

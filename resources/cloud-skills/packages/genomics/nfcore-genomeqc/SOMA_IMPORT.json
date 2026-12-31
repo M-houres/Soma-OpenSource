@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-genomeqc",
+  "catalogNumber": "SOMA-SK-0166",
+  "sourceId": "nfcore-genomeqc",
+  "sourcePackage": "01 基因组学",
+  "group": "基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "01 基因组学",
+  "sourceHash": "9950ecd82e736292b524234232f4b95c010b616ba660a762cd1fc2d2f2f306dd"
+}

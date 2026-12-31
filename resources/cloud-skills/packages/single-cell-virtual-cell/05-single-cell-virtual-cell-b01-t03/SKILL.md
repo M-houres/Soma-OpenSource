@@ -1,0 +1,55 @@
+---
+name: "单细胞多组学预处理与整合"
+displayName: "单细胞多组学预处理与整合"
+description: "当用户需要处理 10x Multiome 等同细胞多模态数据，保持条形码配对，分别质控各模态后再建立联合表示时使用。"
+license: "Apache-2.0"
+tool_type: "reference"
+metadata:
+  version: "1.0.0"
+  last-reviewed: "2026-11-15"
+  skill-author: Soma
+  soma:
+    catalog-number: "SOMA-SK-0437"
+    group: "单细胞与虚拟细胞"
+    phase: "qc"
+    runtime: "reference"
+    os: ["windows", "macos", "linux"]
+    gpu: false
+    dependencies: []
+    inputs: ["not-declared"]
+    outputs: ["not-declared"]
+    rights-basis: "soma-owned-or-authorized"
+    upstream-license: "Apache-2.0"
+    upstream:
+      repo: "https://skills.cn-wlcb.ufileos.com/skill-system-storage/plugins/codar-single-cell-virtual-cell/0.3.2/package.tar.gz"
+      commit: "df33ba85d152cbbb327f66e545faed71708fc87cb1939afec068535a12eef1d1"
+      kind: soma-import
+    references: []
+  source:
+    package: "05 单细胞与虚拟细胞"
+    sourceId: "05-single-cell-virtual-cell-b01-t03"
+---
+
+# 单细胞多组学预处理与整合
+
+> Soma 云市场技能 · SOMA-SK-0437 · 单细胞与虚拟细胞
+
+## 先确认是否真是同细胞
+
+取得各模态原始数据、共享条形码、参考版本、供体、批次和缺失模态信息。配对实验与来自不同细胞的多组学不能采用同一整合假设。
+
+## 处理原则
+
+1. RNA、ATAC、ADT 或甲基化分别完成适合本模态的空背景、深度和质量检查。
+2. 核对条形码交集与样本前缀；保留“某模态失败但另一模态合格”的状态，不默默删除。
+3. 只有真实配对细胞才能直接建立 WNN 等联合邻域；非配对数据使用 MOFA 或锚定映射时要报告匹配不确定性。
+4. 查看每个细胞和细胞群的模态权重，防止高深度模态压制另一个模态。
+5. 联合聚类和标签必须回到各模态的原始信号验证。
+
+## 验收
+
+检查模态间细胞数、缺失模式、邻域稳定性、批次、供体和已知跨模态关系。整合前后都保留原始层和单模态结果。
+
+## 交付
+
+交付配对清单、各模态 QC、联合表示、模态权重、丢失细胞和适用下游；联合嵌入不是多组学机制证据。

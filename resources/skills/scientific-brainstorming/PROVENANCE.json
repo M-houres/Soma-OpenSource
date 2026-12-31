@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "scientific-brainstorming",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/scientific-brainstorming",
+  "license": "MIT",
+  "sourceLicenseDeclared": "MIT",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "scientific-brainstorming",
+    "descriptionSha256": "d06ea585cefe658b378406cfd4855ef1b9678e1c9077a86284fefa7059d15720",
+    "descriptionLength": 395
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "f0c54f502bad4abcf6531df860e3c43b2502aa68894224a927324a8a0ffb0d23",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "f0c54f502bad4abcf6531df860e3c43b2502aa68894224a927324a8a0ffb0d23",
+        "bytes": 15484
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false
+}

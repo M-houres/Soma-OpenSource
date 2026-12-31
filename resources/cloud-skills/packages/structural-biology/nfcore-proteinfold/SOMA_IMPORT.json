@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-proteinfold",
+  "catalogNumber": "SOMA-SK-0599",
+  "sourceId": "nfcore-proteinfold",
+  "sourcePackage": "12 结构生物学",
+  "group": "结构生物学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "12 结构生物学",
+  "sourceHash": "45c35cf6b6077931f3a959625245cba7695c8477227388e9cfdef8ef4894abce"
+}

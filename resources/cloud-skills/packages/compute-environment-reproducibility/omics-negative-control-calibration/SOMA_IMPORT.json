@@ -1,0 +1,11 @@
+{
+  "skillId": "omics-negative-control-calibration",
+  "catalogNumber": "SOMA-SK-0019",
+  "sourceId": "omics-negative-control-calibration",
+  "sourcePackage": "00 通用科研与数据服务",
+  "group": "计算环境与可复现",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "00 通用科研与数据服务",
+  "sourceHash": "5f1ec3dfa85f8ac9513d6a4c05bf4eaeabc55435ab0dcf355d0b3a74527e79a3"
+}

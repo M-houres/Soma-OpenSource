@@ -1,0 +1,11 @@
+{
+  "skillId": "public-omics-study-design-report",
+  "catalogNumber": "SOMA-SK-0011",
+  "sourceId": "public-omics-study-design-report",
+  "sourcePackage": "00 通用科研与数据服务",
+  "group": "计算环境与可复现",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "00 通用科研与数据服务",
+  "sourceHash": "824b0a55ffd8803caf3de28d8cfec6f41d54b683c0616467e9ceae17a1e61e65"
+}

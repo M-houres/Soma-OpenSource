@@ -1,0 +1,5 @@
+outcome,design,studies,effect,ci_low,ci_high,risk_of_bias,inconsistency,indirectness,imprecision,publication_bias,large_effect,dose_response,opposing_confounding,note
+All-cause mortality,RCT,5,0.82,0.70,0.96,none,none,none,serious,none,no,no,no,Imprecision from wide confidence interval
+Hospitalization,RCT,4,0.74,0.61,0.90,serious,serious,none,none,none,no,no,no,Open-label trial and heterogeneous sites
+Quality of life,observational,3,0.18,-0.04,0.40,none,none,serious,none,none,no,no,no,Surrogate outcome in a different population
+Virologic response,RCT,6,1.45,1.20,1.75,none,none,none,none,none,yes,no,no,Large and consistent effect

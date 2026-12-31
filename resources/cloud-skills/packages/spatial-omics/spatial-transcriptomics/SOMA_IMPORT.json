@@ -1,0 +1,11 @@
+{
+  "skillId": "spatial-transcriptomics",
+  "catalogNumber": "SOMA-SK-0474",
+  "sourceId": "spatial-transcriptomics",
+  "sourcePackage": "06 空间组学",
+  "group": "空间组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "06 空间组学",
+  "sourceHash": "e2e0cb5a3a3018d2b3e145eb2c5c73f52025336de64500c5b87ebaf9854b249a"
+}

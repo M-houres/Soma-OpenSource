@@ -1,0 +1,172 @@
+export const MODEL_HTTP_DESTINATION_NOT_ALLOWED = 'MODEL_HTTP_DESTINATION_NOT_ALLOWED'
+export const MODEL_HTTP_DESTINATION_NOT_ALLOWED_MESSAGE =
+  'Access to this HTTP model endpoint is no longer allowed. Remote model URLs must use HTTPS unless the saved destination is explicitly allowed in Notebook network settings. Save the model provider again or allow the saved destination.'
+
+export const APPLICATION_COMMAND_ERROR_CODES = [
+  MODEL_HTTP_DESTINATION_NOT_ALLOWED,
+  'invalid-command-arguments',
+  'invalid-command-result',
+  'command-unavailable',
+  'command-failed',
+  'settings-storage-unavailable',
+  'settings-invalid',
+  'settings-credential-unavailable',
+  'edit-conflict',
+  'bookmark-not-found',
+  'payload-capacity-busy',
+  'payload-caller-released',
+  'payload-expired',
+  'payload-write-unconfirmed',
+  'response-too-large',
+  'desktop-runtime-disconnected',
+  'desktop-runtime-not-submitted',
+  'skill_not_found',
+  'skill_not_available',
+  'skill_not_allowed',
+  'specialist_unavailable',
+  'session-details-conflict',
+  'session-unavailable',
+  'project-access-denied',
+  'session-size-limit',
+  'session-revision-conflict',
+  'SESSION_RUNTIME_WRITER_LOST',
+  'csl-file-too-large',
+  'csl-invalid-xml',
+  'csl-unsupported-doctype',
+  'csl-unsupported-style',
+  'csl-missing-metadata',
+  'csl-dependent-style',
+  'csl-undefined-macro',
+  'csl-missing-sections',
+  'soma-commerce-sms-not-configured',
+  'soma-commerce-sms-send-failed',
+  'soma-commerce-rate-limited',
+  'soma-commerce-invalid-code',
+  'soma-commerce-unavailable'
+] as const
+
+export const isSessionReadChannel = (channel: string): boolean =>
+  channel === 'sessions:load-one' || channel === 'sessions:load-history-page'
+
+export type ApplicationCommandErrorCode = (typeof APPLICATION_COMMAND_ERROR_CODES)[number]
+
+export type RuntimeCodec<Value> = Readonly<{
+  parse: (value: unknown) => Value
+}>
+
+export const validationCodec = <Value>(codec: RuntimeCodec<Value>): RuntimeCodec<Value> =>
+  Object.freeze({
+    parse: (value): Value => {
+      codec.parse(value)
+      return value as Value
+    }
+  })
+
+export type ApplicationCommandContract<Args extends readonly unknown[], Result> = Readonly<{
+  args: RuntimeCodec<Args>
+  result: RuntimeCodec<Result>
+}>
+
+// Domain modules compose runtime-validated command contracts with this helper so arg/result codecs
+// stay colocated with the shared domain types they parse.
+export const defineApplicationCommandContract = <Args extends readonly unknown[], Result>(
+  args: ApplicationCommandContract<Args, Result>['args'],
+  result: ApplicationCommandContract<Args, Result>['result']
+): ApplicationCommandContract<Args, Result> => Object.freeze({ args, result })
+
+export type ApplicationCommandErrorEnvelope = Readonly<{
+  code: ApplicationCommandErrorCode
+  message: string
+  parameters?: Readonly<{ macro: string }>
+}>
+
+export type ApplicationCommandOutcome<Result> =
+  | Readonly<{ ok: true; result: Result }>
+  | Readonly<{ ok: false; error: ApplicationCommandErrorEnvelope }>
+
+const errorCodes = new Set<string>(APPLICATION_COMMAND_ERROR_CODES)
+
+export const isApplicationCommandErrorCode = (
+  value: unknown
+): value is ApplicationCommandErrorCode => typeof value === 'string' && errorCodes.has(value)
+
+export class ApplicationCommandError extends Error {
+  constructor(
+    readonly code: ApplicationCommandErrorCode,
+    message: string,
+    readonly parameters?: Readonly<{ macro: string }>,
+    options?: ErrorOptions
+  ) {
+    super(message, options)
+    this.name = 'ApplicationCommandError'
+  }
+}
+
+export const toApplicationCommandErrorEnvelope = (
+  error: unknown
+): ApplicationCommandErrorEnvelope =>
+  Object.freeze(
+    error instanceof ApplicationCommandError
+      ? {
+          code: error.code,
+          message: error.message,
+          ...(error.code === 'csl-undefined-macro' && error.parameters
+            ? { parameters: { macro: error.parameters.macro } }
+            : {})
+        }
+      : error instanceof Error &&
+          'code' in error &&
+          (error.code === 'desktop-runtime-disconnected' ||
+            error.code === 'desktop-runtime-not-submitted')
+        ? { code: error.code, message: error.message }
+        : {
+            code: 'command-failed' as const,
+            message: error instanceof Error ? error.message : String(error)
+          }
+  )
+
+const invalidOutcome = (): ApplicationCommandError =>
+  new ApplicationCommandError(
+    'invalid-command-result',
+    'Application command returned an invalid response.'
+  )
+
+export const parseApplicationCommandError = (
+  error: unknown
+): ApplicationCommandError | undefined => {
+  if (
+    error != null &&
+    typeof error === 'object' &&
+    'code' in error &&
+    isApplicationCommandErrorCode(error.code) &&
+    'message' in error &&
+    typeof error.message === 'string'
+  ) {
+    const parameters = 'parameters' in error ? error.parameters : undefined
+    if (error.code === 'csl-undefined-macro') {
+      if (
+        !parameters ||
+        typeof parameters !== 'object' ||
+        !('macro' in parameters) ||
+        typeof parameters.macro !== 'string' ||
+        Object.keys(parameters).length !== 1
+      )
+        return undefined
+      return new ApplicationCommandError(error.code, error.message, {
+        macro: parameters.macro
+      })
+    }
+    if (parameters !== undefined) return undefined
+    return new ApplicationCommandError(error.code, error.message)
+  }
+  return undefined
+}
+
+export const unwrapApplicationCommandOutcome = <Result>(value: unknown): Result => {
+  if (!value || typeof value !== 'object' || !('ok' in value)) throw invalidOutcome()
+  if (value.ok === true && 'result' in value) return value.result as Result
+  if (value.ok === false && 'error' in value) {
+    throw parseApplicationCommandError(value.error) ?? invalidOutcome()
+  }
+  throw invalidOutcome()
+}

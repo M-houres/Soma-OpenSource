@@ -1,0 +1,11 @@
+{
+  "skillId": "single-cell-staged-workflow",
+  "catalogNumber": "SOMA-SK-0414",
+  "sourceId": "single-cell-staged-workflow",
+  "sourcePackage": "05 单细胞与虚拟细胞",
+  "group": "单细胞与虚拟细胞",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "05 单细胞与虚拟细胞",
+  "sourceHash": "422aa152f68d6881ba8184e37967a2cd9b2c9da409db9c275e1d43f9e8a76149"
+}

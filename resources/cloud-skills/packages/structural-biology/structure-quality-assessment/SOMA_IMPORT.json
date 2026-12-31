@@ -1,0 +1,12 @@
+{
+  "skillId": "structure-quality-assessment",
+  "catalogNumber": "SOMA-SK-0613",
+  "sourceId": "structure-quality-assessment",
+  "legacyId": "codar-structural-biology-skill-c52eb09a0d86",
+  "sourcePackage": "12 结构生物学",
+  "group": "结构生物学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "12 结构生物学",
+  "sourceHash": "0b45d36c4b6784121b106b54990452006fbb0e137851fe3e3530efc9269d6bb4"
+}

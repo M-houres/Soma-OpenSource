@@ -1,0 +1,11 @@
+{
+  "skillId": "medical-image-analysis",
+  "catalogNumber": "SOMA-SK-0980",
+  "sourceId": "medical-image-analysis",
+  "sourcePackage": "20 AI医学影像",
+  "group": "医学影像与智能",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "20 AI医学影像",
+  "sourceHash": "8a0e80bd1da4f140de4026bdb24fd9388bb51109956b526bcbac4b533958039e"
+}

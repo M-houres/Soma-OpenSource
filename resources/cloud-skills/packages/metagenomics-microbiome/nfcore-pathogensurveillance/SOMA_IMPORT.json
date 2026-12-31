@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-pathogensurveillance",
+  "catalogNumber": "SOMA-SK-0783",
+  "sourceId": "nfcore-pathogensurveillance",
+  "sourcePackage": "09 宏基因组与微生物组",
+  "group": "宏基因组与微生物组",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "09 宏基因组与微生物组",
+  "sourceHash": "ae959ee0e50ea652d3845dd6747781f6dbeffaf9c8d2abd454963e10291371b3"
+}

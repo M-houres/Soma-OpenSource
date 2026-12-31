@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "specialist_id": "evidence-synthesis-meta-analysis-specialist",
+  "version": "1.0.1",
+  "source": {
+    "repository": "https://github.com/M-houres/Soma",
+    "commit": "93d6a7ee9f08584149eec2608e69c6a6a0ce72fe",
+    "license": "Proprietary"
+  },
+  "artifact": {
+    "path": "specialists/evidence-synthesis-meta-analysis-specialist/1.0.1/evidence-synthesis-meta-analysis-specialist-1.0.1.zip",
+    "github_release": {
+      "tag": "evidence-synthesis-meta-analysis-specialist-v1.0.1",
+      "asset_name": "evidence-synthesis-meta-analysis-specialist-1.0.1.zip"
+    },
+    "sha256": "239cc4c3de76a4dec2baa47addcbcc67b05865586334053851256e07c785698a",
+    "compressed_bytes": 346201,
+    "uncompressed_bytes": 898551,
+    "file_count": 95
+  },
+  "defaults": {
+    "skill_ids": [
+      "literature-review",
+      "paper-lookup",
+      "biomedical-search-strategy-builder",
+      "systematic-review-screener",
+      "meta-protocol-writer",
+      "meta-sensitivity-plot",
+      "meta-funnel-plot",
+      "meta-baujat-plot",
+      "scientific-critical-thinking",
+      "citation-management"
+    ],
+    "connector_ids": [
+      "pubmed",
+      "literature"
+    ]
+  },
+  "skills": [
+    {
+      "id": "literature-review",
+      "name": "literature-review",
+      "display_name": "文献综述",
+      "description": "检索、筛选并综合多来源文献，形成可追溯的综述证据材料。",
+      "path": "skills/literature-review",
+      "content_digest": "ec81db824a80dcc25bbfee6ed99ddf44e075cfa78a02479be65285ea523abcdd",
+      "file_count": 6,
+      "uncompressed_bytes": 39958
+    },
+    {
+      "id": "paper-lookup",
+      "name": "paper-lookup",
+      "display_name": "多库文献检索",
+      "description": "统一检索 PubMed、PMC、Europe PMC、arXiv、OpenAlex 等十余个学术来源并保留出处，产出去重文献表、全文线索与来源追踪。",
+      "path": "skills/paper-lookup",
+      "content_digest": "f5aefe1832d84059211c3f734097cd6f80fb0efc7a29dfbdca735d391c80e2ca",
+      "file_count": 25,
+      "uncompressed_bytes": 187617
+    },
+    {
+      "id": "biomedical-search-strategy-builder",
+      "name": "biomedical-search-strategy-builder",
+      "display_name": "生物医学检索策略构建",
+      "description": "生成 PubMed、Embase 等数据库的检索式、布尔逻辑和同义词扩展，记录检索日期。",
+      "path": "skills/biomedical-search-strategy-builder",
+      "content_digest": "dc1d55e0ea629347cbadced45d8a103fe5c6aabf101258801aad4bc204c811d3",
+      "file_count": 6,
+      "uncompressed_bytes": 46359
+    },
+    {
+      "id": "systematic-review-screener",
+      "name": "systematic-review-screener",
+      "display_name": "系统综述文献筛选",
+      "description": "按预设标准对标题和摘要进行可追溯筛选，记录排除原因和复核状态。",
+      "path": "skills/systematic-review-screener",
+      "content_digest": "1396ff99e70e08186308b0e7f6f55353eefc4f864965a6dd7984add00365485a",
+      "file_count": 5,
+      "uncompressed_bytes": 45654
+    },
+    {
+      "id": "meta-protocol-writer",
+      "name": "meta-protocol-writer",
+      "display_name": "系统综述与 Meta 分析方案",
+      "description": "参考资料（不提供可执行分析）：生成 PROSPERO 风格的系统综述和 Meta 分析方案，明确检索、筛选、提取和偏倚评估。",
+      "path": "skills/meta-protocol-writer",
+      "content_digest": "35f2a6a33814326e5883d8f52958607aaff51aa96de4cf01938c8112e808025b",
+      "file_count": 4,
+      "uncompressed_bytes": 13168
+    },
+    {
+      "id": "meta-sensitivity-plot",
+      "name": "meta-sensitivity-plot",
+      "display_name": "Meta 敏感性分析图",
+      "description": "生成留一法和敏感性分析图，识别影响合并结论的研究。",
+      "path": "skills/meta-sensitivity-plot",
+      "content_digest": "644c244fc4c9a6bf3dd2682e09f05dbf0da91b34a5f34006369f503f7e6955aa",
+      "file_count": 4,
+      "uncompressed_bytes": 41372
+    },
+    {
+      "id": "meta-funnel-plot",
+      "name": "meta-funnel-plot",
+      "display_name": "Meta 发表偏倚漏斗图",
+      "description": "生成漏斗图并执行 Egger 等发表偏倚检查，输出解释和边界。",
+      "path": "skills/meta-funnel-plot",
+      "content_digest": "272801a32109918117f552271acc92cf945a4e91dd4391ec7dec8b6cad3cbd19",
+      "file_count": 6,
+      "uncompressed_bytes": 38370
+    },
+    {
+      "id": "meta-baujat-plot",
+      "name": "meta-baujat-plot",
+      "display_name": "Meta Baujat 异质性图",
+      "description": "用 Baujat 图识别异质性和影响力来源，辅助解释合并结果。",
+      "path": "skills/meta-baujat-plot",
+      "content_digest": "e2f438dfb3947cd72aea89d6702a7abfb2c231c0a9f205f035c669f611e81e9b",
+      "file_count": 4,
+      "uncompressed_bytes": 32630
+    },
+    {
+      "id": "scientific-critical-thinking",
+      "name": "scientific-critical-thinking",
+      "display_name": "科研批判性思维",
+      "description": "系统检查主张、证据、偏倚、替代解释与结论边界，适用于医学研究论证，产出批判性评估、偏倚清单与不确定性记录。",
+      "path": "skills/scientific-critical-thinking",
+      "content_digest": "f95d19b0f8569cab497c7a87c04173b6e3e638fefec8c7e264772e34ff283e85",
+      "file_count": 10,
+      "uncompressed_bytes": 138171
+    },
+    {
+      "id": "citation-management",
+      "name": "citation-management",
+      "display_name": "参考文献管理",
+      "description": "检索并核验 PubMed、OpenAlex、Crossref 等元数据，生成可靠 BibTeX，产出核验后的元数据、BibTeX 与引用报告。",
+      "path": "skills/citation-management",
+      "content_digest": "8edd52f9f3f064bc2ff0b5f614193f5d12df7af57a41f6729c6b0b9c4d52fde0",
+      "file_count": 23,
+      "uncompressed_bytes": 311305
+    }
+  ],
+  "connectors": [
+    {
+      "id": "pubmed",
+      "required": false,
+      "default_selected": true
+    },
+    {
+      "id": "literature",
+      "required": false,
+      "default_selected": true
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "slug": "ligandmpnn",
+  "provenanceKind": "bundled-inherited",
+  "upstreamRepo": "M-houres/Soma",
+  "upstreamRepoUrl": "https://github.com/M-houres/Soma",
+  "upstreamCommit": "36c92688066f695cc4b17a0e4b3934c25674fd14",
+  "sourcePath": "bundled/ligandmpnn",
+  "license": "Apache-2.0",
+  "sourceLicenseDeclared": "Apache-2.0",
+  "rootRepositoryLicense": null,
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T09:40:00+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "ligandmpnn",
+    "descriptionSha256": "958eb9cb033e876f009b1534dcb52a6b839646573b911735a2082d59965c0393",
+    "descriptionLength": 26
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "fcb590a7fad8d6ddce625458fc5c3fe528ad8b765c2ad09c4bb2a66db6ec6099",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "fcb590a7fad8d6ddce625458fc5c3fe528ad8b765c2ad09c4bb2a66db6ec6099",
+        "bytes": 7279
+      }
+    ]
+  },
+  "verification": {
+    "asOf": "2026-10-22",
+    "level": "reference-only",
+    "evidenceKind": "bundled-inherited",
+    "workflowPassed": false,
+    "note": "Inherited from the Soma/Open-Science bundled skill set. No upstream commit binding or end-to-end workflow was recorded in this workspace."
+  },
+  "originalUpstreamRepo": "aipoch/open-science",
+  "upstreamKind": "soma-bundled"
+}

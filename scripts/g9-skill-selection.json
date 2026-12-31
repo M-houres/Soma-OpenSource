@@ -1,0 +1,1008 @@
+{
+  "schemaVersion": 1,
+  "purpose": "G9 high-value life-medical skill supply expansion; curated from pinned upstream commits",
+  "skills": [
+    {
+      "id": "adaptive-trial-simulator",
+      "source": "aipoch",
+      "name": "自适应临床试验模拟",
+      "description": "模拟适应性设计的样本量、期中分析与决策规则，产出情景结果、停止边界和方案风险说明。",
+      "domainId": "methods",
+      "subjectId": "study-design",
+      "directionId": "experimental-design",
+      "focusGroup": "临床试验"
+    },
+    {
+      "id": "clinic-research-design",
+      "source": "aipoch",
+      "name": "临床研究方案设计",
+      "description": "根据研究问题组织 PICOS、终点、偏倚控制和样本量假设，产出可审计的临床研究方案骨架。",
+      "domainId": "methods",
+      "subjectId": "study-design",
+      "directionId": "experimental-design",
+      "focusGroup": "临床试验"
+    },
+    {
+      "id": "inclusion-criteria-gen",
+      "source": "aipoch",
+      "name": "临床纳排标准生成",
+      "description": "把研究目标转成可执行的纳入和排除标准，标注边界情况，产出受试者筛选规则。",
+      "domainId": "methods",
+      "subjectId": "study-design",
+      "directionId": "experimental-design",
+      "focusGroup": "临床试验"
+    },
+    {
+      "id": "randomization-gen",
+      "source": "aipoch",
+      "name": "随机化方案生成",
+      "description": "生成区组或分层随机化序列与分配表，产出可复现的临床试验随机化方案。",
+      "domainId": "methods",
+      "subjectId": "study-design",
+      "directionId": "experimental-design",
+      "focusGroup": "临床试验"
+    },
+    {
+      "id": "baseline-extraction-for-clinical-trials",
+      "source": "aipoch",
+      "name": "临床试验基线数据提取",
+      "description": "从结构化表格提取年龄、性别、分期等基线特征并核对组间一致性，产出基线表和核查记录。",
+      "domainId": "clinical",
+      "subjectId": "clinical-statistics",
+      "directionId": "clinical-ml",
+      "focusGroup": "临床试验"
+    },
+    {
+      "id": "outcome-extraction-for-clinical-trials",
+      "source": "aipoch",
+      "name": "临床试验结局提取",
+      "description": "按预先定义的终点提取时间、事件和组别信息，产出可复核的结局数据集。",
+      "domainId": "clinical",
+      "subjectId": "clinical-statistics",
+      "directionId": "clinical-ml",
+      "focusGroup": "临床试验"
+    },
+    {
+      "id": "survival-analysis-km",
+      "source": "aipoch",
+      "name": "Kaplan-Meier 生存分析",
+      "description": "完成 Kaplan-Meier 曲线、log-rank 检验和 Cox 风险比分析，并生成可核查的生存统计表。",
+      "domainId": "clinical",
+      "subjectId": "clinical-statistics",
+      "directionId": "clinical-ml",
+      "focusGroup": "生存分析"
+    },
+    {
+      "id": "univariate-multivariable-cox-regression",
+      "source": "aipoch",
+      "name": "Cox 比例风险回归",
+      "description": "执行单因素和多因素 Cox 回归，检查比例风险假设，产出风险比、置信区间和模型诊断。",
+      "domainId": "clinical",
+      "subjectId": "clinical-statistics",
+      "directionId": "clinical-ml",
+      "focusGroup": "生存分析"
+    },
+    {
+      "id": "time-dependent-roc",
+      "source": "aipoch",
+      "name": "时间依赖 ROC 分析",
+      "description": "计算时间依赖 ROC 和动态 AUC，用于生存资料中不同时间点的判别能力评估。",
+      "domainId": "clinical",
+      "subjectId": "clinical-statistics",
+      "directionId": "clinical-ml",
+      "focusGroup": "生存分析"
+    },
+    {
+      "id": "nomogram-construction",
+      "source": "aipoch",
+      "name": "临床列线图构建",
+      "description": "根据多因素预后模型构建列线图，并整理变量贡献、校准和临床解释边界。",
+      "domainId": "clinical",
+      "subjectId": "clinical-statistics",
+      "directionId": "clinical-ml",
+      "focusGroup": "预后建模"
+    },
+    {
+      "id": "model-calibration-curve",
+      "source": "aipoch",
+      "name": "预测模型校准曲线",
+      "description": "评估临床预测模型的校准度、截距和斜率，产出校准曲线与偏差说明。",
+      "domainId": "clinical",
+      "subjectId": "clinical-statistics",
+      "directionId": "clinical-ml",
+      "focusGroup": "预后建模"
+    },
+    {
+      "id": "decision-curve-analysis",
+      "source": "aipoch",
+      "name": "决策曲线分析",
+      "description": "计算不同阈值下的净获益并比较临床决策策略，产出决策曲线和适用边界。",
+      "domainId": "clinical",
+      "subjectId": "clinical-statistics",
+      "directionId": "clinical-ml",
+      "focusGroup": "预后建模"
+    },
+    {
+      "id": "external-model-validation",
+      "source": "aipoch",
+      "name": "预测模型外部验证",
+      "description": "在独立队列验证临床预测模型，检查判别、校准、分布漂移和结局定义差异。",
+      "domainId": "clinical",
+      "subjectId": "clinical-statistics",
+      "directionId": "clinical-ml",
+      "focusGroup": "预后建模"
+    },
+    {
+      "id": "rct-bias-assessment-rob2",
+      "source": "aipoch",
+      "sourcePath": "medical-research-skills-686e09dfdb45d9fa1a08664f06bb93769b3c9d91/scientific-skills/Evidence Insight/rct-bias-assessment-rob2",
+      "name": "RoB 2 随机试验偏倚评估",
+      "description": "按 RoB 2 的五个领域评估随机对照试验偏倚风险，产出逐域判断和总体风险结论。",
+      "domainId": "clinical",
+      "subjectId": "evidence-medicine",
+      "directionId": "evidence-quality",
+      "focusGroup": "循证医学"
+    },
+    {
+      "id": "diagnostic-study-quality-assessment-quadas-2",
+      "source": "aipoch",
+      "sourcePath": "medical-research-skills-686e09dfdb45d9fa1a08664f06bb93769b3c9d91/scientific-skills/Evidence Insight/diagnostic-study-quality-assessment-quadas-2",
+      "name": "QUADAS-2 诊断研究质量评估",
+      "description": "按 QUADAS-2 评估诊断准确性研究的偏倚风险和适用性，产出结构化质量评估。",
+      "domainId": "clinical",
+      "subjectId": "evidence-medicine",
+      "directionId": "evidence-quality",
+      "focusGroup": "循证医学"
+    },
+    {
+      "id": "probast-quality-assessment-for-prediction-model-studies",
+      "source": "aipoch",
+      "name": "PROBAST 预测模型质量评估",
+      "description": "按 PROBAST 评估预测模型研究的偏倚风险和适用性，输出领域级判断与限制。",
+      "domainId": "clinical",
+      "subjectId": "evidence-medicine",
+      "directionId": "evidence-quality",
+      "focusGroup": "循证医学"
+    },
+    {
+      "id": "quadas-c-assessment-for-diagnostic-accuracy-studies",
+      "source": "aipoch",
+      "name": "QUADAS-C 比较诊断准确性评估",
+      "description": "评估多组诊断准确性比较研究的偏倚风险，处理组间可比性和参考标准差异。",
+      "domainId": "clinical",
+      "subjectId": "evidence-medicine",
+      "directionId": "evidence-quality",
+      "focusGroup": "循证医学"
+    },
+    {
+      "id": "quapas-quality-assessment-for-prognosis-studies",
+      "source": "aipoch",
+      "name": "QUAPAS 预后研究质量评估",
+      "description": "按 QUAPAS 评估预后模型研究的偏倚风险、验证方式和适用性。",
+      "domainId": "clinical",
+      "subjectId": "evidence-medicine",
+      "directionId": "evidence-quality",
+      "focusGroup": "循证医学"
+    },
+    {
+      "id": "clinical-data-cleaner",
+      "source": "aipoch",
+      "name": "临床数据清洗",
+      "description": "处理临床数据缺失、异常、单位、重复和编码不一致，产出清洗日志与可追溯变更。",
+      "domainId": "clinical",
+      "subjectId": "clinical-statistics",
+      "directionId": "clinical-ml",
+      "focusGroup": "临床数据"
+    },
+    {
+      "id": "table-1-generator",
+      "source": "aipoch",
+      "name": "临床基线表 Table 1",
+      "description": "生成分组临床基线统计表，选择并标注合适的描述统计和组间检验方法。",
+      "domainId": "clinical",
+      "subjectId": "clinical-statistics",
+      "directionId": "clinical-ml",
+      "focusGroup": "临床数据"
+    },
+    {
+      "id": "ssgsea-immune-infiltration-analysis",
+      "source": "aipoch",
+      "name": "ssGSEA 免疫浸润分析",
+      "description": "从 bulk 表达矩阵计算 ssGSEA/GSVA 免疫浸润评分，比较组间差异并检查输入与基因集来源。",
+      "domainId": "life-sciences",
+      "subjectId": "proteomics-microbiome",
+      "directionId": "microbiome-immune",
+      "focusGroup": "免疫与肿瘤微环境"
+    },
+    {
+      "id": "rare-disease-hpo-mapper",
+      "source": "aipoch",
+      "name": "罕见病 HPO 表型映射",
+      "description": "把临床表型映射到人类表型本体 HPO，整理候选罕见病线索和证据来源。",
+      "domainId": "clinical",
+      "subjectId": "clinical-practice",
+      "directionId": "clinical-decisions",
+      "focusGroup": "精准医学"
+    },
+    {
+      "id": "drug-interaction-checker",
+      "source": "aipoch",
+      "name": "药物相互作用检查",
+      "description": "根据结构化药物清单检查相互作用、证据等级和潜在风险，产出可复核用药审查。",
+      "domainId": "clinical",
+      "subjectId": "clinical-pharmacology",
+      "directionId": "clinical-pharmacology",
+      "focusGroup": "药理与毒理"
+    },
+    {
+      "id": "preclinical-pkpd-analyst",
+      "source": "aipoch",
+      "name": "临床前 PK/PD 分析",
+      "description": "分析浓度-时间数据、非房室参数和剂量暴露关系，产出临床前药代药效结果。",
+      "domainId": "clinical",
+      "subjectId": "clinical-pharmacology",
+      "directionId": "clinical-pharmacology",
+      "focusGroup": "药理与毒理"
+    },
+    {
+      "id": "clinical-trial-protocol-skill",
+      "source": "aipoch",
+      "name": "临床试验方案工作流",
+      "description": "组织试验背景、目标、设计、终点、统计、伦理和安全管理章节，形成完整方案结构。",
+      "domainId": "methods",
+      "subjectId": "study-design",
+      "directionId": "experimental-design",
+      "focusGroup": "临床试验"
+    },
+    {
+      "id": "meta-protocol-writer",
+      "source": "aipoch",
+      "name": "系统综述与 Meta 分析方案",
+      "description": "生成 PROSPERO 风格的系统综述和 Meta 分析方案，明确检索、筛选、提取和偏倚评估。",
+      "domainId": "clinical",
+      "subjectId": "evidence-medicine",
+      "directionId": "evidence-quality",
+      "focusGroup": "循证医学"
+    },
+    {
+      "id": "meta-criteria-generator",
+      "source": "aipoch",
+      "name": "Meta 分析纳排标准",
+      "description": "根据 PICOS 和证据边界生成可执行的研究纳入与排除标准。",
+      "domainId": "clinical",
+      "subjectId": "evidence-medicine",
+      "directionId": "evidence-quality",
+      "focusGroup": "循证医学"
+    },
+    {
+      "id": "meta-analysis",
+      "source": "aipoch",
+      "name": "Meta 分析执行",
+      "description": "完成效应量合并、异质性、亚组和敏感性分析，产出可复现的 Meta 分析结果表。",
+      "domainId": "clinical",
+      "subjectId": "evidence-medicine",
+      "directionId": "evidence-quality",
+      "focusGroup": "循证医学"
+    },
+    {
+      "id": "meta-sensitivity-plot",
+      "source": "aipoch",
+      "name": "Meta 敏感性分析图",
+      "description": "生成留一法和敏感性分析图，识别影响合并结论的研究。",
+      "domainId": "clinical",
+      "subjectId": "evidence-medicine",
+      "directionId": "evidence-quality",
+      "focusGroup": "循证医学"
+    },
+    {
+      "id": "meta-funnel-plot",
+      "source": "aipoch",
+      "name": "Meta 发表偏倚漏斗图",
+      "description": "生成漏斗图并执行 Egger 等发表偏倚检查，输出解释和边界。",
+      "domainId": "clinical",
+      "subjectId": "evidence-medicine",
+      "directionId": "evidence-quality",
+      "focusGroup": "循证医学"
+    },
+    {
+      "id": "meta-baujat-plot",
+      "source": "aipoch",
+      "name": "Meta Baujat 异质性图",
+      "description": "用 Baujat 图识别异质性和影响力来源，辅助解释合并结果。",
+      "domainId": "clinical",
+      "subjectId": "evidence-medicine",
+      "directionId": "evidence-quality",
+      "focusGroup": "循证医学"
+    },
+    {
+      "id": "systematic-review-screener",
+      "source": "aipoch",
+      "name": "系统综述文献筛选",
+      "description": "按预设标准对标题和摘要进行可追溯筛选，记录排除原因和复核状态。",
+      "domainId": "academic",
+      "subjectId": "literature-research",
+      "directionId": "review",
+      "focusGroup": "循证医学"
+    },
+    {
+      "id": "biomedical-search-strategy-builder",
+      "source": "aipoch",
+      "name": "生物医学检索策略构建",
+      "description": "生成 PubMed、Embase 等数据库的检索式、布尔逻辑和同义词扩展，记录检索日期。",
+      "domainId": "academic",
+      "subjectId": "literature-search",
+      "directionId": "search-strategy",
+      "focusGroup": "文献与证据"
+    },
+    {
+      "id": "retraction-watcher",
+      "source": "aipoch",
+      "name": "撤稿与更正监测",
+      "description": "检查文献的撤稿、更正和关注声明状态，标记证据链风险。",
+      "domainId": "academic",
+      "subjectId": "literature-research",
+      "directionId": "review",
+      "focusGroup": "文献与证据"
+    },
+    {
+      "id": "decision-tree-analysis",
+      "source": "aipoch",
+      "name": "临床决策树分析",
+      "description": "训练和解释临床决策树模型，输出树结构、分裂规则、性能和过拟合诊断。",
+      "domainId": "methods",
+      "subjectId": "machine-learning",
+      "directionId": "modeling",
+      "focusGroup": "统计与机器学习"
+    },
+    {
+      "id": "mendelian-randomisation",
+      "source": "aipoch",
+      "name": "孟德尔随机化分析",
+      "description": "完成工具变量筛选、MR-Egger、加权中位数等因果分析并检查多效性。",
+      "domainId": "methods",
+      "subjectId": "biostatistics",
+      "directionId": "statistical-modeling",
+      "focusGroup": "精准医学"
+    },
+    {
+      "id": "bio-causal-genomics-mediation-analysis",
+      "source": "aipoch",
+      "name": "基因组因果中介分析",
+      "description": "估计遗传暴露通过中介变量影响疾病结局的路径，产出中介效应和敏感性分析。",
+      "domainId": "methods",
+      "subjectId": "biostatistics",
+      "directionId": "statistical-modeling",
+      "focusGroup": "精准医学"
+    },
+    {
+      "id": "bio-causal-genomics-pleiotropy-detection",
+      "source": "aipoch",
+      "name": "遗传多效性检测",
+      "description": "检测孟德尔随机化中的水平多效性，输出稳健性诊断和替代方法比较。",
+      "domainId": "methods",
+      "subjectId": "biostatistics",
+      "directionId": "statistical-modeling",
+      "focusGroup": "精准医学"
+    },
+    {
+      "id": "knn-imputation",
+      "source": "aipoch",
+      "name": "KNN 缺失值插补",
+      "description": "对临床或组学缺失数据进行 K 近邻插补，检查插补质量和下游结果敏感性。",
+      "domainId": "methods",
+      "subjectId": "biostatistics",
+      "directionId": "statistical-modeling",
+      "focusGroup": "统计与机器学习"
+    },
+    {
+      "id": "dicom-anonymizer",
+      "source": "aipoch",
+      "name": "DICOM 医学影像匿名化",
+      "description": "移除 DICOM 身份信息并保留匿名化映射和审计清单，用于合规的数据共享。",
+      "domainId": "clinical",
+      "subjectId": "medical-imaging",
+      "directionId": "medical-imaging",
+      "focusGroup": "病理与影像"
+    },
+    {
+      "id": "cibersort-immune-infiltration-analysis",
+      "source": "aipoch",
+      "name": "CIBERSORT 免疫浸润分析",
+      "description": "从表达矩阵估计免疫细胞组成，输出细胞比例、模型质量和解释边界。",
+      "domainId": "life-sciences",
+      "subjectId": "proteomics-microbiome",
+      "directionId": "microbiome-immune",
+      "focusGroup": "免疫与肿瘤微环境"
+    },
+    {
+      "id": "estimate-immune-score-analysis",
+      "source": "aipoch",
+      "name": "ESTIMATE 肿瘤免疫评分",
+      "description": "计算肿瘤纯度、免疫评分和基质评分，整理组间比较和可视化结果。",
+      "domainId": "life-sciences",
+      "subjectId": "proteomics-microbiome",
+      "directionId": "microbiome-immune",
+      "focusGroup": "免疫与肿瘤微环境"
+    },
+    {
+      "id": "tumor-immune-infiltration-diagnostic-ml-research-planner",
+      "source": "aipoch",
+      "name": "肿瘤免疫浸润诊断建模方案",
+      "description": "规划免疫浸润特征、诊断模型、内部与外部验证、混杂控制和偏倚评估。",
+      "domainId": "clinical",
+      "subjectId": "clinical-statistics",
+      "directionId": "clinical-ml",
+      "focusGroup": "免疫与肿瘤微环境"
+    },
+    {
+      "id": "neoantigen-predictor",
+      "source": "aipoch",
+      "name": "肿瘤新抗原预测",
+      "description": "从突变、HLA 和表达信息筛选候选新抗原，整理肽段、亲和力和证据来源。",
+      "domainId": "life-sciences",
+      "subjectId": "genomics",
+      "directionId": "variant-effect-prediction",
+      "focusGroup": "肿瘤与精准医学"
+    },
+    {
+      "id": "scrna-cell-type-annotator",
+      "source": "aipoch",
+      "name": "单细胞类型注释",
+      "description": "基于标志基因和参考集注释单细胞簇，输出置信度、冲突标记和人工复核清单。",
+      "domainId": "life-sciences",
+      "subjectId": "transcriptomics",
+      "directionId": "clustering-annotation",
+      "focusGroup": "单细胞与空间组学"
+    },
+    {
+      "id": "single-cell-research-planner",
+      "source": "aipoch",
+      "name": "单细胞研究方案设计",
+      "description": "规划样本处理、建库、质控、整合、注释、差异分析和验证路径。",
+      "domainId": "life-sciences",
+      "subjectId": "single-cell",
+      "directionId": "single-cell-analysis",
+      "focusGroup": "单细胞与空间组学"
+    },
+    {
+      "id": "spatial-transcriptomics-mapper",
+      "source": "aipoch",
+      "name": "空间转录组区域映射",
+      "description": "结合空间坐标、聚类和基因表达进行区域化分析，产出国空间图和区域统计。",
+      "domainId": "life-sciences",
+      "subjectId": "single-cell",
+      "directionId": "single-cell-analysis",
+      "focusGroup": "单细胞与空间组学"
+    },
+    {
+      "id": "pseudotime-trajectory-viz",
+      "source": "aipoch",
+      "name": "拟时序轨迹可视化",
+      "description": "构建和展示细胞状态轨迹、分支和关键基因变化，明确推断边界。",
+      "domainId": "life-sciences",
+      "subjectId": "transcriptomics",
+      "directionId": "trajectory-analysis",
+      "focusGroup": "单细胞与空间组学"
+    },
+    {
+      "id": "batch-effect-correction",
+      "source": "aipoch",
+      "name": "批次效应校正",
+      "description": "评估样本批次效应并比较校正方法，保留校正前后诊断图和生物信号检查。",
+      "domainId": "life-sciences",
+      "subjectId": "single-cell",
+      "directionId": "single-cell-analysis",
+      "focusGroup": "单细胞与空间组学"
+    },
+    {
+      "id": "consensus-clustering-analysis",
+      "source": "aipoch",
+      "name": "共识聚类分析",
+      "description": "运行多算法共识聚类，评估簇稳定性和参数敏感性，输出可复现分群。",
+      "domainId": "life-sciences",
+      "subjectId": "transcriptomics",
+      "directionId": "clustering-annotation",
+      "focusGroup": "单细胞与空间组学"
+    },
+    {
+      "id": "umap-tsne-analysis",
+      "source": "aipoch",
+      "name": "UMAP 与 t-SNE 降维",
+      "description": "生成 UMAP 或 t-SNE 嵌入，记录参数和随机种子，并检查邻域结构解释风险。",
+      "domainId": "life-sciences",
+      "subjectId": "transcriptomics",
+      "directionId": "clustering-annotation",
+      "focusGroup": "单细胞与空间组学"
+    },
+    {
+      "id": "gene-protein-expression-matrix-normalization",
+      "source": "aipoch",
+      "name": "基因与蛋白表达矩阵标准化",
+      "description": "完成表达矩阵归一化、批次检查和质控，输出标准化矩阵及方法记录。",
+      "domainId": "life-sciences",
+      "subjectId": "transcriptomics",
+      "directionId": "differential-enrichment",
+      "focusGroup": "多组学"
+    },
+    {
+      "id": "wgcna-analysis",
+      "source": "aipoch",
+      "name": "WGCNA 共表达网络",
+      "description": "构建加权基因共表达网络、模块和枢纽基因，输出网络稳定性和富集结果。",
+      "domainId": "life-sciences",
+      "subjectId": "transcriptomics",
+      "directionId": "differential-enrichment",
+      "focusGroup": "多组学"
+    },
+    {
+      "id": "gsea",
+      "source": "aipoch",
+      "name": "GSEA 基因集富集分析",
+      "description": "完成排序基因集的 GSEA 富集、归一化评分和结果表，保留基因集来源。",
+      "domainId": "life-sciences",
+      "subjectId": "transcriptomics",
+      "directionId": "differential-enrichment",
+      "focusGroup": "多组学"
+    },
+    {
+      "id": "gokegg",
+      "source": "aipoch",
+      "name": "GO 与 KEGG 富集分析",
+      "description": "完成 GO 和 KEGG 过表达或富集分析，输出校正后显著性和通路解释边界。",
+      "domainId": "life-sciences",
+      "subjectId": "transcriptomics",
+      "directionId": "differential-enrichment",
+      "focusGroup": "多组学"
+    },
+    {
+      "id": "immune-pathway-analysis",
+      "source": "aipoch",
+      "name": "免疫通路评分分析",
+      "description": "计算免疫相关通路或细胞状态评分，比较组间差异并检查 signature 来源。",
+      "domainId": "life-sciences",
+      "subjectId": "proteomics-microbiome",
+      "directionId": "microbiome-immune",
+      "focusGroup": "免疫与肿瘤微环境"
+    },
+    {
+      "id": "cnv-caller-plotter",
+      "source": "aipoch",
+      "name": "拷贝数变异检出与绘图",
+      "description": "从基因组数据检出拷贝数变化，生成分段、频率和可视化结果。",
+      "domainId": "life-sciences",
+      "subjectId": "genomics",
+      "directionId": "genomic-file-processing",
+      "focusGroup": "基因组与基因编辑"
+    },
+    {
+      "id": "variant-pathogenicity-predictor",
+      "source": "aipoch",
+      "name": "变异致病性证据评估",
+      "description": "汇总变异频率、功能预测、临床证据和分离信息，输出分层致病性判断。",
+      "domainId": "life-sciences",
+      "subjectId": "genomics",
+      "directionId": "variant-effect-prediction",
+      "focusGroup": "精准医学"
+    },
+    {
+      "id": "variant-annotation",
+      "source": "aipoch",
+      "name": "VCF 变异注释",
+      "description": "对 VCF 变异进行基因、转录本、编码影响和频率注释，保留数据库版本。",
+      "domainId": "life-sciences",
+      "subjectId": "genomics",
+      "directionId": "variant-calling",
+      "focusGroup": "基因组与基因编辑"
+    },
+    {
+      "id": "crispr-screen-analyzer",
+      "source": "aipoch",
+      "name": "CRISPR 筛选分析",
+      "description": "分析 sgRNA 丰度、基因级效应和命中排序，检查对照、重复和质控指标。",
+      "domainId": "life-sciences",
+      "subjectId": "genomics",
+      "directionId": "functional-genomics",
+      "focusGroup": "基因组与基因编辑"
+    },
+    {
+      "id": "metagenomic-krona-chart",
+      "source": "aipoch",
+      "name": "宏基因组 Krona 组成图",
+      "description": "生成物种分类层级图和组成汇总，保留参考库和分类置信信息。",
+      "domainId": "life-sciences",
+      "subjectId": "proteomics-microbiome",
+      "directionId": "microbiome-immune",
+      "focusGroup": "感染与微生物组"
+    },
+    {
+      "id": "microbiome-diversity-reporter",
+      "source": "aipoch",
+      "name": "微生物组多样性分析",
+      "description": "计算 alpha/beta 多样性、PCoA 和 PERMANOVA，产出群落差异与组间比较。",
+      "domainId": "life-sciences",
+      "subjectId": "proteomics-microbiome",
+      "directionId": "microbiome-immune",
+      "focusGroup": "感染与微生物组"
+    },
+    {
+      "id": "facs-gating-viz-style",
+      "source": "aipoch",
+      "name": "流式细胞门控图规范",
+      "description": "生成可发表的流式门控图、门控比例和设门逻辑说明。",
+      "domainId": "methods",
+      "subjectId": "experimental-methods",
+      "directionId": "assay-validation",
+      "focusGroup": "流式与细胞表型"
+    },
+    {
+      "id": "motif-logo-generator",
+      "source": "aipoch",
+      "name": "序列 motif Logo",
+      "description": "从序列集合生成 motif logo、位置权重矩阵和保守位点说明。",
+      "domainId": "life-sciences",
+      "subjectId": "genomics",
+      "directionId": "regulatory-genomics",
+      "focusGroup": "基因组与基因编辑"
+    },
+    {
+      "id": "sanger-chromatogram-qa",
+      "source": "aipoch",
+      "name": "Sanger 测序峰图质控",
+      "description": "检查 Sanger 峰图质量、杂合或突变迹象以及失败孔，输出质控清单。",
+      "domainId": "life-sciences",
+      "subjectId": "genomics",
+      "directionId": "sequence-analysis",
+      "focusGroup": "基因组与基因编辑"
+    },
+    {
+      "id": "western-blot-quantifier",
+      "source": "aipoch",
+      "name": "Western blot 条带定量",
+      "description": "对条带强度做背景校正、内参归一化和组间统计，记录原始图像与参数。",
+      "domainId": "methods",
+      "subjectId": "experimental-methods",
+      "directionId": "assay-validation",
+      "focusGroup": "蛋白与代谢组"
+    },
+    {
+      "id": "fastqc-report-interpreter",
+      "source": "aipoch",
+      "name": "FastQC 测序质控解读",
+      "description": "解析 FastQC 指标，标记接头、质量、GC 和重复异常，给出处理优先级。",
+      "domainId": "life-sciences",
+      "subjectId": "genomics",
+      "directionId": "genomic-file-processing",
+      "focusGroup": "多组学"
+    },
+    {
+      "id": "sequence-alignment",
+      "source": "aipoch",
+      "name": "核酸与蛋白序列比对",
+      "description": "完成核苷酸或蛋白序列比对，输出一致性、缺口和可复现参数。",
+      "domainId": "life-sciences",
+      "subjectId": "genomics",
+      "directionId": "sequence-analysis",
+      "focusGroup": "基因组与基因编辑"
+    },
+    {
+      "id": "circos-plot-generator",
+      "source": "aipoch",
+      "name": "Circos 基因组环状图",
+      "description": "生成染色体、变异和结构变异的环状图，保留轨道定义和数据来源。",
+      "domainId": "life-sciences",
+      "subjectId": "genomics",
+      "directionId": "genomic-file-processing",
+      "focusGroup": "基因组与基因编辑"
+    },
+    {
+      "id": "phylogenetic-tree-styler",
+      "source": "aipoch",
+      "name": "系统发育树可视化",
+      "description": "生成可发表的系统发育树图，显示分支支持度和分类注释。",
+      "domainId": "life-sciences",
+      "subjectId": "genomics",
+      "directionId": "comparative-phylo",
+      "focusGroup": "基因组与基因编辑"
+    },
+    {
+      "id": "quality-assessment",
+      "source": "aipoch",
+      "name": "科研数据质量评估",
+      "description": "检查数据完整性、一致性、异常和可用性，输出质量评分与问题清单。",
+      "domainId": "methods",
+      "subjectId": "data-software",
+      "directionId": "data-engineering",
+      "focusGroup": "科研数据与可复现"
+    },
+    {
+      "id": "clinical-study-info-extractor",
+      "source": "aipoch",
+      "name": "临床研究信息抽取",
+      "description": "从文献中提取研究设计、人群、干预、对照、终点和随访信息。",
+      "domainId": "academic",
+      "subjectId": "literature-research",
+      "directionId": "review",
+      "focusGroup": "文献与证据"
+    },
+    {
+      "id": "unstructured-medical-text-miner",
+      "source": "aipoch",
+      "name": "非结构化医学文本挖掘",
+      "description": "从病历或报告中抽取医学实体、时间、药物和关系，输出可核查的结构化记录。",
+      "domainId": "clinical",
+      "subjectId": "clinical-practice",
+      "directionId": "clinical-decisions",
+      "focusGroup": "临床数据"
+    },
+    {
+      "id": "meta-results-sensitivity-analysis",
+      "source": "aipoch",
+      "name": "Meta 结果稳健性分析",
+      "description": "评估合并结果的稳健性和影响研究，记录排除、重算与敏感性结论。",
+      "domainId": "clinical",
+      "subjectId": "evidence-medicine",
+      "directionId": "evidence-quality",
+      "focusGroup": "循证医学"
+    },
+    {
+      "id": "meta-results-funnel-plot-generator",
+      "source": "aipoch",
+      "name": "Meta 结果漏斗图生成",
+      "description": "根据合并效应和标准误生成漏斗图，并整理发表偏倚解释边界。",
+      "domainId": "clinical",
+      "subjectId": "evidence-medicine",
+      "directionId": "evidence-quality",
+      "focusGroup": "循证医学"
+    },
+    {
+      "id": "drug-target-evidence-landscape",
+      "source": "aipoch",
+      "name": "药物靶点证据图谱",
+      "description": "汇总靶点、疾病、药物和证据方向，生成可追溯的证据缺口图。",
+      "domainId": "drug-structure",
+      "subjectId": "chem-tools",
+      "directionId": "cheminformatics",
+      "focusGroup": "药理与毒理"
+    },
+    {
+      "id": "bulk-omics-integrative-planner",
+      "source": "aipoch",
+      "name": "批量组学整合方案",
+      "description": "规划转录组、蛋白组、代谢组和临床结局的联合分析及验证路径。",
+      "domainId": "life-sciences",
+      "subjectId": "bioinfo-workflow",
+      "directionId": "bioinfo-tools",
+      "focusGroup": "多组学"
+    },
+    {
+      "id": "pathology-roi-selector",
+      "source": "aipoch",
+      "name": "病理全切片 ROI 选择",
+      "description": "从全切片图像选择代表性区域并记录坐标、倍率和选择依据。",
+      "domainId": "clinical",
+      "subjectId": "medical-imaging",
+      "directionId": "computational-pathology",
+      "focusGroup": "病理与影像"
+    },
+    {
+      "id": "statistical-analysis-advisor",
+      "source": "aipoch",
+      "name": "统计分析方法选择",
+      "description": "根据研究设计、变量类型和样本量推荐统计检验或模型，并检查假设与替代方案。",
+      "domainId": "methods",
+      "subjectId": "biostatistics",
+      "directionId": "statistical-modeling",
+      "focusGroup": "统计与机器学习"
+    },
+    {
+      "id": "forest-plot-styler",
+      "source": "aipoch",
+      "name": "森林图规范制作",
+      "description": "生成带效应量、置信区间和异质性信息的规范森林图。",
+      "domainId": "academic",
+      "subjectId": "scientific-visualization",
+      "directionId": "composition",
+      "focusGroup": "循证医学"
+    },
+    {
+      "id": "meta-results-forest-plot-analyzer",
+      "source": "aipoch",
+      "name": "Meta 森林图结果分析",
+      "description": "解析森林图和合并结果，检查效应方向、权重和一致性。",
+      "domainId": "clinical",
+      "subjectId": "evidence-medicine",
+      "directionId": "evidence-quality",
+      "focusGroup": "循证医学"
+    },
+    {
+      "id": "gene-structure-mapper",
+      "source": "aipoch",
+      "name": "基因结构与变异定位图",
+      "description": "绘制外显子、转录本和变异位置关系图，保留转录本版本与坐标。",
+      "domainId": "life-sciences",
+      "subjectId": "genomics",
+      "directionId": "genomic-file-processing",
+      "focusGroup": "基因组与基因编辑"
+    },
+    {
+      "id": "multi-omics-clinical-integration-planner",
+      "source": "aipoch",
+      "name": "多组学临床整合方案",
+      "description": "规划多组学特征与临床结局的联合分析、验证队列和因果解释边界。",
+      "domainId": "life-sciences",
+      "subjectId": "bioinfo-workflow",
+      "directionId": "bioinfo-tools",
+      "focusGroup": "多组学"
+    },
+    {
+      "id": "clinical-cohort-protocol-designer",
+      "source": "aipoch",
+      "name": "临床队列研究方案设计",
+      "description": "设计暴露、结局、随访、入排标准和偏倚控制，产出可执行的队列研究方案。",
+      "domainId": "methods",
+      "subjectId": "study-design",
+      "directionId": "experimental-design",
+      "focusGroup": "临床试验"
+    },
+    {
+      "id": "meta-results-risk-of-bias",
+      "source": "aipoch",
+      "name": "Meta 偏倚风险汇总",
+      "description": "汇总纳入研究的偏倚风险并生成敏感性分析，避免把高偏倚证据当作确定结论。",
+      "domainId": "clinical",
+      "subjectId": "evidence-medicine",
+      "directionId": "evidence-quality",
+      "focusGroup": "循证医学"
+    },
+    {
+      "id": "cohort-study-quality-assessment-nos",
+      "source": "aipoch",
+      "name": "队列研究 NOS 质量评估",
+      "description": "按 Newcastle-Ottawa 量表评估队列研究的选择、可比性和结局质量。",
+      "domainId": "clinical",
+      "subjectId": "evidence-medicine",
+      "directionId": "evidence-quality",
+      "focusGroup": "循证医学"
+    },
+    {
+      "id": "pyopenms",
+      "source": "kdense",
+      "name": "PyOpenMS 质谱分析",
+      "description": "处理 LC-MS/MS 数据，完成特征检测、肽段鉴定、蛋白定量和代谢物质谱流程。",
+      "domainId": "life-sciences",
+      "subjectId": "proteomics-microbiome",
+      "directionId": "proteomics-metabolomics",
+      "focusGroup": "蛋白与代谢组"
+    },
+    {
+      "id": "matchms",
+      "source": "kdense",
+      "name": "MatchMS 质谱谱图匹配",
+      "description": "清洗和比较质谱谱图，完成相似度匹配、代谢物候选检索和结果溯源。",
+      "domainId": "life-sciences",
+      "subjectId": "proteomics-microbiome",
+      "directionId": "proteomics-metabolomics",
+      "focusGroup": "蛋白与代谢组"
+    },
+    {
+      "id": "flowio",
+      "source": "kdense",
+      "name": "FlowIO 流式 FCS 读写",
+      "description": "解析和生成 FCS 2.0-3.1 文件，检查通道、事件矩阵和多数据集结构。",
+      "domainId": "methods",
+      "subjectId": "experimental-methods",
+      "directionId": "assay-validation",
+      "focusGroup": "流式与细胞表型"
+    },
+    {
+      "id": "scikit-survival",
+      "source": "kdense",
+      "name": "Scikit-survival 生存建模",
+      "description": "执行删失或竞争风险生存建模、泄漏安全预处理、概率预测和校准评估。",
+      "domainId": "clinical",
+      "subjectId": "clinical-statistics",
+      "directionId": "clinical-ml",
+      "focusGroup": "生存分析"
+    },
+    {
+      "id": "scikit-bio",
+      "source": "kdense",
+      "name": "Scikit-bio 微生物组分析",
+      "description": "完成序列、系统发育、alpha/beta 多样性、PCoA、PERMANOVA 和 UniFrac 分析。",
+      "domainId": "life-sciences",
+      "subjectId": "proteomics-microbiome",
+      "directionId": "microbiome-immune",
+      "focusGroup": "感染与微生物组"
+    },
+    {
+      "id": "gget",
+      "source": "kdense",
+      "name": "GGET 生物信息检索",
+      "description": "通过统一接口查询基因、序列、BLAST、结构、富集和公开组学资源。",
+      "domainId": "life-sciences",
+      "subjectId": "genomics",
+      "directionId": "sequence-analysis",
+      "focusGroup": "基因组与基因编辑"
+    },
+    {
+      "id": "histolab",
+      "source": "kdense",
+      "name": "Histolab 全切片病理分块",
+      "description": "从全切片图像生成组织掩膜和 tile，为病理模型提供可追溯输入。",
+      "domainId": "clinical",
+      "subjectId": "medical-imaging",
+      "directionId": "computational-pathology",
+      "focusGroup": "病理与影像"
+    },
+    {
+      "id": "neuropixels-analysis",
+      "source": "kdense",
+      "name": "Neuropixels 电生理分析",
+      "description": "加载 SpikeGLX、Open Ephys 或 NWB 记录，完成预处理、漂移校正、spike sorting 和单元质控。",
+      "domainId": "life-sciences",
+      "subjectId": "neuro-psych",
+      "directionId": "neuro-signals",
+      "focusGroup": "神经科学"
+    },
+    {
+      "id": "esm",
+      "source": "kdense",
+      "name": "ESM 蛋白基础模型",
+      "description": "使用 ESM3 生成蛋白、提取 ESMC 嵌入并运行 ESMFold2 结构预测。",
+      "domainId": "drug-structure",
+      "subjectId": "structural-biology",
+      "directionId": "structure-prediction",
+      "focusGroup": "蛋白与代谢组"
+    },
+    {
+      "id": "shap",
+      "source": "kdense",
+      "name": "SHAP 模型解释",
+      "description": "计算局部和全局 SHAP 归因，检查解释稳定性并审计机器学习预测依据。",
+      "domainId": "methods",
+      "subjectId": "machine-learning",
+      "directionId": "modeling",
+      "focusGroup": "统计与机器学习"
+    },
+    {
+      "id": "exploratory-data-analysis",
+      "source": "kdense",
+      "name": "科研数据探索性分析",
+      "description": "对 CSV/TSV/JSON、HDF5、FASTA/FASTQ 和图像元数据进行有界探索，检查缺失、泄漏和异常。",
+      "domainId": "methods",
+      "subjectId": "data-software",
+      "directionId": "data-engineering",
+      "focusGroup": "科研数据与可复现"
+    },
+    {
+      "id": "seaborn",
+      "source": "kdense",
+      "name": "Seaborn 统计可视化",
+      "description": "生成分布、关系、分类和回归统计图，明确聚合、不确定性和缺失值处理。",
+      "domainId": "academic",
+      "subjectId": "scientific-visualization",
+      "directionId": "style",
+      "focusGroup": "科研数据与可复现"
+    },
+    {
+      "id": "lamindb",
+      "source": "kdense",
+      "name": "LaminDB 研究数据管理",
+      "description": "管理实验数据、谱系、版本和查询，保留数据集来源与可复现元数据。",
+      "domainId": "methods",
+      "subjectId": "data-software",
+      "directionId": "lab-data-management",
+      "focusGroup": "科研数据与可复现"
+    },
+    {
+      "id": "matplotlib",
+      "source": "kdense",
+      "name": "Matplotlib 科研绘图",
+      "description": "生成可定制、可复现的科研图表，控制坐标、字体、输出格式和分辨率。",
+      "domainId": "academic",
+      "subjectId": "scientific-visualization",
+      "directionId": "composition",
+      "focusGroup": "科研数据与可复现"
+    }
+  ]
+}

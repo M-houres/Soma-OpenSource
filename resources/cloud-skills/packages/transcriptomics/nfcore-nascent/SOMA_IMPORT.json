@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-nascent",
+  "catalogNumber": "SOMA-SK-0354",
+  "sourceId": "nfcore-nascent",
+  "sourcePackage": "04 转录组学",
+  "group": "转录组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "04 转录组学",
+  "sourceHash": "523bd0dca8c8703ec422bad30d67604719912ea62b13da8af4e23d6ff3a7791d"
+}

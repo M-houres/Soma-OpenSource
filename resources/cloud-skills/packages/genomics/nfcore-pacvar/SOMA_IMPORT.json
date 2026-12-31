@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-pacvar",
+  "catalogNumber": "SOMA-SK-0169",
+  "sourceId": "nfcore-pacvar",
+  "sourcePackage": "01 基因组学",
+  "group": "基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "01 基因组学",
+  "sourceHash": "30d8b8ad0c16e0a451d3828c88a4792169be3f4f94a03c1b4e9465d5ee80caee"
+}

@@ -1,0 +1,12 @@
+{
+  "skillId": "immunology-flow-differential-state",
+  "catalogNumber": "SOMA-SK-0116",
+  "sourceId": "immunology-flow-differential-state",
+  "legacyId": "codar-immunomics-skill-794dc76e7289",
+  "sourcePackage": "16 免疫组学",
+  "group": "流式与质谱成像",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "16 免疫组学",
+  "sourceHash": "97f1d44222ff7fe978d06afac68d86fc4e7d311ce81f0c0238d9aaf8596f5665"
+}

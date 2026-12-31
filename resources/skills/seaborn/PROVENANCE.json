@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "slug": "seaborn",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "scientific-agent-skills-593377bb048752abb0152deab9fbb1083a6087df/skills/seaborn",
+  "license": "BSD-3-Clause",
+  "sourceLicenseDeclared": "BSD-3-Clause license",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T00:00:00.000Z",
+  "runtimeClass": "native-windows-service",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "seaborn",
+    "descriptionSha256": "5fb46a5f666587ec5461d338e3e1aa9b46cb13c916bf126d71e2e80e35f38db8",
+    "descriptionLength": 412
+  },
+  "dependencies": {
+    "files": [],
+    "requirements": [],
+    "pythonImports": [
+      "ipywidgets",
+      "matplotlib",
+      "numpy",
+      "pandas",
+      "scipy",
+      "seaborn",
+      "statsmodels"
+    ]
+  },
+  "sourceArchive": {
+    "url": "https://codeload.github.com/K-Dense-AI/scientific-agent-skills/zip/593377bb048752abb0152deab9fbb1083a6087df",
+    "sha256": "89ee2b50bc6de3269c7d99337757789f1373d883442b23c8e0a472da37045e8e",
+    "bytes": 246731357,
+    "repositoryLicenseFile": {
+      "path": "LICENSE.md",
+      "sha256": "09b02a3c9df3053c55531d503357a9c7cde275970e6c3ceaa1ddf5f0e90b40c1",
+      "bytes": 1068
+    }
+  },
+  "g9": {
+    "focusGroup": "科研数据与可复现",
+    "curation": "high-value medical/life-science workflow; writing, presentation, job-search, fake-data and generic-assistant skills excluded",
+    "fileCounts": {
+      "python": 0,
+      "r": 0,
+      "shell": 0
+    },
+    "totalBytes": 94024
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "1b90a82de8b7ba73a82820d3986ef34869958bc22136c321956e683bb722b8ee",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "1b90a82de8b7ba73a82820d3986ef34869958bc22136c321956e683bb722b8ee",
+        "bytes": 13932
+      }
+    ]
+  },
+  "verification": {
+    "recordedAt": "2026-10-22T00:00:00.000Z",
+    "workflowPassed": false,
+    "executionStatus": "reference-only",
+    "python": {
+      "fileCount": 0,
+      "runtimeAvailable": true,
+      "smokeStatus": "reference-only",
+      "reportedSmokeStatus": "reference-only",
+      "helpStatus": "not-applicable",
+      "evidenceKind": "reference-only"
+    },
+    "r": {
+      "fileCount": 0,
+      "runtimeAvailable": false,
+      "executed": false,
+      "note": null
+    },
+    "shell": {
+      "fileCount": 0,
+      "executed": false
+    },
+    "note": "A successful help or syntax check is not a passed scientific workflow."
+  }
+}

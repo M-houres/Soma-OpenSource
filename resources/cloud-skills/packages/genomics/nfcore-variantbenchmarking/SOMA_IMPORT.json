@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-variantbenchmarking",
+  "catalogNumber": "SOMA-SK-0211",
+  "sourceId": "nfcore-variantbenchmarking",
+  "sourcePackage": "01 基因组学",
+  "group": "基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "01 基因组学",
+  "sourceHash": "b00230d64568e559d7ab79f4916fb78e98d1dac16f82e050f920ed87eef9ba01"
+}

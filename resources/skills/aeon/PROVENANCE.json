@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "aeon",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/aeon",
+  "license": "BSD-3-Clause",
+  "sourceLicenseDeclared": "BSD-3-Clause license",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "aeon",
+    "descriptionSha256": "c53c53ff44e4729827d3fb3999a645b8e29503a0e3934e250b4c60ed4c2c3f04",
+    "descriptionLength": 442
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "236afcba85e5fc80ef633a1d926d71f1b515c167158d5616f481e12b67b7de59",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "236afcba85e5fc80ef633a1d926d71f1b515c167158d5616f481e12b67b7de59",
+        "bytes": 15773
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false
+}

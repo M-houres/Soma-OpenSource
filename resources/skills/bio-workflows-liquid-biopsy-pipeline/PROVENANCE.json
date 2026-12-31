@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "slug": "bio-workflows-liquid-biopsy-pipeline",
+  "upstreamRepo": "GPTomics/bioSkills",
+  "upstreamRepoUrl": "https://github.com/GPTomics/bioSkills",
+  "upstreamCommit": "d91ed3d563019e649dc854c56ccd62551359488a",
+  "sourcePath": "bioSkills-d91ed3d563019e649dc854c56ccd62551359488a/workflows/liquid-biopsy-pipeline",
+  "license": "MIT",
+  "sourceLicenseDeclared": "",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": true,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T00:00:00.000Z",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "bio-workflows-liquid-biopsy-pipeline",
+    "descriptionSha256": "269951bf6a32427fb4ce7e1ee743d3d9f585c1a550c248a8f697440ba2bcd61b",
+    "descriptionLength": 926
+  },
+  "dependencies": {
+    "files": [],
+    "requirements": [],
+    "pythonImports": [
+      "finaletoolkit",
+      "numpy",
+      "pandas",
+      "pysam",
+      "the"
+    ]
+  },
+  "sourceArchive": {
+    "url": "https://codeload.github.com/GPTomics/bioSkills/zip/d91ed3d563019e649dc854c56ccd62551359488a",
+    "sha256": "e5bd378770f3738c12260a286a3474bd97c41e4dfab0790eee21631e7818016f",
+    "bytes": 7944515,
+    "repositoryLicenseFile": {
+      "path": "LICENSE",
+      "sha256": "b6438355ac356d6b2dad8a3a0fafa76d5b8d371ee5fb457d97811132899b986f",
+      "bytes": 1065
+    }
+  },
+  "g9": {
+    "focusGroup": "肿瘤与精准医学",
+    "curation": "high-value medical/life-science workflow; writing, presentation, job-search, fake-data and generic-assistant skills excluded",
+    "fileCounts": {
+      "python": 1,
+      "r": 0,
+      "shell": 0
+    },
+    "totalBytes": 32315
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "1c5ae6c02993b4edf89eaf8a09d88acb8f548ffa8963439dadfe3bc35d36d8ab",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "1c5ae6c02993b4edf89eaf8a09d88acb8f548ffa8963439dadfe3bc35d36d8ab",
+        "bytes": 21417
+      }
+    ]
+  }
+}

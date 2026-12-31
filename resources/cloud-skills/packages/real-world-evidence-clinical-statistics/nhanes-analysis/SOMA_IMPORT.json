@@ -1,0 +1,11 @@
+{
+  "skillId": "nhanes-analysis",
+  "catalogNumber": "SOMA-SK-1055",
+  "sourceId": "nhanes-analysis",
+  "sourcePackage": "OpenScience",
+  "group": "真实世界证据与临床统计",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "OpenScience",
+  "sourceHash": "dd95e3d94635406b4a9bcaa9e559562c51c4f23a813b9ac31272448ddb1e4618"
+}

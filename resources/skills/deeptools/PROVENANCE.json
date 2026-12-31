@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "deeptools",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/deeptools",
+  "license": "BSD-3-Clause",
+  "sourceLicenseDeclared": "BSD license",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "deeptools",
+    "descriptionSha256": "ad584246b08a722da6cd3791a1e8698e651690433d5f97b5f1a1b5a4aebd5fdd",
+    "descriptionLength": 163
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "b301cc4074f103994e067ea475939adbd1e26bf11ad43c6d2428f94c6ef8e0cb",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "b301cc4074f103994e067ea475939adbd1e26bf11ad43c6d2428f94c6ef8e0cb",
+        "bytes": 19194
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false
+}

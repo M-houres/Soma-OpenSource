@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-marsseq",
+  "catalogNumber": "SOMA-SK-0426",
+  "sourceId": "nfcore-marsseq",
+  "sourcePackage": "05 单细胞与虚拟细胞",
+  "group": "单细胞与虚拟细胞",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "05 单细胞与虚拟细胞",
+  "sourceHash": "f276239556acdba41c89c15a6d3e228b2a2bcabf85fa996785b9f16647f57e5f"
+}

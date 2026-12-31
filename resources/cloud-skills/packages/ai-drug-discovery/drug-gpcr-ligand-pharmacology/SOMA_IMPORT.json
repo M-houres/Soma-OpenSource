@@ -1,0 +1,12 @@
+{
+  "skillId": "drug-gpcr-ligand-pharmacology",
+  "catalogNumber": "SOMA-SK-0664",
+  "sourceId": "drug-gpcr-ligand-pharmacology",
+  "legacyId": "codar-ai-drug-discovery-skill-3ff1730281b2",
+  "sourcePackage": "22 AI药物发现",
+  "group": "AI 药物发现",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "22 AI药物发现",
+  "sourceHash": "331d7db62bcfdf9902854bfe8f78f87dda75f47b1190da042d9ba7336863b3dd"
+}

@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "genomic-intelligence",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/genomic-intelligence",
+  "license": "MIT",
+  "sourceLicenseDeclared": "MIT",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "native-windows-service",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "genomic-intelligence",
+    "descriptionSha256": "110044b44fc3d558fef1458eeda75af7802ba32956864ceb9e7884a82ff34775",
+    "descriptionLength": 698
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "653aef2e80c3743ad9009b5ff73fff9090310b90231f09673cda82ee0b1f74ec",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "653aef2e80c3743ad9009b5ff73fff9090310b90231f09673cda82ee0b1f74ec",
+        "bytes": 25706
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": true
+}

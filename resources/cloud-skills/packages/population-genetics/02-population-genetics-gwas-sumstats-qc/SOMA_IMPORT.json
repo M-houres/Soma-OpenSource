@@ -1,0 +1,11 @@
+{
+  "skillId": "02-population-genetics-gwas-sumstats-qc",
+  "catalogNumber": "SOMA-SK-0261",
+  "sourceId": "02-population-genetics-gwas-sumstats-qc",
+  "sourcePackage": "02 群体遗传学",
+  "group": "群体遗传学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "02 群体遗传学",
+  "sourceHash": "364271b4421d5e89eb1fefba5138be8b313615ad5b6028e10debb5ac154e9d30"
+}

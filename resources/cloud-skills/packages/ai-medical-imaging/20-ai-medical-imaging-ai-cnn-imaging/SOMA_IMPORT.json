@@ -1,0 +1,11 @@
+{
+  "skillId": "20-ai-medical-imaging-ai-cnn-imaging",
+  "catalogNumber": "SOMA-SK-0989",
+  "sourceId": "20-ai-medical-imaging-ai-cnn-imaging",
+  "sourcePackage": "20 AI医学影像",
+  "group": "医学影像与智能",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "20 AI医学影像",
+  "sourceHash": "c9a4ecbc7310d3558f3ad0bf6a92c77842e744405ed0f1187751a04edd5c4bd4"
+}

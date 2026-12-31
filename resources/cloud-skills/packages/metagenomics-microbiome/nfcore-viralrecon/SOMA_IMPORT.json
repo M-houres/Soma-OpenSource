@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-viralrecon",
+  "catalogNumber": "SOMA-SK-0787",
+  "sourceId": "nfcore-viralrecon",
+  "sourcePackage": "09 宏基因组与微生物组",
+  "group": "宏基因组与微生物组",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "09 宏基因组与微生物组",
+  "sourceHash": "5ab5d5a149b2a97581b1ee6c8d32ee25b5d46014d05ae20f8f4bebf2177b643d"
+}

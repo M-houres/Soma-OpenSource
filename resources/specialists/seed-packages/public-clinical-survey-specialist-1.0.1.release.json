@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "specialist_id": "public-clinical-survey-specialist",
+  "version": "1.0.1",
+  "source": {
+    "repository": "https://github.com/M-houres/Soma",
+    "commit": "93d6a7ee9f08584149eec2608e69c6a6a0ce72fe",
+    "license": "Proprietary"
+  },
+  "artifact": {
+    "path": "specialists/public-clinical-survey-specialist/1.0.1/public-clinical-survey-specialist-1.0.1.zip",
+    "github_release": {
+      "tag": "public-clinical-survey-specialist-v1.0.1",
+      "asset_name": "public-clinical-survey-specialist-1.0.1.zip"
+    },
+    "sha256": "81f75b627e808fad969f2738a068abcbe50561b0174a0c62336ada430fb3cd05",
+    "compressed_bytes": 106678,
+    "uncompressed_bytes": 258259,
+    "file_count": 52
+  },
+  "defaults": {
+    "skill_ids": [
+      "clinical-data-cleaner",
+      "table-1-generator",
+      "clinical-cohort-protocol-designer",
+      "bio-clinical-logistic-regression",
+      "univariate-multivariable-cox-regression",
+      "statistical-analysis-advisor"
+    ],
+    "connector_ids": [
+      "research-browser",
+      "literature"
+    ]
+  },
+  "skills": [
+    {
+      "id": "clinical-data-cleaner",
+      "name": "clinical-data-cleaner",
+      "display_name": "临床数据清洗",
+      "description": "处理临床数据缺失、异常、单位、重复和编码不一致，产出清洗日志与可追溯变更。",
+      "path": "skills/clinical-data-cleaner",
+      "content_digest": "9c23507b13e5ff1227b96aed8ae04975abda02fd74f48c2c32e7d5e1971c8a83",
+      "file_count": 8,
+      "uncompressed_bytes": 47917
+    },
+    {
+      "id": "table-1-generator",
+      "name": "table-1-generator",
+      "display_name": "临床基线表 Table 1",
+      "description": "生成分组临床基线统计表，选择并标注合适的描述统计和组间检验方法。",
+      "path": "skills/table-1-generator",
+      "content_digest": "de91f0ac9bbc113f2a512860cb48a08552e6fa6efaef61acf5897ed8f88d1eb9",
+      "file_count": 3,
+      "uncompressed_bytes": 18552
+    },
+    {
+      "id": "clinical-cohort-protocol-designer",
+      "name": "clinical-cohort-protocol-designer",
+      "display_name": "临床队列研究方案设计",
+      "description": "参考资料（不提供可执行分析）：设计暴露、结局、随访、入排标准和偏倚控制，产出可执行的队列研究方案。",
+      "path": "skills/clinical-cohort-protocol-designer",
+      "content_digest": "14143c5b535d2198d2aa0db5d3498994c35a8a7d1b4f17605e0a07406427666a",
+      "file_count": 14,
+      "uncompressed_bytes": 34101
+    },
+    {
+      "id": "bio-clinical-logistic-regression",
+      "name": "bio-clinical-logistic-regression",
+      "display_name": "临床结局 Logistic 回归",
+      "description": "输入患者结局、暴露和协变量，拟合校正后的 Logistic 回归并检查共线性与拟合，输出风险比和预测概率。",
+      "path": "skills/bio-clinical-logistic-regression",
+      "content_digest": "d1c10ee6469e0fb9d5f708f5abb3b65ae875adf6c6cdf4fe760ecb5e17923618",
+      "file_count": 4,
+      "uncompressed_bytes": 43140
+    },
+    {
+      "id": "univariate-multivariable-cox-regression",
+      "name": "univariate-multivariable-cox-regression",
+      "display_name": "Cox 比例风险回归",
+      "description": "执行单因素和多因素 Cox 回归，检查比例风险假设，产出风险比、置信区间和模型诊断。",
+      "path": "skills/univariate-multivariable-cox-regression",
+      "content_digest": "d4e660a1eae07f028284cf4b08c905657b817dcafc90049c147a65178f5d40c7",
+      "file_count": 14,
+      "uncompressed_bytes": 50399
+    },
+    {
+      "id": "statistical-analysis-advisor",
+      "name": "statistical-analysis-advisor",
+      "display_name": "统计分析方法选择",
+      "description": "参考资料（不提供可执行分析）：根据研究设计、变量类型和样本量推荐统计检验或模型，并检查假设与替代方案。",
+      "path": "skills/statistical-analysis-advisor",
+      "content_digest": "5f3fb32841840894ed51f4cbd6082bbc61c2d69f05a348ff42cae22c27420d9d",
+      "file_count": 7,
+      "uncompressed_bytes": 60035
+    }
+  ],
+  "connectors": [
+    {
+      "id": "research-browser",
+      "required": false,
+      "default_selected": true
+    },
+    {
+      "id": "literature",
+      "required": false,
+      "default_selected": true
+    }
+  ]
+}

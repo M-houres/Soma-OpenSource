@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-pacsomatic",
+  "catalogNumber": "SOMA-SK-0801",
+  "sourceId": "nfcore-pacsomatic",
+  "sourcePackage": "14 肿瘤基因组学",
+  "group": "肿瘤基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "14 肿瘤基因组学",
+  "sourceHash": "6ce38648f6b1c3664ad9c1822ae683f81f83a064d6b819fa1e0045c4455fa468"
+}

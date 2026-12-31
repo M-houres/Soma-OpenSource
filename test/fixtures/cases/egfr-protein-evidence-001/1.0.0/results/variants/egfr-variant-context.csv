@@ -1,0 +1,41 @@
+feature_id,position,end,original_sequence,alternative_sequences,uniprot_description,overlapping_domains,experimentally_observed,experimental_structures,plddt,has_dbsnp_reference,has_somatic_mutation_phrase,has_cancer_sample_phrase,has_functional_effect_phrase
+VAR_066493,30,297,,,variant EGFR vIII; found in a lung cancer sample; somatic mutation; induces lung cancer when exogenously expressed,extracellular,true,1IVO,84.31,false,true,true,false
+VAR_019293,98,98,R,Q,in dbSNP:rs17289589,extracellular,true,1IVO,96.69,true,false,false,false
+VAR_019294,266,266,P,R,in dbSNP:rs17336639,extracellular,true,1IVO,90.19,true,false,false,false
+VAR_072435,428,428,G,D,in NNCIS; loss of function; the mutant does not localize to the cell membrane; has diffuse cytoplasmic localization; dbSNP:rs606231253,extracellular,true,1IVO,87.88,true,false,false,true
+VAR_019295,521,521,R,K,in dbSNP:rs2227983,extracellular,true,1IVO,95.88,true,false,false,false
+VAR_019296,674,674,V,I,in dbSNP:rs17337079,outside-curated-regions,false,,65.56,true,false,false,false
+VAR_026084,709,709,E,A,found in a lung cancer sample; more sensitive to gefitinib than wild-type; dbSNP:rs397517085,outside-curated-regions,true,1M14;3GOP,81.31,true,false,true,false
+VAR_069498,709,709,E,G,found in a lung cancer sample; constitutively activated kinase with higher levels of basal autophosphorylation; more sensitive to gefitinib than wild-type; dbSNP:rs397517085,outside-curated-regions,true,1M14;3GOP,81.31,true,false,true,true
+VAR_026085,709,709,E,K,found in a lung cancer sample; dbSNP:rs727504256,outside-curated-regions,true,1M14;3GOP,81.31,true,false,true,false
+VAR_026086,719,719,G,A,found in a lung cancer sample; dbSNP:rs121913428,kinase,true,1M14;3GOP,73.31,true,false,true,false
+VAR_026087,719,719,G,C,found in a lung cancer sample; dbSNP:rs28929495,kinase,true,1M14;3GOP,73.31,true,false,true,false
+VAR_026088,719,719,G,D,found in a lung cancer sample; dbSNP:rs121913428,kinase,true,1M14;3GOP,73.31,true,false,true,false
+VAR_019297,719,719,G,S,found in a lung cancer sample; somatic mutation; strongly increased kinase activity; constitutively activated kinase with higher levels of basal autophosphorylation; more sensitive to gefitinib than wild-type; dbSNP:rs28929495,kinase,true,1M14;3GOP,73.31,true,true,true,true
+VAR_026089,724,724,G,S,found in a lung cancer sample; dbSNP:rs1051753269,kinase,true,1M14;3GOP,72.69,true,false,true,false
+VAR_026090,734,734,E,K,found in a lung cancer sample; dbSNP:rs121913420,kinase,true,1M14;3GOP,71.06,true,false,true,false
+VAR_069499,746,752,ELREATS,D,found in a lung cancer sample,kinase,true,1M14;3GOP,85.31,false,false,true,false
+VAR_069500,746,751,ELREAT,A,found in a lung cancer sample,kinase,true,1M14;3GOP,85.31,false,false,true,false
+VAR_026092,746,750,,,found in a lung cancer sample,kinase,true,1M14;3GOP,85.31,false,false,true,false
+VAR_026091,746,746,,,found in a lung cancer sample,kinase,true,1M14;3GOP,85.31,false,false,true,false
+VAR_069501,747,751,,,found in a lung cancer sample,kinase,true,1M14;3GOP,77.5,false,false,true,false
+VAR_026094,747,749,,,found in a lung cancer sample,kinase,true,1M14;3GOP,77.5,false,false,true,false
+VAR_026093,747,747,L,F,found in a lung cancer sample; dbSNP:rs2128954811,kinase,true,1M14;3GOP,77.5,true,false,true,false
+VAR_026095,748,748,R,P,found in a lung cancer sample,kinase,true,1M14,63.78,false,false,true,false
+VAR_026096,752,759,,,found in a lung cancer sample,kinase,true,1M14;3GOP,44.81,false,false,true,false
+VAR_069502,768,768,S,I,found in a lung cancer sample; constitutively activated kinase with higher levels of basal autophosphorylation; more sensitive to gefitinib than wild-type; dbSNP:rs121913465,kinase,true,1M14;3GOP,74.56,true,false,true,true
+VAR_069503,769,769,V,M,found in a lung cancer sample; dbSNP:rs147149347,kinase,true,1M14;3GOP,78.75,true,false,true,false
+VAR_026097,787,787,Q,R,found in a lung cancer sample,kinase,true,1M14;3GOP,85.06,false,false,true,false
+VAR_026098,790,790,T,M,found in a lung cancer sample; increased kinase activity; dbSNP:rs121434569,kinase,true,1M14;3GOP,88.38,true,false,true,true
+VAR_026099,833,833,L,V,found in a lung cancer sample; more sensitive to gefitinib than wild-type; dbSNP:rs397517126,kinase,true,1M14;3GOP,83.25,true,false,true,false
+VAR_026100,834,834,V,L,found in a lung cancer sample; dbSNP:rs397517127,kinase,true,1M14;3GOP,87.38,true,false,true,false
+VAR_069504,835,835,H,L,found in a lung cancer sample; more sensitive to gefitinib than wild-type; dbSNP:rs397517128,kinase,true,1M14;3GOP,89.12,true,false,true,false
+VAR_069505,838,838,L,V,found in a lung cancer sample; more sensitive to gefitinib than wild-type; dbSNP:rs864621996,kinase,true,1M14;3GOP,94.38,true,false,true,false
+VAR_026101,858,858,L,M,found in a lung cancer sample; dbSNP:rs121913443,kinase,true,1M14,51.22,true,false,true,false
+VAR_019298,858,858,L,R,found in a lung cancer sample; somatic mutation; constitutively activated enzyme with strongly increased kinase activity; more sensitive to gefitinib than wild-type; dbSNP:rs121434568,kinase,true,1M14,51.22,true,true,true,true
+VAR_026102,861,861,L,Q,found in a lung cancer sample; constitutively activated kinase with higher levels of basal autophosphorylation; more sensitive to gefitinib than wild-type; dbSNP:rs121913444,kinase,true,1M14,43.41,true,false,true,true
+VAR_026103,873,873,G,E,found in a lung cancer sample; dbSNP:rs2128964711,kinase,true,1M14,40.78,true,false,true,false
+VAR_019299,962,962,R,G,in dbSNP:rs17337451,kinase,true,1M14;3GOP,96.62,true,false,false,false
+VAR_019300,988,988,H,P,in dbSNP:rs17290699,outside-curated-regions,false,,57.53,true,false,false,false
+VAR_042095,1034,1034,L,R,in dbSNP:rs34352568,outside-curated-regions,false,,32.34,true,false,false,false
+VAR_042096,1210,1210,A,V,in dbSNP:rs35918369,outside-curated-regions,false,,34.84,true,false,false,false

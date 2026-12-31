@@ -1,0 +1,11 @@
+{
+  "skillId": "04-transcriptomics-5-utr",
+  "catalogNumber": "SOMA-SK-0393",
+  "sourceId": "04-transcriptomics-5-utr",
+  "sourcePackage": "04 转录组学",
+  "group": "转录组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "04 转录组学",
+  "sourceHash": "b4763bb6e20316ecf656536611a0af6f85732062672c88d50ba5f80a358007fd"
+}

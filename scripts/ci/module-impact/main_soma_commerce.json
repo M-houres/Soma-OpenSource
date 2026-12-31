@@ -1,0 +1,48 @@
+{
+  "ownerPaths": [
+    "src/main/soma-commerce/application-commands.ts",
+    "src/main/soma-commerce/device-identity.test.ts",
+    "src/main/soma-commerce/device-identity.ts",
+    "src/main/soma-commerce/ops-client.test.ts",
+    "src/main/soma-commerce/ops-client.ts",
+    "src/main/soma-commerce/resource-catalog-cache.test.ts",
+    "src/main/soma-commerce/resource-catalog-cache.ts",
+    "src/main/soma-commerce/resource-catalog-verification.test.ts",
+    "src/main/soma-commerce/resource-catalog-verification.ts",
+    "src/main/soma-commerce/service.test.ts",
+    "src/main/soma-commerce/service.ts",
+    "src/main/soma-commerce/session-store.test.ts",
+    "src/main/soma-commerce/session-store.ts",
+    "src/shared/renderer-contracts/soma-commerce.ts",
+    "src/shared/soma-commerce-application-command-contracts.ts",
+    "src/shared/soma-commerce.test.ts",
+    "src/shared/soma-commerce.ts",
+    "src/shared/soma-resource-catalog-signature.ts",
+    "src/shared/soma-resource-catalog.ts"
+  ],
+  "interfacePaths": [
+    "src/main/soma-commerce/service.ts",
+    "src/main/soma-commerce/application-commands.ts",
+    "src/main/soma-commerce/resource-catalog-cache.ts",
+    "src/shared/soma-commerce.ts",
+    "src/shared/renderer-contracts/soma-commerce.ts",
+    "src/shared/soma-resource-catalog-signature.ts",
+    "src/shared/soma-resource-catalog.ts"
+  ],
+  "consumerModules": [],
+  "testFiles": {
+    "owner": [
+      "src/main/soma-commerce/device-identity.test.ts",
+      "src/main/soma-commerce/ops-client.test.ts",
+      "src/main/soma-commerce/resource-catalog-cache.test.ts",
+      "src/main/soma-commerce/resource-catalog-verification.test.ts",
+      "src/main/soma-commerce/service.test.ts",
+      "src/main/soma-commerce/session-store.test.ts",
+      "src/shared/soma-commerce.test.ts"
+    ],
+    "contract": [],
+    "consumer": []
+  },
+  "capabilityOverlays": [],
+  "fallbackCapability": "main_runtime"
+}

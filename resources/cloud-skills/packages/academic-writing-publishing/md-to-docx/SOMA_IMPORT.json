@@ -1,0 +1,11 @@
+{
+  "skillId": "md-to-docx",
+  "catalogNumber": "SOMA-SK-1049",
+  "sourceId": "md-to-docx",
+  "sourcePackage": "00 通用科研与数据服务",
+  "group": "学术写作与投稿",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "00 通用科研与数据服务",
+  "sourceHash": "73ff31db78bb87717e61b701a9d53df461af4c60644f08b760e18d8c5e2a13fb"
+}

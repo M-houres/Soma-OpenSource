@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-genomeassembler",
+  "catalogNumber": "SOMA-SK-0165",
+  "sourceId": "nfcore-genomeassembler",
+  "sourcePackage": "01 基因组学",
+  "group": "基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "01 基因组学",
+  "sourceHash": "ca8427be4d5e6627d450c6480a252e6a0aa805d8a7be6feb6ba6200203f1ff4c"
+}

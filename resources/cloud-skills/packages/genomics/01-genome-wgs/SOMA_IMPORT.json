@@ -1,0 +1,11 @@
+{
+  "skillId": "01-genome-wgs",
+  "catalogNumber": "SOMA-SK-0188",
+  "sourceId": "01-genome-wgs",
+  "sourcePackage": "01 基因组学",
+  "group": "基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "01 基因组学",
+  "sourceHash": "a624998d1449056a778e197c2791c1e9c4dda2aaad59216faa5b4382626478b8"
+}

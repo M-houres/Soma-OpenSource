@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "caseId": "egfr-protein-evidence-001",
+  "generatedAt": "2026-11-15T13:36:46.078Z",
+  "status": "passed",
+  "variables": {
+    "plddt-threshold": 70,
+    "min-resolved-fraction": 0.5
+  },
+  "gradingRule": {
+    "A": "coverage >= threshold, median pLDDT >= threshold, and >= 2 experimental structures",
+    "B": "coverage >= threshold and median pLDDT >= threshold, with one experimental structure",
+    "C": "some experimental coverage or median pLDDT >= 50, without meeting A/B",
+    "D": "no experimental coverage and median pLDDT < 50",
+    "boundary": "Structural evidence only. Grades are not pathogenic, clinical, treatment-response or target-priority categories."
+  },
+  "gradeCounts": {
+    "A": 1,
+    "B": 1,
+    "C": 2,
+    "D": 2
+  },
+  "domains": [
+    {
+      "domain_id": "signal-peptide",
+      "domain_name": "信号肽",
+      "start": 1,
+      "end": 24,
+      "median_plddt": 47.13,
+      "experimental_coverage_fraction": 0,
+      "experimental_structure_count": 0,
+      "coverage_pass": false,
+      "confidence_pass": false,
+      "multi_structure_pass": false,
+      "grade": "D",
+      "grade_label": "结构证据不足",
+      "variant_count": 0,
+      "experimentally_observed_variant_count": 0
+    },
+    {
+      "domain_id": "extracellular",
+      "domain_name": "胞外域",
+      "start": 25,
+      "end": 645,
+      "median_plddt": 94,
+      "experimental_coverage_fraction": 0.8229,
+      "experimental_structure_count": 1,
+      "coverage_pass": true,
+      "confidence_pass": true,
+      "multi_structure_pass": false,
+      "grade": "B",
+      "grade_label": "单结构 + 实验覆盖 + 高预测置信",
+      "variant_count": 5,
+      "experimentally_observed_variant_count": 5
+    },
+    {
+      "domain_id": "transmembrane",
+      "domain_name": "跨膜螺旋",
+      "start": 646,
+      "end": 668,
+      "median_plddt": 72.06,
+      "experimental_coverage_fraction": 0,
+      "experimental_structure_count": 0,
+      "coverage_pass": false,
+      "confidence_pass": true,
+      "multi_structure_pass": false,
+      "grade": "C",
+      "grade_label": "部分结构证据",
+      "variant_count": 0,
+      "experimentally_observed_variant_count": 0
+    },
+    {
+      "domain_id": "juxtamembrane",
+      "domain_name": "近膜/激活区",
+      "start": 688,
+      "end": 704,
+      "median_plddt": 38.94,
+      "experimental_coverage_fraction": 1,
+      "experimental_structure_count": 2,
+      "coverage_pass": true,
+      "confidence_pass": false,
+      "multi_structure_pass": true,
+      "grade": "C",
+      "grade_label": "部分结构证据",
+      "variant_count": 0,
+      "experimentally_observed_variant_count": 0
+    },
+    {
+      "domain_id": "kinase",
+      "domain_name": "蛋白激酶域",
+      "start": 712,
+      "end": 979,
+      "median_plddt": 89.03,
+      "experimental_coverage_fraction": 1,
+      "experimental_structure_count": 2,
+      "coverage_pass": true,
+      "confidence_pass": true,
+      "multi_structure_pass": true,
+      "grade": "A",
+      "grade_label": "多结构 + 实验覆盖 + 高预测置信",
+      "variant_count": 28,
+      "experimentally_observed_variant_count": 28
+    },
+    {
+      "domain_id": "disordered-ctd",
+      "domain_name": "C 端无序区",
+      "start": 1097,
+      "end": 1137,
+      "median_plddt": 33.19,
+      "experimental_coverage_fraction": 0,
+      "experimental_structure_count": 0,
+      "coverage_pass": false,
+      "confidence_pass": false,
+      "multi_structure_pass": false,
+      "grade": "D",
+      "grade_label": "结构证据不足",
+      "variant_count": 0,
+      "experimentally_observed_variant_count": 0
+    }
+  ],
+  "variantStructuralTierCounts": {
+    "direct-structure-high-confidence": 30,
+    "prediction-only-below-threshold": 4,
+    "direct-structure-below-threshold": 6
+  },
+  "caveat": "A-D grades combine experimental coverage, AlphaFold pLDDT and the number of experimental structures. They are not ACMG/AMP classifications or clinical interpretations."
+}

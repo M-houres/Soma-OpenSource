@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-proteomicslfq",
+  "catalogNumber": "SOMA-SK-0544",
+  "sourceId": "nfcore-proteomicslfq",
+  "sourcePackage": "07 蛋白质组学",
+  "group": "蛋白质组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "07 蛋白质组学",
+  "sourceHash": "f59afa2f21b35675dd550ec0eb3e64e89997ba6348f6ac93dd031425a43fc3b6"
+}

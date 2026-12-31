@@ -1,0 +1,243 @@
+{
+  "schemaVersion": 1,
+  "runId": "efc94a92-e7a6-488a-b9ba-214ce29c4803",
+  "verificationMode": "executed",
+  "caseId": "egfr-protein-evidence-001",
+  "version": "1.0.0",
+  "status": "passed",
+  "startedAt": "2026-11-15T13:36:45.749Z",
+  "verifiedAt": "2026-11-15T13:36:46.405Z",
+  "validationMode": "Direct CLI full 8-stage workflow in the case directory; source snapshots were acquired under their declared policies and hash-locked; raw cache is excluded from the package.",
+  "environment": {
+    "node": "v24.15.0",
+    "operatingSystem": "win32 x64",
+    "osRelease": "10.0.22631",
+    "shell": "Windows command shell",
+    "additionalPythonDependencies": false,
+    "verifier": {
+      "name": "soma-case-verifier",
+      "version": "1.6.0"
+    }
+  },
+  "sourceVerification": "full",
+  "sources": [
+    {
+      "id": "pdb-1ivo",
+      "url": "https://files.rcsb.org/download/1IVO.pdb",
+      "path": "data/cache/1IVO.pdb",
+      "bytes": 815346,
+      "sha256": "379b94ebbbb3c0653c85edc13bd2d9dddda5c553e95e7558560f5153c89c6e2f",
+      "observedBytes": 815346,
+      "observedSha256": "379b94ebbbb3c0653c85edc13bd2d9dddda5c553e95e7558560f5153c89c6e2f",
+      "verification": "full-snapshot-hash",
+      "snapshotPolicy": "pinned"
+    },
+    {
+      "id": "pdb-1m14",
+      "url": "https://files.rcsb.org/download/1M14.pdb",
+      "path": "data/cache/1M14.pdb",
+      "bytes": 239031,
+      "sha256": "26e921115bb8a9c4b424388b92cbcbe0015abf7a10279c10ae0686e5e16d8f0a",
+      "observedBytes": 239031,
+      "observedSha256": "26e921115bb8a9c4b424388b92cbcbe0015abf7a10279c10ae0686e5e16d8f0a",
+      "verification": "full-snapshot-hash",
+      "snapshotPolicy": "pinned"
+    },
+    {
+      "id": "pdb-3gop",
+      "url": "https://files.rcsb.org/download/3GOP.pdb",
+      "path": "data/cache/3GOP.pdb",
+      "bytes": 235467,
+      "sha256": "94453578f41826c190aa841dc2851679b354138e83369aa2924b55e5d714880d",
+      "observedBytes": 235467,
+      "observedSha256": "94453578f41826c190aa841dc2851679b354138e83369aa2924b55e5d714880d",
+      "verification": "full-snapshot-hash",
+      "snapshotPolicy": "pinned"
+    },
+    {
+      "id": "alphafold-p00533-model",
+      "url": "https://alphafold.ebi.ac.uk/files/AF-P00533-F1-model_v6.pdb",
+      "path": "data/cache/AF-P00533-F1-model_v6.pdb",
+      "bytes": 772334,
+      "sha256": "8b381730ae157a75f2fbc78043aff7b9e605a30420dfe749a56cd61f12125cb9",
+      "observedBytes": 772334,
+      "observedSha256": "8b381730ae157a75f2fbc78043aff7b9e605a30420dfe749a56cd61f12125cb9",
+      "verification": "full-snapshot-hash",
+      "snapshotPolicy": "pinned"
+    },
+    {
+      "id": "uniprot-p00533",
+      "url": "https://rest.uniprot.org/uniprotkb/P00533.json",
+      "path": "data/cache/P00533.json",
+      "bytes": 418611,
+      "sha256": "90c459656751eac791efc2f369f49145d38cc949f5b41bf628180ac0a6874b02",
+      "observedBytes": 418611,
+      "observedSha256": "90c459656751eac791efc2f369f49145d38cc949f5b41bf628180ac0a6874b02",
+      "verification": "full-snapshot-hash",
+      "snapshotPolicy": "pinned"
+    },
+    {
+      "id": "alphafold-p00533-api",
+      "url": "https://alphafold.ebi.ac.uk/api/prediction/P00533",
+      "path": "data/cache/alphafold-P00533.json",
+      "bytes": 12049,
+      "sha256": "6f0b5ba320021a23fe02e1f93bd92dfd4ce0871cdc91240fac8f5ce508ca8226",
+      "observedBytes": 12049,
+      "observedSha256": "6f0b5ba320021a23fe02e1f93bd92dfd4ce0871cdc91240fac8f5ce508ca8226",
+      "verification": "full-snapshot-hash",
+      "snapshotPolicy": "pinned"
+    }
+  ],
+  "commands": [
+    {
+      "step": "fetch-sources",
+      "command": "data/fetch.mjs (not executed; verified snapshots reused)",
+      "exitCode": 0,
+      "durationMs": 0,
+      "stdoutSha256": "16f8eb9d4aa0ab3ca47421acb3c015fa1c7ba8cf8256413716756e051cfc8cf6",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reused": true
+    },
+    {
+      "step": "annotate-domains",
+      "command": "node workflow/annotate-domains.mjs",
+      "exitCode": 0,
+      "durationMs": 88,
+      "stdoutSha256": "8aadca58aaa51809862b1a0ba7d76caee807fe5ab004d8a1ddb359bbfaa9d35a",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "step": "score-structures",
+      "command": "node workflow/score-structures.mjs",
+      "exitCode": 0,
+      "durationMs": 87,
+      "stdoutSha256": "ac70da4cd1bbdcb6a90ebba0aa503112c527172c108e4b727b49dbc0096113ec",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "step": "map-variants",
+      "command": "node workflow/map-variants.mjs",
+      "exitCode": 0,
+      "durationMs": 79,
+      "stdoutSha256": "a7e8c641cb063a95abe38fe413ffccdc5e261d8b5dd85815b0a7c3dae7032e89",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "step": "grade-evidence",
+      "command": "node workflow/grade-evidence.mjs",
+      "exitCode": 0,
+      "durationMs": 66,
+      "stdoutSha256": "b57c6c4922eedf154912c0d10cbbbe37deff183d9ea6351ad8dd12547c61847d",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "step": "sensitivity-analysis",
+      "command": "node workflow/sensitivity-analysis.mjs",
+      "exitCode": 0,
+      "durationMs": 73,
+      "stdoutSha256": "91588401ad14afb9d9cec4f1486f445d46cf74ffc5dbbb2cced8c96953005855",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "step": "research-report",
+      "command": "node workflow/report.mjs",
+      "exitCode": 0,
+      "durationMs": 101,
+      "stdoutSha256": "bbc3c4f6b94bc774b6c6412f816fab2a889ebea16111aaa9a7273c2df2062aed",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "step": "validate-results",
+      "command": "node workflow/validate-results.mjs",
+      "exitCode": 0,
+      "durationMs": 118,
+      "stdoutSha256": "b5f1cc4e5387b5a27487de402548f6257839b06379ceff0af92d84ac99d97718",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "defaultVariables": {
+    "plddt-threshold": 70,
+    "min-resolved-fraction": 0.5
+  },
+  "results": {
+    "validationChecks": {
+      "sourceSnapshots": [
+        {
+          "id": "uniprot-p00533",
+          "bytes": 418611,
+          "sha256": "90c459656751eac791efc2f369f49145d38cc949f5b41bf628180ac0a6874b02",
+          "status": "passed"
+        },
+        {
+          "id": "pdb-1ivo",
+          "bytes": 815346,
+          "sha256": "379b94ebbbb3c0653c85edc13bd2d9dddda5c553e95e7558560f5153c89c6e2f",
+          "status": "passed"
+        },
+        {
+          "id": "pdb-1m14",
+          "bytes": 239031,
+          "sha256": "26e921115bb8a9c4b424388b92cbcbe0015abf7a10279c10ae0686e5e16d8f0a",
+          "status": "passed"
+        },
+        {
+          "id": "pdb-3gop",
+          "bytes": 235467,
+          "sha256": "94453578f41826c190aa841dc2851679b354138e83369aa2924b55e5d714880d",
+          "status": "passed"
+        },
+        {
+          "id": "alphafold-p00533-api",
+          "bytes": 12049,
+          "sha256": "6f0b5ba320021a23fe02e1f93bd92dfd4ce0871cdc91240fac8f5ce508ca8226",
+          "status": "passed"
+        },
+        {
+          "id": "alphafold-p00533-model",
+          "bytes": 772334,
+          "sha256": "8b381730ae157a75f2fbc78043aff7b9e605a30420dfe749a56cd61f12125cb9",
+          "status": "passed"
+        }
+      ],
+      "sequenceLength": 1210,
+      "domains": 6,
+      "experimentalStructures": 3,
+      "experimentalResidueCounts": {
+        "1IVO": 511,
+        "1M14": 307,
+        "3GOP": 299
+      },
+      "experimentalSequenceMismatchCounts": {
+        "1IVO": 0,
+        "1M14": 0,
+        "3GOP": 1
+      },
+      "naturalVariants": 40,
+      "plddtResidues": 1210,
+      "variantMapRows": 40,
+      "domainGradeRows": 6,
+      "variantTierRows": 40,
+      "sensitivityScenarios": 9,
+      "reportAndFigurePresent": true,
+      "resultManifestHashesVerified": true
+    }
+  },
+  "outputSummary": {
+    "resultFileCount": 17,
+    "resultManifest": {
+      "path": "results/manifest.json",
+      "bytes": 4384,
+      "sha256": "4ebc56e71c2e3267f23fd71239209744417688fc088d66390b5f37d8f5e26974"
+    },
+    "validation": {
+      "path": "results/validation.json",
+      "bytes": 2647,
+      "sha256": "27392307685a33f2dbe5ccb79e8dd1d79b6263b74c277f46f69f2e967a6fb5a3",
+      "status": "passed"
+    }
+  },
+  "commercialStatus": {
+    "pricingEligibility": "paid-eligible",
+    "reason": "The package must retain its declared commercial boundary."
+  }
+}

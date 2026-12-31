@@ -1,0 +1,12 @@
+{
+  "skillId": "clinical-cnv-classification",
+  "catalogNumber": "SOMA-SK-0936",
+  "sourceId": "clinical-cnv-classification",
+  "legacyId": "codar-clinical-genomics-skill-696719e6ca9d",
+  "sourcePackage": "13 临床基因组学",
+  "group": "临床基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "13 临床基因组学",
+  "sourceHash": "c8b09623b24910e02c4789ef9a12be01c1e6da08bffe236a5d83b3d2c74d020f"
+}

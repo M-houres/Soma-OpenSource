@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-seqinspector",
+  "catalogNumber": "SOMA-SK-0150",
+  "sourceId": "nfcore-seqinspector",
+  "sourcePackage": "01 基因组学",
+  "group": "测序质控",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "01 基因组学",
+  "sourceHash": "fd3b0ac3ecd0a9969071a16c7b3d169f18c6584582530a987daed31af133ed1d"
+}

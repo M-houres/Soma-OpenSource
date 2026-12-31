@@ -1,0 +1,11 @@
+{
+  "skillId": "local-pdf-cataloging",
+  "catalogNumber": "SOMA-SK-1056",
+  "sourceId": "local-pdf-cataloging",
+  "sourcePackage": "codar-science-core",
+  "group": "文献与证据综合",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "codar-science-core",
+  "sourceHash": "c51242297b83e955c45698767337aa3c4a686d8a32c8cdf2607f385bd72974fe"
+}

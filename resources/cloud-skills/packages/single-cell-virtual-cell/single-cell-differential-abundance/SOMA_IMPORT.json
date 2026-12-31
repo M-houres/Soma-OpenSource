@@ -1,0 +1,12 @@
+{
+  "skillId": "single-cell-differential-abundance",
+  "catalogNumber": "SOMA-SK-0460",
+  "sourceId": "single-cell-differential-abundance",
+  "legacyId": "codar-single-cell-virtual-cell-skill-8acb039f50d8",
+  "sourcePackage": "05 单细胞与虚拟细胞",
+  "group": "单细胞与虚拟细胞",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "05 单细胞与虚拟细胞",
+  "sourceHash": "7ec40cf88602f0ac8f0c3196dc210917891893543c77ed8b73919f358b4a8098"
+}

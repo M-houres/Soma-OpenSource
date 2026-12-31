@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "slug": "rwe-protocol",
+  "provenanceKind": "soma-original",
+  "upstreamRepo": "M-houres/Soma",
+  "upstreamRepoUrl": "https://github.com/M-houres/Soma",
+  "upstreamCommit": "36c92688066f695cc4b17a0e4b3934c25674fd14",
+  "sourcePath": "resources/skills/rwe-protocol",
+  "license": "Apache-2.0",
+  "sourceLicenseDeclared": "Apache-2.0",
+  "rootRepositoryLicense": "Apache-2.0",
+  "licenseFallback": false,
+  "licenseFiles": [
+    "LICENSE"
+  ],
+  "importedAt": "2026-11-14T00:00:00+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "rwe-protocol",
+    "descriptionSha256": "5185b443c435fcd37b832562e5cd2fdcd40f684478e3f958300c1eb4865982b6",
+    "descriptionLength": 52
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "f5123e1f9ef4d4fa08eca51cb4d53d941bdf24602fcb9ce302dbcd7b33c1a1dd",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "f5123e1f9ef4d4fa08eca51cb4d53d941bdf24602fcb9ce302dbcd7b33c1a1dd",
+        "bytes": 2662
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false,
+  "references": [
+    {
+      "name": "HARPER",
+      "url": "https://www.harperframework.org/",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "name": "RECORD",
+      "url": "https://www.record-statement.org/",
+      "license": "CC-BY-4.0"
+    }
+  ],
+  "verification": {
+    "asOf": "2026-11-14",
+    "level": "syntax-ok",
+    "evidenceKind": "soma-original",
+    "workflowPassed": false,
+    "note": "Soma-authored first-batch Skill. Structure and frontmatter validated; end-to-end workflow not yet executed."
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "slug": "shap",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "scientific-agent-skills-593377bb048752abb0152deab9fbb1083a6087df/skills/shap",
+  "license": "MIT",
+  "sourceLicenseDeclared": "MIT",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T00:00:00.000Z",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "shap",
+    "descriptionSha256": "e8e94d75bbd6aa6ccf61f9c3530e50418594801ea95ac28b5628ffdd38516c74",
+    "descriptionLength": 238
+  },
+  "dependencies": {
+    "files": [],
+    "requirements": [],
+    "pythonImports": [
+      "__future__",
+      "importlib",
+      "matplotlib",
+      "numpy",
+      "pandas",
+      "shap",
+      "sklearn"
+    ]
+  },
+  "sourceArchive": {
+    "url": "https://codeload.github.com/K-Dense-AI/scientific-agent-skills/zip/593377bb048752abb0152deab9fbb1083a6087df",
+    "sha256": "89ee2b50bc6de3269c7d99337757789f1373d883442b23c8e0a472da37045e8e",
+    "bytes": 246731357,
+    "repositoryLicenseFile": {
+      "path": "LICENSE.md",
+      "sha256": "09b02a3c9df3053c55531d503357a9c7cde275970e6c3ceaa1ddf5f0e90b40c1",
+      "bytes": 1068
+    }
+  },
+  "g9": {
+    "focusGroup": "统计与机器学习",
+    "curation": "high-value medical/life-science workflow; writing, presentation, job-search, fake-data and generic-assistant skills excluded",
+    "fileCounts": {
+      "python": 1,
+      "r": 0,
+      "shell": 0
+    },
+    "totalBytes": 140153
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "c9b51b2d95a0a8a932b569bbf60183841936d0ed2404d1bb853c8ea4fcfacada",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "c9b51b2d95a0a8a932b569bbf60183841936d0ed2404d1bb853c8ea4fcfacada",
+        "bytes": 16993
+      }
+    ]
+  },
+  "verification": {
+    "recordedAt": "2026-10-22T00:00:00.000Z",
+    "workflowPassed": false,
+    "executionStatus": "syntax-ok",
+    "python": {
+      "fileCount": 1,
+      "runtimeAvailable": true,
+      "smokeStatus": "syntax-ok",
+      "reportedSmokeStatus": "syntax-ok",
+      "helpStatus": "help-ok",
+      "evidenceKind": "cli-help-only"
+    },
+    "r": {
+      "fileCount": 0,
+      "runtimeAvailable": false,
+      "executed": false,
+      "note": null
+    },
+    "shell": {
+      "fileCount": 0,
+      "executed": false
+    },
+    "note": "A successful help or syntax check is not a passed scientific workflow."
+  }
+}

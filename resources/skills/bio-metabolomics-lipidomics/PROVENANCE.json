@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "slug": "bio-metabolomics-lipidomics",
+  "upstreamRepo": "GPTomics/bioSkills",
+  "upstreamRepoUrl": "https://github.com/GPTomics/bioSkills",
+  "upstreamCommit": "d91ed3d563019e649dc854c56ccd62551359488a",
+  "sourcePath": "bioSkills-d91ed3d563019e649dc854c56ccd62551359488a/metabolomics/lipidomics",
+  "license": "MIT",
+  "sourceLicenseDeclared": "",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": true,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T00:00:00.000Z",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "bio-metabolomics-lipidomics",
+    "descriptionSha256": "2393b0caa2dc85d2daac2d2e05f5fb8f8b695d9d1deebe8ad2ac7017fd0429c8",
+    "descriptionLength": 810
+  },
+  "dependencies": {
+    "files": [],
+    "requirements": [],
+    "pythonImports": [
+      "pygoslin"
+    ]
+  },
+  "sourceArchive": {
+    "url": "https://codeload.github.com/GPTomics/bioSkills/zip/d91ed3d563019e649dc854c56ccd62551359488a",
+    "sha256": "e5bd378770f3738c12260a286a3474bd97c41e4dfab0790eee21631e7818016f",
+    "bytes": 7944515,
+    "repositoryLicenseFile": {
+      "path": "LICENSE",
+      "sha256": "b6438355ac356d6b2dad8a3a0fafa76d5b8d371ee5fb457d97811132899b986f",
+      "bytes": 1065
+    }
+  },
+  "g9": {
+    "focusGroup": "蛋白与代谢组",
+    "curation": "high-value medical/life-science workflow; writing, presentation, job-search, fake-data and generic-assistant skills excluded",
+    "fileCounts": {
+      "python": 0,
+      "r": 1,
+      "shell": 0
+    },
+    "totalBytes": 23258
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "50eb353aff10607fea1bfc3c391fcff6e34c5ff777c467b912d0b80ebf5f2436",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "50eb353aff10607fea1bfc3c391fcff6e34c5ff777c467b912d0b80ebf5f2436",
+        "bytes": 16797
+      }
+    ]
+  }
+}

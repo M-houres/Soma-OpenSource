@@ -1,0 +1,12 @@
+{
+  "skillId": "pathology-wound-closure",
+  "catalogNumber": "SOMA-SK-1003",
+  "sourceId": "pathology-wound-closure",
+  "legacyId": "codar-scratch-wound-analysis",
+  "sourcePackage": "20 AI医学影像",
+  "group": "计算病理",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "20 AI医学影像",
+  "sourceHash": "f46f28f81054aca56ed356d4663f9983f26edabae4ff38940bd0f2723d175414"
+}

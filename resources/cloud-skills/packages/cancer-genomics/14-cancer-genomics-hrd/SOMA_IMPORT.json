@@ -1,0 +1,11 @@
+{
+  "skillId": "14-cancer-genomics-hrd",
+  "catalogNumber": "SOMA-SK-0798",
+  "sourceId": "14-cancer-genomics-hrd",
+  "sourcePackage": "14 肿瘤基因组学",
+  "group": "肿瘤基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "14 肿瘤基因组学",
+  "sourceHash": "5a55ad34dfe425be65c25318e2579bd1c5bd25e92972e5a483196ef2936e276c"
+}

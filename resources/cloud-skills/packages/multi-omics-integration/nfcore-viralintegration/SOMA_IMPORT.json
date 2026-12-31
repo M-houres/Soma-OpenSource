@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-viralintegration",
+  "catalogNumber": "SOMA-SK-0823",
+  "sourceId": "nfcore-viralintegration",
+  "sourcePackage": "14 肿瘤基因组学",
+  "group": "多组学整合",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "14 肿瘤基因组学",
+  "sourceHash": "130ccf541058027dd7615c79077da4089945383b60883c19391a8272872a9932"
+}

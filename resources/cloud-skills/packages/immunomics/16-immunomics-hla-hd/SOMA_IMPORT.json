@@ -1,0 +1,11 @@
+{
+  "skillId": "16-immunomics-hla-hd",
+  "catalogNumber": "SOMA-SK-0751",
+  "sourceId": "16-immunomics-hla-hd",
+  "sourcePackage": "16 免疫组学",
+  "group": "免疫组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "16 免疫组学",
+  "sourceHash": "c2ea8914a1b8d14252710dc63d0c10978403b1e632140bc6032e8014bf4d188c"
+}

@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-ssds",
+  "catalogNumber": "SOMA-SK-0333",
+  "sourceId": "nfcore-ssds",
+  "sourcePackage": "03 表观基因组学",
+  "group": "表观基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "03 表观基因组学",
+  "sourceHash": "46fc34d46f7743039983a3e5705bad12ad8b523e471d428871d3f746c9bab548"
+}

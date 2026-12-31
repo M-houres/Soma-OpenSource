@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "scientific-visualization",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/scientific-visualization",
+  "license": "MIT",
+  "sourceLicenseDeclared": "MIT",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "scientific-visualization",
+    "descriptionSha256": "140e796a76dbcf4f409cd0a03fdc5cb836b258fe539eed13033e718640b24375",
+    "descriptionLength": 279
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "e13cff0e0e9432f7f89d957e06355a015dcabd6188e56588712f1eaae4305fb8",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "e13cff0e0e9432f7f89d957e06355a015dcabd6188e56588712f1eaae4305fb8",
+        "bytes": 16258
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false
+}

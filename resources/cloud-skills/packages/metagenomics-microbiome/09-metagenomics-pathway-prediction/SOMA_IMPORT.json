@@ -1,0 +1,11 @@
+{
+  "skillId": "09-metagenomics-pathway-prediction",
+  "catalogNumber": "SOMA-SK-0730",
+  "sourceId": "09-metagenomics-pathway-prediction",
+  "sourcePackage": "09 宏基因组与微生物组",
+  "group": "宏基因组与微生物组",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "09 宏基因组与微生物组",
+  "sourceHash": "7fd2a7f3871ef36ef14f89434d852f2a6c1532ceb796f6924599ee8439c4e0c6"
+}

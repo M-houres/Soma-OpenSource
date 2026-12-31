@@ -1,0 +1,12 @@
+{
+  "skillId": "sequencing-basecalling",
+  "catalogNumber": "SOMA-SK-0144",
+  "sourceId": "sequencing-basecalling",
+  "legacyId": "codar-genomics-skill-051d110c21d5",
+  "sourcePackage": "01 基因组学",
+  "group": "测序质控",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "01 基因组学",
+  "sourceHash": "4f433f350759c4cf091f81bc93e6af6ae06ad5125aa1470cccd0e1c09055e3d7"
+}

@@ -1,0 +1,12 @@
+{
+  "skillId": "data-genome-browser-tracks",
+  "catalogNumber": "SOMA-SK-0032",
+  "sourceId": "data-genome-browser-tracks",
+  "legacyId": "codar-genomics-skill-8dae37d175c2",
+  "sourcePackage": "01 基因组学",
+  "group": "计算环境与可复现",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "01 基因组学",
+  "sourceHash": "a9d7ab481ea468390582e4587bb000c327228b36bfdb2842fd29b47b9a9afec3"
+}

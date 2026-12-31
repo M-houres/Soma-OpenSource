@@ -1,0 +1,12 @@
+{
+  "skillId": "metabolomics-capillary-electrophoresis",
+  "catalogNumber": "SOMA-SK-0569",
+  "sourceId": "metabolomics-capillary-electrophoresis",
+  "legacyId": "codar-metabolomics-skill-b039392abfbe",
+  "sourcePackage": "08 代谢组学",
+  "group": "代谢组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "08 代谢组学",
+  "sourceHash": "b40e87ef8bb3f5116575829d59f78805b6a720d7c1ab6a961a6f3305c168580f"
+}

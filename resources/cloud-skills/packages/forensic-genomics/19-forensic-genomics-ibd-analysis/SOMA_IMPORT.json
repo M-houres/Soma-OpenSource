@@ -1,0 +1,11 @@
+{
+  "skillId": "19-forensic-genomics-ibd-analysis",
+  "catalogNumber": "SOMA-SK-0971",
+  "sourceId": "19-forensic-genomics-ibd-analysis",
+  "sourcePackage": "19 法医基因组学",
+  "group": "法医基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "19 法医基因组学",
+  "sourceHash": "c90a759306c3a45d86daf05145c67eaa3678a09c810ac3d8a0dd9837fa7c63ef"
+}

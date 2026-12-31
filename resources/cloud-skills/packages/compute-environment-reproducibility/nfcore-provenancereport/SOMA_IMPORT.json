@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-provenancereport",
+  "catalogNumber": "SOMA-SK-0056",
+  "sourceId": "nfcore-provenancereport",
+  "sourcePackage": "00 通用科研与数据服务",
+  "group": "计算环境与可复现",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "00 通用科研与数据服务",
+  "sourceHash": "6bead0c20c13ea19a8a47a057a5a4b2aa032b8adbb0177a2ec4a908e46d310eb"
+}

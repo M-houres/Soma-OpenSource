@@ -1,0 +1,12 @@
+{
+  "skillId": "metabolomics-public-data",
+  "catalogNumber": "SOMA-SK-0578",
+  "sourceId": "metabolomics-public-data",
+  "legacyId": "codar-metabolomics-skill-de77e184e99c",
+  "sourcePackage": "08 代谢组学",
+  "group": "代谢组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "08 代谢组学",
+  "sourceHash": "eb2519947f9850a7784409b0b532bd5960de1c4574ea568760e686cd5bfa826b"
+}

@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "biopython",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/biopython",
+  "license": "Biopython License Agreement",
+  "sourceLicenseDeclared": "Biopython License Agreement",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "biopython",
+    "descriptionSha256": "755f3313a805e56e2a8569d7796397491f0feaa7b826e9031afb4b10e4497fb4",
+    "descriptionLength": 275
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "08839c2d1e58340263cfa7465e7455aa63be40b52e7faba6a5adf4cfe51aaaa1",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "08839c2d1e58340263cfa7465e7455aa63be40b52e7faba6a5adf4cfe51aaaa1",
+        "bytes": 18154
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false
+}

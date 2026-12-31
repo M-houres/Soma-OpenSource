@@ -1,0 +1,12 @@
+{
+  "skillId": "clinical-pharmacogenomic-evidence",
+  "catalogNumber": "SOMA-SK-0862",
+  "sourceId": "clinical-pharmacogenomic-evidence",
+  "legacyId": "codar-pharmacogenomics-skill-d7e79be5f985",
+  "sourcePackage": "17 药物基因组学",
+  "group": "药物基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "17 药物基因组学",
+  "sourceHash": "3d80814cc1f43144edae92f8ba942298dc85782a94112e4ed56e5510d721ed9f"
+}

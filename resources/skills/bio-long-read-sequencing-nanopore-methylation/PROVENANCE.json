@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "slug": "bio-long-read-sequencing-nanopore-methylation",
+  "upstreamRepo": "GPTomics/bioSkills",
+  "upstreamRepoUrl": "https://github.com/GPTomics/bioSkills",
+  "upstreamCommit": "d91ed3d563019e649dc854c56ccd62551359488a",
+  "sourcePath": "bioSkills-d91ed3d563019e649dc854c56ccd62551359488a/long-read-sequencing/nanopore-methylation",
+  "license": "MIT",
+  "sourceLicenseDeclared": "",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": true,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T00:00:00.000Z",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "bio-long-read-sequencing-nanopore-methylation",
+    "descriptionSha256": "c1f2c33f2a728ea6d1c1f13007c46359f18cfe30d29d6fd6810f2a36300dfab7",
+    "descriptionLength": 757
+  },
+  "dependencies": {
+    "files": [],
+    "requirements": [],
+    "pythonImports": []
+  },
+  "sourceArchive": {
+    "url": "https://codeload.github.com/GPTomics/bioSkills/zip/d91ed3d563019e649dc854c56ccd62551359488a",
+    "sha256": "e5bd378770f3738c12260a286a3474bd97c41e4dfab0790eee21631e7818016f",
+    "bytes": 7944515,
+    "repositoryLicenseFile": {
+      "path": "LICENSE",
+      "sha256": "b6438355ac356d6b2dad8a3a0fafa76d5b8d371ee5fb457d97811132899b986f",
+      "bytes": 1065
+    }
+  },
+  "g9": {
+    "focusGroup": "表观遗传",
+    "curation": "high-value medical/life-science workflow; writing, presentation, job-search, fake-data and generic-assistant skills excluded",
+    "fileCounts": {
+      "python": 0,
+      "r": 0,
+      "shell": 1
+    },
+    "totalBytes": 18524
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "b3d2d924f409c3cb9fe1a6c04a08cca5ced115494bef3abbf6ed089c1796b39b",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "b3d2d924f409c3cb9fe1a6c04a08cca5ced115494bef3abbf6ed089c1796b39b",
+        "bytes": 12576
+      }
+    ]
+  }
+}

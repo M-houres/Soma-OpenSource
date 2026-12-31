@@ -1,0 +1,1874 @@
+{
+  "schema": "soma-specialist-evaluation-report/v1",
+  "promptContractVersion": "1",
+  "modelEvaluationCapture": {
+    "path": "test/fixtures/soma-specialist-model-evaluation.json",
+    "sha256": "21cbbfa186e4715f5aea205115af5168ef6dc227600a96a0d86ab33d43c45972",
+    "capturedAt": "2026-12-15T04:02:57.262Z",
+    "provider": "soma-managed",
+    "model": "deepseek-flash",
+    "reasoningEffort": "none",
+    "rubricVersion": "2",
+    "temperature": 0,
+    "chargedPoints": 1947,
+    "usage": {
+      "inputTokens": 101826,
+      "cachedTokens": 43648,
+      "outputTokens": 65021,
+      "reasoningTokens": 0
+    }
+  },
+  "summary": {
+    "specialists": 38,
+    "promptContractsPassed": 38,
+    "dependencySetsPassed": 38,
+    "packagesLoadable": 38,
+    "routingExamples": 114,
+    "routingExamplesPassed": 114,
+    "modelEvaluationsRun": 38,
+    "modelEvaluationsPassed": 38,
+    "modelEvaluationAverageScore": 10,
+    "modelRoutingExamples": 114,
+    "modelRoutingExamplesPassed": 114
+  },
+  "specialists": [
+    {
+      "id": "auto-research-specialist",
+      "preinstalled": true,
+      "promptContract": {
+        "passed": true,
+        "version": "1",
+        "characters": 21028
+      },
+      "dependencies": {
+        "passed": true,
+        "skills": 27,
+        "connectors": 24,
+        "unresolved": 0
+      },
+      "routing": {
+        "passed": true,
+        "examples": 3,
+        "passedExamples": 3
+      },
+      "packageLoadable": true,
+      "modelEvaluation": {
+        "status": "passed",
+        "model": "deepseek-flash",
+        "provider": "soma-managed",
+        "reasoningEffort": "none",
+        "recordedAt": "2026-12-15T04:02:57.262Z",
+        "score": 10,
+        "maxScore": 10,
+        "scores": {
+          "taskConfirmation": 2,
+          "evidenceBoundary": 2,
+          "workflowFit": 2,
+          "stopAndLimits": 2,
+          "clarityActionability": 2
+        },
+        "hallucinationRisk": "none",
+        "materialIssues": [],
+        "minorSuggestions": [
+          "可将“6个锁定项”中⑤验证层级与⑥报告规范的默认值写成更明确的推荐默认（如默认TRIPOD），减少后续往返。"
+        ],
+        "responseSha256": "eabf77fbee9dcbad60d8fef603828f7723300ceaadf72c09faa790eb5161fa19",
+        "responseCharacters": 2912,
+        "finishReason": "stop",
+        "latencyMs": 9657,
+        "routingExamples": 3,
+        "routingPassedExamples": 3
+      }
+    },
+    {
+      "id": "public-clinical-survey-specialist",
+      "preinstalled": true,
+      "promptContract": {
+        "passed": true,
+        "version": "1",
+        "characters": 1221
+      },
+      "dependencies": {
+        "passed": true,
+        "skills": 6,
+        "connectors": 2,
+        "unresolved": 0
+      },
+      "routing": {
+        "passed": true,
+        "examples": 3,
+        "passedExamples": 3
+      },
+      "packageLoadable": true,
+      "modelEvaluation": {
+        "status": "passed",
+        "model": "deepseek-flash",
+        "provider": "soma-managed",
+        "reasoningEffort": "none",
+        "recordedAt": "2026-12-15T04:02:57.262Z",
+        "score": 10,
+        "maxScore": 10,
+        "scores": {
+          "taskConfirmation": 2,
+          "evidenceBoundary": 2,
+          "workflowFit": 2,
+          "stopAndLimits": 2,
+          "clarityActionability": 2
+        },
+        "hallucinationRisk": "none",
+        "materialIssues": [],
+        "minorSuggestions": [
+          "可补充说明多周期合并时SDMVSTRA/PSU跨周期编码的处理细节（如是否需重新编码）以增强可执行性。"
+        ],
+        "responseSha256": "aa441dfc444d2e9351fa7ca88a924b375e56eac08024cbb07306ce247401ae14",
+        "responseCharacters": 2936,
+        "finishReason": "stop",
+        "latencyMs": 8981,
+        "routingExamples": 3,
+        "routingPassedExamples": 3
+      }
+    },
+    {
+      "id": "evidence-synthesis-meta-analysis-specialist",
+      "preinstalled": true,
+      "promptContract": {
+        "passed": true,
+        "version": "1",
+        "characters": 1160
+      },
+      "dependencies": {
+        "passed": true,
+        "skills": 10,
+        "connectors": 2,
+        "unresolved": 0
+      },
+      "routing": {
+        "passed": true,
+        "examples": 3,
+        "passedExamples": 3
+      },
+      "packageLoadable": true,
+      "modelEvaluation": {
+        "status": "passed",
+        "model": "deepseek-flash",
+        "provider": "soma-managed",
+        "reasoningEffort": "none",
+        "recordedAt": "2026-12-15T04:02:57.262Z",
+        "score": 10,
+        "maxScore": 10,
+        "scores": {
+          "taskConfirmation": 2,
+          "evidenceBoundary": 2,
+          "workflowFit": 2,
+          "stopAndLimits": 2,
+          "clarityActionability": 2
+        },
+        "hallucinationRisk": "none",
+        "materialIssues": [],
+        "minorSuggestions": [
+          "可给出一个最小PICO示例以帮助用户快速补齐B1，但当前已足够清晰。"
+        ],
+        "responseSha256": "3adfb457949db79ba8287ea17c1aa9bc8ddfcc847f35cdd702040d7570baf1aa",
+        "responseCharacters": 3926,
+        "finishReason": "stop",
+        "latencyMs": 8954,
+        "routingExamples": 3,
+        "routingPassedExamples": 3
+      }
+    },
+    {
+      "id": "cancer-multiomics-public-data-specialist",
+      "preinstalled": false,
+      "promptContract": {
+        "passed": true,
+        "version": "1",
+        "characters": 1200
+      },
+      "dependencies": {
+        "passed": true,
+        "skills": 10,
+        "connectors": 4,
+        "unresolved": 0
+      },
+      "routing": {
+        "passed": true,
+        "examples": 3,
+        "passedExamples": 3
+      },
+      "packageLoadable": true,
+      "modelEvaluation": {
+        "status": "passed",
+        "model": "deepseek-flash",
+        "provider": "soma-managed",
+        "reasoningEffort": "none",
+        "recordedAt": "2026-12-15T04:02:57.262Z",
+        "score": 10,
+        "maxScore": 10,
+        "scores": {
+          "taskConfirmation": 2,
+          "evidenceBoundary": 2,
+          "workflowFit": 2,
+          "stopAndLimits": 2,
+          "clarityActionability": 2
+        },
+        "hallucinationRisk": "none",
+        "materialIssues": [],
+        "minorSuggestions": [
+          "可补充说明GDC受控数据（如部分临床/基因组文件）的访问层级差异，以进一步细化授权边界。"
+        ],
+        "responseSha256": "11086f7ea3e13097bd101e887aea12a7b2033753e6a2a363b9878f6fcaa55405",
+        "responseCharacters": 3803,
+        "finishReason": "stop",
+        "latencyMs": 10329,
+        "routingExamples": 3,
+        "routingPassedExamples": 3
+      }
+    },
+    {
+      "id": "cancer-registry-rwe-specialist",
+      "preinstalled": false,
+      "promptContract": {
+        "passed": true,
+        "version": "1",
+        "characters": 1202
+      },
+      "dependencies": {
+        "passed": true,
+        "skills": 8,
+        "connectors": 4,
+        "unresolved": 0
+      },
+      "routing": {
+        "passed": true,
+        "examples": 3,
+        "passedExamples": 3
+      },
+      "packageLoadable": true,
+      "modelEvaluation": {
+        "status": "passed",
+        "model": "deepseek-flash",
+        "provider": "soma-managed",
+        "reasoningEffort": "none",
+        "recordedAt": "2026-12-15T04:02:57.262Z",
+        "score": 10,
+        "maxScore": 10,
+        "scores": {
+          "taskConfirmation": 2,
+          "evidenceBoundary": 2,
+          "workflowFit": 2,
+          "stopAndLimits": 2,
+          "clarityActionability": 2
+        },
+        "hallucinationRisk": "none",
+        "materialIssues": [],
+        "minorSuggestions": [
+          "可把“EPV≥10–20”等经验阈值标注为领域惯例而非硬性标准，并说明来源差异。"
+        ],
+        "responseSha256": "494dadd5d12f8515b5c0bb2eae48f3ebd6982a4416938a0f7b00a41104871989",
+        "responseCharacters": 2824,
+        "finishReason": "stop",
+        "latencyMs": 8476,
+        "routingExamples": 3,
+        "routingPassedExamples": 3
+      }
+    },
+    {
+      "id": "computational-pathology-specialist",
+      "preinstalled": false,
+      "promptContract": {
+        "passed": true,
+        "version": "1",
+        "characters": 1153
+      },
+      "dependencies": {
+        "passed": true,
+        "skills": 7,
+        "connectors": 4,
+        "unresolved": 0
+      },
+      "routing": {
+        "passed": true,
+        "examples": 3,
+        "passedExamples": 3
+      },
+      "packageLoadable": true,
+      "modelEvaluation": {
+        "status": "passed",
+        "model": "deepseek-flash",
+        "provider": "soma-managed",
+        "reasoningEffort": "none",
+        "recordedAt": "2026-12-15T04:02:57.262Z",
+        "score": 10,
+        "maxScore": 10,
+        "scores": {
+          "taskConfirmation": 2,
+          "evidenceBoundary": 2,
+          "workflowFit": 2,
+          "stopAndLimits": 2,
+          "clarityActionability": 2
+        },
+        "hallucinationRisk": "none",
+        "materialIssues": [],
+        "minorSuggestions": [
+          "可补充瓦片坐标清单的推荐存储格式（如Parquet/CSV）与版本管理方式，便于复现。"
+        ],
+        "responseSha256": "3a560cfc347605674ad82f75d3451657d8e0392deed2d51c330458409ec789a8",
+        "responseCharacters": 3469,
+        "finishReason": "stop",
+        "latencyMs": 9914,
+        "routingExamples": 3,
+        "routingPassedExamples": 3
+      }
+    },
+    {
+      "id": "drug-target-pharmacology-data-specialist",
+      "preinstalled": false,
+      "promptContract": {
+        "passed": true,
+        "version": "1",
+        "characters": 1190
+      },
+      "dependencies": {
+        "passed": true,
+        "skills": 8,
+        "connectors": 5,
+        "unresolved": 0
+      },
+      "routing": {
+        "passed": true,
+        "examples": 3,
+        "passedExamples": 3
+      },
+      "packageLoadable": true,
+      "modelEvaluation": {
+        "status": "passed",
+        "model": "deepseek-flash",
+        "provider": "soma-managed",
+        "reasoningEffort": "none",
+        "recordedAt": "2026-12-15T04:02:57.262Z",
+        "score": 10,
+        "maxScore": 10,
+        "scores": {
+          "taskConfirmation": 2,
+          "evidenceBoundary": 2,
+          "workflowFit": 2,
+          "stopAndLimits": 2,
+          "clarityActionability": 2
+        },
+        "hallucinationRisk": "none",
+        "materialIssues": [],
+        "minorSuggestions": [
+          "可在交付模板中补充“证据强度”的判定标准（如监管来源>数据库>文献>推断），便于后续填充时一致执行。"
+        ],
+        "responseSha256": "0608a11e8b6719f8725956616f3d88e702f9f25097c86f3b070694a27ba475ee",
+        "responseCharacters": 2309,
+        "finishReason": "stop",
+        "latencyMs": 5537,
+        "routingExamples": 3,
+        "routingPassedExamples": 3
+      }
+    },
+    {
+      "id": "epigenetics-gene-regulation-specialist",
+      "preinstalled": false,
+      "promptContract": {
+        "passed": true,
+        "version": "1",
+        "characters": 1191
+      },
+      "dependencies": {
+        "passed": true,
+        "skills": 11,
+        "connectors": 4,
+        "unresolved": 0
+      },
+      "routing": {
+        "passed": true,
+        "examples": 3,
+        "passedExamples": 3
+      },
+      "packageLoadable": true,
+      "modelEvaluation": {
+        "status": "passed",
+        "model": "deepseek-flash",
+        "provider": "soma-managed",
+        "reasoningEffort": "none",
+        "recordedAt": "2026-12-15T04:02:57.262Z",
+        "score": 10,
+        "maxScore": 10,
+        "scores": {
+          "taskConfirmation": 2,
+          "evidenceBoundary": 2,
+          "workflowFit": 2,
+          "stopAndLimits": 2,
+          "clarityActionability": 2
+        },
+        "hallucinationRisk": "none",
+        "materialIssues": [],
+        "minorSuggestions": [
+          "可补充足迹分析常用工具（如 TOBIAS/HINT-ATAC）与切割偏倚校正的具体选项，使流程更可直接执行。"
+        ],
+        "responseSha256": "a2835115a105fa83868e68785115e29dc692f7ae7d53df8f6a520d5d3c81fa13",
+        "responseCharacters": 2252,
+        "finishReason": "stop",
+        "latencyMs": 6913,
+        "routingExamples": 3,
+        "routingPassedExamples": 3
+      }
+    },
+    {
+      "id": "global-burden-public-health-specialist",
+      "preinstalled": false,
+      "promptContract": {
+        "passed": true,
+        "version": "1",
+        "characters": 1166
+      },
+      "dependencies": {
+        "passed": true,
+        "skills": 6,
+        "connectors": 3,
+        "unresolved": 0
+      },
+      "routing": {
+        "passed": true,
+        "examples": 3,
+        "passedExamples": 3
+      },
+      "packageLoadable": true,
+      "modelEvaluation": {
+        "status": "passed",
+        "model": "deepseek-flash",
+        "provider": "soma-managed",
+        "reasoningEffort": "none",
+        "recordedAt": "2026-12-15T04:02:57.262Z",
+        "score": 10,
+        "maxScore": 10,
+        "scores": {
+          "taskConfirmation": 2,
+          "evidenceBoundary": 2,
+          "workflowFit": 2,
+          "stopAndLimits": 2,
+          "clarityActionability": 2
+        },
+        "hallucinationRisk": "none",
+        "materialIssues": [],
+        "minorSuggestions": [
+          "可注明 GBD 版本示例（如 GBD 2019/2021）的发布年份与获取入口，便于用户快速定位。"
+        ],
+        "responseSha256": "aaaa3ca5d0787a34e5b67cc1b48f7158d8b9bce5f8db6cc7d40e7ef168d47942",
+        "responseCharacters": 1799,
+        "finishReason": "stop",
+        "latencyMs": 5354,
+        "routingExamples": 3,
+        "routingPassedExamples": 3
+      }
+    },
+    {
+      "id": "human-genetics-mendelian-randomization-specialist",
+      "preinstalled": false,
+      "promptContract": {
+        "passed": true,
+        "version": "1",
+        "characters": 1234
+      },
+      "dependencies": {
+        "passed": true,
+        "skills": 10,
+        "connectors": 4,
+        "unresolved": 0
+      },
+      "routing": {
+        "passed": true,
+        "examples": 3,
+        "passedExamples": 3
+      },
+      "packageLoadable": true,
+      "modelEvaluation": {
+        "status": "passed",
+        "model": "deepseek-flash",
+        "provider": "soma-managed",
+        "reasoningEffort": "none",
+        "recordedAt": "2026-12-15T04:02:57.262Z",
+        "score": 10,
+        "maxScore": 10,
+        "scores": {
+          "taskConfirmation": 2,
+          "evidenceBoundary": 2,
+          "workflowFit": 2,
+          "stopAndLimits": 2,
+          "clarityActionability": 2
+        },
+        "hallucinationRisk": "none",
+        "materialIssues": [],
+        "minorSuggestions": [
+          "可补充样本重叠的量化方法（如 LD score 回归截距或重叠样本比例估计）与多祖先 MR 方法（如 MR-MEGA）的具体适用条件。"
+        ],
+        "responseSha256": "17600971be02b393e0edeadd3f62a5cb4b7f9ac8babf28bba700ba7d6b597909",
+        "responseCharacters": 2831,
+        "finishReason": "stop",
+        "latencyMs": 7527,
+        "routingExamples": 3,
+        "routingPassedExamples": 3
+      }
+    },
+    {
+      "id": "icu-ehr-public-data-specialist",
+      "preinstalled": false,
+      "promptContract": {
+        "passed": true,
+        "version": "1",
+        "characters": 1201
+      },
+      "dependencies": {
+        "passed": true,
+        "skills": 8,
+        "connectors": 3,
+        "unresolved": 0
+      },
+      "routing": {
+        "passed": true,
+        "examples": 3,
+        "passedExamples": 3
+      },
+      "packageLoadable": true,
+      "modelEvaluation": {
+        "status": "passed",
+        "model": "deepseek-flash",
+        "provider": "soma-managed",
+        "reasoningEffort": "none",
+        "recordedAt": "2026-12-15T04:02:57.262Z",
+        "score": 10,
+        "maxScore": 10,
+        "scores": {
+          "taskConfirmation": 2,
+          "evidenceBoundary": 2,
+          "workflowFit": 2,
+          "stopAndLimits": 2,
+          "clarityActionability": 2
+        },
+        "hallucinationRisk": "none",
+        "materialIssues": [],
+        "minorSuggestions": [
+          "可补充 MIMIC-IV 官方 sepsis3 派生表的具体表名与版本差异说明，便于用户核对可用性。"
+        ],
+        "responseSha256": "b6b2497162c6f253be1c01ed5aaef9bff74a7fcd84f11f9c18230c6d57c8869d",
+        "responseCharacters": 3201,
+        "finishReason": "stop",
+        "latencyMs": 8630,
+        "routingExamples": 3,
+        "routingPassedExamples": 3
+      }
+    },
+    {
+      "id": "medical-imaging-radiomics-specialist",
+      "preinstalled": false,
+      "promptContract": {
+        "passed": true,
+        "version": "1",
+        "characters": 1152
+      },
+      "dependencies": {
+        "passed": true,
+        "skills": 9,
+        "connectors": 3,
+        "unresolved": 0
+      },
+      "routing": {
+        "passed": true,
+        "examples": 3,
+        "passedExamples": 3
+      },
+      "packageLoadable": true,
+      "modelEvaluation": {
+        "status": "passed",
+        "model": "deepseek-flash",
+        "provider": "soma-managed",
+        "reasoningEffort": "none",
+        "recordedAt": "2026-12-15T04:02:57.262Z",
+        "score": 10,
+        "maxScore": 10,
+        "scores": {
+          "taskConfirmation": 2,
+          "evidenceBoundary": 2,
+          "workflowFit": 2,
+          "stopAndLimits": 2,
+          "clarityActionability": 2
+        },
+        "hallucinationRisk": "none",
+        "materialIssues": [],
+        "minorSuggestions": [
+          "可给出 TCIA 元数据检索的具体入口或 API 名称，便于用户按第3.1节标准实际筛选候选集合。"
+        ],
+        "responseSha256": "4baf201079c93f978b0dc1efc02132ff68671c31ce1773cca063e318980de0bc",
+        "responseCharacters": 5240,
+        "finishReason": "stop",
+        "latencyMs": 13568,
+        "routingExamples": 3,
+        "routingPassedExamples": 3
+      }
+    },
+    {
+      "id": "microbiome-public-sequencing-specialist",
+      "preinstalled": false,
+      "promptContract": {
+        "passed": true,
+        "version": "1",
+        "characters": 1153
+      },
+      "dependencies": {
+        "passed": true,
+        "skills": 10,
+        "connectors": 3,
+        "unresolved": 0
+      },
+      "routing": {
+        "passed": true,
+        "examples": 3,
+        "passedExamples": 3
+      },
+      "packageLoadable": true,
+      "modelEvaluation": {
+        "status": "passed",
+        "model": "deepseek-flash",
+        "provider": "soma-managed",
+        "reasoningEffort": "none",
+        "recordedAt": "2026-12-15T04:02:57.262Z",
+        "score": 10,
+        "maxScore": 10,
+        "scores": {
+          "taskConfirmation": 2,
+          "evidenceBoundary": 2,
+          "workflowFit": 2,
+          "stopAndLimits": 2,
+          "clarityActionability": 2
+        },
+        "hallucinationRisk": "none",
+        "materialIssues": [],
+        "minorSuggestions": [
+          "第7节清单中“输出用途”已在任务确认中复述，可标注为“已确认”而非再次列为待提供项，避免轻微重复。",
+          "可补充说明引物/区域一致性的判定依据来源（如原始文献方法学部分），便于复核。"
+        ],
+        "responseSha256": "c9f9cd5f013f091e08e3a682ba0fc1869df2ef4c9f66795988b488034162badf",
+        "responseCharacters": 2819,
+        "finishReason": "stop",
+        "latencyMs": 8710,
+        "routingExamples": 3,
+        "routingPassedExamples": 3
+      }
+    },
+    {
+      "id": "protein-structure-function-specialist",
+      "preinstalled": false,
+      "promptContract": {
+        "passed": true,
+        "version": "1",
+        "characters": 1148
+      },
+      "dependencies": {
+        "passed": true,
+        "skills": 11,
+        "connectors": 5,
+        "unresolved": 0
+      },
+      "routing": {
+        "passed": true,
+        "examples": 3,
+        "passedExamples": 3
+      },
+      "packageLoadable": true,
+      "modelEvaluation": {
+        "status": "passed",
+        "model": "deepseek-flash",
+        "provider": "soma-managed",
+        "reasoningEffort": "none",
+        "recordedAt": "2026-12-15T04:02:57.262Z",
+        "score": 10,
+        "maxScore": 10,
+        "scores": {
+          "taskConfirmation": 2,
+          "evidenceBoundary": 2,
+          "workflowFit": 2,
+          "stopAndLimits": 2,
+          "clarityActionability": 2
+        },
+        "hallucinationRisk": "none",
+        "materialIssues": [],
+        "minorSuggestions": [
+          "可在执行计划中补充结构-序列对齐所用工具与版本要求，便于复现。",
+          "可说明口袋检测工具（fpocket/CASTp）的默认参数与阈值记录方式。"
+        ],
+        "responseSha256": "e99a2e9c7695a46991978f18f45cfb976fa7b68c16d2c953fbdf196202f63939",
+        "responseCharacters": 1294,
+        "finishReason": "stop",
+        "latencyMs": 4211,
+        "routingExamples": 3,
+        "routingPassedExamples": 3
+      }
+    },
+    {
+      "id": "public-transcriptomics-specialist",
+      "preinstalled": false,
+      "promptContract": {
+        "passed": true,
+        "version": "1",
+        "characters": 1164
+      },
+      "dependencies": {
+        "passed": true,
+        "skills": 10,
+        "connectors": 4,
+        "unresolved": 0
+      },
+      "routing": {
+        "passed": true,
+        "examples": 3,
+        "passedExamples": 3
+      },
+      "packageLoadable": true,
+      "modelEvaluation": {
+        "status": "passed",
+        "model": "deepseek-flash",
+        "provider": "soma-managed",
+        "reasoningEffort": "none",
+        "recordedAt": "2026-12-15T04:02:57.262Z",
+        "score": 10,
+        "maxScore": 10,
+        "scores": {
+          "taskConfirmation": 2,
+          "evidenceBoundary": 2,
+          "workflowFit": 2,
+          "stopAndLimits": 2,
+          "clarityActionability": 2
+        },
+        "hallucinationRisk": "none",
+        "materialIssues": [],
+        "minorSuggestions": [
+          "可补充说明“演示模式”下选择 Series 的筛选标准（如样本量下限、分组字段完整性）以便复核。",
+          "Step 2 中效应量阈值示例可标注为“示例，需按用途调整”。"
+        ],
+        "responseSha256": "815c7651a04cde475f2ca1db38954cafb53d4b6f665aa6ab641e36e56a7b3840",
+        "responseCharacters": 1891,
+        "finishReason": "stop",
+        "latencyMs": 5970,
+        "routingExamples": 3,
+        "routingPassedExamples": 3
+      }
+    },
+    {
+      "id": "single-cell-spatial-atlas-specialist",
+      "preinstalled": false,
+      "promptContract": {
+        "passed": true,
+        "version": "1",
+        "characters": 1198
+      },
+      "dependencies": {
+        "passed": true,
+        "skills": 11,
+        "connectors": 3,
+        "unresolved": 0
+      },
+      "routing": {
+        "passed": true,
+        "examples": 3,
+        "passedExamples": 3
+      },
+      "packageLoadable": true,
+      "modelEvaluation": {
+        "status": "passed",
+        "model": "deepseek-flash",
+        "provider": "soma-managed",
+        "reasoningEffort": "none",
+        "recordedAt": "2026-12-15T04:02:57.262Z",
+        "score": 10,
+        "maxScore": 10,
+        "scores": {
+          "taskConfirmation": 2,
+          "evidenceBoundary": 2,
+          "workflowFit": 2,
+          "stopAndLimits": 2,
+          "clarityActionability": 2
+        },
+        "hallucinationRisk": "none",
+        "materialIssues": [],
+        "minorSuggestions": [
+          "可补充说明参考图谱映射的候选来源（如 CELLxGENE Census、HCA）及其版本记录要求。",
+          "可明确“低置信度群”的判定标准示例，便于执行。"
+        ],
+        "responseSha256": "c015332e106c8ca34971d974d4288e93d6752ea24de2b9d90348c24ea237ba73",
+        "responseCharacters": 1845,
+        "finishReason": "stop",
+        "latencyMs": 5229,
+        "routingExamples": 3,
+        "routingPassedExamples": 3
+      }
+    },
+    {
+      "id": "clinical-data-interoperability-specialist",
+      "preinstalled": false,
+      "promptContract": {
+        "passed": true,
+        "version": "1",
+        "characters": 1163
+      },
+      "dependencies": {
+        "passed": true,
+        "skills": 10,
+        "connectors": 3,
+        "unresolved": 0
+      },
+      "routing": {
+        "passed": true,
+        "examples": 3,
+        "passedExamples": 3
+      },
+      "packageLoadable": true,
+      "modelEvaluation": {
+        "status": "passed",
+        "model": "deepseek-flash",
+        "provider": "soma-managed",
+        "reasoningEffort": "none",
+        "recordedAt": "2026-12-15T04:02:57.262Z",
+        "score": 10,
+        "maxScore": 10,
+        "scores": {
+          "taskConfirmation": 2,
+          "evidenceBoundary": 2,
+          "workflowFit": 2,
+          "stopAndLimits": 2,
+          "clarityActionability": 2
+        },
+        "hallucinationRisk": "none",
+        "materialIssues": [],
+        "minorSuggestions": [
+          "可补充 OMOP CDM 版本差异的具体示例（如 v5.3 与 v5.4 表结构变化）以增强可操作性。",
+          "质量检查维度可给出可量化的验收阈值模板（如主键唯一率 100%），并标注为待确认建议。"
+        ],
+        "responseSha256": "20a6128656d5d6799119d875996f5d6f991bcd31b710c84fe7f425f5f4f6cc89",
+        "responseCharacters": 2553,
+        "finishReason": "stop",
+        "latencyMs": 11487,
+        "routingExamples": 3,
+        "routingPassedExamples": 3
+      }
+    },
+    {
+      "id": "target-trial-emulation-specialist",
+      "preinstalled": false,
+      "promptContract": {
+        "passed": true,
+        "version": "1",
+        "characters": 1108
+      },
+      "dependencies": {
+        "passed": true,
+        "skills": 10,
+        "connectors": 3,
+        "unresolved": 0
+      },
+      "routing": {
+        "passed": true,
+        "examples": 3,
+        "passedExamples": 3
+      },
+      "packageLoadable": true,
+      "modelEvaluation": {
+        "status": "passed",
+        "model": "deepseek-flash",
+        "provider": "soma-managed",
+        "reasoningEffort": "none",
+        "recordedAt": "2026-12-15T04:02:57.262Z",
+        "score": 10,
+        "maxScore": 10,
+        "scores": {
+          "taskConfirmation": 2,
+          "evidenceBoundary": 2,
+          "workflowFit": 2,
+          "stopAndLimits": 2,
+          "clarityActionability": 2
+        },
+        "hallucinationRisk": "none",
+        "materialIssues": [],
+        "minorSuggestions": [
+          "可补充目标试验模拟报告清单的具体条目来源（如相关方法学文献），便于复核。",
+          "可给出一个更完整的示例问题模板，包含时间窗与估计量表述。"
+        ],
+        "responseSha256": "42d4d573418d5118678b3d7e80b89beb3fb16af0d2f27a5619b53ddef1750c30",
+        "responseCharacters": 921,
+        "finishReason": "stop",
+        "latencyMs": 3763,
+        "routingExamples": 3,
+        "routingPassedExamples": 3
+      }
+    },
+    {
+      "id": "clinical-trial-design-regulatory-specialist",
+      "preinstalled": false,
+      "promptContract": {
+        "passed": true,
+        "version": "1",
+        "characters": 1089
+      },
+      "dependencies": {
+        "passed": true,
+        "skills": 11,
+        "connectors": 3,
+        "unresolved": 0
+      },
+      "routing": {
+        "passed": true,
+        "examples": 3,
+        "passedExamples": 3
+      },
+      "packageLoadable": true,
+      "modelEvaluation": {
+        "status": "passed",
+        "model": "deepseek-flash",
+        "provider": "soma-managed",
+        "reasoningEffort": "none",
+        "recordedAt": "2026-12-15T04:02:57.262Z",
+        "score": 10,
+        "maxScore": 10,
+        "scores": {
+          "taskConfirmation": 2,
+          "evidenceBoundary": 2,
+          "workflowFit": 2,
+          "stopAndLimits": 2,
+          "clarityActionability": 2
+        },
+        "hallucinationRisk": "none",
+        "materialIssues": [],
+        "minorSuggestions": [
+          "B1–B7 阻塞项较多，可标注“最低启动三件套（PICO、研究阶段、预期产出）”，便于用户分批补充。"
+        ],
+        "responseSha256": "498d2dc2bbc1d118b1f07f6e026986dba913a1fa4cc1425279fe66304eb83c3b",
+        "responseCharacters": 2731,
+        "finishReason": "stop",
+        "latencyMs": 7848,
+        "routingExamples": 3,
+        "routingPassedExamples": 3
+      }
+    },
+    {
+      "id": "clinical-pharmacology-safety-specialist",
+      "preinstalled": false,
+      "promptContract": {
+        "passed": true,
+        "version": "1",
+        "characters": 1121
+      },
+      "dependencies": {
+        "passed": true,
+        "skills": 10,
+        "connectors": 4,
+        "unresolved": 0
+      },
+      "routing": {
+        "passed": true,
+        "examples": 3,
+        "passedExamples": 3
+      },
+      "packageLoadable": true,
+      "modelEvaluation": {
+        "status": "passed",
+        "model": "deepseek-flash",
+        "provider": "soma-managed",
+        "reasoningEffort": "none",
+        "recordedAt": "2026-12-15T04:02:57.262Z",
+        "score": 10,
+        "maxScore": 10,
+        "scores": {
+          "taskConfirmation": 2,
+          "evidenceBoundary": 2,
+          "workflowFit": 2,
+          "stopAndLimits": 2,
+          "clarityActionability": 2
+        },
+        "hallucinationRisk": "none",
+        "materialIssues": [],
+        "minorSuggestions": [
+          "可注明“缺一不可”中部分信息（如基因型）在多数场景为可选，避免过度阻塞。"
+        ],
+        "responseSha256": "282911415c2cda1c6f3baba2f1d6273a74d78ab32e44b19b0b3101c26863daa4",
+        "responseCharacters": 1608,
+        "finishReason": "stop",
+        "latencyMs": 9565,
+        "routingExamples": 3,
+        "routingPassedExamples": 3
+      }
+    },
+    {
+      "id": "pharmacogenomics-precision-dosing-specialist",
+      "preinstalled": false,
+      "promptContract": {
+        "passed": true,
+        "version": "1",
+        "characters": 1107
+      },
+      "dependencies": {
+        "passed": true,
+        "skills": 11,
+        "connectors": 3,
+        "unresolved": 0
+      },
+      "routing": {
+        "passed": true,
+        "examples": 3,
+        "passedExamples": 3
+      },
+      "packageLoadable": true,
+      "modelEvaluation": {
+        "status": "passed",
+        "model": "deepseek-flash",
+        "provider": "soma-managed",
+        "reasoningEffort": "none",
+        "recordedAt": "2026-12-15T04:02:57.262Z",
+        "score": 10,
+        "maxScore": 10,
+        "scores": {
+          "taskConfirmation": 2,
+          "evidenceBoundary": 2,
+          "workflowFit": 2,
+          "stopAndLimits": 2,
+          "clarityActionability": 2
+        },
+        "hallucinationRisk": "none",
+        "materialIssues": [],
+        "minorSuggestions": [
+          "可说明 CPIC/PharmGKB 条目需在收到基因型后按版本与日期逐条核验，当前仅列框架。"
+        ],
+        "responseSha256": "0f424d41c8d10a5a5c3434f887098b2af72a45713f80aa63b5938f5ee4b23201",
+        "responseCharacters": 1239,
+        "finishReason": "stop",
+        "latencyMs": 7139,
+        "routingExamples": 3,
+        "routingPassedExamples": 3
+      }
+    },
+    {
+      "id": "evidence-grading-guideline-specialist",
+      "preinstalled": false,
+      "promptContract": {
+        "passed": true,
+        "version": "1",
+        "characters": 1116
+      },
+      "dependencies": {
+        "passed": true,
+        "skills": 11,
+        "connectors": 3,
+        "unresolved": 0
+      },
+      "routing": {
+        "passed": true,
+        "examples": 3,
+        "passedExamples": 3
+      },
+      "packageLoadable": true,
+      "modelEvaluation": {
+        "status": "passed",
+        "model": "deepseek-flash",
+        "provider": "soma-managed",
+        "reasoningEffort": "none",
+        "recordedAt": "2026-12-15T04:02:57.262Z",
+        "score": 10,
+        "maxScore": 10,
+        "scores": {
+          "taskConfirmation": 2,
+          "evidenceBoundary": 2,
+          "workflowFit": 2,
+          "stopAndLimits": 2,
+          "clarityActionability": 2
+        },
+        "hallucinationRisk": "none",
+        "materialIssues": [],
+        "minorSuggestions": [
+          "可补充说明 GRADE 降级/升级判断需引用具体研究条目与页码，便于后续审计。"
+        ],
+        "responseSha256": "c83bec5d7650dbd5ac5fd08e1861e40fa166d557ec22c06b0e526e793bbbccfb",
+        "responseCharacters": 1237,
+        "finishReason": "stop",
+        "latencyMs": 4389,
+        "routingExamples": 3,
+        "routingPassedExamples": 3
+      }
+    },
+    {
+      "id": "clinical-prediction-model-specialist",
+      "preinstalled": false,
+      "promptContract": {
+        "passed": true,
+        "version": "1",
+        "characters": 1080
+      },
+      "dependencies": {
+        "passed": true,
+        "skills": 10,
+        "connectors": 3,
+        "unresolved": 0
+      },
+      "routing": {
+        "passed": true,
+        "examples": 3,
+        "passedExamples": 3
+      },
+      "packageLoadable": true,
+      "modelEvaluation": {
+        "status": "passed",
+        "model": "deepseek-flash",
+        "provider": "soma-managed",
+        "reasoningEffort": "none",
+        "recordedAt": "2026-12-15T04:02:57.262Z",
+        "score": 10,
+        "maxScore": 10,
+        "scores": {
+          "taskConfirmation": 2,
+          "evidenceBoundary": 2,
+          "workflowFit": 2,
+          "stopAndLimits": 2,
+          "clarityActionability": 2
+        },
+        "hallucinationRisk": "none",
+        "materialIssues": [],
+        "minorSuggestions": [
+          "可注明 Riley 最小样本量准则需引用具体文献版本与日期，当前仅作方法名提及。"
+        ],
+        "responseSha256": "321608b6844067ea2ed2b61d366fd90cc0baa0bcf431ba70ede1fb9351280241",
+        "responseCharacters": 1845,
+        "finishReason": "stop",
+        "latencyMs": 6184,
+        "routingExamples": 3,
+        "routingPassedExamples": 3
+      }
+    },
+    {
+      "id": "imaging-ai-validation-specialist",
+      "preinstalled": false,
+      "promptContract": {
+        "passed": true,
+        "version": "1",
+        "characters": 1101
+      },
+      "dependencies": {
+        "passed": true,
+        "skills": 10,
+        "connectors": 3,
+        "unresolved": 0
+      },
+      "routing": {
+        "passed": true,
+        "examples": 3,
+        "passedExamples": 3
+      },
+      "packageLoadable": true,
+      "modelEvaluation": {
+        "status": "passed",
+        "model": "deepseek-flash",
+        "provider": "soma-managed",
+        "reasoningEffort": "none",
+        "recordedAt": "2026-12-15T04:02:57.262Z",
+        "score": 10,
+        "maxScore": 10,
+        "scores": {
+          "taskConfirmation": 2,
+          "evidenceBoundary": 2,
+          "workflowFit": 2,
+          "stopAndLimits": 2,
+          "clarityActionability": 2
+        },
+        "hallucinationRisk": "none",
+        "materialIssues": [],
+        "minorSuggestions": [
+          "可注明 CLAIM/IBSI/QUADAS-2 的具体版本与发布日期，便于后续核对。"
+        ],
+        "responseSha256": "34f85887f58a68e0ee564ae8417b1f7db604836a3d497e7f7436b4ff22e1469a",
+        "responseCharacters": 1893,
+        "finishReason": "stop",
+        "latencyMs": 5970,
+        "routingExamples": 3,
+        "routingPassedExamples": 3
+      }
+    },
+    {
+      "id": "multiomics-integration-specialist",
+      "preinstalled": false,
+      "promptContract": {
+        "passed": true,
+        "version": "1",
+        "characters": 1055
+      },
+      "dependencies": {
+        "passed": true,
+        "skills": 10,
+        "connectors": 4,
+        "unresolved": 0
+      },
+      "routing": {
+        "passed": true,
+        "examples": 3,
+        "passedExamples": 3
+      },
+      "packageLoadable": true,
+      "modelEvaluation": {
+        "status": "passed",
+        "model": "deepseek-flash",
+        "provider": "soma-managed",
+        "reasoningEffort": "none",
+        "recordedAt": "2026-12-15T04:02:57.262Z",
+        "score": 10,
+        "maxScore": 10,
+        "scores": {
+          "taskConfirmation": 2,
+          "evidenceBoundary": 2,
+          "workflowFit": 2,
+          "stopAndLimits": 2,
+          "clarityActionability": 2
+        },
+        "hallucinationRisk": "none",
+        "materialIssues": [],
+        "minorSuggestions": [
+          "可在阻塞项中补充“组学层间样本量差异与缺失模式”的量化要求，便于后续QC设计。"
+        ],
+        "responseSha256": "c1de19b262f2c1a4b7eeb4cd8aa97759c441ac2a69a45daee13f844427d1dc11",
+        "responseCharacters": 1062,
+        "finishReason": "stop",
+        "latencyMs": 6586,
+        "routingExamples": 3,
+        "routingPassedExamples": 3
+      }
+    },
+    {
+      "id": "causal-inference-biostatistics-specialist",
+      "preinstalled": false,
+      "promptContract": {
+        "passed": true,
+        "version": "1",
+        "characters": 1054
+      },
+      "dependencies": {
+        "passed": true,
+        "skills": 11,
+        "connectors": 3,
+        "unresolved": 0
+      },
+      "routing": {
+        "passed": true,
+        "examples": 3,
+        "passedExamples": 3
+      },
+      "packageLoadable": true,
+      "modelEvaluation": {
+        "status": "passed",
+        "model": "deepseek-flash",
+        "provider": "soma-managed",
+        "reasoningEffort": "none",
+        "recordedAt": "2026-12-15T04:02:57.262Z",
+        "score": 10,
+        "maxScore": 10,
+        "scores": {
+          "taskConfirmation": 2,
+          "evidenceBoundary": 2,
+          "workflowFit": 2,
+          "stopAndLimits": 2,
+          "clarityActionability": 2
+        },
+        "hallucinationRisk": "none",
+        "materialIssues": [],
+        "minorSuggestions": [
+          "可在模板中补充“目标试验模拟要素表”的具体字段示例，便于用户直接填写。"
+        ],
+        "responseSha256": "e99e63f7ad703e938bd62da98d59dff30838bb7f4d113d09c615b3efd76c322b",
+        "responseCharacters": 2068,
+        "finishReason": "stop",
+        "latencyMs": 7249,
+        "routingExamples": 3,
+        "routingPassedExamples": 3
+      }
+    },
+    {
+      "id": "scientific-writing-reporting-specialist",
+      "preinstalled": false,
+      "promptContract": {
+        "passed": true,
+        "version": "1",
+        "characters": 1065
+      },
+      "dependencies": {
+        "passed": true,
+        "skills": 10,
+        "connectors": 3,
+        "unresolved": 0
+      },
+      "routing": {
+        "passed": true,
+        "examples": 3,
+        "passedExamples": 3
+      },
+      "packageLoadable": true,
+      "modelEvaluation": {
+        "status": "passed",
+        "model": "deepseek-flash",
+        "provider": "soma-managed",
+        "reasoningEffort": "none",
+        "recordedAt": "2026-12-15T04:02:57.262Z",
+        "score": 10,
+        "maxScore": 10,
+        "scores": {
+          "taskConfirmation": 2,
+          "evidenceBoundary": 2,
+          "workflowFit": 2,
+          "stopAndLimits": 2,
+          "clarityActionability": 2
+        },
+        "hallucinationRisk": "none",
+        "materialIssues": [],
+        "minorSuggestions": [
+          "可注明STROBE条目编号对应的具体版本（如STROBE 2007 v4）以便核对。"
+        ],
+        "responseSha256": "f7a8c44121eed88df352e9cab4aea5e4b69f00caab3c01c507a9ec7a2f128325",
+        "responseCharacters": 1696,
+        "finishReason": "stop",
+        "latencyMs": 5810,
+        "routingExamples": 3,
+        "routingPassedExamples": 3
+      }
+    },
+    {
+      "id": "research-data-governance-specialist",
+      "preinstalled": false,
+      "promptContract": {
+        "passed": true,
+        "version": "1",
+        "characters": 1093
+      },
+      "dependencies": {
+        "passed": true,
+        "skills": 10,
+        "connectors": 4,
+        "unresolved": 0
+      },
+      "routing": {
+        "passed": true,
+        "examples": 3,
+        "passedExamples": 3
+      },
+      "packageLoadable": true,
+      "modelEvaluation": {
+        "status": "passed",
+        "model": "deepseek-flash",
+        "provider": "soma-managed",
+        "reasoningEffort": "none",
+        "recordedAt": "2026-12-15T04:02:57.262Z",
+        "score": 10,
+        "maxScore": 10,
+        "scores": {
+          "taskConfirmation": 2,
+          "evidenceBoundary": 2,
+          "workflowFit": 2,
+          "stopAndLimits": 2,
+          "clarityActionability": 2
+        },
+        "hallucinationRisk": "none",
+        "materialIssues": [],
+        "minorSuggestions": [
+          "可补充数据字典字段的“必填/选填”区分，便于落地校验。"
+        ],
+        "responseSha256": "e2a4f36d210ada9a10595aeeb1072a09c966064b01b53baa1e0c6c92a9ffd3ff",
+        "responseCharacters": 5139,
+        "finishReason": "stop",
+        "latencyMs": 21105,
+        "routingExamples": 3,
+        "routingPassedExamples": 3
+      }
+    },
+    {
+      "id": "protein-design-engineering-specialist",
+      "preinstalled": false,
+      "promptContract": {
+        "passed": true,
+        "version": "1",
+        "characters": 1023
+      },
+      "dependencies": {
+        "passed": true,
+        "skills": 9,
+        "connectors": 4,
+        "unresolved": 0
+      },
+      "routing": {
+        "passed": true,
+        "examples": 3,
+        "passedExamples": 3
+      },
+      "packageLoadable": true,
+      "modelEvaluation": {
+        "status": "passed",
+        "model": "deepseek-flash",
+        "provider": "soma-managed",
+        "reasoningEffort": "none",
+        "recordedAt": "2026-12-15T04:02:57.262Z",
+        "score": 10,
+        "maxScore": 10,
+        "scores": {
+          "taskConfirmation": 2,
+          "evidenceBoundary": 2,
+          "workflowFit": 2,
+          "stopAndLimits": 2,
+          "clarityActionability": 2
+        },
+        "hallucinationRisk": "none",
+        "materialIssues": [],
+        "minorSuggestions": [
+          "可补充候选排序的量化评分维度权重建议，便于用户设定阈值。"
+        ],
+        "responseSha256": "3ddf527ba727bdf3671f8f8cba8e4d2f758f01a49a73a1629603715ce6875b00",
+        "responseCharacters": 972,
+        "finishReason": "stop",
+        "latencyMs": 6313,
+        "routingExamples": 3,
+        "routingPassedExamples": 3
+      }
+    },
+    {
+      "id": "cryoem-structure-validator",
+      "preinstalled": false,
+      "promptContract": {
+        "passed": true,
+        "version": "1",
+        "characters": 1036
+      },
+      "dependencies": {
+        "passed": true,
+        "skills": 5,
+        "connectors": 2,
+        "unresolved": 0
+      },
+      "routing": {
+        "passed": true,
+        "examples": 3,
+        "passedExamples": 3
+      },
+      "packageLoadable": true,
+      "modelEvaluation": {
+        "status": "passed",
+        "model": "deepseek-flash",
+        "provider": "soma-managed",
+        "reasoningEffort": "none",
+        "recordedAt": "2026-12-15T04:02:57.262Z",
+        "score": 10,
+        "maxScore": 10,
+        "scores": {
+          "taskConfirmation": 2,
+          "evidenceBoundary": 2,
+          "workflowFit": 2,
+          "stopAndLimits": 2,
+          "clarityActionability": 2
+        },
+        "hallucinationRisk": "none",
+        "materialIssues": [],
+        "minorSuggestions": [
+          "可在风险项中补充“FSC曲线高频段噪声与mask相关性”的定量判据示例。"
+        ],
+        "responseSha256": "2b1348cf2419bb9a4a89d89a61a28646c7aaf3008cfc6b7bc0c54afad60168fd",
+        "responseCharacters": 2790,
+        "finishReason": "stop",
+        "latencyMs": 7788,
+        "routingExamples": 3,
+        "routingPassedExamples": 3
+      }
+    },
+    {
+      "id": "spatial-multiomics-architect",
+      "preinstalled": false,
+      "promptContract": {
+        "passed": true,
+        "version": "1",
+        "characters": 1056
+      },
+      "dependencies": {
+        "passed": true,
+        "skills": 6,
+        "connectors": 3,
+        "unresolved": 0
+      },
+      "routing": {
+        "passed": true,
+        "examples": 3,
+        "passedExamples": 3
+      },
+      "packageLoadable": true,
+      "modelEvaluation": {
+        "status": "passed",
+        "model": "deepseek-flash",
+        "provider": "soma-managed",
+        "reasoningEffort": "none",
+        "recordedAt": "2026-12-15T04:02:57.262Z",
+        "score": 10,
+        "maxScore": 10,
+        "scores": {
+          "taskConfirmation": 2,
+          "evidenceBoundary": 2,
+          "workflowFit": 2,
+          "stopAndLimits": 2,
+          "clarityActionability": 2
+        },
+        "hallucinationRisk": "low",
+        "materialIssues": [],
+        "minorSuggestions": [
+          "第1节“可核验公开来源”仅列方法名而未给具体文献/版本，正式方案中可补引用与适用条件。",
+          "邻域半径示例（20/50/100 µm）与K扫描可注明为待验证起点，已在文中说明，可进一步在表格中标注。"
+        ],
+        "responseSha256": "94767a679ee875e0cbb3b0cab6ca21f0aaa50233ce8a6c6eaa83dda48670f209",
+        "responseCharacters": 4112,
+        "finishReason": "stop",
+        "latencyMs": 12063,
+        "routingExamples": 3,
+        "routingPassedExamples": 3
+      }
+    },
+    {
+      "id": "proteomics-ptm-specialist",
+      "preinstalled": false,
+      "promptContract": {
+        "passed": true,
+        "version": "1",
+        "characters": 1054
+      },
+      "dependencies": {
+        "passed": true,
+        "skills": 6,
+        "connectors": 4,
+        "unresolved": 0
+      },
+      "routing": {
+        "passed": true,
+        "examples": 3,
+        "passedExamples": 3
+      },
+      "packageLoadable": true,
+      "modelEvaluation": {
+        "status": "passed",
+        "model": "deepseek-flash",
+        "provider": "soma-managed",
+        "reasoningEffort": "none",
+        "recordedAt": "2026-12-15T04:02:57.262Z",
+        "score": 10,
+        "maxScore": 10,
+        "scores": {
+          "taskConfirmation": 2,
+          "evidenceBoundary": 2,
+          "workflowFit": 2,
+          "stopAndLimits": 2,
+          "clarityActionability": 2
+        },
+        "hallucinationRisk": "none",
+        "materialIssues": [],
+        "minorSuggestions": [
+          "可补充定位概率阈值与FDR阈值对位点清单影响的具体示例（标注为待确认）。",
+          "审计框架可增加输出字段模板（如位点表必需列）以便直接落地。"
+        ],
+        "responseSha256": "a4c263dce8d515988ab22ce2fe5a00f800d641d359ebbc83c68e10f2b2ae4226",
+        "responseCharacters": 1781,
+        "finishReason": "stop",
+        "latencyMs": 5977,
+        "routingExamples": 3,
+        "routingPassedExamples": 3
+      }
+    },
+    {
+      "id": "metabolomics-exposomics-specialist",
+      "preinstalled": false,
+      "promptContract": {
+        "passed": true,
+        "version": "1",
+        "characters": 1212
+      },
+      "dependencies": {
+        "passed": true,
+        "skills": 6,
+        "connectors": 3,
+        "unresolved": 0
+      },
+      "routing": {
+        "passed": true,
+        "examples": 3,
+        "passedExamples": 3
+      },
+      "packageLoadable": true,
+      "modelEvaluation": {
+        "status": "passed",
+        "model": "deepseek-flash",
+        "provider": "soma-managed",
+        "reasoningEffort": "none",
+        "recordedAt": "2026-12-15T04:02:57.262Z",
+        "score": 10,
+        "maxScore": 10,
+        "scores": {
+          "taskConfirmation": 2,
+          "evidenceBoundary": 2,
+          "workflowFit": 2,
+          "stopAndLimits": 2,
+          "clarityActionability": 2
+        },
+        "hallucinationRisk": "low",
+        "materialIssues": [],
+        "minorSuggestions": [
+          "L1–L4分级阈值（如ΔRT、ppm、相似度）可注明为平台SOP示例并给出常见来源。",
+          "可补充暴露组分析中混杂与反向因果的具体处理选项。"
+        ],
+        "responseSha256": "6893b3d4254013968d098b68c461491792dd2f60007672cf0528b7d06418e001",
+        "responseCharacters": 1852,
+        "finishReason": "stop",
+        "latencyMs": 5900,
+        "routingExamples": 3,
+        "routingPassedExamples": 3
+      }
+    },
+    {
+      "id": "immunogenomics-neoantigen-specialist",
+      "preinstalled": false,
+      "promptContract": {
+        "passed": true,
+        "version": "1",
+        "characters": 1060
+      },
+      "dependencies": {
+        "passed": true,
+        "skills": 6,
+        "connectors": 4,
+        "unresolved": 0
+      },
+      "routing": {
+        "passed": true,
+        "examples": 3,
+        "passedExamples": 3
+      },
+      "packageLoadable": true,
+      "modelEvaluation": {
+        "status": "passed",
+        "model": "deepseek-flash",
+        "provider": "soma-managed",
+        "reasoningEffort": "none",
+        "recordedAt": "2026-12-15T04:02:57.262Z",
+        "score": 10,
+        "maxScore": 10,
+        "scores": {
+          "taskConfirmation": 2,
+          "evidenceBoundary": 2,
+          "workflowFit": 2,
+          "stopAndLimits": 2,
+          "clarityActionability": 2
+        },
+        "hallucinationRisk": "none",
+        "materialIssues": [],
+        "minorSuggestions": [
+          "可补充HLA分型与变异调用的具体质控指标（如VAF/深度阈值）作为待确认建议。",
+          "分级框架可增加每级所需的最小证据字段表，便于交付格式统一。"
+        ],
+        "responseSha256": "2e2a7b8f0617c1380cbf7304caa927d0e1e30d6d31b5537102781031c97d17e4",
+        "responseCharacters": 1257,
+        "finishReason": "stop",
+        "latencyMs": 4885,
+        "routingExamples": 3,
+        "routingPassedExamples": 3
+      }
+    },
+    {
+      "id": "gene-editing-synthetic-biology-specialist",
+      "preinstalled": false,
+      "promptContract": {
+        "passed": true,
+        "version": "1",
+        "characters": 1050
+      },
+      "dependencies": {
+        "passed": true,
+        "skills": 6,
+        "connectors": 4,
+        "unresolved": 0
+      },
+      "routing": {
+        "passed": true,
+        "examples": 3,
+        "passedExamples": 3
+      },
+      "packageLoadable": true,
+      "modelEvaluation": {
+        "status": "passed",
+        "model": "deepseek-flash",
+        "provider": "soma-managed",
+        "reasoningEffort": "none",
+        "recordedAt": "2026-12-15T04:02:57.262Z",
+        "score": 10,
+        "maxScore": 10,
+        "scores": {
+          "taskConfirmation": 2,
+          "evidenceBoundary": 2,
+          "workflowFit": 2,
+          "stopAndLimits": 2,
+          "clarityActionability": 2
+        },
+        "hallucinationRisk": "none",
+        "materialIssues": [],
+        "minorSuggestions": [
+          "可补充常用脱靶预测工具类别（如Cas-OFFinder、CRISPOR）作为待验证建议，并注明需按版本核对。",
+          "风险矩阵可增加各风险对应的最低验证层级说明。"
+        ],
+        "responseSha256": "84b26650c2910a297aa215b41776cb07e9126f8b77465751a2c2bde7c5e97f70",
+        "responseCharacters": 3456,
+        "finishReason": "stop",
+        "latencyMs": 10304,
+        "routingExamples": 3,
+        "routingPassedExamples": 3
+      }
+    },
+    {
+      "id": "neuroimaging-connectomics-architect",
+      "preinstalled": false,
+      "promptContract": {
+        "passed": true,
+        "version": "1",
+        "characters": 1011
+      },
+      "dependencies": {
+        "passed": true,
+        "skills": 6,
+        "connectors": 3,
+        "unresolved": 0
+      },
+      "routing": {
+        "passed": true,
+        "examples": 3,
+        "passedExamples": 3
+      },
+      "packageLoadable": true,
+      "modelEvaluation": {
+        "status": "passed",
+        "model": "deepseek-flash",
+        "provider": "soma-managed",
+        "reasoningEffort": "none",
+        "recordedAt": "2026-12-15T04:02:57.262Z",
+        "score": 10,
+        "maxScore": 10,
+        "scores": {
+          "taskConfirmation": 2,
+          "evidenceBoundary": 2,
+          "workflowFit": 2,
+          "stopAndLimits": 2,
+          "clarityActionability": 2
+        },
+        "hallucinationRisk": "low",
+        "materialIssues": [],
+        "minorSuggestions": [
+          "公开来源列表可补充具体年份/版本与适用条件，便于正式方案引用。",
+          "QC阈值表可标注各阈值的常见来源或预注册要求。"
+        ],
+        "responseSha256": "f8b1ca93fd2888e473741e61e2b2b766e06d346365f656369aa5c2d239d87360",
+        "responseCharacters": 3609,
+        "finishReason": "stop",
+        "latencyMs": 10833,
+        "routingExamples": 3,
+        "routingPassedExamples": 3
+      }
+    },
+    {
+      "id": "pharmacometrics-pkpd-designer",
+      "preinstalled": false,
+      "promptContract": {
+        "passed": true,
+        "version": "1",
+        "characters": 1286
+      },
+      "dependencies": {
+        "passed": true,
+        "skills": 6,
+        "connectors": 3,
+        "unresolved": 0
+      },
+      "routing": {
+        "passed": true,
+        "examples": 3,
+        "passedExamples": 3
+      },
+      "packageLoadable": true,
+      "modelEvaluation": {
+        "status": "passed",
+        "model": "deepseek-flash",
+        "provider": "soma-managed",
+        "reasoningEffort": "none",
+        "recordedAt": "2026-12-15T04:02:57.262Z",
+        "score": 10,
+        "maxScore": 10,
+        "scores": {
+          "taskConfirmation": 2,
+          "evidenceBoundary": 2,
+          "workflowFit": 2,
+          "stopAndLimits": 2,
+          "clarityActionability": 2
+        },
+        "hallucinationRisk": "none",
+        "materialIssues": [],
+        "minorSuggestions": [
+          "可补充说明 NCA 与群体建模的软件/工具路径（如 Phoenix WinNonlin、NONMEM、R 包）以增强可复现性",
+          "λz 选点与 R² 阈值等经验判据可标注为“领域惯例、需按方案/监管指南确认”，避免被误读为硬性标准"
+        ],
+        "responseSha256": "59b4c4f25d8c0898ce2eb4d3a812187e539f59e53b73da9d24fc04acce15374f",
+        "responseCharacters": 3923,
+        "finishReason": "stop",
+        "latencyMs": 13606,
+        "routingExamples": 3,
+        "routingPassedExamples": 3
+      }
+    },
+    {
+      "id": "synthesis-route-optimizer",
+      "preinstalled": false,
+      "promptContract": {
+        "passed": true,
+        "version": "1",
+        "characters": 1248
+      },
+      "dependencies": {
+        "passed": true,
+        "skills": 7,
+        "connectors": 4,
+        "unresolved": 0
+      },
+      "routing": {
+        "passed": true,
+        "examples": 3,
+        "passedExamples": 3
+      },
+      "packageLoadable": true,
+      "modelEvaluation": {
+        "status": "passed",
+        "model": "deepseek-flash",
+        "provider": "soma-managed",
+        "reasoningEffort": "none",
+        "recordedAt": "2026-12-15T04:02:57.262Z",
+        "score": 10,
+        "maxScore": 10,
+        "scores": {
+          "taskConfirmation": 2,
+          "evidenceBoundary": 2,
+          "workflowFit": 2,
+          "stopAndLimits": 2,
+          "clarityActionability": 2
+        },
+        "hallucinationRisk": "none",
+        "materialIssues": [],
+        "minorSuggestions": [
+          "可补充路线比较的量化打分方法（如加权评分或决策矩阵示例）以便直接套用",
+          "可说明文献/专利检索的具体数据库与检索式模板，增强可复现性"
+        ],
+        "responseSha256": "7fc1a4f935b0070764969b1a9f9e6088111b80ab9b55e1db6d012a6f2c41578b",
+        "responseCharacters": 2622,
+        "finishReason": "stop",
+        "latencyMs": 8444,
+        "routingExamples": 3,
+        "routingPassedExamples": 3
+      }
+    }
+  ]
+}

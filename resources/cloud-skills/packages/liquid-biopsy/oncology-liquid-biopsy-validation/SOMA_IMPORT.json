@@ -1,0 +1,12 @@
+{
+  "skillId": "oncology-liquid-biopsy-validation",
+  "catalogNumber": "SOMA-SK-0954",
+  "sourceId": "oncology-liquid-biopsy-validation",
+  "legacyId": "codar-liquid-biopsy-skill-25a86261e762",
+  "sourcePackage": "15 液体活检",
+  "group": "液体活检",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "15 液体活检",
+  "sourceHash": "39016506f840a0c55363a0ad53af235e804ab8aec54bb5856debb652226daa48"
+}

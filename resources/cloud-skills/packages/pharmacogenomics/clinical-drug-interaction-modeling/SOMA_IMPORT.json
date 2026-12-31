@@ -1,0 +1,12 @@
+{
+  "skillId": "clinical-drug-interaction-modeling",
+  "catalogNumber": "SOMA-SK-0876",
+  "sourceId": "clinical-drug-interaction-modeling",
+  "legacyId": "codar-pharmacogenomics-skill-f598ea0758c7",
+  "sourcePackage": "17 药物基因组学",
+  "group": "药物基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "17 药物基因组学",
+  "sourceHash": "f9f82de14494bdf53fdd7e0daba54cc02ff406b09d4346ccaebc61eb09fb6b26"
+}

@@ -1,0 +1,11 @@
+{
+  "skillId": "06-spatial-omics-b05-t01",
+  "catalogNumber": "SOMA-SK-0487",
+  "sourceId": "06-spatial-omics-b05-t01",
+  "sourcePackage": "06 空间组学",
+  "group": "空间组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "06 空间组学",
+  "sourceHash": "e6fd814466b4f56f99cad1b602909d8852de822d54442981097e34903f7dd470"
+}

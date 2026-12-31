@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "slug": "bio-structural-biology-structure-validation",
+  "upstreamRepo": "GPTomics/bioSkills",
+  "upstreamRepoUrl": "https://github.com/GPTomics/bioSkills",
+  "upstreamCommit": "d91ed3d563019e649dc854c56ccd62551359488a",
+  "sourcePath": "bioSkills-d91ed3d563019e649dc854c56ccd62551359488a/structural-biology/structure-validation",
+  "license": "MIT",
+  "sourceLicenseDeclared": "",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": true,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T00:00:00.000Z",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "bio-structural-biology-structure-validation",
+    "descriptionSha256": "fe38bdc518fe6bc7c732fa9fba004565f09cd4de66029b91e3adc13d6cc3f257",
+    "descriptionLength": 888
+  },
+  "dependencies": {
+    "files": [],
+    "requirements": [],
+    "pythonImports": [
+      "Bio",
+      "numpy"
+    ]
+  },
+  "sourceArchive": {
+    "url": "https://codeload.github.com/GPTomics/bioSkills/zip/d91ed3d563019e649dc854c56ccd62551359488a",
+    "sha256": "e5bd378770f3738c12260a286a3474bd97c41e4dfab0790eee21631e7818016f",
+    "bytes": 7944515,
+    "repositoryLicenseFile": {
+      "path": "LICENSE",
+      "sha256": "b6438355ac356d6b2dad8a3a0fafa76d5b8d371ee5fb457d97811132899b986f",
+      "bytes": 1065
+    }
+  },
+  "g9": {
+    "focusGroup": "药理与毒理",
+    "curation": "high-value medical/life-science workflow; writing, presentation, job-search, fake-data and generic-assistant skills excluded",
+    "fileCounts": {
+      "python": 1,
+      "r": 0,
+      "shell": 0
+    },
+    "totalBytes": 34985
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "9cb8f27cc29f62ea770bd43adeefb7a3c4c4882a06913a0429e6c93604ff6ec4",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "9cb8f27cc29f62ea770bd43adeefb7a3c4c4882a06913a0429e6c93604ff6ec4",
+        "bytes": 23959
+      }
+    ]
+  }
+}

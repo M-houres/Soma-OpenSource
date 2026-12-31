@@ -1,0 +1,4 @@
+provider: generic
+url: https://soma.restin.top/app/stable
+channel: latest
+updaterCacheDirName: soma-updater

@@ -1,0 +1,11 @@
+{
+  "skillId": "02-population-genetics-admixture-ancestry-estimation",
+  "catalogNumber": "SOMA-SK-0216",
+  "sourceId": "02-population-genetics-admixture-ancestry-estimation",
+  "sourcePackage": "02 群体遗传学",
+  "group": "群体遗传学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "02 群体遗传学",
+  "sourceHash": "2a22388d4654871361d7565a94b4967606e834024ee320e61adeddb8a36437fc"
+}

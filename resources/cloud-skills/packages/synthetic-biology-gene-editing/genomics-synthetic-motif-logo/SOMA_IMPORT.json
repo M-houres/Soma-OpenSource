@@ -1,0 +1,12 @@
+{
+  "skillId": "genomics-synthetic-motif-logo",
+  "catalogNumber": "SOMA-SK-0688",
+  "sourceId": "genomics-synthetic-motif-logo",
+  "legacyId": "codar-synthetic-biology-skill-b445f574ee7e",
+  "sourcePackage": "26 合成生物学",
+  "group": "合成生物学与基因编辑",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "26 合成生物学",
+  "sourceHash": "f793c979d8fbe28d057b6b23e0179d574f74ce6d57794ec3e01038be5e3a07b5"
+}

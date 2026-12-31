@@ -1,0 +1,12 @@
+{
+  "skillId": "metabolomics-acquisition-design",
+  "catalogNumber": "SOMA-SK-0570",
+  "sourceId": "metabolomics-acquisition-design",
+  "legacyId": "codar-metabolomics-skill-fd0b2c1e9e67",
+  "sourcePackage": "08 代谢组学",
+  "group": "代谢组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "08 代谢组学",
+  "sourceHash": "7de0453d7b8855fae74e095fae62dec7b137fc4b807fa2bc555ce24dd58bc6d0"
+}

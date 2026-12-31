@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "slug": "research-integrity-evidence",
+  "upstreamRepo": "ChaseHendrick/Research-Integrity",
+  "upstreamRepoUrl": "https://github.com/ChaseHendrick/Research-Integrity",
+  "upstreamCommit": "a172b6656fbb6ae4c093644933000061e0e04677",
+  "sourcePath": "plugins/research-integrity/skills/research-integrity",
+  "sourceUrl": "https://github.com/ChaseHendrick/Research-Integrity/tree/a172b6656fbb6ae4c093644933000061e0e04677/plugins/research-integrity/skills/research-integrity",
+  "license": "Apache-2.0",
+  "sourceLicenseDeclared": "Apache-2.0",
+  "rootRepositoryLicense": "Apache-2.0",
+  "licenseFallback": false,
+  "licenseFiles": [
+    "LICENSE"
+  ],
+  "licenseSource": "upstream LICENSE",
+  "importedAt": "2026-12-28T00:00:00Z",
+  "runtimeClass": "reference",
+  "windowsNativeAvailable": "yes",
+  "dependencies": {
+    "files": [],
+    "requirements": [],
+    "pythonImports": []
+  },
+  "sourceArchive": {
+    "url": "https://codeload.github.com/ChaseHendrick/Research-Integrity/zip/a172b6656fbb6ae4c093644933000061e0e04677",
+    "sha256": "8979a5689056f3fbc760c065d8247fd7f9b9f247a63e65f5f99c411a2348dfe3",
+    "bytes": 400481
+  },
+  "g9": {
+    "focusGroup": "学术打假",
+    "curation": "Second curated batch of research-integrity skills with explicit MIT or Apache-2.0 licences; Soma metadata and boundary-preserving adaptations applied.",
+    "fileCounts": {
+      "python": 0,
+      "r": 0,
+      "shell": 0,
+      "node": 0
+    },
+    "totalBytes": 47193,
+    "fileCount": 4
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "c4f99c0af38d58b546a7660b1190651e3b0982b457848c9b9446e0ab18fb23c3",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "5304bf1efeadd5865e491663d02a5b09db2e349941217638f9b5d4668c7349f4",
+        "bytes": 15615
+      }
+    ]
+  },
+  "verification": {
+    "recordedAt": "2026-12-28T00:00:00Z",
+    "workflowPassed": false,
+    "executionStatus": "reference-only",
+    "level": "reference-only",
+    "python": {
+      "fileCount": 0,
+      "runtimeAvailable": true,
+      "smokeStatus": "not-applicable",
+      "note": "Reference or external-CLI skill; no local scientific workflow was executed."
+    },
+    "note": "A syntax or help check is not a passed scientific/integrity workflow. Final misconduct determinations require human and institutional review."
+  },
+  "soma": {
+    "groupId": "academic-fraud-review",
+    "groupName": "学术打假",
+    "adaptations": [
+      "Frontmatter converted to Soma metadata schema; upstream skill body retained.",
+      "Apache-2.0 LICENSE, README and CHANGELOG copied with the single reference-only skill."
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "skillId": "data-file-format-integrity",
+  "catalogNumber": "SOMA-SK-0022",
+  "sourceId": "data-file-format-integrity",
+  "legacyId": "codar-science-core-skill-7df0e90a8879",
+  "sourcePackage": "00 通用科研与数据服务",
+  "group": "机器学习与数据科学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "00 通用科研与数据服务",
+  "sourceHash": "b15e970cbc94eeb012881797874a18b5e227be590814c91283ba90cc86c69c8e"
+}

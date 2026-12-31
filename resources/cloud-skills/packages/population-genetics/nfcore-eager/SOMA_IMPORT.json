@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-eager",
+  "catalogNumber": "SOMA-SK-0227",
+  "sourceId": "nfcore-eager",
+  "sourcePackage": "02 群体遗传学",
+  "group": "群体遗传学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "02 群体遗传学",
+  "sourceHash": "706d1b850d312ffb2b070a60b82f5b2813596c30baec4a14d59970aaf5ed236f"
+}

@@ -1,0 +1,11 @@
+{
+  "skillId": "16-immunomics-tide",
+  "catalogNumber": "SOMA-SK-0772",
+  "sourceId": "16-immunomics-tide",
+  "sourcePackage": "16 免疫组学",
+  "group": "免疫组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "16 免疫组学",
+  "sourceHash": "296736de6727f28139f5aa389d1af2cf4fd0b709a278148b7fd36012e501ea45"
+}

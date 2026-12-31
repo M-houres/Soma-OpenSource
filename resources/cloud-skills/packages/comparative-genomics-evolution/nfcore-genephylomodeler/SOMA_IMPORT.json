@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-genephylomodeler",
+  "catalogNumber": "SOMA-SK-0291",
+  "sourceId": "nfcore-genephylomodeler",
+  "sourcePackage": "02 群体遗传学",
+  "group": "比较基因组与进化",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "02 群体遗传学",
+  "sourceHash": "0dcb020524e5413a995eee6603fab43b030d99c246312ad8d0693682736c0347"
+}

@@ -1,0 +1,43 @@
+---
+name: "HLA与KIR分型"
+displayName: "HLA与KIR分型"
+description: "用于WGS、WES或RNA-seq的HLA与KIR等位基因分型及质量复核；当用户需要免疫遗传背景、新抗原或药物关联输入时使用。"
+license: "Apache-2.0"
+tool_type: "reference"
+metadata:
+  version: "1.0.0"
+  last-reviewed: "2026-11-15"
+  skill-author: Soma
+  soma:
+    catalog-number: "SOMA-SK-0751"
+    group: "免疫组学"
+    phase: "validate"
+    runtime: "reference"
+    os: ["windows", "macos", "linux"]
+    gpu: false
+    dependencies: []
+    inputs: ["not-declared"]
+    outputs: ["not-declared"]
+    rights-basis: "soma-owned-or-authorized"
+    upstream-license: "Apache-2.0"
+    upstream:
+      repo: "https://skills.cn-wlcb.ufileos.com/skill-system-storage/plugins/codar-immunomics/0.3.0/package.tar.gz"
+      commit: "0fa0a6e98cae6cb1685fabfc1c6f76c0544bdd02b5622a70dad218b0aca63e44"
+      kind: soma-import
+    references: []
+  source:
+    package: "16 免疫组学"
+    sourceId: "16-immunomics-hla-hd"
+---
+
+# HLA与KIR分型
+
+> Soma 云市场技能 · SOMA-SK-0751 · 免疫组学
+
+1. 明确测序类型、读长、参考版本、祖源背景，以及HLA所需的一字段、二字段、三字段或四字段分辨率和KIR所需的基因/等位基因层级；报告使用当前HLA命名法，不再用易混淆的“二位、四位、六位”。
+2. HLA按数据选择OptiType、arcasHLA、HLA-HD等方法；KIR需考虑拷贝数和高度同源结构。
+3. 比较读段支持、等位平衡、候选分数与多个方法的一致性，标记可能的新等位基因。
+4. 检查样本身份、污染、肿瘤LOH和RNA表达偏倚对分型的影响。
+5. 输出标准命名等位基因、分辨率、支持证据、数据库版本和不确定结果。
+
+不同工具支持的基因座和分辨率不同；临床用途需要经验证的正交分型确认。

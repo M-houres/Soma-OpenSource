@@ -1,0 +1,12 @@
+{
+  "skillId": "genomics-transcriptome-wide-association",
+  "catalogNumber": "SOMA-SK-0267",
+  "sourceId": "genomics-transcriptome-wide-association",
+  "legacyId": "codar-population-genetics-skill-3c97877219ca",
+  "sourcePackage": "02 群体遗传学",
+  "group": "群体遗传学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "02 群体遗传学",
+  "sourceHash": "16f77e62213552e7ccf9809a98c26aa086cd0b8ffc3f729c468f81d0b07fc0f8"
+}

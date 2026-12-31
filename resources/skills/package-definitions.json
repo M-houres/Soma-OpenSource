@@ -1,0 +1,284 @@
+{
+  "schemaVersion": 2,
+  "catalogVersion": "1.8.0",
+  "basePackage": {
+    "id": "research-foundation",
+    "name": "科研基础包",
+    "englishName": "Research Foundation",
+    "description": "随 Soma 预装，覆盖结构预测、单细胞、文献阅读、图表与运行环境等常用能力。"
+  },
+  "packages": [
+    {
+      "id": "clinical-trials-regulatory",
+      "number": "01",
+      "name": "临床试验设计与监管",
+      "englishName": "Clinical trial design & regulatory science",
+      "description": "从研究问题、终点、样本量、随机化、自适应设计到 DSMB、注册披露和监管递交，聚焦人体试验的设计与合规。",
+      "domainId": "clinical",
+      "packageKind": "guided",
+      "aliases": [
+        "clinical-trials",
+        "trial-design-regulatory"
+      ]
+    },
+    {
+      "id": "clinical-pharmacology-safety",
+      "number": "02",
+      "name": "临床药理学与药物警戒",
+      "englishName": "Clinical pharmacology & pharmacovigilance",
+      "description": "CPIC/PharmCAT、CYP/HLA、TDM、PK/PD、DDI、FAERS 与 LiverTox/RUCAM，连接基因、剂量与安全性证据。",
+      "domainId": "clinical",
+      "packageKind": "guided",
+      "aliases": [
+        "clinical-pharmacology-pv"
+      ]
+    },
+    {
+      "id": "real-world-evidence-causal",
+      "number": "03",
+      "name": "真实世界证据与因果推断",
+      "englishName": "Real-world evidence & causal inference",
+      "description": "OMOP/CDISC/FHIR/REDCap、PS/IPTW、目标试验模拟、DID/ITS、竞争风险与缺失数据，服务可审计的 RWE。",
+      "domainId": "clinical",
+      "packageKind": "guided",
+      "aliases": [
+        "clinical-data-rwe"
+      ]
+    },
+    {
+      "id": "variant-clinical-genomics",
+      "number": "04",
+      "name": "临床基因组与精准医学",
+      "englishName": "Clinical genomics & precision medicine",
+      "description": "胚系与体细胞变异、CNV、液体活检、ACMG/HLA 解释和分子病例推理，把基因组证据连接到临床决策。",
+      "domainId": "clinical",
+      "packageKind": "guided",
+      "aliases": [
+        "clinical-genomics",
+        "genome-variants",
+        "tumor-genomics",
+        "precision-medicine"
+      ]
+    },
+    {
+      "id": "clinical-statistics-prediction",
+      "number": "05",
+      "name": "临床统计与预测建模",
+      "englishName": "Clinical statistics & prediction modeling",
+      "description": "临床数据的效应估计、回归、生存分析、缺失与多重性控制，以及生物标志物、风险预测和外部验证。",
+      "domainId": "methods",
+      "packageKind": "guided",
+      "aliases": [
+        "biostatistics",
+        "clinical-statistics",
+        "clinical-ml"
+      ]
+    },
+    {
+      "id": "population-health-epidemiology",
+      "number": "06",
+      "name": "人群健康与流行病学",
+      "englishName": "Population health & epidemiology",
+      "description": "面向人群、暴露与疾病分布，覆盖观察性研究设计、病原监测、传播推断与公共卫生风险解释。",
+      "domainId": "clinical",
+      "packageKind": "guided",
+      "aliases": [
+        "public-health-epidemiology",
+        "population-health"
+      ]
+    },
+    {
+      "id": "population-genetics-causal-genomics",
+      "number": "07",
+      "name": "群体遗传与遗传因果",
+      "englishName": "Population genetics & causal genomics",
+      "description": "从 GWAS、插补、单倍型、群体结构与孟德尔随机化，回答遗传变异、暴露与疾病结局的因果问题。",
+      "domainId": "life-sciences",
+      "packageKind": "guided",
+      "aliases": [
+        "population-genomics",
+        "genetic-epidemiology",
+        "public-data-epidemiology"
+      ]
+    },
+    {
+      "id": "transcriptomics-single-cell",
+      "number": "08",
+      "name": "转录组与单细胞空间组学",
+      "englishName": "Transcriptomics, single-cell & spatial omics",
+      "description": "bulk RNA-seq、单细胞、空间转录组和轨迹推断，覆盖从原始计数到细胞类型与差异表达的完整链路。",
+      "domainId": "life-sciences",
+      "packageKind": "guided",
+      "aliases": [
+        "single-cell-spatial-omics",
+        "single-cell-virtual-cell",
+        "transcriptomics"
+      ]
+    },
+    {
+      "id": "genomics-evolution-engineering",
+      "number": "09",
+      "name": "基因组、演化与合成生物学",
+      "englishName": "Genomics, evolution & synthetic biology",
+      "description": "组装、注释、比较基因组、系统发育与基因编辑，回答基因组结构、演化和工程改造问题。",
+      "domainId": "life-sciences",
+      "packageKind": "guided",
+      "aliases": [
+        "comparative-phylogenetics",
+        "genome-assembly-annotation",
+        "genomic-data-tools",
+        "synthetic-biology-gene-editing"
+      ]
+    },
+    {
+      "id": "epigenomics-regulation",
+      "number": "10",
+      "name": "表观基因组与基因调控",
+      "englishName": "Epigenomics & gene regulation",
+      "description": "ATAC/ChIP/CUT&Tag、甲基化、染色质状态、motif 与 enhancer-gene linking，解释调控层证据。",
+      "domainId": "life-sciences",
+      "packageKind": "guided",
+      "aliases": [
+        "epigenomics"
+      ]
+    },
+    {
+      "id": "proteomics-metabolomics-microbiome",
+      "number": "11",
+      "name": "蛋白组、代谢组与微生物组",
+      "englishName": "Proteomics, metabolomics & microbiome",
+      "description": "质谱蛋白组、代谢组、宏基因组与微生物组，覆盖预处理、定量、差异分析和通路解释。",
+      "domainId": "life-sciences",
+      "packageKind": "guided",
+      "aliases": [
+        "immunology",
+        "metagenomics-microbiome",
+        "proteomics",
+        "proteomics-metabolomics"
+      ]
+    },
+    {
+      "id": "systems-biology-multiomics",
+      "number": "12",
+      "name": "系统生物学与多组学整合",
+      "englishName": "Systems biology & multi-omics integration",
+      "description": "多组学设计、harmonization、MOFA、调控网络、代谢模型和通路推断，把多层证据放在一个模型里。",
+      "domainId": "life-sciences",
+      "packageKind": "guided",
+      "aliases": [
+        "multiomics-integration",
+        "systems-biology"
+      ]
+    },
+    {
+      "id": "imaging-pathology",
+      "number": "13",
+      "name": "医学影像与计算病理",
+      "englishName": "Medical imaging & computational pathology",
+      "description": "DICOM/NIfTI/BIDS、分割、影像组学、WSI、MIL 与外部验证，强调影像模型的可迁移性和报告边界。",
+      "domainId": "clinical",
+      "packageKind": "guided",
+      "aliases": [
+        "medical-imaging",
+        "medical-imaging-pathology"
+      ]
+    },
+    {
+      "id": "structural-biology-dynamics",
+      "number": "14",
+      "name": "结构生物学与分子动力学",
+      "englishName": "Structural biology & molecular dynamics",
+      "description": "蛋白与复合物结构预测、验证、结合口袋、界面、构象变化、冷冻电镜和分子动力学，聚焦结构证据本身。",
+      "domainId": "life-sciences",
+      "packageKind": "guided",
+      "aliases": [
+        "structural-biology",
+        "structural-biology-drug-discovery"
+      ]
+    },
+    {
+      "id": "drug-discovery-chemistry",
+      "number": "15",
+      "name": "药物化学与虚拟筛选",
+      "englishName": "Medicinal chemistry & virtual screening",
+      "description": "化学信息学、分子描述符、QSAR、对接、虚拟筛选、ADMET、逆合成和靶点证据，聚焦候选分子的发现与优化。",
+      "domainId": "life-sciences",
+      "packageKind": "guided",
+      "aliases": [
+        "drug-discovery",
+        "cheminformatics",
+        "medicinal-chemistry"
+      ]
+    },
+    {
+      "id": "evidence-synthesis-literature",
+      "number": "16",
+      "name": "文献检索与证据综合",
+      "englishName": "Literature retrieval & evidence synthesis",
+      "description": "从数据库检索、全文获取、文献筛选到 RoB、Meta、GRADE 与证据分级，聚焦可追溯的证据综合。",
+      "domainId": "academic",
+      "packageKind": "guided",
+      "aliases": [
+        "literature-research",
+        "evidence-synthesis",
+        "evidence-guidelines-public-health",
+        "public-health-evidence"
+      ]
+    },
+    {
+      "id": "academic-writing-dissemination",
+      "number": "17",
+      "name": "学术写作与投稿传播",
+      "englishName": "Academic writing & dissemination",
+      "description": "论文、摘要、基金、图表、同行评审、专利与投稿规范，聚焦研究结果的表达、审计与传播。",
+      "domainId": "academic",
+      "packageKind": "guided",
+      "aliases": [
+        "academic-writing-output",
+        "scholarly-writing",
+        "research-communication"
+      ]
+    },
+    {
+      "id": "research-computing-data-engineering",
+      "number": "18",
+      "name": "科研计算与数据工程",
+      "englishName": "Research computing & data engineering",
+      "description": "数据工程、版本管理、机器学习、数值计算、可视化与云端工作流，聚焦可复现的科研计算。",
+      "domainId": "methods",
+      "packageKind": "guided",
+      "aliases": [
+        "data-science-compute-foundation",
+        "data-engineering",
+        "data-science-machine-learning"
+      ]
+    },
+    {
+      "id": "experimental-methods-lab-automation",
+      "number": "19",
+      "name": "实验方法与实验室自动化",
+      "englishName": "Experimental methods & lab automation",
+      "description": "实验设计、流式细胞、方法验证、实验方案、设备与移液自动化、安全与动物实验，聚焦湿实验执行。",
+      "domainId": "methods",
+      "packageKind": "guided",
+      "aliases": [
+        "lab-automation-experimental",
+        "experimental-methods"
+      ]
+    },
+    {
+      "id": "academic-fraud-review",
+      "number": "20",
+      "name": "学术打假",
+      "englishName": "Academic fraud review & research integrity",
+      "description": "筛查论文数据造假、图片复用与拼接、统计异常、论文工厂、引用造假和隐藏提示，产出可复核的学术诚信风险报告。",
+      "domainId": "academic",
+      "packageKind": "guided",
+      "aliases": [
+        "academic-integrity",
+        "research-integrity-audit",
+        "academic-fraud"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-deepmodeloptim",
+  "catalogNumber": "SOMA-SK-0063",
+  "sourceId": "nfcore-deepmodeloptim",
+  "sourcePackage": "00 通用科研与数据服务",
+  "group": "机器学习与数据科学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "00 通用科研与数据服务",
+  "sourceHash": "cafce48a7fc11ffdd657569a21ced83f58085024353b7092e2b52d7ca14100f0"
+}

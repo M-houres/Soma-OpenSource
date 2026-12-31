@@ -1,0 +1,12 @@
+{
+  "skillId": "compute-systems-network-modeling",
+  "catalogNumber": "SOMA-SK-0534",
+  "sourceId": "compute-systems-network-modeling",
+  "legacyId": "codar-network-systems-biology-skill-433ba00f2db3",
+  "sourcePackage": "11 网络与系统生物学",
+  "group": "网络与系统生物学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "11 网络与系统生物学",
+  "sourceHash": "b46fa044df1fe01c9c67cd78e4a379ce3bd526311afa79ee071b77f569751358"
+}

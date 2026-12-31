@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-tfactivity",
+  "catalogNumber": "SOMA-SK-0518",
+  "sourceId": "nfcore-tfactivity",
+  "sourcePackage": "04 转录组学",
+  "group": "网络与系统生物学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "04 转录组学",
+  "sourceHash": "dffdce2f9ea3f559c686bb854a6c4b84b3fa181cc74da6ddd4d72092f714374d"
+}

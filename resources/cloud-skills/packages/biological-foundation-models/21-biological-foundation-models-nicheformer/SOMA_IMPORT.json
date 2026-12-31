@@ -1,0 +1,11 @@
+{
+  "skillId": "21-biological-foundation-models-nicheformer",
+  "catalogNumber": "SOMA-SK-0482",
+  "sourceId": "21-biological-foundation-models-nicheformer",
+  "sourcePackage": "21 生物基础模型",
+  "group": "生物基础模型",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "21 生物基础模型",
+  "sourceHash": "613caddff4a02c762cb74f2de94bbb685e2fe960800d68c04850252085f9c68f"
+}

@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-imcyto",
+  "catalogNumber": "SOMA-SK-0134",
+  "sourceId": "nfcore-imcyto",
+  "sourcePackage": "06 空间组学",
+  "group": "流式与质谱成像",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "06 空间组学",
+  "sourceHash": "c4795328865c086cb1b93be8ac7ceab522c88c3d6c61c12f19fc1ddb4149cf91"
+}

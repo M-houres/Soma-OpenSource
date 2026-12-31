@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "slug": "dicom-anonymizer",
+  "upstreamRepo": "aipoch/skills",
+  "upstreamRepoUrl": "https://github.com/aipoch/skills",
+  "upstreamCommit": "686e09dfdb45d9fa1a08664f06bb93769b3c9d91",
+  "sourcePath": "medical-research-skills-686e09dfdb45d9fa1a08664f06bb93769b3c9d91/scientific-skills/Other/dicom-anonymizer",
+  "license": "MIT",
+  "sourceLicenseDeclared": "MIT",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T00:00:00.000Z",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "dicom-anonymizer",
+    "descriptionSha256": "b075b8a42638762e94f9ace5da155476f1185f64747ecdec94ed40ff7f83c5a2",
+    "descriptionLength": 134
+  },
+  "dependencies": {
+    "files": [
+      "requirements.txt"
+    ],
+    "requirements": [
+      "dataclasses",
+      "pydicom"
+    ],
+    "pythonImports": [
+      "__future__",
+      "main",
+      "pydicom"
+    ]
+  },
+  "sourceArchive": {
+    "url": "https://codeload.github.com/aipoch/skills/zip/686e09dfdb45d9fa1a08664f06bb93769b3c9d91",
+    "sha256": "847db735adb10b05a16fdfd9490dbd2e0216621ba8616b1ce6569095707c21f5",
+    "bytes": 296229686,
+    "repositoryLicenseFile": {
+      "path": "LICENSE",
+      "sha256": "92cd32f3b4857f97a3ad6bf276c42dea2e93fd2bb714b08d75a558c9f215f596",
+      "bytes": 1063
+    }
+  },
+  "g9": {
+    "focusGroup": "病理与影像",
+    "curation": "high-value medical/life-science workflow; writing, presentation, job-search, fake-data and generic-assistant skills excluded",
+    "fileCounts": {
+      "python": 2,
+      "r": 0,
+      "shell": 0
+    },
+    "totalBytes": 36521
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "5cb49061b28442b76f5e8c4e862b846402f9c36e942204314b8cb9e6b08ca12f",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "5cb49061b28442b76f5e8c4e862b846402f9c36e942204314b8cb9e6b08ca12f",
+        "bytes": 6160
+      }
+    ]
+  },
+  "verification": {
+    "recordedAt": "2026-10-22T00:00:00.000Z",
+    "workflowPassed": false,
+    "executionStatus": "dependency-blocked",
+    "python": {
+      "fileCount": 2,
+      "runtimeAvailable": true,
+      "smokeStatus": "dependency-blocked",
+      "reportedSmokeStatus": "syntax-ok",
+      "helpStatus": "help-failed",
+      "evidenceKind": "cli-help-only"
+    },
+    "r": {
+      "fileCount": 0,
+      "runtimeAvailable": false,
+      "executed": false,
+      "note": null
+    },
+    "shell": {
+      "fileCount": 0,
+      "executed": false
+    },
+    "note": "A successful help or syntax check is not a passed scientific workflow."
+  }
+}

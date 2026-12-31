@@ -1,0 +1,11 @@
+{
+  "skillId": "03-epigenomics-enhancer-identification",
+  "catalogNumber": "SOMA-SK-0314",
+  "sourceId": "03-epigenomics-enhancer-identification",
+  "sourcePackage": "03 表观基因组学",
+  "group": "表观基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "03 表观基因组学",
+  "sourceHash": "f914975a61e059e5587c2c2e3def36611579005901958bff2c558b10118aa6af"
+}

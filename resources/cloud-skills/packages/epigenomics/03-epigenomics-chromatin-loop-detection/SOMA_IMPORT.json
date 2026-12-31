@@ -1,0 +1,11 @@
+{
+  "skillId": "03-epigenomics-chromatin-loop-detection",
+  "catalogNumber": "SOMA-SK-0334",
+  "sourceId": "03-epigenomics-chromatin-loop-detection",
+  "sourcePackage": "03 表观基因组学",
+  "group": "表观基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "03 表观基因组学",
+  "sourceHash": "f00bbb0d0b6cbe9eee49e903843fc3775315da5480319a8ca5c86573d0e24654"
+}

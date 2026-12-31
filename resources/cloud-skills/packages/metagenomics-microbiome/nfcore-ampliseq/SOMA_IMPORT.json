@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-ampliseq",
+  "catalogNumber": "SOMA-SK-0739",
+  "sourceId": "nfcore-ampliseq",
+  "sourcePackage": "09 宏基因组与微生物组",
+  "group": "宏基因组与微生物组",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "09 宏基因组与微生物组",
+  "sourceHash": "ad6798596efc3b84b9e8b26aca042de3c885c6c5dd81927f47e42b227be18a6a"
+}

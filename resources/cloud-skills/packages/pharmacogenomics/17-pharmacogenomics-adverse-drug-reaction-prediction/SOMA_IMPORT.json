@@ -1,0 +1,11 @@
+{
+  "skillId": "17-pharmacogenomics-adverse-drug-reaction-prediction",
+  "catalogNumber": "SOMA-SK-0874",
+  "sourceId": "17-pharmacogenomics-adverse-drug-reaction-prediction",
+  "sourcePackage": "18 精准医学",
+  "group": "药物基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "18 精准医学",
+  "sourceHash": "3faa7217f2a7ff38990ecec55a2ad32b6856e307e76a775aeae996081f8e613e"
+}

@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-dualrnaseq",
+  "catalogNumber": "SOMA-SK-0374",
+  "sourceId": "nfcore-dualrnaseq",
+  "sourcePackage": "09 宏基因组与微生物组",
+  "group": "转录组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "09 宏基因组与微生物组",
+  "sourceHash": "1d8ee21ab572aa3ca9969b278a06eb06c4c65bdc14b53709f78558ba977672f4"
+}

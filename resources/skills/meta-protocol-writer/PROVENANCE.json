@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "slug": "meta-protocol-writer",
+  "upstreamRepo": "aipoch/skills",
+  "upstreamRepoUrl": "https://github.com/aipoch/skills",
+  "upstreamCommit": "686e09dfdb45d9fa1a08664f06bb93769b3c9d91",
+  "sourcePath": "medical-research-skills-686e09dfdb45d9fa1a08664f06bb93769b3c9d91/scientific-skills/Protocol Design/meta-protocol-writer",
+  "license": "MIT",
+  "sourceLicenseDeclared": "MIT",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T00:00:00Z",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "meta-protocol-writer",
+    "descriptionSha256": "153691c1750653affaeed7c6be9dcf2f65cab2dda7660bded23e3849aeae4dfa",
+    "descriptionLength": 165
+  },
+  "dependencies": {
+    "files": [],
+    "requirements": [],
+    "pythonImports": []
+  },
+  "sourceArchive": {
+    "url": "https://codeload.github.com/aipoch/skills/zip/686e09dfdb45d9fa1a08664f06bb93769b3c9d91",
+    "sha256": "847db735adb10b05a16fdfd9490dbd2e0216621ba8616b1ce6569095707c21f5",
+    "bytes": 296229686,
+    "repositoryLicenseFile": {
+      "path": "LICENSE",
+      "sha256": "92cd32f3b4857f97a3ad6bf276c42dea2e93fd2bb714b08d75a558c9f215f596",
+      "bytes": 1063
+    }
+  },
+  "g9": {
+    "focusGroup": "循证医学",
+    "curation": "high-value medical/life-science workflow; writing, presentation, job-search, fake-data and generic-assistant skills excluded",
+    "fileCounts": {
+      "python": 1,
+      "r": 0,
+      "shell": 0
+    },
+    "totalBytes": 9779
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "41d40cfef519289e69d16629c84c95f62fc6bfa355dc8774e5297b22b8217a7f",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "41d40cfef519289e69d16629c84c95f62fc6bfa355dc8774e5297b22b8217a7f",
+        "bytes": 6433
+      }
+    ]
+  },
+  "verification": {
+    "recordedAt": "2026-10-22T00:00:00Z",
+    "workflowPassed": false,
+    "executionStatus": "syntax-ok",
+    "python": {
+      "fileCount": 1,
+      "runtimeAvailable": true,
+      "smokeStatus": "syntax-ok",
+      "reportedSmokeStatus": "syntax-ok",
+      "helpStatus": "help-ok",
+      "evidenceKind": "cli-help-only"
+    },
+    "r": {
+      "fileCount": 0,
+      "runtimeAvailable": false,
+      "executed": false,
+      "note": null
+    },
+    "shell": {
+      "fileCount": 0,
+      "executed": false
+    },
+    "note": "A successful help or syntax check is not a passed scientific workflow."
+  },
+  "somaAudit": {
+    "upstreamEvalReportDisposition": "moved-to-audit-evidence",
+    "reason": "Upstream report claimed Production Ready/deployable=true while PROVENANCE.workflowPassed=false",
+    "movedTo": "resources/skill-audit-evidence/upstream-eval-reports/meta-protocol-writer/eval_report_meta-protocol-writer_result.json",
+    "movedAt": "2026-10-22"
+  }
+}

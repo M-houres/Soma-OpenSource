@@ -1,0 +1,11 @@
+{
+  "skillId": "literature-evidence-writing",
+  "catalogNumber": "SOMA-SK-1047",
+  "sourceId": "literature-evidence-writing",
+  "sourcePackage": "00 通用科研与数据服务",
+  "group": "学术写作与投稿",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "00 通用科研与数据服务",
+  "sourceHash": "d2404da71b4ef37fb461bd5c340cc007e3f9450212268b69453e366d3cbd53fe"
+}

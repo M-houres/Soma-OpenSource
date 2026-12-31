@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "pysam",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/pysam",
+  "license": "MIT",
+  "sourceLicenseDeclared": "MIT",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "pysam",
+    "descriptionSha256": "6178af5cef6a4c4a29a294bb4c0a65261792d0fa1dca4f1aaf4b2684ff687351",
+    "descriptionLength": 223
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "540fd5a97b82fca7cafe1b605cbed282d0f8f38a647202f1390c0ae7bfc07ac6",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "540fd5a97b82fca7cafe1b605cbed282d0f8f38a647202f1390c0ae7bfc07ac6",
+        "bytes": 14430
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false
+}

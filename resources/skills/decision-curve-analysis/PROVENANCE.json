@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "slug": "decision-curve-analysis",
+  "upstreamRepo": "aipoch/skills",
+  "upstreamRepoUrl": "https://github.com/aipoch/skills",
+  "upstreamCommit": "686e09dfdb45d9fa1a08664f06bb93769b3c9d91",
+  "sourcePath": "medical-research-skills-686e09dfdb45d9fa1a08664f06bb93769b3c9d91/awesome-med-research-skills/Data Analysis/decision-curve-analysis",
+  "license": "MIT",
+  "sourceLicenseDeclared": "MIT",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T00:00:00Z",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "decision-curve-analysis",
+    "descriptionSha256": "74352fcd8821b70263d3bbad608da57dc1ff293d1492501f62f89be5d2091af5",
+    "descriptionLength": 337
+  },
+  "dependencies": {
+    "files": [],
+    "requirements": [],
+    "pythonImports": []
+  },
+  "sourceArchive": {
+    "url": "https://codeload.github.com/aipoch/skills/zip/686e09dfdb45d9fa1a08664f06bb93769b3c9d91",
+    "sha256": "847db735adb10b05a16fdfd9490dbd2e0216621ba8616b1ce6569095707c21f5",
+    "bytes": 296229686,
+    "repositoryLicenseFile": {
+      "path": "LICENSE",
+      "sha256": "92cd32f3b4857f97a3ad6bf276c42dea2e93fd2bb714b08d75a558c9f215f596",
+      "bytes": 1063
+    }
+  },
+  "g9": {
+    "focusGroup": "预后建模",
+    "curation": "high-value medical/life-science workflow; writing, presentation, job-search, fake-data and generic-assistant skills excluded",
+    "fileCounts": {
+      "python": 0,
+      "r": 5,
+      "shell": 1
+    },
+    "totalBytes": 59920
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "d9885df0a91504e1e8676465512733052527c189a0d1ec18cd96d636c230ce2c",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "d9885df0a91504e1e8676465512733052527c189a0d1ec18cd96d636c230ce2c",
+        "bytes": 11695
+      }
+    ]
+  },
+  "verification": {
+    "recordedAt": "2026-10-22T00:00:00Z",
+    "workflowPassed": false,
+    "executionStatus": "r-runtime-unavailable",
+    "python": {
+      "fileCount": 0,
+      "runtimeAvailable": true,
+      "smokeStatus": "reference-only",
+      "reportedSmokeStatus": "reference-only",
+      "helpStatus": "not-applicable",
+      "evidenceKind": "reference-only"
+    },
+    "r": {
+      "fileCount": 5,
+      "runtimeAvailable": false,
+      "executed": false,
+      "note": "Rscript is unavailable in the audit environment; no R workflow was executed."
+    },
+    "shell": {
+      "fileCount": 1,
+      "executed": false
+    },
+    "note": "A successful help or syntax check is not a passed scientific workflow."
+  },
+  "somaAudit": {
+    "upstreamEvalReportDisposition": "moved-to-audit-evidence",
+    "reason": "Upstream report claimed Production Ready/deployable=true while PROVENANCE.workflowPassed=false",
+    "movedTo": "resources/skill-audit-evidence/upstream-eval-reports/decision-curve-analysis/eval_report_decision-curve-analysis_result.json",
+    "movedAt": "2026-10-22"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "skillId": "imaging-anatomical-segmentation",
+  "catalogNumber": "SOMA-SK-0995",
+  "sourceId": "imaging-anatomical-segmentation",
+  "legacyId": "codar-ai-medical-imaging-skill-17b79f53b067",
+  "sourcePackage": "20 AI医学影像",
+  "group": "医学影像与智能",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "20 AI医学影像",
+  "sourceHash": "e5404501cf6344610b3d518236a5f2ab6fd68e185f62bb92c47dfd6b95790bb1"
+}

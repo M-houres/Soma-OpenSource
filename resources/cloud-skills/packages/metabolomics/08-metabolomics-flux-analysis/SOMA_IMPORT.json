@@ -1,0 +1,11 @@
+{
+  "skillId": "08-metabolomics-flux-analysis",
+  "catalogNumber": "SOMA-SK-0591",
+  "sourceId": "08-metabolomics-flux-analysis",
+  "sourcePackage": "08 代谢组学",
+  "group": "代谢组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "08 代谢组学",
+  "sourceHash": "d3fd1a99755c65d9cada1c0ed54e63e5e0a5b6bfacf33e014955c9ca4d80e196"
+}

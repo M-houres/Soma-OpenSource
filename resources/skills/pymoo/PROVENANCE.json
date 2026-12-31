@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "pymoo",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/pymoo",
+  "license": "Apache-2.0",
+  "sourceLicenseDeclared": "Apache-2.0 license",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "pymoo",
+    "descriptionSha256": "556af346f0ae61d3e18194d4f40ef8d2466565941c8b4b1fc97915aa0841d817",
+    "descriptionLength": 239
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "61e95cc433fa0c4bec629eea173c55cf950a5656cc55c368890884f1e8f2c9df",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "61e95cc433fa0c4bec629eea173c55cf950a5656cc55c368890884f1e8f2c9df",
+        "bytes": 14922
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false
+}

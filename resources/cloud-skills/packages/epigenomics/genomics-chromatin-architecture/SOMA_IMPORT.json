@@ -1,0 +1,12 @@
+{
+  "skillId": "genomics-chromatin-architecture",
+  "catalogNumber": "SOMA-SK-0335",
+  "sourceId": "genomics-chromatin-architecture",
+  "legacyId": "codar-epigenomics-skill-dd650a316a11",
+  "sourcePackage": "03 表观基因组学",
+  "group": "表观基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "03 表观基因组学",
+  "sourceHash": "4cc66df84cfff33aaacd8791c221ae37a999bd7c192caa2ede27c42b80d2f95c"
+}

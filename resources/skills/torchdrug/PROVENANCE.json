@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "torchdrug",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/torchdrug",
+  "license": "Apache-2.0",
+  "sourceLicenseDeclared": "Apache-2.0 license",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "native-windows-gpu",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "torchdrug",
+    "descriptionSha256": "3ac2ffa2b2cc80b5262f26fb9d12ce44367de1a259b6ebdb43e44e00a28ac63e",
+    "descriptionLength": 304
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "5d0ef1d88f9d573c7037ca967b80d9078af0b99feb09bf8367a1158dfe796a32",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "5d0ef1d88f9d573c7037ca967b80d9078af0b99feb09bf8367a1158dfe796a32",
+        "bytes": 12949
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": true
+}

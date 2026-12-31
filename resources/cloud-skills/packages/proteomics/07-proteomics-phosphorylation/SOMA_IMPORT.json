@@ -1,0 +1,11 @@
+{
+  "skillId": "07-proteomics-phosphorylation",
+  "catalogNumber": "SOMA-SK-0549",
+  "sourceId": "07-proteomics-phosphorylation",
+  "sourcePackage": "07 蛋白质组学",
+  "group": "蛋白质组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "07 蛋白质组学",
+  "sourceHash": "3448747a6eb2241ba3fc3b26815b15c3153ebf8fdffbeb3d11424fce21f0a398"
+}

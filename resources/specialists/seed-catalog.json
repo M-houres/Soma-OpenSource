@@ -1,0 +1,173 @@
+{
+  "version": 1,
+  "source": {
+    "id": "soma-bundled",
+    "name": "Soma"
+  },
+  "specialists": [
+    {
+      "id": "auto-research-specialist",
+      "preinstall": true,
+      "archive": "seed-packages/auto-research-specialist-1.0.2.zip",
+      "release": "seed-packages/auto-research-specialist-1.0.2.release.json",
+      "display_name": "自动科研专家",
+      "summary": "从证据检索、数据获取、研究设计到分析验证与写作，端到端执行可复核的生物医学研究。"
+    },
+    {
+      "id": "public-clinical-survey-specialist",
+      "preinstall": true,
+      "archive": "seed-packages/public-clinical-survey-specialist-1.0.1.zip",
+      "release": "seed-packages/public-clinical-survey-specialist-1.0.1.release.json",
+      "display_name": "临床人群调查数据挖掘专家",
+      "summary": "基于 NHANES、CHARLS 等公共调查，完成复杂抽样、加权估计、队列构建与可复核的流行病学分析。"
+    },
+    {
+      "id": "evidence-synthesis-meta-analysis-specialist",
+      "preinstall": true,
+      "archive": "seed-packages/evidence-synthesis-meta-analysis-specialist-1.0.1.zip",
+      "release": "seed-packages/evidence-synthesis-meta-analysis-specialist-1.0.1.release.json",
+      "display_name": "文献证据图谱与 Meta 分析专家",
+      "summary": "从 PubMed、Europe PMC 等来源完成检索、去重、纳排、证据图谱、偏倚评估和 Meta 合并。"
+    },
+    {
+      "id": "cancer-multiomics-public-data-specialist",
+      "directory": "cancer-multiomics-public-data-specialist"
+    },
+    {
+      "id": "cancer-registry-rwe-specialist",
+      "directory": "cancer-registry-rwe-specialist"
+    },
+    {
+      "id": "computational-pathology-specialist",
+      "directory": "computational-pathology-specialist"
+    },
+    {
+      "id": "drug-target-pharmacology-data-specialist",
+      "directory": "drug-target-pharmacology-data-specialist"
+    },
+    {
+      "id": "epigenetics-gene-regulation-specialist",
+      "directory": "epigenetics-gene-regulation-specialist"
+    },
+    {
+      "id": "global-burden-public-health-specialist",
+      "directory": "global-burden-public-health-specialist"
+    },
+    {
+      "id": "human-genetics-mendelian-randomization-specialist",
+      "directory": "human-genetics-mendelian-randomization-specialist"
+    },
+    {
+      "id": "icu-ehr-public-data-specialist",
+      "directory": "icu-ehr-public-data-specialist"
+    },
+    {
+      "id": "medical-imaging-radiomics-specialist",
+      "directory": "medical-imaging-radiomics-specialist"
+    },
+    {
+      "id": "microbiome-public-sequencing-specialist",
+      "directory": "microbiome-public-sequencing-specialist"
+    },
+    {
+      "id": "protein-structure-function-specialist",
+      "directory": "protein-structure-function-specialist"
+    },
+    {
+      "id": "public-transcriptomics-specialist",
+      "directory": "public-transcriptomics-specialist"
+    },
+    {
+      "id": "single-cell-spatial-atlas-specialist",
+      "directory": "single-cell-spatial-atlas-specialist"
+    },
+    {
+      "id": "clinical-data-interoperability-specialist",
+      "directory": "clinical-data-interoperability-specialist"
+    },
+    {
+      "id": "target-trial-emulation-specialist",
+      "directory": "target-trial-emulation-specialist"
+    },
+    {
+      "id": "clinical-trial-design-regulatory-specialist",
+      "directory": "clinical-trial-design-regulatory-specialist"
+    },
+    {
+      "id": "clinical-pharmacology-safety-specialist",
+      "directory": "clinical-pharmacology-safety-specialist"
+    },
+    {
+      "id": "pharmacogenomics-precision-dosing-specialist",
+      "directory": "pharmacogenomics-precision-dosing-specialist"
+    },
+    {
+      "id": "evidence-grading-guideline-specialist",
+      "directory": "evidence-grading-guideline-specialist"
+    },
+    {
+      "id": "clinical-prediction-model-specialist",
+      "directory": "clinical-prediction-model-specialist"
+    },
+    {
+      "id": "imaging-ai-validation-specialist",
+      "directory": "imaging-ai-validation-specialist"
+    },
+    {
+      "id": "multiomics-integration-specialist",
+      "directory": "multiomics-integration-specialist"
+    },
+    {
+      "id": "causal-inference-biostatistics-specialist",
+      "directory": "causal-inference-biostatistics-specialist"
+    },
+    {
+      "id": "scientific-writing-reporting-specialist",
+      "directory": "scientific-writing-reporting-specialist"
+    },
+    {
+      "id": "research-data-governance-specialist",
+      "directory": "research-data-governance-specialist"
+    },
+    {
+      "id": "protein-design-engineering-specialist",
+      "directory": "protein-design-engineering-specialist"
+    },
+    {
+      "id": "cryoem-structure-validator",
+      "directory": "cryoem-structure-validator"
+    },
+    {
+      "id": "spatial-multiomics-architect",
+      "directory": "spatial-multiomics-architect"
+    },
+    {
+      "id": "proteomics-ptm-specialist",
+      "directory": "proteomics-ptm-specialist"
+    },
+    {
+      "id": "metabolomics-exposomics-specialist",
+      "directory": "metabolomics-exposomics-specialist"
+    },
+    {
+      "id": "immunogenomics-neoantigen-specialist",
+      "directory": "immunogenomics-neoantigen-specialist"
+    },
+    {
+      "id": "gene-editing-synthetic-biology-specialist",
+      "directory": "gene-editing-synthetic-biology-specialist"
+    },
+    {
+      "id": "neuroimaging-connectomics-architect",
+      "directory": "neuroimaging-connectomics-architect"
+    },
+    {
+      "id": "pharmacometrics-pkpd-designer",
+      "directory": "pharmacometrics-pkpd-designer"
+    },
+    {
+      "id": "synthesis-route-optimizer",
+      "directory": "synthesis-route-optimizer"
+    }
+  ]
+}

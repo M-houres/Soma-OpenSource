@@ -1,0 +1,11 @@
+{
+  "skillId": "04-transcriptomics-transcript-assembly",
+  "catalogNumber": "SOMA-SK-0381",
+  "sourceId": "04-transcriptomics-transcript-assembly",
+  "sourcePackage": "04 转录组学",
+  "group": "转录组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "04 转录组学",
+  "sourceHash": "5c75f674d27f989c38cf7f909f40570b5f1fa2130494e94dadd56c5b6b08a9b5"
+}

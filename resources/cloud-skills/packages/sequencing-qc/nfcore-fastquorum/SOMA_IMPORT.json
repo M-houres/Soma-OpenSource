@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-fastquorum",
+  "catalogNumber": "SOMA-SK-0148",
+  "sourceId": "nfcore-fastquorum",
+  "sourcePackage": "01 基因组学",
+  "group": "测序质控",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "01 基因组学",
+  "sourceHash": "fc7ae9e740f378c33063a4a2c5f8be8b8a3f7db91f8e96bdf34faaa63263386b"
+}

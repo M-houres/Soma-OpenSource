@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-rnafusion",
+  "catalogNumber": "SOMA-SK-0387",
+  "sourceId": "nfcore-rnafusion",
+  "sourcePackage": "04 转录组学",
+  "group": "转录组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "04 转录组学",
+  "sourceHash": "f8ab5ca3e537cf55afe0bbe4d989b367a4b4ae43dd49b65fe1f8575a23f08bff"
+}

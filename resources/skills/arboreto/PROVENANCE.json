@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "arboreto",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/arboreto",
+  "license": "BSD-3-Clause",
+  "sourceLicenseDeclared": "BSD-3-Clause license",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "arboreto",
+    "descriptionSha256": "9f242042fb7a986d7c752df549809b10e4fcc34a4120ea6014c823995d0cab0e",
+    "descriptionLength": 268
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "aef21e5fce4cf86bb358873344e3e809eb329014be045c35d5f864df63d98338",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "aef21e5fce4cf86bb358873344e3e809eb329014be045c35d5f864df63d98338",
+        "bytes": 11336
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false
+}

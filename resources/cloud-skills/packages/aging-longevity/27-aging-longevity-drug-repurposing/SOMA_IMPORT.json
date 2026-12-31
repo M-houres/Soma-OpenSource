@@ -1,0 +1,11 @@
+{
+  "skillId": "27-aging-longevity-drug-repurposing",
+  "catalogNumber": "SOMA-SK-0670",
+  "sourceId": "27-aging-longevity-drug-repurposing",
+  "sourcePackage": "22 AI药物发现",
+  "group": "衰老与长寿",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "22 AI药物发现",
+  "sourceHash": "3151ddac95732e47c4b8afeeeee05c10d7f61cab182be9a9e75f236604f4d9fc"
+}

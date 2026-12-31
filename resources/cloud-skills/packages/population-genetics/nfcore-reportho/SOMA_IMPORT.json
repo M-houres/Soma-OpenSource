@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-reportho",
+  "catalogNumber": "SOMA-SK-0230",
+  "sourceId": "nfcore-reportho",
+  "sourcePackage": "02 群体遗传学",
+  "group": "群体遗传学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "02 群体遗传学",
+  "sourceHash": "a02989e990946e15ea0cb2fbd8e2d013192d3642656614de9fa45be589543a5d"
+}

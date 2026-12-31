@@ -1,0 +1,7 @@
+domain_id,domain_name,start,end,length,median_plddt,mean_plddt,min_plddt,max_plddt,very_high_fraction,confident_fraction,experimental_coverage_fraction,experimental_structure_count,experimental_structures
+signal-peptide,信号肽,1,24,24,47.13,44.18,31.64,52.34,0,0,0,0,
+extracellular,胞外域,25,645,621,94,90.98,32.31,98.56,0.7246,0.9678,0.8229,1,1IVO
+transmembrane,跨膜螺旋,646,668,23,72.06,66.14,38.66,79.88,0,0.5217,0,0,
+juxtamembrane,近膜/激活区,688,704,17,38.94,40.54,29.34,64.69,0,0,1,2,1M14;3GOP
+kinase,蛋白激酶域,712,979,268,89.03,84.11,36.69,98.19,0.4552,0.847,1,2,1M14;3GOP
+disordered-ctd,C 端无序区,1097,1137,41,33.19,33.25,25.72,39.97,0,0,0,0,

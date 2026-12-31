@@ -1,0 +1,11 @@
+{
+  "skillId": "diagnostic-accuracy",
+  "catalogNumber": "SOMA-SK-1054",
+  "sourceId": "diagnostic-accuracy",
+  "sourcePackage": "OpenScience",
+  "group": "真实世界证据与临床统计",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "OpenScience",
+  "sourceHash": "f8fe419141529bd89f9ac26cad51d4c765351af1d925d06330e0f6d867aa0aec"
+}

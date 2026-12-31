@@ -1,0 +1,12 @@
+{
+  "skillId": "single-cell-secreted-signaling",
+  "catalogNumber": "SOMA-SK-0467",
+  "sourceId": "single-cell-secreted-signaling",
+  "legacyId": "codar-single-cell-virtual-cell-skill-52156de0f22e",
+  "sourcePackage": "05 单细胞与虚拟细胞",
+  "group": "单细胞与虚拟细胞",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "05 单细胞与虚拟细胞",
+  "sourceHash": "35da173f882bb863dbf15c5e09dbcf2744647b516181a65a1d9d03ab2c59b915"
+}

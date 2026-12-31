@@ -1,0 +1,11 @@
+{
+  "skillId": "14-cancer-genomics-subclone-analysis",
+  "catalogNumber": "SOMA-SK-0808",
+  "sourceId": "14-cancer-genomics-subclone-analysis",
+  "sourcePackage": "14 肿瘤基因组学",
+  "group": "肿瘤基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "14 肿瘤基因组学",
+  "sourceHash": "66aac2aa4d8a8c21e0a78e11c6e800f156c20fa13793c690b38dc26aac2b0b27"
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "slug": "maftools-cohort",
+  "provenanceKind": "soma-original",
+  "upstreamRepo": "M-houres/Soma",
+  "upstreamRepoUrl": "https://github.com/M-houres/Soma",
+  "upstreamCommit": "36c92688066f695cc4b17a0e4b3934c25674fd14",
+  "sourcePath": "resources/skills/maftools-cohort",
+  "license": "Apache-2.0",
+  "sourceLicenseDeclared": "Apache-2.0",
+  "rootRepositoryLicense": "Apache-2.0",
+  "licenseFallback": false,
+  "licenseFiles": [
+    "LICENSE"
+  ],
+  "importedAt": "2026-11-14T00:00:00+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "maftools-cohort",
+    "descriptionSha256": "33ad92044ab415dee9b7ad59ccca6dbbf8b98bc7e26da9430589dc21da3b37d0",
+    "descriptionLength": 51
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "ac620abbaf2555f07f2f2c510cee556a4183d4c82e593497629a495f15cfdf6a",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "ac620abbaf2555f07f2f2c510cee556a4183d4c82e593497629a495f15cfdf6a",
+        "bytes": 2424
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false,
+  "references": [
+    {
+      "name": "maftools",
+      "url": "https://github.com/Poissonconvi/maftools",
+      "license": "MIT"
+    }
+  ],
+  "verification": {
+    "asOf": "2026-11-14",
+    "level": "syntax-ok",
+    "evidenceKind": "soma-original",
+    "workflowPassed": false,
+    "note": "Soma-authored first-batch Skill. Structure and frontmatter validated; end-to-end workflow not yet executed."
+  }
+}

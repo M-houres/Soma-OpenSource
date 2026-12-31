@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "analytical-method-validation",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/analytical-method-validation",
+  "license": "MIT",
+  "sourceLicenseDeclared": "MIT",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "analytical-method-validation",
+    "descriptionSha256": "4223986ffb17c81395ac5d1d69c246578a8b91214b2d7e82b94154d74627ade4",
+    "descriptionLength": 1002
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "9b0c803a5655d4fb631929f98bb17c04749d05f36815bcaf95748832823056e7",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "9b0c803a5655d4fb631929f98bb17c04749d05f36815bcaf95748832823056e7",
+        "bytes": 20694
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false
+}

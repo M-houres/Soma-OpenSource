@@ -1,0 +1,36 @@
+{
+  "name": "@aipoch/open-science",
+  "version": "0.1.0",
+  "description": "Node.js SDK and CLI for the Soma local research daemon",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.mjs"
+    }
+  },
+  "bin": {
+    "soma": "./cli.mjs",
+    "open-science": "./cli.mjs"
+  },
+  "files": [
+    "*.mjs",
+    "*.cjs",
+    "*.d.ts",
+    "LICENSE",
+    "README.md",
+    "CLI.md"
+  ],
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/M-houres/Soma.git",
+    "directory": "packages/open-science"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

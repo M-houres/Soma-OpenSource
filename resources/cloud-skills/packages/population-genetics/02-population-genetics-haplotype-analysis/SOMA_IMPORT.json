@@ -1,0 +1,11 @@
+{
+  "skillId": "02-population-genetics-haplotype-analysis",
+  "catalogNumber": "SOMA-SK-0234",
+  "sourceId": "02-population-genetics-haplotype-analysis",
+  "sourcePackage": "02 群体遗传学",
+  "group": "群体遗传学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "02 群体遗传学",
+  "sourceHash": "a97dbbc6d7fd7e01c1316a9a30bee15a08153fdddd02c74bb181314eaedd9129"
+}

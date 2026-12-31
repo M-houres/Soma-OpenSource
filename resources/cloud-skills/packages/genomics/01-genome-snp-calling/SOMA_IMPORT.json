@@ -1,0 +1,11 @@
+{
+  "skillId": "01-genome-snp-calling",
+  "catalogNumber": "SOMA-SK-0191",
+  "sourceId": "01-genome-snp-calling",
+  "sourcePackage": "01 基因组学",
+  "group": "基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "01 基因组学",
+  "sourceHash": "00e2e9b8ac3dfffb15324b300c41cc64838988c1c9eadad738fd95fb7dc09235"
+}

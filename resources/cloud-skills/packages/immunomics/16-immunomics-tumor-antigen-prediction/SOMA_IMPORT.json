@@ -1,0 +1,11 @@
+{
+  "skillId": "16-immunomics-tumor-antigen-prediction",
+  "catalogNumber": "SOMA-SK-0773",
+  "sourceId": "16-immunomics-tumor-antigen-prediction",
+  "sourcePackage": "16 免疫组学",
+  "group": "免疫组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "16 免疫组学",
+  "sourceHash": "7d5b07f937a8940e2bc47dc1c4ae409de8e76257b06914450c697175f23be905"
+}

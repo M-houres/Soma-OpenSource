@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-differentialabundance",
+  "catalogNumber": "SOMA-SK-0507",
+  "sourceId": "nfcore-differentialabundance",
+  "sourcePackage": "10 多组学整合",
+  "group": "多组学整合",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "10 多组学整合",
+  "sourceHash": "bbaefdbc88401b57caed8f1b5aba777b02188d8b08e6f8b645349cc78585eed1"
+}

@@ -1,0 +1,12 @@
+{
+  "skillId": "imaging-microscopy-data-management",
+  "catalogNumber": "SOMA-SK-0979",
+  "sourceId": "imaging-microscopy-data-management",
+  "legacyId": "codar-ai-medical-imaging-skill-fa0c7475f84c",
+  "sourcePackage": "20 AI医学影像",
+  "group": "医学影像与智能",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "20 AI医学影像",
+  "sourceHash": "e06e1686094d44578bb548ad5889164c741b6209eb4ced26b0850f2e5174f850"
+}

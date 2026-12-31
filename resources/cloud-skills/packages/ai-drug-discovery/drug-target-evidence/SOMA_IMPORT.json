@@ -1,0 +1,12 @@
+{
+  "skillId": "drug-target-evidence",
+  "catalogNumber": "SOMA-SK-0660",
+  "sourceId": "drug-target-evidence",
+  "legacyId": "codar-ai-drug-discovery-skill-fe472e506807",
+  "sourcePackage": "22 AI药物发现",
+  "group": "AI 药物发现",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "22 AI药物发现",
+  "sourceHash": "7c75c32bb01aba25411647685577ec8ca50b91b72374c8857488dde7dd553416"
+}

@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "zarr-python",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/zarr-python",
+  "license": "MIT",
+  "sourceLicenseDeclared": "MIT license",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "zarr-python",
+    "descriptionSha256": "75e2624756193c474a6ec979e6f3d0cbe5e98c21ee0fcaaf42067422cfff3713",
+    "descriptionLength": 237
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "c6e4503de714a60268fde0f9f3cca91a424a4cf6d624432b61b5e3a04c26c770",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "c6e4503de714a60268fde0f9f3cca91a424a4cf6d624432b61b5e3a04c26c770",
+        "bytes": 9602
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false
+}

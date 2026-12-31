@@ -1,0 +1,12 @@
+{
+  "skillId": "genomics-vcf-sample-qc",
+  "catalogNumber": "SOMA-SK-0215",
+  "sourceId": "genomics-vcf-sample-qc",
+  "legacyId": "codar-genomics-skill-375042abef9f",
+  "sourcePackage": "01 基因组学",
+  "group": "基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "01 基因组学",
+  "sourceHash": "223a1a255b492ef7641102a43936ce75fe2761ff5243a29e700f2847fa19eea8"
+}

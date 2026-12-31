@@ -1,0 +1,12 @@
+{
+  "skillId": "immunology-antibody-developability",
+  "catalogNumber": "SOMA-SK-0745",
+  "sourceId": "immunology-antibody-developability",
+  "legacyId": "codar-immunomics-skill-9d26269418e5",
+  "sourcePackage": "16 免疫组学",
+  "group": "免疫组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "16 免疫组学",
+  "sourceHash": "9ba482276155f3341e6a66f5fdc9c0616cd72efaa6be02139b3824f6145d69d8"
+}

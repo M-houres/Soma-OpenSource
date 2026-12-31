@@ -1,0 +1,7 @@
+{
+  "command": "python analysis.py",
+  "outputs": ["outputs/metrics.json", "outputs/predictions.csv"],
+  "inputs": ["data/input.csv"],
+  "environment": ["requirements.txt"],
+  "seed": 42
+}

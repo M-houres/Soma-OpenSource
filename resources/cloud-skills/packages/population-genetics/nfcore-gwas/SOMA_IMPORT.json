@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-gwas",
+  "catalogNumber": "SOMA-SK-0229",
+  "sourceId": "nfcore-gwas",
+  "sourcePackage": "02 群体遗传学",
+  "group": "群体遗传学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "02 群体遗传学",
+  "sourceHash": "7567298a93517d25dd1b8e38fcde6c8eecebfadf94f1363be192296b60c960c7"
+}

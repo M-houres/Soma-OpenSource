@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-liverctanalysis",
+  "catalogNumber": "SOMA-SK-0993",
+  "sourceId": "nfcore-liverctanalysis",
+  "sourcePackage": "20 AI医学影像",
+  "group": "医学影像与智能",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "20 AI医学影像",
+  "sourceHash": "25cdeb6424b27c5d0e87f211bcfe05a48da8c28cbfb564de17baa1fc92a0714b"
+}

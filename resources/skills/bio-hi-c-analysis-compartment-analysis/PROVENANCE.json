@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "slug": "bio-hi-c-analysis-compartment-analysis",
+  "upstreamRepo": "GPTomics/bioSkills",
+  "upstreamRepoUrl": "https://github.com/GPTomics/bioSkills",
+  "upstreamCommit": "d91ed3d563019e649dc854c56ccd62551359488a",
+  "sourcePath": "bioSkills-d91ed3d563019e649dc854c56ccd62551359488a/hi-c-analysis/compartment-analysis",
+  "license": "MIT",
+  "sourceLicenseDeclared": "",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": true,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T00:00:00.000Z",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "bio-hi-c-analysis-compartment-analysis",
+    "descriptionSha256": "a457565a46747d383fe78f8df5353c357f161fc0e30d2be54195da855204ff72",
+    "descriptionLength": 981
+  },
+  "dependencies": {
+    "files": [],
+    "requirements": [],
+    "pythonImports": [
+      "bioframe",
+      "cooler",
+      "cooltools",
+      "matplotlib",
+      "numpy",
+      "pandas"
+    ]
+  },
+  "sourceArchive": {
+    "url": "https://codeload.github.com/GPTomics/bioSkills/zip/d91ed3d563019e649dc854c56ccd62551359488a",
+    "sha256": "e5bd378770f3738c12260a286a3474bd97c41e4dfab0790eee21631e7818016f",
+    "bytes": 7944515,
+    "repositoryLicenseFile": {
+      "path": "LICENSE",
+      "sha256": "b6438355ac356d6b2dad8a3a0fafa76d5b8d371ee5fb457d97811132899b986f",
+      "bytes": 1065
+    }
+  },
+  "g9": {
+    "focusGroup": "表观遗传",
+    "curation": "high-value medical/life-science workflow; writing, presentation, job-search, fake-data and generic-assistant skills excluded",
+    "fileCounts": {
+      "python": 1,
+      "r": 0,
+      "shell": 0
+    },
+    "totalBytes": 29076
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "f3943860ce57756f712c5fcad5b659b38677d3533080c394edae4f22aef129bd",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "f3943860ce57756f712c5fcad5b659b38677d3533080c394edae4f22aef129bd",
+        "bytes": 21348
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "skillId": "04-transcriptomics-ribo-seq",
+  "catalogNumber": "SOMA-SK-0396",
+  "sourceId": "04-transcriptomics-ribo-seq",
+  "sourcePackage": "04 转录组学",
+  "group": "转录组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "04 转录组学",
+  "sourceHash": "6cf0484c3bff87f7a2e6efb02598e6ccb7e9635b9134d69e8be1e4134204ed70"
+}

@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "slug": "self-awareness",
+  "provenanceKind": "bundled-inherited",
+  "upstreamRepo": "M-houres/Soma",
+  "upstreamRepoUrl": "https://github.com/M-houres/Soma",
+  "upstreamCommit": "36c92688066f695cc4b17a0e4b3934c25674fd14",
+  "sourcePath": "bundled/self-awareness",
+  "license": "Apache-2.0",
+  "sourceLicenseDeclared": "Apache-2.0",
+  "rootRepositoryLicense": "Apache-2.0",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T09:40:00+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "self-awareness",
+    "descriptionSha256": "2f4361a71b6f058726554cacfcec4b38e5185bd43e8e9ea8b76dd3cc2ec8b31a",
+    "descriptionLength": 31
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "d76b450a9c3b36c3ee546798d3b170a3486029deea311152d33cf421fa09a5c5",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "d76b450a9c3b36c3ee546798d3b170a3486029deea311152d33cf421fa09a5c5",
+        "bytes": 15533
+      }
+    ]
+  },
+  "verification": {
+    "asOf": "2026-10-22",
+    "level": "reference-only",
+    "evidenceKind": "bundled-inherited",
+    "workflowPassed": false,
+    "note": "Inherited from the Soma/Open-Science bundled skill set. No upstream commit binding or end-to-end workflow was recorded in this workspace."
+  },
+  "originalUpstreamRepo": "aipoch/open-science",
+  "upstreamKind": "soma-bundled"
+}

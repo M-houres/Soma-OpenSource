@@ -1,0 +1,12 @@
+{
+  "skillId": "genomics-crispr-screen-hits",
+  "catalogNumber": "SOMA-SK-0695",
+  "sourceId": "genomics-crispr-screen-hits",
+  "legacyId": "codar-synthetic-biology-skill-b8f6e93ae6b8",
+  "sourcePackage": "26 合成生物学",
+  "group": "合成生物学与基因编辑",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "26 合成生物学",
+  "sourceHash": "76a0a141db8be938c3afa4db82c94f4edb5b5a075ecd415359884a4a02639e46"
+}

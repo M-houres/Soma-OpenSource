@@ -1,0 +1,26 @@
+extends: ./electron-builder.yml
+
+# Local, unsigned Windows builds exist only for internal acceptance. They are deliberately
+# written to a separate directory and carry an unmistakable filename so they can never be
+# mistaken for, or overwrite, a signed release candidate.
+directories:
+  output: dist-internal
+
+win:
+  artifactName: ${productName}-${version}-win-${arch}-internal-unsigned.${ext}
+
+nsis:
+  artifactName: ${productName}-${version}-win-${arch}-internal-unsigned-setup.${ext}
+
+mac:
+  # Ad-hoc signing only. No Apple Developer identity is imported or discovered.
+  identity: null
+  notarize: false
+  # The release config builds the Icon Composer asset catalog, which requires Xcode 26. Internal
+  # acceptance machines may only have Command Line Tools, so use the legacy ICNS artwork.
+  icon: build/icon.icns
+  artifactName: ${productName}-${version}-mac-${arch}-internal-unsigned.${ext}
+
+dmg:
+  sign: false
+  artifactName: ${productName}-${version}-mac-${arch}-internal-unsigned.${ext}

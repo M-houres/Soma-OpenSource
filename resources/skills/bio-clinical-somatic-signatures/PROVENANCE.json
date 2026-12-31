@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "slug": "bio-clinical-somatic-signatures",
+  "upstreamRepo": "GPTomics/bioSkills",
+  "upstreamRepoUrl": "https://github.com/GPTomics/bioSkills",
+  "upstreamCommit": "d91ed3d563019e649dc854c56ccd62551359488a",
+  "sourcePath": "bioSkills-d91ed3d563019e649dc854c56ccd62551359488a/clinical-databases/somatic-signatures",
+  "license": "MIT",
+  "sourceLicenseDeclared": "",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": true,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T00:00:00.000Z",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "bio-clinical-databases-somatic-signatures",
+    "descriptionSha256": "00a578b9f0ab6902a71bf0012ac92380c4d5138709fb105be68b7c0706f8e5a5",
+    "descriptionLength": 439
+  },
+  "dependencies": {
+    "files": [],
+    "requirements": [],
+    "pythonImports": [
+      "SigProfilerAssignment",
+      "SigProfilerExtractor",
+      "SigProfilerMatrixGenerator",
+      "pandas"
+    ]
+  },
+  "sourceArchive": {
+    "url": "https://codeload.github.com/GPTomics/bioSkills/zip/d91ed3d563019e649dc854c56ccd62551359488a",
+    "sha256": "e5bd378770f3738c12260a286a3474bd97c41e4dfab0790eee21631e7818016f",
+    "bytes": 7944515,
+    "repositoryLicenseFile": {
+      "path": "LICENSE",
+      "sha256": "b6438355ac356d6b2dad8a3a0fafa76d5b8d371ee5fb457d97811132899b986f",
+      "bytes": 1065
+    }
+  },
+  "g9": {
+    "focusGroup": "肿瘤与精准医学",
+    "curation": "high-value medical/life-science workflow; writing, presentation, job-search, fake-data and generic-assistant skills excluded",
+    "fileCounts": {
+      "python": 1,
+      "r": 1,
+      "shell": 0
+    },
+    "totalBytes": 47740
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "483b5b565b6ba5f1a116fa9a28625f96dfcd2407f346f1997be7b426d3ea9091",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "483b5b565b6ba5f1a116fa9a28625f96dfcd2407f346f1997be7b426d3ea9091",
+        "bytes": 27765
+      }
+    ]
+  },
+  "verification": {
+    "asOf": "2026-10-22",
+    "level": "syntax-ok",
+    "evidenceKind": "cli-help-only",
+    "workflowPassed": false,
+    "pythonFileCount": 1,
+    "compileFailureCount": 0,
+    "helpStatus": "help-ok",
+    "note": "Static import, Python syntax and CLI help smoke only; end-to-end scientific workflow execution was not verified."
+  }
+}

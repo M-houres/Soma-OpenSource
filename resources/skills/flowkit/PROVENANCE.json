@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "flowkit",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/flowkit",
+  "license": "MIT",
+  "sourceLicenseDeclared": "MIT",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "flowkit",
+    "descriptionSha256": "e8630b71e2665cdd7398267eb6849af618036753874e991b2fb01d3dc0d6d865",
+    "descriptionLength": 393
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "4cec78ebdcd16116f58aaa66d5c6f5f9885b79fd19d60697cf211f4f729b9cb6",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "4cec78ebdcd16116f58aaa66d5c6f5f9885b79fd19d60697cf211f4f729b9cb6",
+        "bytes": 9387
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false
+}

@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "slug": "bio-imaging-mass-cytometry-spatial-analysis",
+  "upstreamRepo": "GPTomics/bioSkills",
+  "upstreamRepoUrl": "https://github.com/GPTomics/bioSkills",
+  "upstreamCommit": "d91ed3d563019e649dc854c56ccd62551359488a",
+  "sourcePath": "bioSkills-d91ed3d563019e649dc854c56ccd62551359488a/imaging-mass-cytometry/spatial-analysis",
+  "license": "MIT",
+  "sourceLicenseDeclared": "",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": true,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T00:00:00.000Z",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "bio-imaging-mass-cytometry-spatial-analysis",
+    "descriptionSha256": "1004bdf3dabad37767981ec27379c4616dc07c49bc59134dbba956997d7e12bf",
+    "descriptionLength": 525
+  },
+  "dependencies": {
+    "files": [],
+    "requirements": [],
+    "pythonImports": [
+      "anndata",
+      "numpy",
+      "pandas",
+      "sklearn",
+      "squidpy"
+    ]
+  },
+  "sourceArchive": {
+    "url": "https://codeload.github.com/GPTomics/bioSkills/zip/d91ed3d563019e649dc854c56ccd62551359488a",
+    "sha256": "e5bd378770f3738c12260a286a3474bd97c41e4dfab0790eee21631e7818016f",
+    "bytes": 7944515,
+    "repositoryLicenseFile": {
+      "path": "LICENSE",
+      "sha256": "b6438355ac356d6b2dad8a3a0fafa76d5b8d371ee5fb457d97811132899b986f",
+      "bytes": 1065
+    }
+  },
+  "g9": {
+    "focusGroup": "病理与影像",
+    "curation": "high-value medical/life-science workflow; writing, presentation, job-search, fake-data and generic-assistant skills excluded",
+    "fileCounts": {
+      "python": 1,
+      "r": 0,
+      "shell": 0
+    },
+    "totalBytes": 20089
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "e1575e00f68aacd043ca8eef0bea64c47bbefc8f4a5ad0e1509829dd421a8fb8",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "e1575e00f68aacd043ca8eef0bea64c47bbefc8f4a5ad0e1509829dd421a8fb8",
+        "bytes": 14471
+      }
+    ]
+  }
+}

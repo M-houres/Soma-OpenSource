@@ -1,0 +1,12 @@
+{
+  "skillId": "workflow-cell-free-synthesis",
+  "catalogNumber": "SOMA-SK-0689",
+  "sourceId": "workflow-cell-free-synthesis",
+  "legacyId": "codar-synthetic-biology-skill-69a227d2435c",
+  "sourcePackage": "26 合成生物学",
+  "group": "合成生物学与基因编辑",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "26 合成生物学",
+  "sourceHash": "570e2f05502d21709ab2031321e64196c87c4430c0f37d18e1086d2d5b21f5a9"
+}

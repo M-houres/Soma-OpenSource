@@ -1,0 +1,11 @@
+{
+  "skillId": "evidence-validation",
+  "catalogNumber": "SOMA-SK-1017",
+  "sourceId": "evidence-validation",
+  "sourcePackage": "00 通用科研与数据服务",
+  "group": "文献与证据综合",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "00 通用科研与数据服务",
+  "sourceHash": "b04cc5244d0db8c2d5fae3cfe61b9b14e8898c2099242862ac10c2867447aea3"
+}

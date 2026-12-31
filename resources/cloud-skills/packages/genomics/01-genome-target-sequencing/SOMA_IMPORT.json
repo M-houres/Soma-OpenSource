@@ -1,0 +1,11 @@
+{
+  "skillId": "01-genome-target-sequencing",
+  "catalogNumber": "SOMA-SK-0187",
+  "sourceId": "01-genome-target-sequencing",
+  "sourcePackage": "01 基因组学",
+  "group": "基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "01 基因组学",
+  "sourceHash": "6771d27747fa02cf52d0f03ad78c49ed4b1bec84f16846e020738184d3da24b3"
+}

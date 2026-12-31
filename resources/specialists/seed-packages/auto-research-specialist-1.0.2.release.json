@@ -1,0 +1,472 @@
+{
+  "schema_version": 1,
+  "specialist_id": "auto-research-specialist",
+  "version": "1.0.2",
+  "source": {
+    "repository": "https://github.com/aipoch/medical-research-skills",
+    "commit": "93d6a7ee9f08584149eec2608e69c6a6a0ce72fe",
+    "license": "MIT"
+  },
+  "artifact": {
+    "path": "specialists/auto-research-specialist/1.0.2/auto-research-specialist-1.0.2.zip",
+    "github_release": {
+      "tag": "auto-research-specialist-v1.0.2",
+      "asset_name": "auto-research-specialist-1.0.2.zip"
+    },
+    "sha256": "766212926ef9924320eaf2f0c095a0f93f3cecff9ebda7b7dba26eeb1ed3f130",
+    "compressed_bytes": 3178722,
+    "uncompressed_bytes": 3721329,
+    "file_count": 237
+  },
+  "defaults": {
+    "skill_ids": [
+      "clinical-question-clarifier",
+      "biomedical-search-strategy-builder",
+      "multi-database-literature-collector",
+      "topic-evidence-mapper",
+      "medical-research-gap-finder",
+      "novelty-vs-feasibility-assessor",
+      "primary-plan-recommender",
+      "medical-research-gap-to-study-planner",
+      "endpoint-definition-designer",
+      "medical-research-algorithm-matcher",
+      "validation-strategy-designer",
+      "geo-search-api",
+      "ena-database",
+      "gene-protein-expression-matrix-normalization",
+      "batch-effect-correction",
+      "pca-dimensionality-reduction",
+      "differential-expression-analysis",
+      "gsea",
+      "wgcna-analysis",
+      "lasso-logistics-analysis",
+      "external-model-validation",
+      "result-reliability-checker",
+      "methods-section-writer",
+      "results-section-writer",
+      "discussion-composer",
+      "claim-strength-calibrator",
+      "reference-integrity-checker"
+    ],
+    "connector_ids": [
+      "pubmed",
+      "literature",
+      "clinical-trials",
+      "biorxiv",
+      "genes",
+      "genomes",
+      "expression",
+      "protein-annotation",
+      "structures",
+      "rna",
+      "regulation",
+      "biomart",
+      "clinical-genomics",
+      "human-genetics",
+      "drug-regulatory",
+      "cancer-models",
+      "research-resources",
+      "chembl",
+      "chemistry",
+      "molecule",
+      "zinc",
+      "omics-archives",
+      "variants",
+      "cellguide"
+    ]
+  },
+  "skills": [
+    {
+      "id": "batch-effect-correction",
+      "name": "batch-effect-correction",
+      "display_name": "Batch Effect Correction",
+      "description": "Corrects known batch effects in bulk expression matrices while preserving biological groups.",
+      "path": "skills/batch-effect-correction",
+      "content_digest": "c15524ae7ae35dbefc8d4c7ed708f91da6063223e01dff14adcc297b06063a82",
+      "file_count": 11,
+      "uncompressed_bytes": 51073
+    },
+    {
+      "id": "biomedical-search-strategy-builder",
+      "name": "biomedical-search-strategy-builder",
+      "display_name": "Biomedical Search Strategy Builder",
+      "description": "Builds database-specific biomedical literature search strategies.",
+      "path": "skills/biomedical-search-strategy-builder",
+      "content_digest": "b333665d2e9adb367ba276b7451d38b463c4fc4f5fe1759ff0492643c4f16eb8",
+      "file_count": 5,
+      "uncompressed_bytes": 44811
+    },
+    {
+      "id": "claim-strength-calibrator",
+      "name": "claim-strength-calibrator",
+      "display_name": "Claim Strength Calibrator",
+      "description": "Aligns manuscript claims with the available evidence and validation level.",
+      "path": "skills/claim-strength-calibrator",
+      "content_digest": "ba59001981a3c5483bfc558093921be7fd274ac7dee591caffa52d79f1685261",
+      "file_count": 8,
+      "uncompressed_bytes": 15845
+    },
+    {
+      "id": "clinical-question-clarifier",
+      "name": "clinical-question-clarifier",
+      "display_name": "Clinical Question Clarifier",
+      "description": "Turns broad clinical ideas into bounded and testable research questions.",
+      "path": "skills/clinical-question-clarifier",
+      "content_digest": "122ddccf2d9365745baaa456dede0c5babe7fb8c34feeeaaa1c498d6470d933e",
+      "file_count": 11,
+      "uncompressed_bytes": 26468
+    },
+    {
+      "id": "differential-expression-analysis",
+      "name": "differential-expression-analysis",
+      "display_name": "Differential Expression Analysis",
+      "description": "Identifies differentially expressed genes in two-group bulk expression data.",
+      "path": "skills/differential-expression-analysis",
+      "content_digest": "754511db9d1fdf63b41d79c7571169f21ad404f3b3de016491daa1138efed7d9",
+      "file_count": 10,
+      "uncompressed_bytes": 29365
+    },
+    {
+      "id": "discussion-composer",
+      "name": "discussion-composer",
+      "display_name": "Discussion Composer",
+      "description": "Drafts biomedical manuscript discussions from findings, context, and limitations.",
+      "path": "skills/discussion-composer",
+      "content_digest": "77d45b63a765c50e1f36b1956f3be98ffb225268b1ecf8afa349bb654ed49c8b",
+      "file_count": 3,
+      "uncompressed_bytes": 13880
+    },
+    {
+      "id": "ena-database",
+      "name": "ena-database",
+      "display_name": "ENA Database",
+      "description": "Searches and retrieves sequence records and metadata from the European Nucleotide Archive.",
+      "path": "skills/ena-database",
+      "content_digest": "8932c47324973f1e1bb91fef00f6035a8c1058a2eb15ee3d314602e1258d250c",
+      "file_count": 2,
+      "uncompressed_bytes": 23191
+    },
+    {
+      "id": "endpoint-definition-designer",
+      "name": "endpoint-definition-designer",
+      "display_name": "Endpoint Definition Designer",
+      "description": "Defines operational primary, secondary, and exploratory study endpoints.",
+      "path": "skills/endpoint-definition-designer",
+      "content_digest": "66f46f17c4622f08d6e5d3b6c3991b301b0f1e66f05f6f54fc0f60dd4b927e78",
+      "file_count": 11,
+      "uncompressed_bytes": 21641
+    },
+    {
+      "id": "external-model-validation",
+      "name": "external-model-validation",
+      "display_name": "External Model Validation",
+      "description": "Validates an existing prognostic signature against an external bulk expression cohort.",
+      "path": "skills/external-model-validation",
+      "content_digest": "dd53a651cdf02f78fb253228a9bba19df91bfc7977f9ada81425d9ac3c24b8fc",
+      "file_count": 12,
+      "uncompressed_bytes": 62777
+    },
+    {
+      "id": "gene-protein-expression-matrix-normalization",
+      "name": "gene-protein-expression-matrix-normalization",
+      "display_name": "Gene and Protein Expression Matrix Normalization",
+      "description": "Normalizes bulk gene or protein expression matrices for downstream analysis.",
+      "path": "skills/gene-protein-expression-matrix-normalization",
+      "content_digest": "d5e88de1319dce0d9cb699a180d34e878fa49fd3d712c49f12ae547579b5c037",
+      "file_count": 12,
+      "uncompressed_bytes": 30908
+    },
+    {
+      "id": "geo-search-api",
+      "name": "geo-search-api",
+      "display_name": "GEO Search API",
+      "description": "Searches NCBI GEO datasets and profiles by structured metadata.",
+      "path": "skills/geo-search-api",
+      "content_digest": "bbafb54ab99d42e437ec3fcbcc735b92c626f320b4ed7894c693afd70413ae67",
+      "file_count": 3,
+      "uncompressed_bytes": 12269
+    },
+    {
+      "id": "gsea",
+      "name": "gsea",
+      "display_name": "GSEA",
+      "description": "Runs gene set enrichment analysis on a ranked gene list.",
+      "path": "skills/gsea",
+      "content_digest": "5ec096bf47dd6a9bd638af37edb864255a32a12fefad74b0fa419342dc70c9c3",
+      "file_count": 10,
+      "uncompressed_bytes": 2882633
+    },
+    {
+      "id": "lasso-logistics-analysis",
+      "name": "lasso-logistics-analysis",
+      "display_name": "LASSO Logistic Regression Analysis",
+      "description": "Builds binary classifiers with LASSO logistic regression and cross-validation.",
+      "path": "skills/lasso-logistics-analysis",
+      "content_digest": "7401531d5ae51c68f7feb06ec1c4fbb6763bd55853498a4bbf8dc1c557ae3209",
+      "file_count": 12,
+      "uncompressed_bytes": 45296
+    },
+    {
+      "id": "medical-research-algorithm-matcher",
+      "name": "medical-research-algorithm-matcher",
+      "display_name": "Medical Research Algorithm Matcher",
+      "description": "Matches biomedical research objectives and data modalities to verified algorithms.",
+      "path": "skills/medical-research-algorithm-matcher",
+      "content_digest": "30753b9d172fdf56bdef7b6b3b56c4ea26b6d06dc0542739934c3426367413c0",
+      "file_count": 8,
+      "uncompressed_bytes": 22066
+    },
+    {
+      "id": "medical-research-gap-finder",
+      "name": "medical-research-gap-finder",
+      "display_name": "Medical Research Gap Finder",
+      "description": "Finds evidence-audited and study-ready gaps in biomedical research.",
+      "path": "skills/medical-research-gap-finder",
+      "content_digest": "56d69ba6b8d96f0097f30eb9d16ca0cd58d32e83ffc5b8d335bfb242a2df6c43",
+      "file_count": 6,
+      "uncompressed_bytes": 23253
+    },
+    {
+      "id": "medical-research-gap-to-study-planner",
+      "name": "medical-research-gap-to-study-planner",
+      "display_name": "Medical Research Gap-to-Study Planner",
+      "description": "Converts an audited research gap into an executable study plan.",
+      "path": "skills/medical-research-gap-to-study-planner",
+      "content_digest": "9b59392eac77ebe6fb5c7f560e1a1ad15324137aa24ba37c761f4c0618eccd9d",
+      "file_count": 10,
+      "uncompressed_bytes": 33335
+    },
+    {
+      "id": "methods-section-writer",
+      "name": "methods-section-writer",
+      "display_name": "Methods Section Writer",
+      "description": "Turns protocols and analysis workflows into publication-ready Methods text.",
+      "path": "skills/methods-section-writer",
+      "content_digest": "964727ef65617c9659ec437bf34786f691404a4da28ea7872bb0272f572ef36c",
+      "file_count": 4,
+      "uncompressed_bytes": 87372
+    },
+    {
+      "id": "multi-database-literature-collector",
+      "name": "multi-database-literature-collector",
+      "display_name": "Multi-Database Literature Collector",
+      "description": "Collects and normalizes verifiable biomedical literature across databases.",
+      "path": "skills/multi-database-literature-collector",
+      "content_digest": "7b525ff05d2426c96bdd8e1a257ed4cd26cf0f5b699cbd57d239184e78f6c3e8",
+      "file_count": 10,
+      "uncompressed_bytes": 19713
+    },
+    {
+      "id": "novelty-vs-feasibility-assessor",
+      "name": "novelty-vs-feasibility-assessor",
+      "display_name": "Novelty vs. Feasibility Assessor",
+      "description": "Balances research novelty against practical feasibility and evidence quality.",
+      "path": "skills/novelty-vs-feasibility-assessor",
+      "content_digest": "f5f224d6937bdc3b6d4bfe26f1b83f027eb24816a160060e37f1e1e4faea4212",
+      "file_count": 15,
+      "uncompressed_bytes": 20057
+    },
+    {
+      "id": "pca-dimensionality-reduction",
+      "name": "pca-dimensionality-reduction",
+      "display_name": "PCA Dimensionality Reduction",
+      "description": "Runs principal component analysis on tabular numeric data.",
+      "path": "skills/pca-dimensionality-reduction",
+      "content_digest": "2cc288413b872b25c6b1dfa91785bc0bc6e1ea42d3e7df1dd3ebb2ca0bea2e0a",
+      "file_count": 8,
+      "uncompressed_bytes": 42058
+    },
+    {
+      "id": "primary-plan-recommender",
+      "name": "primary-plan-recommender",
+      "display_name": "Primary Plan Recommender",
+      "description": "Compares study routes and recommends a primary biomedical research plan.",
+      "path": "skills/primary-plan-recommender",
+      "content_digest": "4acde578f87a68739f785fd18b9ca6ff307543cca3fa768eb3677af90bc671df",
+      "file_count": 10,
+      "uncompressed_bytes": 21908
+    },
+    {
+      "id": "reference-integrity-checker",
+      "name": "reference-integrity-checker",
+      "display_name": "Reference Integrity Checker",
+      "description": "Checks whether manuscript references accurately support their associated claims.",
+      "path": "skills/reference-integrity-checker",
+      "content_digest": "e603767f68b3a7c1eaadc081f4ea5ec9aed56ad672439e795f256fecb01d235b",
+      "file_count": 8,
+      "uncompressed_bytes": 15728
+    },
+    {
+      "id": "result-reliability-checker",
+      "name": "result-reliability-checker",
+      "display_name": "Result Reliability Checker",
+      "description": "Audits study design, statistics, bias controls, validation, and claim discipline.",
+      "path": "skills/result-reliability-checker",
+      "content_digest": "fd9c2ec9a5d35b79ac0035d2c911722b79821aa7b030e5c6bc02086aa1c62062",
+      "file_count": 8,
+      "uncompressed_bytes": 21617
+    },
+    {
+      "id": "results-section-writer",
+      "name": "results-section-writer",
+      "display_name": "Results Section Writer",
+      "description": "Writes a structured biomedical Results section from verified outputs.",
+      "path": "skills/results-section-writer",
+      "content_digest": "bed877d6b6551d0355aafd809abd44651328400b78ff3b95447d291c0c0951f3",
+      "file_count": 9,
+      "uncompressed_bytes": 16395
+    },
+    {
+      "id": "topic-evidence-mapper",
+      "name": "topic-evidence-mapper",
+      "display_name": "Topic Evidence Mapper",
+      "description": "Maps research streams, populations, endpoints, methods, and evidence density.",
+      "path": "skills/topic-evidence-mapper",
+      "content_digest": "ea45cf529c7a9bc6e36b4873cde848fad260695a9921554030f0b1c84b6d46b8",
+      "file_count": 10,
+      "uncompressed_bytes": 16325
+    },
+    {
+      "id": "validation-strategy-designer",
+      "name": "validation-strategy-designer",
+      "display_name": "Validation Strategy Designer",
+      "description": "Designs internal, external, temporal, and functional validation strategies.",
+      "path": "skills/validation-strategy-designer",
+      "content_digest": "9ef5b5283f99bc7eb0f9fae02c07347b70afe1b882501f892065a5559c455627",
+      "file_count": 6,
+      "uncompressed_bytes": 14227
+    },
+    {
+      "id": "wgcna-analysis",
+      "name": "wgcna-analysis",
+      "display_name": "WGCNA Analysis",
+      "description": "Builds weighted gene co-expression networks from bulk expression matrices.",
+      "path": "skills/wgcna-analysis",
+      "content_digest": "14dee662115ff3783be79e8738484b203f8e23d8cb1871e28763bdd90307921c",
+      "file_count": 13,
+      "uncompressed_bytes": 82574
+    }
+  ],
+  "connectors": [
+    {
+      "id": "pubmed",
+      "required": false,
+      "default_selected": true
+    },
+    {
+      "id": "literature",
+      "required": false,
+      "default_selected": true
+    },
+    {
+      "id": "clinical-trials",
+      "required": false,
+      "default_selected": true
+    },
+    {
+      "id": "biorxiv",
+      "required": false,
+      "default_selected": true
+    },
+    {
+      "id": "genes",
+      "required": false,
+      "default_selected": true
+    },
+    {
+      "id": "genomes",
+      "required": false,
+      "default_selected": true
+    },
+    {
+      "id": "expression",
+      "required": false,
+      "default_selected": true
+    },
+    {
+      "id": "protein-annotation",
+      "required": false,
+      "default_selected": true
+    },
+    {
+      "id": "structures",
+      "required": false,
+      "default_selected": true
+    },
+    {
+      "id": "rna",
+      "required": false,
+      "default_selected": true
+    },
+    {
+      "id": "regulation",
+      "required": false,
+      "default_selected": true
+    },
+    {
+      "id": "biomart",
+      "required": false,
+      "default_selected": true
+    },
+    {
+      "id": "clinical-genomics",
+      "required": false,
+      "default_selected": true
+    },
+    {
+      "id": "human-genetics",
+      "required": false,
+      "default_selected": true
+    },
+    {
+      "id": "drug-regulatory",
+      "required": false,
+      "default_selected": true
+    },
+    {
+      "id": "cancer-models",
+      "required": false,
+      "default_selected": true
+    },
+    {
+      "id": "research-resources",
+      "required": false,
+      "default_selected": true
+    },
+    {
+      "id": "chembl",
+      "required": false,
+      "default_selected": true
+    },
+    {
+      "id": "chemistry",
+      "required": false,
+      "default_selected": true
+    },
+    {
+      "id": "molecule",
+      "required": false,
+      "default_selected": true
+    },
+    {
+      "id": "zinc",
+      "required": false,
+      "default_selected": true
+    },
+    {
+      "id": "omics-archives",
+      "required": false,
+      "default_selected": true
+    },
+    {
+      "id": "variants",
+      "required": false,
+      "default_selected": true
+    },
+    {
+      "id": "cellguide",
+      "required": false,
+      "default_selected": true
+    }
+  ]
+}

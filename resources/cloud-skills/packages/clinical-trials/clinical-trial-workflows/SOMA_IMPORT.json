@@ -1,0 +1,11 @@
+{
+  "skillId": "clinical-trial-workflows",
+  "catalogNumber": "SOMA-SK-0909",
+  "sourceId": "clinical-trial-workflows",
+  "sourcePackage": "00 通用科研与数据服务",
+  "group": "临床试验设计",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "00 通用科研与数据服务",
+  "sourceHash": "9b18aaa6b3204b425f2c9fbfb6b05459ad3997231f131ded0f3424d0f32bc659"
+}

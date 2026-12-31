@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "caseId": "egfr-protein-evidence-001",
+  "generatedAt": "2026-11-15T13:36:45.927Z",
+  "model": {
+    "entityId": "AF-P00533-F1",
+    "version": 6,
+    "createdDate": "2025-08-01T00:00:00Z",
+    "provider": "GDM",
+    "globalMetricValue": 75.94
+  },
+  "residueCount": 1210,
+  "sequenceMatchesUniProt": true,
+  "computedMeanPlddt": 75.95,
+  "bandCounts": {
+    "very-high": 573,
+    "confident": 282,
+    "low": 79,
+    "very-low": 276
+  },
+  "domainCount": 6,
+  "domains": [
+    {
+      "domain_id": "signal-peptide",
+      "domain_name": "信号肽",
+      "start": 1,
+      "end": 24,
+      "length": 24,
+      "median_plddt": 47.13,
+      "mean_plddt": 44.18,
+      "min_plddt": 31.64,
+      "max_plddt": 52.34,
+      "very_high_fraction": 0,
+      "confident_fraction": 0,
+      "experimental_coverage_fraction": 0,
+      "experimental_structures": [],
+      "experimental_structure_count": 0
+    },
+    {
+      "domain_id": "extracellular",
+      "domain_name": "胞外域",
+      "start": 25,
+      "end": 645,
+      "length": 621,
+      "median_plddt": 94,
+      "mean_plddt": 90.98,
+      "min_plddt": 32.31,
+      "max_plddt": 98.56,
+      "very_high_fraction": 0.7246,
+      "confident_fraction": 0.9678,
+      "experimental_coverage_fraction": 0.8229,
+      "experimental_structures": [
+        "1IVO"
+      ],
+      "experimental_structure_count": 1
+    },
+    {
+      "domain_id": "transmembrane",
+      "domain_name": "跨膜螺旋",
+      "start": 646,
+      "end": 668,
+      "length": 23,
+      "median_plddt": 72.06,
+      "mean_plddt": 66.14,
+      "min_plddt": 38.66,
+      "max_plddt": 79.88,
+      "very_high_fraction": 0,
+      "confident_fraction": 0.5217,
+      "experimental_coverage_fraction": 0,
+      "experimental_structures": [],
+      "experimental_structure_count": 0
+    },
+    {
+      "domain_id": "juxtamembrane",
+      "domain_name": "近膜/激活区",
+      "start": 688,
+      "end": 704,
+      "length": 17,
+      "median_plddt": 38.94,
+      "mean_plddt": 40.54,
+      "min_plddt": 29.34,
+      "max_plddt": 64.69,
+      "very_high_fraction": 0,
+      "confident_fraction": 0,
+      "experimental_coverage_fraction": 1,
+      "experimental_structures": [
+        "1M14",
+        "3GOP"
+      ],
+      "experimental_structure_count": 2
+    },
+    {
+      "domain_id": "kinase",
+      "domain_name": "蛋白激酶域",
+      "start": 712,
+      "end": 979,
+      "length": 268,
+      "median_plddt": 89.03,
+      "mean_plddt": 84.11,
+      "min_plddt": 36.69,
+      "max_plddt": 98.19,
+      "very_high_fraction": 0.4552,
+      "confident_fraction": 0.847,
+      "experimental_coverage_fraction": 1,
+      "experimental_structures": [
+        "1M14",
+        "3GOP"
+      ],
+      "experimental_structure_count": 2
+    },
+    {
+      "domain_id": "disordered-ctd",
+      "domain_name": "C 端无序区",
+      "start": 1097,
+      "end": 1137,
+      "length": 41,
+      "median_plddt": 33.19,
+      "mean_plddt": 33.25,
+      "min_plddt": 25.72,
+      "max_plddt": 39.97,
+      "very_high_fraction": 0,
+      "confident_fraction": 0,
+      "experimental_coverage_fraction": 0,
+      "experimental_structures": [],
+      "experimental_structure_count": 0
+    }
+  ]
+}

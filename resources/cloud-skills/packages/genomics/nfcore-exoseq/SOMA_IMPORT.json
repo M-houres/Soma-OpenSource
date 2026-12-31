@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-exoseq",
+  "catalogNumber": "SOMA-SK-0200",
+  "sourceId": "nfcore-exoseq",
+  "sourcePackage": "01 基因组学",
+  "group": "基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "01 基因组学",
+  "sourceHash": "71735e373105dd47c01ca3e6188103bb1ee1280a5d11f89b1a79c99639ad7089"
+}

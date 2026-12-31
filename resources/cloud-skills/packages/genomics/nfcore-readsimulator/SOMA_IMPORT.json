@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-readsimulator",
+  "catalogNumber": "SOMA-SK-0170",
+  "sourceId": "nfcore-readsimulator",
+  "sourcePackage": "01 基因组学",
+  "group": "基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "01 基因组学",
+  "sourceHash": "10ffbe29989a260c301e4092955407017238febb1fccdb3d1c1245a9da55473b"
+}

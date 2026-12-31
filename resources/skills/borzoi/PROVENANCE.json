@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "slug": "borzoi",
+  "provenanceKind": "bundled-inherited",
+  "upstreamRepo": "M-houres/Soma",
+  "upstreamRepoUrl": "https://github.com/M-houres/Soma",
+  "upstreamCommit": "36c92688066f695cc4b17a0e4b3934c25674fd14",
+  "sourcePath": "bundled/borzoi",
+  "license": "Apache-2.0",
+  "sourceLicenseDeclared": "Apache-2.0",
+  "rootRepositoryLicense": null,
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T09:40:00+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "borzoi",
+    "descriptionSha256": "b7fb4772ea20fd9fe85eadf88c46dcb5ab204bf46b4ab04c44133c6764fdcfb4",
+    "descriptionLength": 39
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "102c510ba616eb911a12859b85758c2e26e53237e9b80e5021fa5c0823048b30",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "102c510ba616eb911a12859b85758c2e26e53237e9b80e5021fa5c0823048b30",
+        "bytes": 4402
+      }
+    ]
+  },
+  "verification": {
+    "asOf": "2026-10-22",
+    "level": "reference-only",
+    "evidenceKind": "bundled-inherited",
+    "workflowPassed": false,
+    "note": "Inherited from the Soma/Open-Science bundled skill set. No upstream commit binding or end-to-end workflow was recorded in this workspace."
+  },
+  "originalUpstreamRepo": "aipoch/open-science",
+  "upstreamKind": "soma-bundled"
+}

@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-tumourevo",
+  "catalogNumber": "SOMA-SK-0816",
+  "sourceId": "nfcore-tumourevo",
+  "sourcePackage": "14 肿瘤基因组学",
+  "group": "肿瘤基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "14 肿瘤基因组学",
+  "sourceHash": "18fbe846a6858f16400de91a3fc0ccb45228703788c090a8ad216a6ac1b77be7"
+}

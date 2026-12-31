@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "slug": "flowio",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "scientific-agent-skills-593377bb048752abb0152deab9fbb1083a6087df/skills/flowio",
+  "license": "BSD-3-Clause",
+  "sourceLicenseDeclared": "BSD-3-Clause license",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T00:00:00.000Z",
+  "runtimeClass": "native-windows-service",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "flowio",
+    "descriptionSha256": "aacb18a23b40f96e3d6e902648f41128fa786930ee0b1a2e994833277ca0c628",
+    "descriptionLength": 312
+  },
+  "dependencies": {
+    "files": [],
+    "requirements": [],
+    "pythonImports": [
+      "__future__",
+      "flowio",
+      "numpy",
+      "pandas"
+    ]
+  },
+  "sourceArchive": {
+    "url": "https://codeload.github.com/K-Dense-AI/scientific-agent-skills/zip/593377bb048752abb0152deab9fbb1083a6087df",
+    "sha256": "89ee2b50bc6de3269c7d99337757789f1373d883442b23c8e0a472da37045e8e",
+    "bytes": 246731357,
+    "repositoryLicenseFile": {
+      "path": "LICENSE.md",
+      "sha256": "09b02a3c9df3053c55531d503357a9c7cde275970e6c3ceaa1ddf5f0e90b40c1",
+      "bytes": 1068
+    }
+  },
+  "g9": {
+    "focusGroup": "流式与细胞表型",
+    "curation": "high-value medical/life-science workflow; writing, presentation, job-search, fake-data and generic-assistant skills excluded",
+    "fileCounts": {
+      "python": 1,
+      "r": 0,
+      "shell": 0
+    },
+    "totalBytes": 81385
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "287099fd6fe6e4cc804a40fd9e7b4c4728a1ba2ecc025a4c724977fa9a1479c4",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "287099fd6fe6e4cc804a40fd9e7b4c4728a1ba2ecc025a4c724977fa9a1479c4",
+        "bytes": 13999
+      }
+    ]
+  },
+  "verification": {
+    "recordedAt": "2026-10-22T00:00:00.000Z",
+    "workflowPassed": false,
+    "executionStatus": "dependency-blocked",
+    "python": {
+      "fileCount": 1,
+      "runtimeAvailable": true,
+      "smokeStatus": "dependency-blocked",
+      "reportedSmokeStatus": "dependency-blocked",
+      "helpStatus": "dependency-blocked",
+      "evidenceKind": "cli-help-only"
+    },
+    "r": {
+      "fileCount": 0,
+      "runtimeAvailable": false,
+      "executed": false,
+      "note": null
+    },
+    "shell": {
+      "fileCount": 0,
+      "executed": false
+    },
+    "note": "A successful help or syntax check is not a passed scientific workflow."
+  }
+}

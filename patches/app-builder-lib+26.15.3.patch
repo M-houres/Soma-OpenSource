@@ -1,0 +1,102 @@
+diff --git a/node_modules/app-builder-lib/templates/nsis/include/extractAppPackage.nsh b/node_modules/app-builder-lib/templates/nsis/include/extractAppPackage.nsh
+index f5470bf..a36e9e0 100644
+--- a/node_modules/app-builder-lib/templates/nsis/include/extractAppPackage.nsh
++++ b/node_modules/app-builder-lib/templates/nsis/include/extractAppPackage.nsh
+@@ -91,6 +91,23 @@
+ 
+ !macro extractUsing7za FILE
+   Push $OUTDIR
++
++  # A clean install, or an update whose previous uninstaller already removed the app payload, has
++  # no executable to protect. Extracting directly avoids writing the full archive to $PLUGINSDIR
++  # and then copying it again into $INSTDIR. If an old executable remains, keep the upstream
++  # temp-then-copy path so the locked or partially removed installation can still be retried.
++  IfFileExists "$INSTDIR\${APP_EXECUTABLE_FILENAME}" extractUsing7za_copy extractUsing7za_direct
++
++  extractUsing7za_direct:
++    SetOutPath "$INSTDIR"
++    Nsis7z::Extract "${FILE}"
++    Pop $R0
++    SetOutPath $R0
++    IfFileExists "$INSTDIR\${APP_EXECUTABLE_FILENAME}" DoneExtract7za
++    MessageBox MB_OK|MB_ICONEXCLAMATION "$(decompressionFailed)"
++    Quit
++
++  extractUsing7za_copy:
+   CreateDirectory "$PLUGINSDIR\7z-out"
+   ClearErrors
+   SetOutPath "$PLUGINSDIR\7z-out"
+diff --git a/node_modules/app-builder-lib/templates/nsis/include/installUtil.nsh b/node_modules/app-builder-lib/templates/nsis/include/installUtil.nsh
+index 4736774..40bf3d0 100644
+--- a/node_modules/app-builder-lib/templates/nsis/include/installUtil.nsh
++++ b/node_modules/app-builder-lib/templates/nsis/include/installUtil.nsh
+@@ -209,34 +209,20 @@ Function uninstallOldVersion
+   StrCpy $uninstallerFileNameTemp "$PLUGINSDIR\old-uninstaller.exe"
+   !insertmacro copyFile "$uninstallerFileName" "$uninstallerFileNameTemp"
+ 
+-  # Retry counter
+-  StrCpy $R5 0
+-
+-  UninstallLoop:
+-    IntOp $R5 $R5 + 1
+-
+-    ${if} $R5 > 5
+-      MessageBox MB_RETRYCANCEL|MB_ICONEXCLAMATION "$(appCannotBeClosed)" /SD IDCANCEL IDRETRY OneMoreAttempt
+-      Return
+-    ${endIf}
+-
+-  OneMoreAttempt:
+-    ExecWait '"$uninstallerFileNameTemp" /S /KEEP_APP_DATA $0 _?=$installationDir' $R0
+-    ifErrors TryInPlace CheckResult
+-
+-    TryInPlace:
+-      # the execution failed - might have been caused by some group policy restrictions
+-      # we try to execute the uninstaller in place
+-      ExecWait '"$uninstallerFileName" /S /KEEP_APP_DATA $0 _?=$installationDir' $R0
+-      ifErrors DoesNotExist
+-
+-    CheckResult:
+-      ${if} $R0 == 0
+-        Return
+-      ${endIf}
+-
+-    Sleep 1000
+-    Goto UninstallLoop
++  ExecWait '"$uninstallerFileNameTemp" /S /KEEP_APP_DATA $0 _?=$installationDir' $R0
++  ifErrors TryInPlace CheckResult
++
++  TryInPlace:
++    # the execution failed - might have been caused by some group policy restrictions
++    # we try to execute the uninstaller in place
++    ExecWait '"$uninstallerFileName" /S /KEEP_APP_DATA $0 _?=$installationDir' $R0
++    ifErrors DoesNotExist
++
++  CheckResult:
++    # Open-Science handles a non-zero result in customUnInstallCheck with path-scoped process
++    # cleanup and one controlled retry. Return immediately so the upstream retry loop cannot
++    # misreport every old-uninstaller failure as an application that could not be closed.
++    Return
+ 
+   DoesNotExist:
+     SetErrors
+diff --git a/node_modules/app-builder-lib/templates/nsis/installSection.nsh b/node_modules/app-builder-lib/templates/nsis/installSection.nsh
+--- a/node_modules/app-builder-lib/templates/nsis/installSection.nsh
++++ b/node_modules/app-builder-lib/templates/nsis/installSection.nsh
+@@ -91,15 +91,6 @@
+ !ifdef ONE_CLICK
+-  # https://github.com/electron-userland/electron-builder/pull/3093#issuecomment-403734568
+-  !ifdef RUN_AFTER_FINISH
+-    ${ifNot} ${Silent}
+-    ${orIf} ${isForceRun}
+-      !insertmacro doStartApp
+-    ${endIf}
+-  !else
+-    ${if} ${isForceRun}
+-      !insertmacro doStartApp
+-    ${endIf}
+-  !endif
++  # Soma customInstall owns one-click launch so update-only arguments survive the handoff. The
++  # upstream StartApp macro would launch a second instance with only --updated when isForceRun is set.
+   !insertmacro quitSuccess
+ !else
+   # for assisted installer run only if silent, because assisted installer has run after finish option

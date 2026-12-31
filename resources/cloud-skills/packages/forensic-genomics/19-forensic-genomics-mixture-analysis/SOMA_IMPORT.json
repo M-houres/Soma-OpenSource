@@ -1,0 +1,11 @@
+{
+  "skillId": "19-forensic-genomics-mixture-analysis",
+  "catalogNumber": "SOMA-SK-0966",
+  "sourceId": "19-forensic-genomics-mixture-analysis",
+  "sourcePackage": "19 法医基因组学",
+  "group": "法医基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "19 法医基因组学",
+  "sourceHash": "8978a75baf23d26b7007e04a0e406175d9116b7c399494b0f0751739ca844c0f"
+}

@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "slug": "customize",
+  "provenanceKind": "bundled-inherited",
+  "upstreamRepo": "M-houres/Soma",
+  "upstreamRepoUrl": "https://github.com/M-houres/Soma",
+  "upstreamCommit": "36c92688066f695cc4b17a0e4b3934c25674fd14",
+  "sourcePath": "bundled/customize",
+  "license": "Apache-2.0",
+  "sourceLicenseDeclared": "Apache-2.0",
+  "rootRepositoryLicense": null,
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T09:40:00+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "customize",
+    "descriptionSha256": "723bf19d8702bef95da8bf3220e775f50d793d52b57b21c4c09681db84bdec8f",
+    "descriptionLength": 31
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "05ac6f848cb085fc8c2d2fb6c8e783589a423be54b28ddf204ec27633f6b8399",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "05ac6f848cb085fc8c2d2fb6c8e783589a423be54b28ddf204ec27633f6b8399",
+        "bytes": 11427
+      }
+    ]
+  },
+  "verification": {
+    "asOf": "2026-10-22",
+    "level": "reference-only",
+    "evidenceKind": "bundled-inherited",
+    "workflowPassed": false,
+    "note": "Inherited from the Soma/Open-Science bundled skill set. No upstream commit binding or end-to-end workflow was recorded in this workspace."
+  },
+  "originalUpstreamRepo": "aipoch/open-science",
+  "upstreamKind": "soma-bundled"
+}

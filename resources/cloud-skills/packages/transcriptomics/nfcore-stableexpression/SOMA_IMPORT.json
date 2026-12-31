@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-stableexpression",
+  "catalogNumber": "SOMA-SK-0356",
+  "sourceId": "nfcore-stableexpression",
+  "sourcePackage": "04 转录组学",
+  "group": "转录组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "04 转录组学",
+  "sourceHash": "fb5844f6f8c2179aa451d8c3f0f0bc19513f9d27e315447c74eac7eb24764011"
+}

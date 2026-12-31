@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "slug": "multiple-imputation",
+  "provenanceKind": "soma-original",
+  "upstreamRepo": "M-houres/Soma",
+  "upstreamRepoUrl": "https://github.com/M-houres/Soma",
+  "upstreamCommit": "36c92688066f695cc4b17a0e4b3934c25674fd14",
+  "sourcePath": "resources/skills/multiple-imputation",
+  "license": "Apache-2.0",
+  "sourceLicenseDeclared": "Apache-2.0",
+  "rootRepositoryLicense": "Apache-2.0",
+  "licenseFallback": false,
+  "licenseFiles": [
+    "LICENSE"
+  ],
+  "importedAt": "2026-11-14T00:00:00+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "multiple-imputation",
+    "descriptionSha256": "677dc3a3b0bc93b0b9176c4087482e9955f9e56babbbec9835251922c972a73c",
+    "descriptionLength": 38
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "bb04da83bd8ed7f53df0d578ebaf7a22015bb4e0ddbb2aff4f087dcdd3d57b2f",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "bb04da83bd8ed7f53df0d578ebaf7a22015bb4e0ddbb2aff4f087dcdd3d57b2f",
+        "bytes": 2542
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false,
+  "references": [
+    {
+      "name": "mice",
+      "url": "https://github.com/amices/mice",
+      "license": "GPL-2.0"
+    }
+  ],
+  "verification": {
+    "asOf": "2026-11-14",
+    "level": "syntax-ok",
+    "evidenceKind": "soma-original",
+    "workflowPassed": false,
+    "note": "Soma-authored first-batch Skill. Structure and frontmatter validated; end-to-end workflow not yet executed."
+  }
+}

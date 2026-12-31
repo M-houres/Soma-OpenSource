@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "scholar-evaluation",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/scholar-evaluation",
+  "license": "MIT",
+  "sourceLicenseDeclared": "MIT",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "scholar-evaluation",
+    "descriptionSha256": "e2c9125b9fb406dd47222ebef7cb95dd344af0e593e6a20611ebbb42f0dd1803",
+    "descriptionLength": 230
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "70a59b2b0dd04bd1a22c90246391f91b0a4d5bf5958d0a66ecd4cff0f55d179f",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "70a59b2b0dd04bd1a22c90246391f91b0a4d5bf5958d0a66ecd4cff0f55d179f",
+        "bytes": 13203
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false
+}

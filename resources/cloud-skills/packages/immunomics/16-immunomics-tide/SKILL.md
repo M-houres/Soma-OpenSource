@@ -1,0 +1,43 @@
+---
+name: "免疫治疗疗效预测"
+displayName: "免疫治疗疗效预测"
+description: "用于TIDE、IPS、SubMap等免疫治疗反应评分的计算、比较和外部验证；当用户研究检查点抑制剂获益预测时使用。"
+license: "Apache-2.0"
+tool_type: "reference"
+metadata:
+  version: "1.0.0"
+  last-reviewed: "2026-11-15"
+  skill-author: Soma
+  soma:
+    catalog-number: "SOMA-SK-0772"
+    group: "免疫组学"
+    phase: "validate"
+    runtime: "reference"
+    os: ["windows", "macos", "linux"]
+    gpu: false
+    dependencies: []
+    inputs: ["not-declared"]
+    outputs: ["not-declared"]
+    rights-basis: "soma-owned-or-authorized"
+    upstream-license: "Apache-2.0"
+    upstream:
+      repo: "https://skills.cn-wlcb.ufileos.com/skill-system-storage/plugins/codar-immunomics/0.3.0/package.tar.gz"
+      commit: "0fa0a6e98cae6cb1685fabfc1c6f76c0544bdd02b5622a70dad218b0aca63e44"
+      kind: soma-import
+    references: []
+  source:
+    package: "16 免疫组学"
+    sourceId: "16-immunomics-tide"
+---
+
+# 免疫治疗疗效预测
+
+> Soma 云市场技能 · SOMA-SK-0772 · 免疫组学
+
+1. 明确癌种、药物类别、治疗线、表达平台、真实结局和模型训练适用人群。
+2. 按各模型要求处理表达并锁定版本，避免在测试队列上重新选择基因或阈值。
+3. 同时报告AUC、灵敏度、特异度、校准和临床决策阈值，不只展示分组P值。
+4. 与TMB、MSI、PD-L1及临床变量比较增益，采用外部队列和患者级划分验证。
+5. 输出模型分数、预设阈值、性能区间、失败亚组和适用边界。
+
+研究性评分不能直接决定用药；模型跨癌种或跨平台使用前必须重新验证。

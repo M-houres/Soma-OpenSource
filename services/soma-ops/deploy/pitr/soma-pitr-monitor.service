@@ -1,0 +1,16 @@
+[Unit]
+Description=Check Soma PITR and send alerts on degradation
+Documentation=file:/opt/soma-pitr/README.md
+After=network-online.target docker.service
+Wants=network-online.target
+Requires=docker.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/soma-pitr monitor
+Nice=10
+IOSchedulingClass=best-effort
+IOSchedulingPriority=7
+TimeoutStartSec=5min
+StandardOutput=journal
+StandardError=journal

@@ -1,0 +1,11 @@
+{
+  "skillId": "19-forensic-genomics-vntr-profiling",
+  "catalogNumber": "SOMA-SK-0973",
+  "sourceId": "19-forensic-genomics-vntr-profiling",
+  "sourcePackage": "19 法医基因组学",
+  "group": "法医基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "19 法医基因组学",
+  "sourceHash": "6cf50580ef6c2faee6598f0e448168195ef1e3828307bac867f0aa06e0ef3120"
+}

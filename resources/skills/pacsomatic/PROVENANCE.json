@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "slug": "pacsomatic",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/pacsomatic",
+  "license": "MIT",
+  "sourceLicenseDeclared": "MIT",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [
+    "LICENSE"
+  ],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "wsl-or-linux",
+  "windowsNativeAvailable": "no",
+  "sourceMetadata": {
+    "name": "pacsomatic",
+    "descriptionSha256": "1c052d2a563584c65a42dcdb90c5de4a876252f6c34fe9645ecda809f4e5f812",
+    "descriptionLength": 387
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "0d00eeaeec9999c4c9d4f69ae609ab9a47515d9c8ddbb9fde7bd66527339faea",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "0d00eeaeec9999c4c9d4f69ae609ab9a47515d9c8ddbb9fde7bd66527339faea",
+        "bytes": 7045
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false
+}

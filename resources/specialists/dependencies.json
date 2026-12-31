@@ -1,0 +1,1226 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-15T04:01:54.077Z",
+  "specialists": [
+    {
+      "id": "auto-research-specialist",
+      "displayName": "自动科研专家",
+      "skillIds": [
+        "batch-effect-correction",
+        "biomedical-search-strategy-builder",
+        "external-model-validation",
+        "gene-protein-expression-matrix-normalization",
+        "gsea",
+        "wgcna-analysis"
+      ],
+      "localSkillIds": [
+        "claim-strength-calibrator",
+        "clinical-question-clarifier",
+        "differential-expression-analysis",
+        "discussion-composer",
+        "ena-database",
+        "endpoint-definition-designer",
+        "geo-search-api",
+        "lasso-logistics-analysis",
+        "medical-research-algorithm-matcher",
+        "medical-research-gap-finder",
+        "medical-research-gap-to-study-planner",
+        "methods-section-writer",
+        "multi-database-literature-collector",
+        "novelty-vs-feasibility-assessor",
+        "pca-dimensionality-reduction",
+        "primary-plan-recommender",
+        "reference-integrity-checker",
+        "result-reliability-checker",
+        "results-section-writer",
+        "topic-evidence-mapper",
+        "validation-strategy-designer"
+      ],
+      "skillCount": 27,
+      "connectorIds": [
+        "biomart",
+        "biorxiv",
+        "cancer-models",
+        "cellguide",
+        "chembl",
+        "chemistry",
+        "clinical-genomics",
+        "clinical-trials",
+        "drug-regulatory",
+        "expression",
+        "genes",
+        "genomes",
+        "human-genetics",
+        "literature",
+        "molecule",
+        "omics-archives",
+        "protein-annotation",
+        "pubmed",
+        "regulation",
+        "research-resources",
+        "rna",
+        "structures",
+        "variants",
+        "zinc"
+      ],
+      "requiredConnectorIds": [],
+      "optionalConnectorIds": [
+        "biomart",
+        "biorxiv",
+        "cancer-models",
+        "cellguide",
+        "chembl",
+        "chemistry",
+        "clinical-genomics",
+        "clinical-trials",
+        "drug-regulatory",
+        "expression",
+        "genes",
+        "genomes",
+        "human-genetics",
+        "literature",
+        "molecule",
+        "omics-archives",
+        "protein-annotation",
+        "pubmed",
+        "regulation",
+        "research-resources",
+        "rna",
+        "structures",
+        "variants",
+        "zinc"
+      ],
+      "mcpServerIds": [],
+      "unresolved": []
+    },
+    {
+      "id": "public-clinical-survey-specialist",
+      "displayName": "临床人群调查数据挖掘专家",
+      "skillIds": [
+        "bio-clinical-logistic-regression",
+        "clinical-cohort-protocol-designer",
+        "clinical-data-cleaner",
+        "statistical-analysis-advisor",
+        "table-1-generator",
+        "univariate-multivariable-cox-regression"
+      ],
+      "localSkillIds": [],
+      "skillCount": 6,
+      "connectorIds": [
+        "literature",
+        "research-browser"
+      ],
+      "requiredConnectorIds": [],
+      "optionalConnectorIds": [
+        "literature",
+        "research-browser"
+      ],
+      "mcpServerIds": [],
+      "unresolved": []
+    },
+    {
+      "id": "evidence-synthesis-meta-analysis-specialist",
+      "displayName": "文献证据图谱与 Meta 分析专家",
+      "skillIds": [
+        "biomedical-search-strategy-builder",
+        "citation-management",
+        "literature-review",
+        "meta-baujat-plot",
+        "meta-funnel-plot",
+        "meta-protocol-writer",
+        "meta-sensitivity-plot",
+        "paper-lookup",
+        "scientific-critical-thinking",
+        "systematic-review-screener"
+      ],
+      "localSkillIds": [],
+      "skillCount": 10,
+      "connectorIds": [
+        "literature",
+        "pubmed"
+      ],
+      "requiredConnectorIds": [],
+      "optionalConnectorIds": [
+        "literature",
+        "pubmed"
+      ],
+      "mcpServerIds": [],
+      "unresolved": []
+    },
+    {
+      "id": "cancer-multiomics-public-data-specialist",
+      "displayName": "肿瘤多组学公共数据专家",
+      "skillIds": [
+        "bio-clinical-msi-detection",
+        "bio-clinical-somatic-signatures",
+        "bio-clinical-tumor-mutational-burden",
+        "bio-cnv-cnvkit",
+        "bio-cnv-hrd-scoring",
+        "bio-cnv-recurrent-drivers",
+        "bio-multi-omics-integration-mofa-integration",
+        "depmap",
+        "external-model-validation",
+        "nomogram-construction"
+      ],
+      "localSkillIds": [],
+      "skillCount": 10,
+      "connectorIds": [
+        "cancer-models",
+        "clinical-genomics",
+        "gdc",
+        "genes"
+      ],
+      "requiredConnectorIds": [],
+      "optionalConnectorIds": [
+        "cancer-models",
+        "clinical-genomics",
+        "gdc",
+        "genes"
+      ],
+      "mcpServerIds": [],
+      "unresolved": []
+    },
+    {
+      "id": "cancer-registry-rwe-specialist",
+      "displayName": "肿瘤登记与真实世界数据专家",
+      "skillIds": [
+        "decision-curve-analysis",
+        "external-model-validation",
+        "model-calibration-curve",
+        "nomogram-construction",
+        "scikit-survival",
+        "table-1-generator",
+        "time-dependent-roc",
+        "univariate-multivariable-cox-regression"
+      ],
+      "localSkillIds": [],
+      "skillCount": 8,
+      "connectorIds": [
+        "clinical-trials",
+        "gdc",
+        "literature",
+        "research-browser"
+      ],
+      "requiredConnectorIds": [],
+      "optionalConnectorIds": [
+        "clinical-trials",
+        "gdc",
+        "literature",
+        "research-browser"
+      ],
+      "mcpServerIds": [],
+      "unresolved": []
+    },
+    {
+      "id": "computational-pathology-specialist",
+      "displayName": "计算病理与公共病理数据专家",
+      "skillIds": [
+        "dicom-anonymizer",
+        "external-model-validation",
+        "figure-composer",
+        "imaging-data-commons",
+        "pathml",
+        "pydicom",
+        "scikit-survival"
+      ],
+      "localSkillIds": [],
+      "skillCount": 7,
+      "connectorIds": [
+        "cancer-models",
+        "gdc",
+        "literature",
+        "research-browser"
+      ],
+      "requiredConnectorIds": [],
+      "optionalConnectorIds": [
+        "cancer-models",
+        "gdc",
+        "literature",
+        "research-browser"
+      ],
+      "mcpServerIds": [],
+      "unresolved": []
+    },
+    {
+      "id": "drug-target-pharmacology-data-specialist",
+      "displayName": "药物靶点与公共药理数据专家",
+      "skillIds": [
+        "bio-causal-genomics-proteome-mr-drug-target",
+        "bio-chemo-admet",
+        "bio-chemo-pose-validation",
+        "bio-chemo-virtual-screening",
+        "bio-clinical-pharmacogenomics",
+        "database-lookup",
+        "drug-target-evidence-landscape",
+        "medchem"
+      ],
+      "localSkillIds": [],
+      "skillCount": 8,
+      "connectorIds": [
+        "chembl",
+        "chemistry",
+        "clinical-genomics",
+        "drug-regulatory",
+        "genes"
+      ],
+      "requiredConnectorIds": [],
+      "optionalConnectorIds": [
+        "chembl",
+        "chemistry",
+        "clinical-genomics",
+        "drug-regulatory",
+        "genes"
+      ],
+      "mcpServerIds": [],
+      "unresolved": []
+    },
+    {
+      "id": "epigenetics-gene-regulation-specialist",
+      "displayName": "表观遗传与基因调控公共数据专家",
+      "skillIds": [
+        "bio-atac-seq-atac-peak-calling",
+        "bio-atac-seq-differential-accessibility",
+        "bio-atac-seq-enhancer-gene-linking",
+        "bio-atac-seq-footprinting",
+        "bio-atac-seq-motif-deviation",
+        "bio-atac-seq-single-cell-atac",
+        "bio-chip-seq-super-enhancers",
+        "bio-chipseq-differential-binding",
+        "bio-hi-c-analysis-tad-detection",
+        "bio-methylation-array-preprocessing",
+        "bio-methylation-differential-cpg"
+      ],
+      "localSkillIds": [],
+      "skillCount": 11,
+      "connectorIds": [
+        "expression",
+        "genes",
+        "genomes",
+        "regulation"
+      ],
+      "requiredConnectorIds": [],
+      "optionalConnectorIds": [
+        "expression",
+        "genes",
+        "genomes",
+        "regulation"
+      ],
+      "mcpServerIds": [],
+      "unresolved": []
+    },
+    {
+      "id": "global-burden-public-health-specialist",
+      "displayName": "公共卫生与全球疾病负担数据专家",
+      "skillIds": [
+        "database-lookup",
+        "figure-composer",
+        "hypothesis-generation",
+        "literature-review",
+        "scientific-writing",
+        "statistical-analysis-advisor"
+      ],
+      "localSkillIds": [],
+      "skillCount": 6,
+      "connectorIds": [
+        "literature",
+        "pubmed",
+        "research-browser"
+      ],
+      "requiredConnectorIds": [],
+      "optionalConnectorIds": [
+        "literature",
+        "pubmed",
+        "research-browser"
+      ],
+      "mcpServerIds": [],
+      "unresolved": []
+    },
+    {
+      "id": "human-genetics-mendelian-randomization-specialist",
+      "displayName": "人类遗传学与孟德尔随机化专家",
+      "skillIds": [
+        "bio-causal-genomics-colocalization-analysis",
+        "bio-causal-genomics-effector-gene-prioritization",
+        "bio-causal-genomics-fine-mapping",
+        "bio-causal-genomics-genetic-correlation",
+        "bio-causal-genomics-heritability-partitioning",
+        "bio-causal-genomics-pleiotropy-detection",
+        "bio-causal-genomics-transcriptome-wide-association",
+        "bio-clinical-polygenic-risk",
+        "bio-workflow-gwas",
+        "mendelian-randomisation"
+      ],
+      "localSkillIds": [],
+      "skillCount": 10,
+      "connectorIds": [
+        "clinical-genomics",
+        "genes",
+        "human-genetics",
+        "variants"
+      ],
+      "requiredConnectorIds": [],
+      "optionalConnectorIds": [
+        "clinical-genomics",
+        "genes",
+        "human-genetics",
+        "variants"
+      ],
+      "mcpServerIds": [],
+      "unresolved": []
+    },
+    {
+      "id": "icu-ehr-public-data-specialist",
+      "displayName": "重症与电子病历公共数据专家",
+      "skillIds": [
+        "bio-clinical-logistic-regression",
+        "bio-clinical-survival-analysis",
+        "clinical-data-cleaner",
+        "external-model-validation",
+        "pyhealth",
+        "scikit-survival",
+        "table-1-generator",
+        "time-dependent-roc"
+      ],
+      "localSkillIds": [],
+      "skillCount": 8,
+      "connectorIds": [
+        "clinical-trials",
+        "literature",
+        "research-browser"
+      ],
+      "requiredConnectorIds": [],
+      "optionalConnectorIds": [
+        "clinical-trials",
+        "literature",
+        "research-browser"
+      ],
+      "mcpServerIds": [],
+      "unresolved": []
+    },
+    {
+      "id": "medical-imaging-radiomics-specialist",
+      "displayName": "医学影像公共数据与影像组学专家",
+      "skillIds": [
+        "bids",
+        "dicom-anonymizer",
+        "exploratory-data-analysis",
+        "figure-composer",
+        "imaging-data-commons",
+        "pydicom",
+        "scientific-visualization",
+        "scikit-learn",
+        "statistical-analysis-advisor"
+      ],
+      "localSkillIds": [],
+      "skillCount": 9,
+      "connectorIds": [
+        "gdc",
+        "literature",
+        "research-browser"
+      ],
+      "requiredConnectorIds": [],
+      "optionalConnectorIds": [
+        "gdc",
+        "literature",
+        "research-browser"
+      ],
+      "mcpServerIds": [],
+      "unresolved": []
+    },
+    {
+      "id": "microbiome-public-sequencing-specialist",
+      "displayName": "微生物组与公共测序数据专家",
+      "skillIds": [
+        "bio-metagenomics-amr-detection",
+        "bio-metagenomics-kraken",
+        "bio-metagenomics-metaphlan",
+        "bio-microbiome-amplicon-processing",
+        "bio-microbiome-differential-abundance",
+        "bio-microbiome-functional-prediction",
+        "bio-microbiome-taxonomy-assignment",
+        "metagenomic-krona-chart",
+        "microbiome-diversity-reporter",
+        "qiime2-amplicon"
+      ],
+      "localSkillIds": [],
+      "skillCount": 10,
+      "connectorIds": [
+        "literature",
+        "omics-archives",
+        "research-browser"
+      ],
+      "requiredConnectorIds": [],
+      "optionalConnectorIds": [
+        "literature",
+        "omics-archives",
+        "research-browser"
+      ],
+      "mcpServerIds": [],
+      "unresolved": []
+    },
+    {
+      "id": "protein-structure-function-specialist",
+      "displayName": "蛋白结构与功能公共数据专家",
+      "skillIds": [
+        "alphafold2",
+        "bio-structural-biology-binding-site-detection",
+        "bio-structural-biology-structure-validation",
+        "boltz",
+        "chai1",
+        "diffdock",
+        "esmfold2",
+        "ligandmpnn",
+        "molecular-dynamics",
+        "openfold3",
+        "proteinmpnn"
+      ],
+      "localSkillIds": [],
+      "skillCount": 11,
+      "connectorIds": [
+        "chemistry",
+        "genes",
+        "interproscan",
+        "protein-annotation",
+        "structures"
+      ],
+      "requiredConnectorIds": [],
+      "optionalConnectorIds": [
+        "chemistry",
+        "genes",
+        "interproscan",
+        "protein-annotation",
+        "structures"
+      ],
+      "mcpServerIds": [],
+      "unresolved": []
+    },
+    {
+      "id": "public-transcriptomics-specialist",
+      "displayName": "公共转录组数据挖掘专家",
+      "skillIds": [
+        "batch-effect-correction",
+        "bio-expression-count-qc",
+        "bio-expression-featurecounts",
+        "bio-expression-tximport",
+        "bulk-rnaseq",
+        "gokegg",
+        "gsea",
+        "pathway-enrichment",
+        "pydeseq2",
+        "wgcna-analysis"
+      ],
+      "localSkillIds": [],
+      "skillCount": 10,
+      "connectorIds": [
+        "expression",
+        "genes",
+        "omics-archives",
+        "pathway-commons"
+      ],
+      "requiredConnectorIds": [],
+      "optionalConnectorIds": [
+        "expression",
+        "genes",
+        "omics-archives",
+        "pathway-commons"
+      ],
+      "mcpServerIds": [],
+      "unresolved": []
+    },
+    {
+      "id": "single-cell-spatial-atlas-specialist",
+      "displayName": "单细胞与空间公共图谱专家",
+      "skillIds": [
+        "anndata",
+        "bio-single-cell-batch-integration",
+        "bio-single-cell-clustering",
+        "bio-single-cell-doublet-detection",
+        "bio-single-cell-markers-annotation",
+        "bio-single-cell-preprocessing",
+        "cellxgene-census",
+        "scanpy",
+        "scgpt",
+        "scvi-tools",
+        "single-cell-research-planner"
+      ],
+      "localSkillIds": [],
+      "skillCount": 11,
+      "connectorIds": [
+        "cellxgene-discover",
+        "expression",
+        "genes"
+      ],
+      "requiredConnectorIds": [],
+      "optionalConnectorIds": [
+        "cellxgene-discover",
+        "expression",
+        "genes"
+      ],
+      "mcpServerIds": [],
+      "unresolved": []
+    },
+    {
+      "id": "clinical-data-interoperability-specialist",
+      "displayName": "临床数据标准与互操作专家",
+      "skillIds": [
+        "cdisc-sdtm-adam",
+        "clinical-data-cleaner",
+        "clinical-deidentification",
+        "define-xml",
+        "fhir-smart",
+        "ohdsi-cohort-phenotyping",
+        "ohdsi-data-quality",
+        "omop-cdm-etl",
+        "ontology-term-resolution",
+        "redcap-api"
+      ],
+      "localSkillIds": [],
+      "skillCount": 10,
+      "connectorIds": [
+        "clinical-trials",
+        "literature",
+        "research-browser"
+      ],
+      "requiredConnectorIds": [],
+      "optionalConnectorIds": [
+        "clinical-trials",
+        "literature",
+        "research-browser"
+      ],
+      "mcpServerIds": [],
+      "unresolved": []
+    },
+    {
+      "id": "target-trial-emulation-specialist",
+      "displayName": "目标试验模拟与真实世界证据专家",
+      "skillIds": [
+        "competing-risks",
+        "difference-in-differences",
+        "estimand-sensitivity-rwe",
+        "external-control-arm",
+        "immortal-time-bias",
+        "interrupted-time-series",
+        "multiple-imputation",
+        "propensity-score-iptw",
+        "rwe-protocol",
+        "target-trial-emulation"
+      ],
+      "localSkillIds": [],
+      "skillCount": 10,
+      "connectorIds": [
+        "clinical-trials",
+        "pubmed",
+        "research-browser"
+      ],
+      "requiredConnectorIds": [],
+      "optionalConnectorIds": [
+        "clinical-trials",
+        "pubmed",
+        "research-browser"
+      ],
+      "mcpServerIds": [],
+      "unresolved": []
+    },
+    {
+      "id": "clinical-trial-design-regulatory-specialist",
+      "displayName": "临床试验设计与监管科学专家",
+      "skillIds": [
+        "adaptive-design-trial",
+        "clinical-trial-protocol-skill",
+        "consort-spirit-reporting",
+        "dsmb-charter",
+        "ich-e9r1-estimand",
+        "interim-analysis-alpha-spending",
+        "pico-endpoint-definition",
+        "randomization-blinding",
+        "randomization-gen",
+        "sample-size-trial",
+        "trial-registration-disclosure"
+      ],
+      "localSkillIds": [],
+      "skillCount": 11,
+      "connectorIds": [
+        "clinical-trials",
+        "literature",
+        "pubmed"
+      ],
+      "requiredConnectorIds": [],
+      "optionalConnectorIds": [
+        "clinical-trials",
+        "literature",
+        "pubmed"
+      ],
+      "mcpServerIds": [],
+      "unresolved": []
+    },
+    {
+      "id": "clinical-pharmacology-safety-specialist",
+      "displayName": "临床药理与药物警戒专家",
+      "skillIds": [
+        "clinical-decision-support",
+        "clinical-reports",
+        "drug-drug-interaction",
+        "faers-disproportionality",
+        "livertox-rucam",
+        "medication-safety-signal",
+        "organ-impairment-dosing",
+        "pkpd-modeling",
+        "population-pk-pd",
+        "vancomycin-auc-tdm"
+      ],
+      "localSkillIds": [],
+      "skillCount": 10,
+      "connectorIds": [
+        "chembl",
+        "drug-regulatory",
+        "pubmed",
+        "research-browser"
+      ],
+      "requiredConnectorIds": [],
+      "optionalConnectorIds": [
+        "chembl",
+        "drug-regulatory",
+        "pubmed",
+        "research-browser"
+      ],
+      "mcpServerIds": [],
+      "unresolved": []
+    },
+    {
+      "id": "pharmacogenomics-precision-dosing-specialist",
+      "displayName": "药物基因组学与精准用药专家",
+      "skillIds": [
+        "allopurinol-hla-b-58-01",
+        "clopidogrel-cyp2c19",
+        "cpic-guideline-application",
+        "cyp2d6-phenoconversion",
+        "hla-adr-risk",
+        "pgx-report",
+        "pharmacogenomic-cds",
+        "pharmcat-annotation",
+        "pharmgkb-clinpgx-evidence",
+        "tacrolimus-cyp3a5",
+        "warfarin-dosing"
+      ],
+      "localSkillIds": [],
+      "skillCount": 11,
+      "connectorIds": [
+        "clinical-genomics",
+        "drug-regulatory",
+        "pubmed"
+      ],
+      "requiredConnectorIds": [],
+      "optionalConnectorIds": [
+        "clinical-genomics",
+        "drug-regulatory",
+        "pubmed"
+      ],
+      "mcpServerIds": [],
+      "unresolved": []
+    },
+    {
+      "id": "evidence-grading-guideline-specialist",
+      "displayName": "证据分级与指南制定专家",
+      "skillIds": [
+        "consort-spirit-reporting",
+        "dose-response-meta",
+        "grade-adolopment-living-review",
+        "grade-evidence-profile",
+        "metafor-r",
+        "network-meta-analysis",
+        "publication-bias-assessment",
+        "quadas-2-assessment",
+        "rob2-assessment",
+        "robins-i-assessment",
+        "systematic-review-screener"
+      ],
+      "localSkillIds": [],
+      "skillCount": 11,
+      "connectorIds": [
+        "literature",
+        "pubmed",
+        "research-browser"
+      ],
+      "requiredConnectorIds": [],
+      "optionalConnectorIds": [
+        "literature",
+        "pubmed",
+        "research-browser"
+      ],
+      "mcpServerIds": [],
+      "unresolved": []
+    },
+    {
+      "id": "clinical-prediction-model-specialist",
+      "displayName": "临床预测模型与验证专家",
+      "skillIds": [
+        "bio-clinical-logistic-regression",
+        "bio-ml-model-validation",
+        "bio-ml-prediction-explanation",
+        "decision-curve-analysis",
+        "external-model-validation",
+        "model-calibration-curve",
+        "nomogram-construction",
+        "table1-baseline",
+        "time-dependent-roc",
+        "univariate-multivariable-cox-regression"
+      ],
+      "localSkillIds": [],
+      "skillCount": 10,
+      "connectorIds": [
+        "literature",
+        "pubmed",
+        "research-browser"
+      ],
+      "requiredConnectorIds": [],
+      "optionalConnectorIds": [
+        "literature",
+        "pubmed",
+        "research-browser"
+      ],
+      "mcpServerIds": [],
+      "unresolved": []
+    },
+    {
+      "id": "imaging-ai-validation-specialist",
+      "displayName": "医学影像 AI 与外部验证专家",
+      "skillIds": [
+        "dicom-nifti-bids-conversion",
+        "ibsi-claim-reporting",
+        "imaging-data-commons",
+        "imaging-model-external-validation",
+        "monai-medical-imaging",
+        "nnunet-segmentation",
+        "pyradiomics-feature-extraction",
+        "quadas-2-assessment",
+        "stain-normalization",
+        "wsi-tile-qc"
+      ],
+      "localSkillIds": [],
+      "skillCount": 10,
+      "connectorIds": [
+        "gdc",
+        "pdc",
+        "research-browser"
+      ],
+      "requiredConnectorIds": [],
+      "optionalConnectorIds": [
+        "gdc",
+        "pdc",
+        "research-browser"
+      ],
+      "mcpServerIds": [],
+      "unresolved": []
+    },
+    {
+      "id": "multiomics-integration-specialist",
+      "displayName": "多组学整合与系统生物学专家",
+      "skillIds": [
+        "bio-multi-omics-integration-design",
+        "bio-multi-omics-integration-mofa-integration",
+        "bio-multi-omics-integration-similarity-network",
+        "bio-multiomics-harmonization",
+        "bio-multiomics-mixomics",
+        "bio-systems-biology-context-specific-models",
+        "multi-omics-clinical-integration-planner",
+        "ontology-term-resolution",
+        "pathway-enrichment",
+        "wgcna-analysis"
+      ],
+      "localSkillIds": [],
+      "skillCount": 10,
+      "connectorIds": [
+        "expression",
+        "literature",
+        "omics-archives",
+        "pathway-commons"
+      ],
+      "requiredConnectorIds": [],
+      "optionalConnectorIds": [
+        "expression",
+        "literature",
+        "omics-archives",
+        "pathway-commons"
+      ],
+      "mcpServerIds": [],
+      "unresolved": []
+    },
+    {
+      "id": "causal-inference-biostatistics-specialist",
+      "displayName": "因果推断与生物统计方法学专家",
+      "skillIds": [
+        "bio-clinical-biostatistics-missing-data-sensitivity",
+        "bio-clinical-biostatistics-multiplicity-graphical",
+        "bio-clinical-biostatistics-subgroup-analysis",
+        "bio-clinical-effect-measures",
+        "difference-in-differences",
+        "multiple-imputation",
+        "propensity-score-iptw",
+        "pymc",
+        "statistical-analysis-advisor",
+        "survival-r",
+        "target-trial-emulation"
+      ],
+      "localSkillIds": [],
+      "skillCount": 11,
+      "connectorIds": [
+        "literature",
+        "pubmed",
+        "research-browser"
+      ],
+      "requiredConnectorIds": [],
+      "optionalConnectorIds": [
+        "literature",
+        "pubmed",
+        "research-browser"
+      ],
+      "mcpServerIds": [],
+      "unresolved": []
+    },
+    {
+      "id": "scientific-writing-reporting-specialist",
+      "displayName": "学术写作与报告规范专家",
+      "skillIds": [
+        "citation-management",
+        "consort-spirit-reporting",
+        "figure-composer",
+        "figure-style",
+        "paper-narrative",
+        "peer-review",
+        "record-statement",
+        "scholar-evaluation",
+        "scientific-visualization",
+        "scientific-writing"
+      ],
+      "localSkillIds": [],
+      "skillCount": 10,
+      "connectorIds": [
+        "biorxiv",
+        "literature",
+        "pubmed"
+      ],
+      "requiredConnectorIds": [],
+      "optionalConnectorIds": [
+        "biorxiv",
+        "literature",
+        "pubmed"
+      ],
+      "mcpServerIds": [],
+      "unresolved": []
+    },
+    {
+      "id": "research-data-governance-specialist",
+      "displayName": "科研数据治理与可复现性专家",
+      "skillIds": [
+        "citation-management",
+        "clinical-deidentification",
+        "datalad",
+        "exploratory-data-analysis",
+        "labarchive-integration",
+        "nextflow",
+        "ontology-term-resolution",
+        "open-notebook",
+        "protocolsio-integration",
+        "uncertainty-and-units"
+      ],
+      "localSkillIds": [],
+      "skillCount": 10,
+      "connectorIds": [
+        "literature",
+        "omics-archives",
+        "research-browser",
+        "zenodo"
+      ],
+      "requiredConnectorIds": [],
+      "optionalConnectorIds": [
+        "literature",
+        "omics-archives",
+        "research-browser",
+        "zenodo"
+      ],
+      "mcpServerIds": [],
+      "unresolved": []
+    },
+    {
+      "id": "protein-design-engineering-specialist",
+      "displayName": "蛋白设计与工程专家",
+      "skillIds": [
+        "bio-structural-biology-binding-site-detection",
+        "bio-structural-biology-structure-validation",
+        "boltz",
+        "esm",
+        "esmfold2",
+        "ligandmpnn",
+        "openfold3",
+        "proteinmpnn",
+        "solublempnn"
+      ],
+      "localSkillIds": [],
+      "skillCount": 9,
+      "connectorIds": [
+        "chemistry",
+        "genes",
+        "protein-annotation",
+        "structures"
+      ],
+      "requiredConnectorIds": [],
+      "optionalConnectorIds": [
+        "chemistry",
+        "genes",
+        "protein-annotation",
+        "structures"
+      ],
+      "mcpServerIds": [],
+      "unresolved": []
+    },
+    {
+      "id": "cryoem-structure-validator",
+      "displayName": "冷冻电镜结构验证专家",
+      "skillIds": [
+        "alphafold2",
+        "bio-structural-biology-structure-validation",
+        "diffdock",
+        "molecular-dynamics",
+        "relion"
+      ],
+      "localSkillIds": [],
+      "skillCount": 5,
+      "connectorIds": [
+        "protein-annotation",
+        "structures"
+      ],
+      "requiredConnectorIds": [],
+      "optionalConnectorIds": [
+        "protein-annotation",
+        "structures"
+      ],
+      "mcpServerIds": [],
+      "unresolved": []
+    },
+    {
+      "id": "spatial-multiomics-architect",
+      "displayName": "空间多组学与组织微环境专家",
+      "skillIds": [
+        "anndata",
+        "cellxgene-census",
+        "matplotlib",
+        "scanpy",
+        "single-cell-research-planner",
+        "spatial-transcriptomics-mapper"
+      ],
+      "localSkillIds": [],
+      "skillCount": 6,
+      "connectorIds": [
+        "cellxgene-discover",
+        "expression",
+        "gdc"
+      ],
+      "requiredConnectorIds": [],
+      "optionalConnectorIds": [
+        "cellxgene-discover",
+        "expression",
+        "gdc"
+      ],
+      "mcpServerIds": [],
+      "unresolved": []
+    },
+    {
+      "id": "proteomics-ptm-specialist",
+      "displayName": "蛋白质组与翻译后修饰专家",
+      "skillIds": [
+        "bio-proteomics-ptm-analysis",
+        "bio-proteomics-quantification",
+        "gsea",
+        "msstats-r",
+        "pathway-enrichment",
+        "pyopenms"
+      ],
+      "localSkillIds": [],
+      "skillCount": 6,
+      "connectorIds": [
+        "genes",
+        "pathway-commons",
+        "pdc",
+        "protein-annotation"
+      ],
+      "requiredConnectorIds": [],
+      "optionalConnectorIds": [
+        "genes",
+        "pathway-commons",
+        "pdc",
+        "protein-annotation"
+      ],
+      "mcpServerIds": [],
+      "unresolved": []
+    },
+    {
+      "id": "metabolomics-exposomics-specialist",
+      "displayName": "代谢组与暴露组专家",
+      "skillIds": [
+        "13c-metabolic-flux",
+        "matchms",
+        "matplotlib",
+        "nmrglue",
+        "pathway-enrichment",
+        "statsmodels"
+      ],
+      "localSkillIds": [],
+      "skillCount": 6,
+      "connectorIds": [
+        "chemistry",
+        "pubmed",
+        "research-browser"
+      ],
+      "requiredConnectorIds": [],
+      "optionalConnectorIds": [
+        "chemistry",
+        "pubmed",
+        "research-browser"
+      ],
+      "mcpServerIds": [],
+      "unresolved": []
+    },
+    {
+      "id": "immunogenomics-neoantigen-specialist",
+      "displayName": "免疫组库与肿瘤抗原专家",
+      "skillIds": [
+        "bio-immuno-mhc-binding",
+        "bio-immunoinformatics-epitope-prediction",
+        "bio-immunoinformatics-neoantigen-prediction",
+        "bio-tcr-bcr-analysis-scirpy-analysis",
+        "cibersort-immune-infiltration-analysis",
+        "immune-pathway-analysis"
+      ],
+      "localSkillIds": [],
+      "skillCount": 6,
+      "connectorIds": [
+        "cellxgene-discover",
+        "gdc",
+        "iedb",
+        "pdc"
+      ],
+      "requiredConnectorIds": [],
+      "optionalConnectorIds": [
+        "cellxgene-discover",
+        "gdc",
+        "iedb",
+        "pdc"
+      ],
+      "mcpServerIds": [],
+      "unresolved": []
+    },
+    {
+      "id": "gene-editing-synthetic-biology-specialist",
+      "displayName": "基因编辑与合成生物学专家",
+      "skillIds": [
+        "bio-crispr-screens-library-design",
+        "bio-crispr-screens-screen-qc",
+        "bio-genome-engineering-base-editing-design",
+        "bio-genome-engineering-grna-design",
+        "bio-genome-engineering-hdr-template-design",
+        "bio-genome-engineering-prime-editing-design"
+      ],
+      "localSkillIds": [],
+      "skillCount": 6,
+      "connectorIds": [
+        "genes",
+        "genomes",
+        "pubmed",
+        "variants"
+      ],
+      "requiredConnectorIds": [],
+      "optionalConnectorIds": [
+        "genes",
+        "genomes",
+        "pubmed",
+        "variants"
+      ],
+      "mcpServerIds": [],
+      "unresolved": []
+    },
+    {
+      "id": "neuroimaging-connectomics-architect",
+      "displayName": "多模态神经影像与连接组专家",
+      "skillIds": [
+        "bids",
+        "matplotlib",
+        "neurokit2",
+        "neuropixels-analysis",
+        "nwb-conversion",
+        "scikit-learn"
+      ],
+      "localSkillIds": [],
+      "skillCount": 6,
+      "connectorIds": [
+        "pubmed",
+        "research-browser",
+        "zenodo"
+      ],
+      "requiredConnectorIds": [],
+      "optionalConnectorIds": [
+        "pubmed",
+        "research-browser",
+        "zenodo"
+      ],
+      "mcpServerIds": [],
+      "unresolved": []
+    },
+    {
+      "id": "pharmacometrics-pkpd-designer",
+      "displayName": "药代动力学 PK/PD 与剂量优化专家",
+      "skillIds": [
+        "dose-response-meta",
+        "organ-impairment-dosing",
+        "pkpd-modeling",
+        "population-pk-pd",
+        "pymc",
+        "vancomycin-auc-tdm"
+      ],
+      "localSkillIds": [],
+      "skillCount": 6,
+      "connectorIds": [
+        "clinical-trials",
+        "drug-regulatory",
+        "pubmed"
+      ],
+      "requiredConnectorIds": [],
+      "optionalConnectorIds": [
+        "clinical-trials",
+        "drug-regulatory",
+        "pubmed"
+      ],
+      "mcpServerIds": [],
+      "unresolved": []
+    },
+    {
+      "id": "synthesis-route-optimizer",
+      "displayName": "合成路线与反应优化专家",
+      "skillIds": [
+        "bio-chemo-admet",
+        "bio-chemo-retrosynthesis",
+        "bio-chemo-virtual-screening",
+        "datamol",
+        "deepchem",
+        "medchem",
+        "rdkit"
+      ],
+      "localSkillIds": [],
+      "skillCount": 7,
+      "connectorIds": [
+        "chembl",
+        "chemistry",
+        "pubmed",
+        "zinc"
+      ],
+      "requiredConnectorIds": [],
+      "optionalConnectorIds": [
+        "chembl",
+        "chemistry",
+        "pubmed",
+        "zinc"
+      ],
+      "mcpServerIds": [],
+      "unresolved": []
+    }
+  ]
+}

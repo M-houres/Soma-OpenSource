@@ -1,0 +1,38 @@
+name: soma-ops-backup
+
+services:
+  backup:
+    build:
+      context: ..
+      dockerfile: Dockerfile
+    profiles: ['backup']
+    env_file:
+      - ${SOMA_BACKUP_ENV_FILE:?SOMA_BACKUP_ENV_FILE is required}
+    environment:
+      SOMA_BACKUP_MODE: direct
+      SOMA_BACKUP_OUTPUT: /var/backups/soma
+      SOMA_BACKUP_PASSPHRASE_FILE: /run/secrets/soma-backup-passphrase
+      SOMA_BACKUP_RETENTION_COUNT: ${SOMA_BACKUP_RETENTION_COUNT:-30}
+      SOMA_BACKUP_RETENTION_DAYS: ${SOMA_BACKUP_RETENTION_DAYS:-30}
+    command: ['node', 'dist/scripts/postgres-backup.js', '--action', 'backup']
+    volumes:
+      - soma_ops_backups:/var/backups/soma
+      - ${SOMA_BACKUP_PASSPHRASE_FILE:?SOMA_BACKUP_PASSPHRASE_FILE is required}:/run/secrets/soma-backup-passphrase:ro
+    networks:
+      - soma_ops
+    user: node
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    restart: 'no'
+
+volumes:
+  soma_ops_backups:
+    external: true
+    name: ${SOMA_OPS_BACKUP_VOLUME:-soma_ops_backups}
+
+networks:
+  soma_ops:
+    external: true
+    name: ${SOMA_OPS_NETWORK:-soma-ops_default}

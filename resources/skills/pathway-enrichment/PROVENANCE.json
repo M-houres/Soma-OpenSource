@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "pathway-enrichment",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/pathway-enrichment",
+  "license": "MIT",
+  "sourceLicenseDeclared": "MIT",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "pathway-enrichment",
+    "descriptionSha256": "02fb87328d363a6a68f390d9ba6c72dd3b8354bda65fa8be5b7bce3e690dcf3d",
+    "descriptionLength": 1011
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "c8c44dc8a49a5866500c9d4a1d85bc1cd360ec8c9c3a5477e2e73510df135485",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "c8c44dc8a49a5866500c9d4a1d85bc1cd360ec8c9c3a5477e2e73510df135485",
+        "bytes": 17440
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false
+}

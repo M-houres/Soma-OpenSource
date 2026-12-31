@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-plasmodiumdrugres",
+  "catalogNumber": "SOMA-SK-0784",
+  "sourceId": "nfcore-plasmodiumdrugres",
+  "sourcePackage": "09 宏基因组与微生物组",
+  "group": "宏基因组与微生物组",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "09 宏基因组与微生物组",
+  "sourceHash": "4f9be2d1bbdd0e7335c2ecdf7945762a156994546a57ea9232f4989e08a68852"
+}

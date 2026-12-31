@@ -1,0 +1,11 @@
+{
+  "skillId": "06-spatial-omics-spatial-metabolomics",
+  "catalogNumber": "SOMA-SK-0483",
+  "sourceId": "06-spatial-omics-spatial-metabolomics",
+  "sourcePackage": "06 空间组学",
+  "group": "空间组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "06 空间组学",
+  "sourceHash": "93224fbded555750ab5524e58bac577f25e1c1844a881a2eb662b0b9236fe8a6"
+}

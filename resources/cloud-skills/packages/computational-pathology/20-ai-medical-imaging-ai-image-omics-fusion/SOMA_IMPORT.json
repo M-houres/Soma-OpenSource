@@ -1,0 +1,11 @@
+{
+  "skillId": "20-ai-medical-imaging-ai-image-omics-fusion",
+  "catalogNumber": "SOMA-SK-0999",
+  "sourceId": "20-ai-medical-imaging-ai-image-omics-fusion",
+  "sourcePackage": "20 AI医学影像",
+  "group": "计算病理",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "20 AI医学影像",
+  "sourceHash": "ed3fc576938ef13d657deab2a62df7f30567460015006463fd560de41b489faf"
+}

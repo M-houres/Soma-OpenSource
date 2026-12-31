@@ -1,0 +1,11 @@
+{
+  "skillId": "09-metagenomics-16s-analysis",
+  "catalogNumber": "SOMA-SK-0728",
+  "sourceId": "09-metagenomics-16s-analysis",
+  "sourcePackage": "09 宏基因组与微生物组",
+  "group": "宏基因组与微生物组",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "09 宏基因组与微生物组",
+  "sourceHash": "9b946eaed891afdc1e02b8d085bcb2dfb9f26ec558821355b779fb596f7778c9"
+}

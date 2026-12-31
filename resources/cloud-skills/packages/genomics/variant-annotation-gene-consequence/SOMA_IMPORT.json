@@ -1,0 +1,11 @@
+{
+  "skillId": "variant-annotation-gene-consequence",
+  "catalogNumber": "SOMA-SK-0204",
+  "sourceId": "variant-annotation-gene-consequence",
+  "sourcePackage": "01 基因组学",
+  "group": "基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "01 基因组学",
+  "sourceHash": "4b7031a52a34cc39a3176459ea76c5e7e7168af6a04104d56e0e5a2a93c53f78"
+}

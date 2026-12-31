@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-nanostring",
+  "catalogNumber": "SOMA-SK-0353",
+  "sourceId": "nfcore-nanostring",
+  "sourcePackage": "04 转录组学",
+  "group": "转录组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "04 转录组学",
+  "sourceHash": "e1876ff47503a8a5f04678eed33ee1a7fec14551ff75c2687667eae865d43cba"
+}

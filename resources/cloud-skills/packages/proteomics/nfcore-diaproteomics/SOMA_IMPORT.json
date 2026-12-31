@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-diaproteomics",
+  "catalogNumber": "SOMA-SK-0560",
+  "sourceId": "nfcore-diaproteomics",
+  "sourcePackage": "07 蛋白质组学",
+  "group": "蛋白质组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "07 蛋白质组学",
+  "sourceHash": "1fcb9b8ffc7ba8278134200f1e6df5cd534c4eeee2ad755d60fc7d864dd57036"
+}

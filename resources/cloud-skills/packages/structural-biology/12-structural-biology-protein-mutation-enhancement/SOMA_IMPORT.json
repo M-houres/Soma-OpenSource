@@ -1,0 +1,11 @@
+{
+  "skillId": "12-structural-biology-protein-mutation-enhancement",
+  "catalogNumber": "SOMA-SK-0621",
+  "sourceId": "12-structural-biology-protein-mutation-enhancement",
+  "sourcePackage": "12 结构生物学",
+  "group": "结构生物学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "12 结构生物学",
+  "sourceHash": "d15802cb8b71c2d33bd87cf76b9cce6018c2bb6d62e3cd8647414d4eefb91738"
+}

@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "slug": "warfarin-dosing",
+  "provenanceKind": "soma-original",
+  "upstreamRepo": "M-houres/Soma",
+  "upstreamRepoUrl": "https://github.com/M-houres/Soma",
+  "upstreamCommit": "36c92688066f695cc4b17a0e4b3934c25674fd14",
+  "sourcePath": "resources/skills/warfarin-dosing",
+  "license": "Apache-2.0",
+  "sourceLicenseDeclared": "Apache-2.0",
+  "rootRepositoryLicense": "Apache-2.0",
+  "licenseFallback": false,
+  "licenseFiles": [
+    "LICENSE"
+  ],
+  "importedAt": "2026-11-14T00:00:00+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "warfarin-dosing",
+    "descriptionSha256": "3b2d154ab2d24974615b47fcc5827b56ca106a613eb9256664f408dd7106e7e0",
+    "descriptionLength": 49
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "3f585b0cd82183b245d85ff446b97437fa87e3f99bbad1e3e1ad4207b9164c05",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "3f585b0cd82183b245d85ff446b97437fa87e3f99bbad1e3e1ad4207b9164c05",
+        "bytes": 2673
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false,
+  "references": [
+    {
+      "name": "CPIC warfarin",
+      "url": "https://cpicpgx.org/guidelines/",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "name": "PharmGKB warfarin",
+      "url": "https://www.pharmgkb.org/",
+      "license": "CC-BY-SA-4.0"
+    }
+  ],
+  "verification": {
+    "asOf": "2026-11-14",
+    "level": "syntax-ok",
+    "evidenceKind": "soma-original",
+    "workflowPassed": false,
+    "note": "Soma-authored first-batch Skill. Structure and frontmatter validated; end-to-end workflow not yet executed."
+  }
+}

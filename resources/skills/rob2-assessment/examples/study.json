@@ -1,0 +1,91 @@
+{
+  "studies": [
+    {
+      "study": "Trial A",
+      "outcome": "All-cause mortality",
+      "timepoint": "12 weeks",
+      "domains": {
+        "randomization": {
+          "judgement": "low",
+          "support": "Table 1, p.3",
+          "signals": {"sequence_generation": "low", "allocation_concealment": "low"}
+        },
+        "deviations": {
+          "judgement": "low",
+          "support": "Methods, p.4",
+          "signals": {"blind": "yes", "analysis": "intention-to-treat"}
+        },
+        "missing": {
+          "judgement": "low",
+          "support": "Figure 1, p.6",
+          "signals": {"missing_outcome": "3%"}
+        },
+        "measurement": {
+          "judgement": "low",
+          "support": "Methods, p.4"
+        },
+        "selection": {
+          "judgement": "low",
+          "support": "Protocol, p.2"
+        }
+      }
+    },
+    {
+      "study": "Trial B",
+      "outcome": "All-cause mortality",
+      "timepoint": "12 weeks",
+      "domains": {
+        "randomization": {
+          "judgement": "low",
+          "support": "Table 1, p.3"
+        },
+        "deviations": {
+          "judgement": "some concerns",
+          "support": "Methods, p.4",
+          "signals": {"blind": "open-label"}
+        },
+        "missing": {
+          "judgement": "low",
+          "support": "Figure 1, p.6"
+        },
+        "measurement": {
+          "judgement": "low",
+          "support": "Methods, p.4"
+        },
+        "selection": {
+          "judgement": "low",
+          "support": "Protocol, p.2"
+        }
+      }
+    },
+    {
+      "study": "Trial C",
+      "outcome": "All-cause mortality",
+      "timepoint": "12 weeks",
+      "domains": {
+        "randomization": {
+          "judgement": "some concerns",
+          "support": "Methods, p.3",
+          "signals": {"sequence_generation": "unclear"}
+        },
+        "deviations": {
+          "judgement": "some concerns",
+          "support": "Methods, p.4"
+        },
+        "missing": {
+          "judgement": "high",
+          "support": "Results, p.7",
+          "signals": {"missing_outcome": "23%"}
+        },
+        "measurement": {
+          "judgement": "low",
+          "support": "Methods, p.4"
+        },
+        "selection": {
+          "judgement": "some concerns",
+          "support": "Protocol, p.2"
+        }
+      }
+    }
+  ]
+}

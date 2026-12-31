@@ -1,0 +1,11 @@
+{
+  "skillId": "26-synthetic-biology-self-driving-lab",
+  "catalogNumber": "SOMA-SK-0103",
+  "sourceId": "26-synthetic-biology-self-driving-lab",
+  "sourcePackage": "26 合成生物学",
+  "group": "统计、设计与实验自动化",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "26 合成生物学",
+  "sourceHash": "7b0296bf3504834e5dfb5c497933757cb1f48ad4082f0563b81f1b9d9e9425d4"
+}

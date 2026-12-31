@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-rnasplice",
+  "catalogNumber": "SOMA-SK-0388",
+  "sourceId": "nfcore-rnasplice",
+  "sourcePackage": "04 转录组学",
+  "group": "转录组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "04 转录组学",
+  "sourceHash": "046171e3cdde766989841a9d9c18ddd67c12e85c4b7421608f0a9bd2a44bd55d"
+}

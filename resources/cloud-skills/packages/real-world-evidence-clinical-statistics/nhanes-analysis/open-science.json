@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "helpers": [
+    {
+      "id": "nhanes-analysis",
+      "language": "python",
+      "interfaceRevision": 1,
+      "implementation": "kernel.py",
+      "exports": [
+        "nhanes_cycles",
+        "nhanes_file_names",
+        "nhanes_codebook_variables",
+        "nhanes_fetch_text",
+        "nhanes_download",
+        "nhanes_read",
+        "nhanes_merge",
+        "nhanes_combined_weight",
+        "svy_mean",
+        "svy_prop",
+        "svy_table_one",
+        "svy_glm"
+      ],
+      "dependencies": []
+    }
+  ]
+}

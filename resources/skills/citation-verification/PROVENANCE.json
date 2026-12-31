@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "slug": "citation-verification",
+  "upstreamRepo": "KalarisLabs/research-agent-skills",
+  "upstreamRepoUrl": "https://github.com/KalarisLabs/research-agent-skills",
+  "upstreamCommit": "84acb5137f649ff827a72b30f7da1c0a45bf37e7",
+  "sourcePath": "skills/citation-verification",
+  "sourceUrl": "https://github.com/KalarisLabs/research-agent-skills/tree/84acb5137f649ff827a72b30f7da1c0a45bf37e7/skills/citation-verification",
+  "license": "MIT",
+  "sourceLicenseDeclared": "MIT",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [
+    "LICENSE"
+  ],
+  "licenseSource": "upstream LICENSE",
+  "importedAt": "2026-12-28T00:00:00Z",
+  "runtimeClass": "python-scripts",
+  "windowsNativeAvailable": "yes",
+  "dependencies": {
+    "files": [],
+    "requirements": [
+      "Python>=3.9（标准库）",
+      "网络：api.crossref.org、api.datacite.org、api.openalex.org、eutils.ncbi.nlm.nih.gov、export.arxiv.org"
+    ],
+    "pythonImports": [
+      "__future__",
+      "argparse",
+      "difflib",
+      "json",
+      "os",
+      "re",
+      "sys",
+      "time",
+      "unicodedata",
+      "urllib",
+      "xml"
+    ]
+  },
+  "sourceArchive": {
+    "url": "https://codeload.github.com/KalarisLabs/research-agent-skills/zip/84acb5137f649ff827a72b30f7da1c0a45bf37e7",
+    "sha256": "9fe9225c0a2a90d68957f3d2936e3c4823705cdc9ce7e044c85f8d4da93c0841",
+    "bytes": 16274970
+  },
+  "g9": {
+    "focusGroup": "学术打假",
+    "curation": "Second curated batch of research-integrity skills with explicit MIT or Apache-2.0 licences; Soma metadata and boundary-preserving adaptations applied.",
+    "fileCounts": {
+      "python": 1,
+      "r": 0,
+      "shell": 0,
+      "node": 0
+    },
+    "totalBytes": 41828,
+    "fileCount": 4
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "62d725da906048f3cab683b5c353371d879e4ad9d1d60c08339f4a4d89d9e8e8",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "719e1e018cd7b88350b0cd090db0f2430371d307c2351d755f41468ba334b80f",
+        "bytes": 10081
+      }
+    ]
+  },
+  "verification": {
+    "recordedAt": "2026-12-28T00:00:00Z",
+    "workflowPassed": false,
+    "executionStatus": "syntax-ok",
+    "level": "syntax-ok",
+    "python": {
+      "fileCount": 1,
+      "runtimeAvailable": true,
+      "smokeStatus": "help-ok",
+      "note": "Bundled Python files compile and selected --help smoke checks pass; no end-to-end scientific workflow was executed for this import."
+    },
+    "note": "A syntax or help check is not a passed scientific/integrity workflow. Final misconduct determinations require human and institutional review."
+  },
+  "soma": {
+    "groupId": "academic-fraud-review",
+    "groupName": "学术打假",
+    "adaptations": [
+      "Frontmatter converted to Soma metadata schema; scripts and reference facts retained.",
+      "MIT LICENSE bundled; no live citation verification workflow was executed during import."
+    ]
+  }
+}

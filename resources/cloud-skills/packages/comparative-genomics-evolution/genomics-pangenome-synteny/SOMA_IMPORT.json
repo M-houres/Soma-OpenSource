@@ -1,0 +1,12 @@
+{
+  "skillId": "genomics-pangenome-synteny",
+  "catalogNumber": "SOMA-SK-0269",
+  "sourceId": "genomics-pangenome-synteny",
+  "legacyId": "codar-genomics-skill-c603eced80b6",
+  "sourcePackage": "01 基因组学",
+  "group": "比较基因组与进化",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "01 基因组学",
+  "sourceHash": "054f9a188153e4d0533529e8fa62c54106356e57551360b3644630f22f1579b0"
+}

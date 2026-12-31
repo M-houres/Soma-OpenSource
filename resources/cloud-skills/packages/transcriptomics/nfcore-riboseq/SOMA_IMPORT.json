@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-riboseq",
+  "catalogNumber": "SOMA-SK-0394",
+  "sourceId": "nfcore-riboseq",
+  "sourcePackage": "04 转录组学",
+  "group": "转录组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "04 转录组学",
+  "sourceHash": "9efd1f35df984c445ccb43484330c16c9e3b13ea4a7aad5e4bbd6d6819d19a9c"
+}

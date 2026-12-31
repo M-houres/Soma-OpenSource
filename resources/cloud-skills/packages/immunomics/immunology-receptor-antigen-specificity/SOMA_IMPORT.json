@@ -1,0 +1,12 @@
+{
+  "skillId": "immunology-receptor-antigen-specificity",
+  "catalogNumber": "SOMA-SK-0766",
+  "sourceId": "immunology-receptor-antigen-specificity",
+  "legacyId": "codar-immunomics-skill-4237c34f531d",
+  "sourcePackage": "16 免疫组学",
+  "group": "免疫组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "16 免疫组学",
+  "sourceHash": "448ed3ec2779e060a329c6b71262662bc2bef2a63d233b4d63ae2db71c95fb5c"
+}

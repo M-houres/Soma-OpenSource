@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "nextflow",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/nextflow",
+  "license": "Apache-2.0",
+  "sourceLicenseDeclared": "Apache-2.0",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "wsl-or-linux",
+  "windowsNativeAvailable": "no",
+  "sourceMetadata": {
+    "name": "nextflow",
+    "descriptionSha256": "2e0deba72ebfb458dcf5efeefd6da221ac3892d21f3d4b2a525b2868e087079a",
+    "descriptionLength": 307
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "c5ff6891d2c8adaadc364c152ff148c8e15798c8157e4499b6b24363bd4fca0e",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "c5ff6891d2c8adaadc364c152ff148c8e15798c8157e4499b6b24363bd4fca0e",
+        "bytes": 15613
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false
+}

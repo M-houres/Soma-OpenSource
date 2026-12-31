@@ -1,0 +1,11 @@
+{
+  "skillId": "18-precision-medicine-diagnostic-biomarker",
+  "catalogNumber": "SOMA-SK-0949",
+  "sourceId": "18-precision-medicine-diagnostic-biomarker",
+  "sourcePackage": "18 精准医学",
+  "group": "精准医学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "18 精准医学",
+  "sourceHash": "9a7039120374c585433846465e27b80acfd7d9646b44393003d6be90ee0e6ef6"
+}

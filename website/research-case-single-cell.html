@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>肿瘤单细胞免疫图谱 · 研究案例 · Soma</title>
+  <meta name="description" content="6,879 个细胞通过质控，得到 9 类细胞。恶性细胞 29.3%，CD8 T 25.6%；31 个 Leiden 簇与源注释的 ARI 0.302、NMI 0.564，marker 格局与标签一致。" />
+  <meta name="author" content="Soma" />
+  <meta name="theme-color" content="#fbfbf9" />
+  <meta name="soma:catalog" content="canonical=1072;userSelectable=1068;preinstalled=25;local=590;cloud=482;installable=1047;groups=37" />
+  <link rel="canonical" href="https://soma.restin.top/research-case-single-cell.html" />
+  <link rel="alternate" type="text/plain" href="https://soma.restin.top/llms.txt" title="Soma LLM index" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="assets/site.css?v=20261212al" />
+  <link rel="stylesheet" href="assets/site-v4.css?v=20261212al" />
+  <link rel="stylesheet" href="assets/site-v6.css?v=20261212al" />
+  <link rel="stylesheet" href="assets/research-cases.css?v=20261212al" />
+  <link rel="stylesheet" href="assets/site-v7.css?v=20261212al" />
+  <link rel="stylesheet" href="assets/aipoch-shared.css?v=20261212al" />
+  <link rel="stylesheet" href="assets/case-detail-aipoch.css?v=20261212al" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Soma" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:title" content="肿瘤单细胞免疫图谱 · 研究案例 · Soma" />
+  <meta property="og:description" content="6,879 个细胞通过质控，得到 9 类细胞。恶性细胞 29.3%，CD8 T 25.6%；31 个 Leiden 簇与源注释的 ARI 0.302、NMI 0.564，marker 格局与标签一致。" />
+  <meta property="og:url" content="https://soma.restin.top/research-case-single-cell.html" />
+  <meta property="og:image" content="https://soma.restin.top/assets/research-cases/singlecell-cover.webp" />
+  <meta property="og:image:alt" content="黑色素瘤单细胞数据的 UMAP 细胞类型图" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="肿瘤单细胞免疫图谱 · 研究案例 · Soma" />
+  <meta name="twitter:description" content="6,879 个细胞通过质控，得到 9 类细胞。恶性细胞 29.3%，CD8 T 25.6%；31 个 Leiden 簇与源注释的 ARI 0.302、NMI 0.564，marker 格局与标签一致。" />
+  <meta name="twitter:image" content="https://soma.restin.top/assets/research-cases/singlecell-cover.webp" />
+  <meta name="twitter:image:alt" content="黑色素瘤单细胞数据的 UMAP 细胞类型图" />
+  <meta property="article:modified_time" content="2026-12-27T17:59:05.701Z" />
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://soma.restin.top/#organization",
+      "name": "Soma",
+      "legalName": "西安市高新区格物致知广告部（个体工商户）",
+      "url": "https://soma.restin.top/",
+      "logo": "https://soma.restin.top/assets/logo-mark.svg",
+      "email": "mailto:1036395054@qq.com",
+      "description": "Soma 是面向生命医学研究的本地 AI 科研工作台，帮助研究者从问题、文献和公共数据出发，完成分析、核对结果并保留可复现过程。",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "CN",
+        "addressRegion": "陕西省",
+        "addressLocality": "西安市",
+        "streetAddress": "高新区丈八街办枫林路2号创新数码时空A211室"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "mailto:1036395054@qq.com",
+        "availableLanguage": [
+          "zh-CN"
+        ]
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://soma.restin.top/#website",
+      "url": "https://soma.restin.top/",
+      "name": "Soma",
+      "inLanguage": "zh-CN",
+      "publisher": {
+        "@id": "https://soma.restin.top/#organization"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://soma.restin.top/#software",
+      "name": "Soma",
+      "alternateName": "Soma AI for Science Workbench",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "Biomedical research",
+      "operatingSystem": "Windows 10, Windows 11",
+      "softwareVersion": "4.6.20",
+      "url": "https://soma.restin.top/",
+      "downloadUrl": "https://soma.restin.top/app/stable/releases/4.6.20/90ae3c29592c6c65/Soma-4.6.20-win-x64-setup.exe",
+      "image": "https://soma.restin.top/assets/screenshots/new-research-1440.webp?v=20261119j",
+      "inLanguage": "zh-CN",
+      "description": "面向生物医学研究的本地科研工作台，支持文献与公共数据检索、研究设计、生信分析、结果核对和可复现记录。",
+      "featureList": [
+        "公共数据检索与版本核对",
+        "单细胞与空间转录组分析",
+        "生存分析与统计复核",
+        "文献综述与证据整理",
+        "本机执行与运行记录"
+      ],
+      "publisher": {
+        "@id": "https://soma.restin.top/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://soma.restin.top/research-case-single-cell.html#webpage",
+      "url": "https://soma.restin.top/research-case-single-cell.html",
+      "name": "肿瘤单细胞免疫图谱 · 研究案例 · Soma",
+      "description": "6,879 个细胞通过质控，得到 9 类细胞。恶性细胞 29.3%，CD8 T 25.6%；31 个 Leiden 簇与源注释的 ARI 0.302、NMI 0.564，marker 格局与标签一致。",
+      "inLanguage": "zh-CN",
+      "isPartOf": {
+        "@id": "https://soma.restin.top/#website"
+      },
+      "about": {
+        "@id": "https://soma.restin.top/#software"
+      },
+      "publisher": {
+        "@id": "https://soma.restin.top/#organization"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://soma.restin.top/assets/research-cases/singlecell-cover.webp",
+        "caption": "黑色素瘤单细胞数据的 UMAP 细胞类型图"
+      },
+      "dateModified": "2026-12-27T17:59:05.701Z",
+      "mainEntity": {
+        "@id": "https://soma.restin.top/research-case-single-cell.html#article"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://soma.restin.top/research-case-single-cell.html#article",
+      "headline": "肿瘤单细胞免疫图谱",
+      "description": "6,879 个细胞通过质控，得到 9 类细胞。恶性细胞 29.3%，CD8 T 25.6%；31 个 Leiden 簇与源注释的 ARI 0.302、NMI 0.564，marker 格局与标签一致。",
+      "image": "https://soma.restin.top/assets/research-cases/singlecell-cover.webp",
+      "inLanguage": "zh-CN",
+      "isPartOf": {
+        "@id": "https://soma.restin.top/#website"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://soma.restin.top/research-case-single-cell.html#webpage"
+      },
+      "author": {
+        "@id": "https://soma.restin.top/#organization"
+      },
+      "publisher": {
+        "@id": "https://soma.restin.top/#organization"
+      },
+      "dateModified": "2026-12-27T17:59:05.701Z"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://soma.restin.top/research-case-single-cell.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首页",
+          "item": "https://soma.restin.top/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "研究案例",
+          "item": "https://soma.restin.top/research-cases.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "肿瘤单细胞免疫图谱",
+          "item": "https://soma.restin.top/research-case-single-cell.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://soma.restin.top/research-case-single-cell.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "“肿瘤单细胞免疫图谱”这个案例回答什么问题？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "7,186 个黑色素瘤细胞、32 个样本，能还原出怎样的肿瘤生态系统？"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "这个案例用了哪些数据？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "GSE115978 黑色素瘤 scRNA-seq；6,879 个细胞 · 32 个样本。数据来自公开来源，使用时仍需核对来源许可、版本和访问条件。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "用了什么方法，主要结果是什么？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "scanpy · Leiden · marker 核对。6,879 个细胞通过质控，得到 9 类细胞。恶性细胞 29.3%，CD8 T 25.6%；31 个 Leiden 簇与源注释的 ARI 0.302、NMI 0.564，marker 格局与标签一致。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "这个结果能直接用于临床吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不能。案例用于展示研究方法和可复现流程，结果来自公开数据的单次运行，不构成临床诊断、用药、预后或治疗建议。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "可以换成自己的数据吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以先核对数据许可、字段和格式是否与案例一致，再按同一流程运行。不同队列、染色条件、缺失模式或随访定义都可能改变结果，不能把本案例的指标直接当作新数据的预期表现。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "怎样在 Soma 中复现这个案例？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "从官网下载 Soma，打开案例后按页面列出的数据来源、参数和步骤运行；先核对输入版本与权限，再检查结果文件、统计量和运行记录。"
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+</head>
+<body class="market-page rc-page case-detail-aipoch aipoch-site">
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="index.html" aria-label="Soma 首页">
+        <img src="assets/logo-mark.svg" alt="" width="30" height="30" />
+        <span>Soma</span>
+      </a>
+      <nav class="nav" aria-label="主导航"><a class="nav-link" href="index.html">产品</a><a class="nav-link is-active" href="research-cases.html" aria-current="page">案例</a><a class="nav-link" href="skills.html">技能库</a><a class="nav-link" href="databases.html">科研数据</a><a class="nav-link" href="docs.html">指南</a></nav>
+      <div class="topbar-actions">
+        <a class="btn btn-ink btn-sm nav-download" href="https://soma.restin.top/app/stable/releases/4.6.20/90ae3c29592c6c65/Soma-4.6.20-win-x64-setup.exe?src=website" data-soma-installer-link="win-x64">下载 Soma</a>
+        <button class="icon-btn menu-btn" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="打开菜单"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" data-menu-panel aria-label="移动端导航">
+      <a href="index.html">产品</a><a href="research-cases.html" class="is-active">案例</a><a href="skills.html">技能库</a><a href="databases.html">科研数据</a><a href="docs.html">指南</a>
+    </nav>
+  </header>
+  <main id="main">
+<section class="rcd-hero">
+  <div class="rcd-wrap">
+    <a class="rcd-back" href="research-cases.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg> 研究案例</a>
+    <h1>肿瘤单细胞免疫图谱</h1>
+    <p class="rcd-summary">7,186 个黑色素瘤细胞、32 个样本，能还原出怎样的肿瘤生态系统？</p>
+    <div class="rcd-actions">
+      <a class="rcd-button rcd-button-primary" href="soma://case/undefined?version=undefined">在 Soma 中打开 <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="rcd-button" href="https://soma.restin.top/app/stable/releases/4.6.20/90ae3c29592c6c65/Soma-4.6.20-win-x64-setup.exe?src=website" data-soma-installer-link="win-x64">下载 Soma</a>
+      <a class="rcd-button" href="#data-source">查看数据来源</a>
+    </div>
+    <figure class="rcd-cover">
+      <img src="assets/research-cases/singlecell-cover.webp" alt="黑色素瘤单细胞数据的 UMAP 细胞类型图" width="1700" height="1294" loading="eager" decoding="async" fetchpriority="high" />
+      <figcaption><span>单细胞 · Soma 运行记录</span><span>6,879 个细胞 · 32 个样本</span></figcaption>
+    </figure>
+  </div>
+</section>
+<section class="rcd-facts"><div class="rcd-wrap rcd-fact-grid"><div><span>数据</span><b>GSE115978 黑色素瘤 scRNA-seq</b></div><div><span>样本量</span><b>6,879 个细胞 · 32 个样本</b></div><div><span>方法</span><b>scanpy · Leiden · marker 核对</b></div><div><span>结果</span><b>9 类细胞 · 31 个 Leiden 簇</b></div></div></section>
+<div class="rcd-wrap"><section class="rcd-key-finding"><span>关键发现</span><p>6,879 个细胞通过质控，得到 9 类细胞。恶性细胞 29.3%，CD8 T 25.6%；31 个 Leiden 簇与源注释的 ARI 0.302、NMI 0.564，marker 格局与标签一致。</p></section></div>
+<div class="rcd-wrap rcd-body"><article class="rcd-article rc-article"><section id="question"><h2>案例目标</h2><p>这份数据来自 GSE115978，包含 32 个黑色素瘤样本和 7,186 个细胞。我们先检查发布者给出的九类细胞是否有 marker 支持，再看 Leiden 聚类能否复现这些标签，最后回到治疗背景解释组成差异。</p></section><section id="background"><h2>研究背景</h2><p>肿瘤单细胞数据常把三件事放在一张图上：细胞类型标签、无监督聚类和样本背景。标签来自谁、聚类是否复现标签、治疗前后差异能否归因于治疗，是三个不同层次的问题。</p>
+<p>如果只盯着一张 UMAP，很容易把聚类边界当成新的细胞类型，或把样本差异说成治疗效应。因此这里先核身份，再看结构，最后才描述治疗背景。</p></section><section id="method"><h2>研究方法</h2><ol class="rc-method"><li><b>预处理。</b>每细胞总量缩放到 10,000 counts，log1p 转换；保留原始 counts 层。</li><li><b>降维聚类。</b>选择 2,000 个高变基因，PCA 30 维，15 近邻图，UMAP；Leiden resolution=1.0 得到 31 个簇。聚类只用于检查结构，不用于重新定义细胞类型。</li><li><b>一致性评估。</b>计算 Leiden 聚类与源注释的 ARI、NMI，以及每个簇的多数类型与纯度。</li><li><b>Marker 核对。</b>统计每类细胞的谱系 marker 平均表达与检出比例，生成点图；这是对源标签的合理性检查，不是重新注释。</li><li><b>治疗背景。</b>按 <code>treatment.group</code> 汇总细胞组成，只作观察性描述。</li></ol></section><section id="objectives"><h2>研究目标</h2><div class="rc-goals"><ul><li>核对九类细胞的谱系 marker 与源注释是否一致。</li><li>评估 Leiden 聚类与源标签的一致度，找出混合的亚群。</li><li>描述治疗前后的细胞组成，不把观察性差异解释成疗效。</li></ul></div></section><section id="questions"><h2>拟解决的关键问题</h2><div class="rc-goals"><ul><li>九类细胞的 marker 是否支持源注释？</li><li>无监督聚类能复现多少源标签，T 细胞亚群是否连续？</li><li>治疗前后的组成差异，能说明治疗效应吗？</li></ul></div></section><section id="flow"><h2>分析流程</h2><p>分析分成身份核对、结构检查和样本背景三步。</p><ol class="rc-flow"><li>读取表达矩阵、源注释和样本信息，排除 307 个标签为 <code>?</code> 的未定类细胞。</li><li>完成归一化、log1p、高变基因筛选、PCA、近邻图和 UMAP。</li><li>运行 Leiden resolution=1.0，得到 31 个簇；聚类只用于检查结构。</li><li>计算 ARI、NMI 和每簇纯度，比较无监督结构与源标签。</li><li>用谱系 marker 点图核对九类细胞，再按治疗背景汇总细胞组成。</li></ol></section><section id="data"><h2>数据准备</h2><h3 class="rc-subhead" id="data-source">数据来源</h3><p>数据来自 GEO GSE115978 人黑色素瘤单细胞 RNA-seq（Jerby-Arnon 等，Cell 2018）。原始矩阵为 7,186 个细胞 × 23,686 个基因，细胞类型、样本和治疗分组均来自随数据发布的注释文件。</p>
+<div class="rc-data-grid"><div><b>7,186</b><span>原始细胞</span></div><div><b>32</b><span>样本</span></div><div><b>6,879</b><span>质控后细胞</span></div><div><b>22,411</b><span>质控后基因</span></div></div>
+<p class="rc-note">排除 307 个源标签为 <code>?</code> 的未定类细胞。中位每细胞 4,114 个基因、275,970 counts。该矩阵不含 MT- 线粒体基因，线粒体比例质控在本数据上不可用；质控未额外剔除细胞。</p></section><section id="run"><h2>用户操作教程</h2><p>按下面步骤复现时，先核对细胞、基因和注释是否一一对应，再开始运行。</p>
+<div class="rc-run-steps"><article><span>01</span><h3>新建研究</h3><p>新建单细胞研究，载入表达矩阵和源注释，确认细胞条形码与样本信息一致。</p></article><article><span>02</span><h3>核对输入</h3><p>确认 7,186 个原始细胞、32 个样本和九类源标签，排除未定类细胞后开始。</p></article><article><span>03</span><h3>执行分析</h3><p>运行标准单细胞流程，同时计算 ARI/NMI、簇纯度和 marker 点图。</p></article><article><span>04</span><h3>检查交付</h3><p>打开 UMAP、组成表、marker 点图和完整报告；治疗比较只作观察性描述。</p></article></div></section><section id="results"><h2>数据分析与结果</h2><p>先确认细胞身份，再看聚类结构。九类细胞在对应谱系 marker 上形成清晰块，随后用 ARI/NMI 检查无监督结构。</p>
+<figure class="rc-figure rc-figure-wide"><img src="assets/research-cases/singlecell-cover.webp" alt="黑色素瘤单细胞 UMAP 细胞类型图" width="1700" height="1294" loading="lazy" decoding="async" /><figcaption>每个点是一个细胞，颜色为源注释类型。恶性细胞形成多个独立区域，T/NK 形成连续云团，B、髓系和基质细胞各自分离。</figcaption></figure>
+<div class="rc-metrics"><div><b>2,018</b><span>恶性细胞</span><small>29.3%</small></div><div><b>1,759</b><span>CD8 T</span><small>25.6%</small></div><div><b>31</b><span>Leiden 簇</span><small>resolution 1.0</small></div><div><b>0.564</b><span>NMI vs 源注释</span><small>ARI 0.302</small></div></div>
+<div class="rc-table-wrap"><table class="rc-table"><thead><tr><th>细胞类型</th><th>细胞数</th><th>比例</th><th>marker 核对</th></tr></thead><tbody><tr><td class="rc-table-key">Malignant</td><td>2,018</td><td>29.3%</td><td>MLANA / PMEL / TYR / MITF 高表达</td></tr><tr><td class="rc-table-key">CD8 T</td><td>1,759</td><td>25.6%</td><td>CD8A / CD8B / GZMK / CCL5</td></tr><tr><td class="rc-table-key">CD4 T</td><td>856</td><td>12.4%</td><td>CD4 / IL7R / LTB / FOXP3</td></tr><tr><td class="rc-table-key">T (other)</td><td>706</td><td>10.3%</td><td>CD3D / CD3E / TRAC / IL32</td></tr><tr><td class="rc-table-key">B</td><td>818</td><td>11.9%</td><td>MS4A1 / CD79A / CD19 / CD79B</td></tr><tr><td class="rc-table-key">Macrophage</td><td>420</td><td>6.1%</td><td>CD68 / CD163 / C1QA / LYZ</td></tr><tr><td class="rc-table-key">CAF</td><td>106</td><td>1.5%</td><td>COL1A1 / DCN / LUM / PDGFRB</td></tr><tr><td class="rc-table-key">Endothelial</td><td>104</td><td>1.5%</td><td>PECAM1 / VWF / EMCN / CLDN5</td></tr><tr><td class="rc-table-key">NK</td><td>92</td><td>1.3%</td><td>NKG7 / GNLY / KLRD1 / NCAM1</td></tr></tbody></table></div>
+<div class="rc-figure-pair"><figure class="rc-figure"><img src="assets/research-cases/singlecell-dotplot.webp" alt="谱系 marker 点图" width="1700" height="858" loading="lazy" decoding="async" /><figcaption>点大小为检出比例，颜色为均值表达 z-score。九类细胞在对应谱系 marker 上形成清晰块状结构。</figcaption></figure><figure class="rc-figure"><img src="assets/research-cases/singlecell-treatment.webp" alt="治疗背景下的细胞组成" width="1500" height="574" loading="lazy" decoding="async" /><figcaption>Treatment-naive 与 post-treatment 样本的 100% 堆叠组成。仅作观察性描述，不作疗效推断。</figcaption></figure></div>
+<div class="rc-findings"><h3 class="rc-subhead">结果解读</h3><ul><li>恶性细胞在黑色素系 marker 上明显高于其他类型，T/NK、B、髓系和基质也各自表达对应 marker。</li><li>31 个 Leiden 簇中有 20 个纯度≥0.90，但 ARI 只有 0.302、NMI 0.564，说明无监督结构只能部分复现源标签。</li><li>T 细胞亚群之间存在真实过渡；治疗前后组成不同，但样本、部位和时间均未建模，不能解释为治疗效应。</li></ul></div></section><section id="files"><h2>结果文件</h2><p>每个细胞的标签、UMAP 坐标、组成统计、marker 表和图件都留在项目中。</p><ul class="rc-files"><li><code>results/summary.json</code><span>数据规模、QC、聚类、细胞组成与治疗背景</span></li><li><code>results/cell_labels.csv</code><span>每个细胞的样本、源标签、Leiden 簇与治疗背景</span></li><li><code>results/umap_coordinates.csv</code><span>UMAP 坐标与细胞元数据</span></li><li><code>results/cluster-concordance.csv</code><span>每个 Leiden 簇的多数类型与纯度</span></li><li><code>results/soma-run-report.md</code><span>数据、方法、结果、图注与边界</span></li></ul></section><section id="conclusion"><h2>结果总结</h2><p>这份数据以恶性细胞和 CD8 T 为主。Marker 支持九类源注释，聚类则在 T 细胞亚群处出现连续过渡；ARI 0.302 更像是方法边界的提醒，而不是注释失败。</p></section><section id="limits"><h2>使用建议与局限</h2><h3 class="rc-subhead" id="usage">使用建议</h3><ul class="rc-goals"><li>用于细胞组成描述、marker 核对、聚类方法比较和后续亚群分析。</li><li>换到真实项目时，做独立注释、病理复核和多患者层面的建模。</li><li>报告治疗前后差异时，同时说明样本构成、取样部位和时间等混杂因素。</li></ul><h3 class="rc-subhead">局限</h3><ul class="rc-limits"><li>九类细胞来自发布者注释，本案例没有重新注释或做病理复核；ARI/NMI 检验的是结构一致性，不是注释准确性。</li><li>32 是样本数，不是已核实的独立患者数；本案例没有做患者层面的混合效应建模。</li><li>矩阵不含 MT- 基因，线粒体比例无法计算；数据本身已是预过滤矩阵，QC 没有额外剔除细胞。</li><li>治疗比较是观察性描述，样本差异、取样部位、时间和批次都没有建模，不能得出治疗有效或无效的结论。</li><li>单细胞数据受 dropout、环境 RNA、解离偏差和捕获效率影响；恶性细胞比例不等于肿瘤纯度。</li></ul></section><section id="faq"><h2>常见问题</h2><div class="rc-faq"><details open><summary>“肿瘤单细胞免疫图谱”这个案例回答什么问题？</summary><p>7,186 个黑色素瘤细胞、32 个样本，能还原出怎样的肿瘤生态系统？</p></details><details><summary>这个案例用了哪些数据？</summary><p>GSE115978 黑色素瘤 scRNA-seq；6,879 个细胞 · 32 个样本。数据来自公开来源，使用时仍需核对来源许可、版本和访问条件。</p></details><details><summary>用了什么方法，主要结果是什么？</summary><p>scanpy · Leiden · marker 核对。6,879 个细胞通过质控，得到 9 类细胞。恶性细胞 29.3%，CD8 T 25.6%；31 个 Leiden 簇与源注释的 ARI 0.302、NMI 0.564，marker 格局与标签一致。</p></details><details><summary>这个结果能直接用于临床吗？</summary><p>不能。案例用于展示研究方法和可复现流程，结果来自公开数据的单次运行，不构成临床诊断、用药、预后或治疗建议。</p></details><details><summary>可以换成自己的数据吗？</summary><p>可以先核对数据许可、字段和格式是否与案例一致，再按同一流程运行。不同队列、染色条件、缺失模式或随访定义都可能改变结果，不能把本案例的指标直接当作新数据的预期表现。</p></details><details><summary>怎样在 Soma 中复现这个案例？</summary><p>从官网下载 Soma，打开案例后按页面列出的数据来源、参数和步骤运行；先核对输入版本与权限，再检查结果文件、统计量和运行记录。</p></details></div></section></article></div>
+<section class="rcd-related"><div class="rcd-wrap"><div class="rcd-related-head"><h2>相关研究</h2><a href="research-cases.html">查看全部案例 <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div><div class="rcd-related-grid"><a class="rc-related-card" href="research-case-spatial.html"><span>空间转录组</span><b>空间转录组肿瘤微环境</b></a><a class="rc-related-card" href="research-case-pathology.html"><span>病理 · 空间组学</span><b>病理切片 AI 分区</b></a><a class="rc-related-card" href="research-case-pancancer.html"><span>泛癌 · 生存分析</span><b>泛癌免疫分型与生存</b></a></div></div></section>
+<section class="rcd-final"><div class="rcd-wrap"><span class="rcd-final-kicker">RUN THIS RESEARCH IN SOMA</span><h2>把这个研究换成你的问题。</h2><div class="rcd-actions"><a class="rcd-button rcd-button-primary" href="https://soma.restin.top/app/stable/releases/4.6.20/90ae3c29592c6c65/Soma-4.6.20-win-x64-setup.exe?src=website" data-soma-installer-link="win-x64">下载 Soma <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 20h16"/></svg></a><a class="rcd-button" href="research-cases.html">浏览其他案例</a></div></div></section></main>
+  <footer class="footer aipoch-footer">
+  <div class="af-wrap">
+    <div class="af-main">
+      <div class="af-brand-column">
+        <a class="af-brand" href="index.html" aria-label="Soma 首页">
+          <img src="assets/logo-mark.svg" alt="" width="34" height="34" />
+          <span>Soma</span>
+        </a>
+        <p class="af-brand-copy">面向生命医学研究的本地 AI 科研工作台。研究问题、技能、数据与结果记录放在同一条可复核路径里。</p>
+        <a class="af-contact" href="mailto:1036395054@qq.com">支持与反馈 · 1036395054@qq.com</a>
+      </div>
+      <nav class="af-column" aria-label="产品">
+        <span class="af-column-label">产品</span>
+        <a href="index.html">Soma 工作台</a>
+        <a href="skills.html">科研技能</a>
+        <a href="databases.html">科研数据</a>
+      </nav>
+      <nav class="af-column" aria-label="资源">
+        <span class="af-column-label">资源</span>
+        <a href="research-cases.html">研究案例</a>
+        <a href="docs.html">使用指南</a>
+        <a href="tutorials.html">教程</a>
+      </nav>
+      <nav class="af-column" aria-label="支持">
+        <span class="af-column-label">支持</span>
+        <a href="docs-install.html">安装说明</a>
+        <a href="docs-troubleshooting.html">故障处理</a>
+        <a href="integrity.html">版本与校验</a>
+        <a href="about.html">关于 Soma</a>
+      </nav>
+      <nav class="af-column" aria-label="协议">
+        <span class="af-column-label">协议</span>
+        <a href="terms.html">使用条款</a>
+        <a href="privacy.html">隐私说明</a>
+        <a href="refund.html">退款与取消</a>
+        <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">备案信息</a>
+      </nav>
+    </div>
+    <div class="af-bottom">
+      <span>© 2026 Soma · 陕ICP备2026008254号-1</span>
+      <span class="af-bottom-meta"><span>AI FOR LIFE SCIENCE RESEARCH</span><span>BUILT FOR TRACEABLE WORK</span></span>
+    </div>
+  </div>
+</footer>
+  <dialog class="compatibility-dialog" data-soma-compatibility-dialog aria-labelledby="compatibility-dialog-title">
+    <form method="dialog" class="compatibility-dialog-card">
+      <span class="kicker">系统要求</span>
+      <h2 id="compatibility-dialog-title">这台电脑无法运行当前安装包。</h2>
+      <p data-soma-compatibility-detail>当前安装包需要 Windows 10 build 19041 或更高版本、Windows 11 x64，或 Windows 11 ARM64 的 x64 模拟环境。</p>
+      <div class="compatibility-dialog-requirement"><b>支持范围</b><span>Windows 10 19041+ / Windows 11 x64 / Windows 11 ARM64 模拟运行</span></div>
+      <p class="compatibility-dialog-help">可在 Windows 的“设置 > 系统 > 关于”中核对 Windows 版本、系统类型和处理器架构。安装尚未开始，不会留下未完成的 Soma 文件。</p>
+      <button class="btn btn-ink" type="submit" data-soma-compatibility-close>知道了</button>
+    </form>
+  </dialog>
+  <script src="assets/site.js?v=20261212al" defer></script>
+  <script type="module" src="assets/windows-compatibility.js?v=20261212al"></script>
+</body>
+</html>

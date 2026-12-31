@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "slug": "geng-pre-submission-integrity",
+  "upstreamRepo": "HoneyMeta/geng-skills",
+  "upstreamRepoUrl": "https://github.com/HoneyMeta/geng-skills",
+  "upstreamCommit": "6ba1b2fd5b5a63bd8cccccd36bf663508c70c721",
+  "sourcePath": "SKILL.md",
+  "sourceUrl": "https://github.com/HoneyMeta/geng-skills/blob/6ba1b2fd5b5a63bd8cccccd36bf663508c70c721/SKILL.md",
+  "license": "MIT",
+  "sourceLicenseDeclared": "MIT",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [
+    "LICENSE"
+  ],
+  "licenseSource": "upstream LICENSE",
+  "importedAt": "2026-12-28T00:00:00Z",
+  "runtimeClass": "python-scripts",
+  "windowsNativeAvailable": "yes",
+  "dependencies": {
+    "files": [],
+    "requirements": [
+      "Python>=3.9（核心数据检查为标准库）",
+      "Pillow>=9.1（可选，图像检查）",
+      "reportlab>=3.6（可选，PDF 报告）",
+      "python-docx>=1.2（可选，Word 批注版）",
+      "PyMuPDF>=1.23（可选，PDF 图像/文本）"
+    ],
+    "pythonImports": [
+      "PIL",
+      "__future__",
+      "argparse",
+      "atexit",
+      "baseline_check",
+      "collections",
+      "consistency_check",
+      "copy",
+      "csv",
+      "datetime",
+      "decimal",
+      "difflib",
+      "docx",
+      "docx_comments",
+      "fitz",
+      "functools",
+      "hashlib",
+      "html",
+      "image_similarity",
+      "interval_check",
+      "io",
+      "json",
+      "legacy_doc",
+      "math",
+      "model_table_check",
+      "numbering_check",
+      "os",
+      "pathlib",
+      "pymupdf",
+      "rawdata_check",
+      "re",
+      "recheck",
+      "reference_audit",
+      "refs_check",
+      "reportlab",
+      "shutil",
+      "signal",
+      "socket",
+      "star_check",
+      "stats_check",
+      "subprocess",
+      "sys",
+      "table_math_check",
+      "tempfile",
+      "time",
+      "urllib",
+      "winreg",
+      "xml",
+      "zipfile",
+      "zlib"
+    ]
+  },
+  "sourceArchive": {
+    "url": "https://codeload.github.com/HoneyMeta/geng-skills/zip/6ba1b2fd5b5a63bd8cccccd36bf663508c70c721",
+    "sha256": "348dca5f8f9c6582535156570e43f9c0e5f968b67558051ff4b3fcef68bfcba6",
+    "bytes": 4749719
+  },
+  "g9": {
+    "focusGroup": "学术打假",
+    "curation": "Second curated batch of research-integrity skills with explicit MIT or Apache-2.0 licences; Soma metadata and boundary-preserving adaptations applied.",
+    "fileCounts": {
+      "python": 16,
+      "r": 0,
+      "shell": 0,
+      "node": 0
+    },
+    "totalBytes": 662100,
+    "fileCount": 26
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "bf57c2bd3ce8e99486aa8eb1314a4ac60cf9a912e720e9e7abc0bb849168db1c",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "a4e7723029da0e289e2aedb495316643cef408910c540b81046f4edf65fc8fd3",
+        "bytes": 38946
+      }
+    ]
+  },
+  "verification": {
+    "recordedAt": "2026-12-28T00:00:00Z",
+    "workflowPassed": false,
+    "executionStatus": "syntax-ok",
+    "level": "syntax-ok",
+    "python": {
+      "fileCount": 16,
+      "runtimeAvailable": true,
+      "smokeStatus": "help-ok",
+      "note": "Bundled Python files compile and selected --help smoke checks pass; no end-to-end scientific workflow was executed for this import."
+    },
+    "note": "A syntax or help check is not a passed scientific/integrity workflow. Final misconduct determinations require human and institutional review."
+  },
+  "soma": {
+    "groupId": "academic-fraud-review",
+    "groupName": "学术打假",
+    "adaptations": [
+      "Frontmatter converted to Soma metadata schema; upstream skill body retained.",
+      "Bundled SKILL.md, references, scripts, requirements, README files and MIT LICENSE; upstream tests/testdoc/docs were omitted from the skill package.",
+      "Root-level upstream skill: sourcePath is SKILL.md because the marketplace path schema rejects \".\"."
+    ]
+  }
+}

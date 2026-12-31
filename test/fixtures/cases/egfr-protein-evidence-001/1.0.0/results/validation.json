@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "caseId": "egfr-protein-evidence-001",
+  "status": "passed",
+  "checkedAt": "2026-11-15T13:36:46.369Z",
+  "runId": "efc94a92-e7a6-488a-b9ba-214ce29c4803",
+  "variables": {
+    "plddt-threshold": 70,
+    "min-resolved-fraction": 0.5
+  },
+  "checks": {
+    "sourceSnapshots": [
+      {
+        "id": "uniprot-p00533",
+        "bytes": 418611,
+        "sha256": "90c459656751eac791efc2f369f49145d38cc949f5b41bf628180ac0a6874b02",
+        "status": "passed"
+      },
+      {
+        "id": "pdb-1ivo",
+        "bytes": 815346,
+        "sha256": "379b94ebbbb3c0653c85edc13bd2d9dddda5c553e95e7558560f5153c89c6e2f",
+        "status": "passed"
+      },
+      {
+        "id": "pdb-1m14",
+        "bytes": 239031,
+        "sha256": "26e921115bb8a9c4b424388b92cbcbe0015abf7a10279c10ae0686e5e16d8f0a",
+        "status": "passed"
+      },
+      {
+        "id": "pdb-3gop",
+        "bytes": 235467,
+        "sha256": "94453578f41826c190aa841dc2851679b354138e83369aa2924b55e5d714880d",
+        "status": "passed"
+      },
+      {
+        "id": "alphafold-p00533-api",
+        "bytes": 12049,
+        "sha256": "6f0b5ba320021a23fe02e1f93bd92dfd4ce0871cdc91240fac8f5ce508ca8226",
+        "status": "passed"
+      },
+      {
+        "id": "alphafold-p00533-model",
+        "bytes": 772334,
+        "sha256": "8b381730ae157a75f2fbc78043aff7b9e605a30420dfe749a56cd61f12125cb9",
+        "status": "passed"
+      }
+    ],
+    "sequenceLength": 1210,
+    "domains": 6,
+    "experimentalStructures": 3,
+    "experimentalResidueCounts": {
+      "1IVO": 511,
+      "1M14": 307,
+      "3GOP": 299
+    },
+    "experimentalSequenceMismatchCounts": {
+      "1IVO": 0,
+      "1M14": 0,
+      "3GOP": 1
+    },
+    "naturalVariants": 40,
+    "plddtResidues": 1210,
+    "variantMapRows": 40,
+    "domainGradeRows": 6,
+    "variantTierRows": 40,
+    "sensitivityScenarios": 9,
+    "reportAndFigurePresent": true,
+    "resultManifestHashesVerified": true
+  },
+  "scientificBoundary": "This is an automated consistency and provenance check. It is not biological validation, clinical validation or regulatory validation, and it does not support pathogenic, diagnostic, prognostic, treatment or target-priority conclusions.",
+  "limitations": [
+    "Only three selected PDB entries are analyzed; this is not an exhaustive structural census.",
+    "Experimental coverage means observed CA residues in the selected constructs, not functional validation.",
+    "AlphaFold pLDDT is a prediction confidence metric, not an experimental accuracy estimate.",
+    "UniProt Natural variant descriptions are retained as source annotations and are not reclassified."
+  ]
+}

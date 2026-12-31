@@ -1,0 +1,12 @@
+{
+  "skillId": "oncology-gene-dependency",
+  "catalogNumber": "SOMA-SK-0818",
+  "sourceId": "oncology-gene-dependency",
+  "legacyId": "codar-cancer-genomics-skill-d7bb180eca96",
+  "sourcePackage": "14 肿瘤基因组学",
+  "group": "多组学整合",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "14 肿瘤基因组学",
+  "sourceHash": "7f3c38daad7932e8d74eeb3ce5a713274f257d04925aa379757ad58583b2493d"
+}

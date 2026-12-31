@@ -1,0 +1,11 @@
+{
+  "skillId": "01-genome-germline-cnv",
+  "catalogNumber": "SOMA-SK-0192",
+  "sourceId": "01-genome-germline-cnv",
+  "sourcePackage": "01 基因组学",
+  "group": "基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "01 基因组学",
+  "sourceHash": "ccfa1ba2491a162bc3783878b309bc76a3cddc82626ae7adda3f4291d98e5fbb"
+}

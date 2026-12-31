@@ -1,0 +1,12 @@
+{
+  "skillId": "genomics-phenome-wide-association",
+  "catalogNumber": "SOMA-SK-0264",
+  "sourceId": "genomics-phenome-wide-association",
+  "legacyId": "codar-population-genetics-skill-bcd4e831d390",
+  "sourcePackage": "02 群体遗传学",
+  "group": "群体遗传学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "02 群体遗传学",
+  "sourceHash": "bf6853a2ec7ea5ac2b601ddbf04448cf5d39299b911b4833fca39fe932c8f202"
+}

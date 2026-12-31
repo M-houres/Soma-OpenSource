@@ -1,0 +1,12 @@
+{
+  "skillId": "structure-visualization",
+  "catalogNumber": "SOMA-SK-0609",
+  "sourceId": "structure-visualization",
+  "legacyId": "codar-structural-biology-skill-a3e4c4972704",
+  "sourcePackage": "12 结构生物学",
+  "group": "结构生物学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "12 结构生物学",
+  "sourceHash": "7c1c5f08596f490250bab4c8fb98832ab0cc98da3c131fcac773c74c4be50d46"
+}

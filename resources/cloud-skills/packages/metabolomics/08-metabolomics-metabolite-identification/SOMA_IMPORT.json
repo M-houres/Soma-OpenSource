@@ -1,0 +1,11 @@
+{
+  "skillId": "08-metabolomics-metabolite-identification",
+  "catalogNumber": "SOMA-SK-0575",
+  "sourceId": "08-metabolomics-metabolite-identification",
+  "sourcePackage": "08 代谢组学",
+  "group": "代谢组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "08 代谢组学",
+  "sourceHash": "d3c30e5e015257861865f7e4e2df4d0d0e0b51c328a81c699d39dca5d02d2ba6"
+}

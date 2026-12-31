@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "slug": "pharmcat-annotation",
+  "provenanceKind": "soma-original",
+  "upstreamRepo": "M-houres/Soma",
+  "upstreamRepoUrl": "https://github.com/M-houres/Soma",
+  "upstreamCommit": "36c92688066f695cc4b17a0e4b3934c25674fd14",
+  "sourcePath": "resources/skills/pharmcat-annotation",
+  "license": "Apache-2.0",
+  "sourceLicenseDeclared": "Apache-2.0",
+  "rootRepositoryLicense": "Apache-2.0",
+  "licenseFallback": false,
+  "licenseFiles": [
+    "LICENSE"
+  ],
+  "importedAt": "2026-11-14T00:00:00+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "pharmcat-annotation",
+    "descriptionSha256": "bf9700d75f1c8e506aed3ae48444244456aaa22cfc049c58e30c7c9abce53638",
+    "descriptionLength": 65
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "db6c88791ce1bdee4611eaa71406efc2ccce974cd1fd297453343ba61d5bb1bc",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "db6c88791ce1bdee4611eaa71406efc2ccce974cd1fd297453343ba61d5bb1bc",
+        "bytes": 2528
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false,
+  "references": [
+    {
+      "name": "PharmCAT",
+      "url": "https://github.com/PharmGKB/PharmCAT",
+      "license": "MPL-2.0"
+    }
+  ],
+  "verification": {
+    "asOf": "2026-11-14",
+    "level": "syntax-ok",
+    "evidenceKind": "soma-original",
+    "workflowPassed": false,
+    "note": "Soma-authored first-batch Skill. Structure and frontmatter validated; end-to-end workflow not yet executed."
+  }
+}

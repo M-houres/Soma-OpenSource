@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-multiplesequencealign",
+  "catalogNumber": "SOMA-SK-0292",
+  "sourceId": "nfcore-multiplesequencealign",
+  "sourcePackage": "01 基因组学",
+  "group": "比较基因组与进化",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "01 基因组学",
+  "sourceHash": "76be06397ff0c0f0c3e46a0d37beb7182f69eeb1ee005701e05290176340cbc5"
+}

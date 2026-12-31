@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-mitodetect",
+  "catalogNumber": "SOMA-SK-0201",
+  "sourceId": "nfcore-mitodetect",
+  "sourcePackage": "01 基因组学",
+  "group": "基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "01 基因组学",
+  "sourceHash": "ec88ea154c9bd3ba8df23c8eab58424dbb5ac7f944957e521204b8214d5ac369"
+}

@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "matlab",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/matlab",
+  "license": "MIT",
+  "sourceLicenseDeclared": "MIT",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "commercial-software",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "matlab",
+    "descriptionSha256": "7a642d90ea35cb0fc3be6a44d4c6916496c34de973f25d5891b47e39c4d650d0",
+    "descriptionLength": 189
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "b0cb8336878e635dacee1b5eae52f8b02623fbd878ed4e9cc60cb4a98df73c28",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "b0cb8336878e635dacee1b5eae52f8b02623fbd878ed4e9cc60cb4a98df73c28",
+        "bytes": 17309
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false
+}

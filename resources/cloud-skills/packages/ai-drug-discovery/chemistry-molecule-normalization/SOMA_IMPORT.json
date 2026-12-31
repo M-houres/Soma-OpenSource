@@ -1,0 +1,12 @@
+{
+  "skillId": "chemistry-molecule-normalization",
+  "catalogNumber": "SOMA-SK-0643",
+  "sourceId": "chemistry-molecule-normalization",
+  "legacyId": "codar-ai-drug-discovery-skill-548a78d41975",
+  "sourcePackage": "22 AI药物发现",
+  "group": "AI 药物发现",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "22 AI药物发现",
+  "sourceHash": "72db2952432f09b941a1c9c4cfe96a8078bbdfa00cd2cad1701377b32b0fccd2"
+}

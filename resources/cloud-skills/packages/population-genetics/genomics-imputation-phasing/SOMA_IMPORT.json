@@ -1,0 +1,12 @@
+{
+  "skillId": "genomics-imputation-phasing",
+  "catalogNumber": "SOMA-SK-0233",
+  "sourceId": "genomics-imputation-phasing",
+  "legacyId": "codar-population-genetics-skill-2f7331489179",
+  "sourcePackage": "02 群体遗传学",
+  "group": "群体遗传学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "02 群体遗传学",
+  "sourceHash": "e064f6e64867bd592ba67675a5afbf2cb6b1b88ce3ac494c9aced44fd8cb04de"
+}

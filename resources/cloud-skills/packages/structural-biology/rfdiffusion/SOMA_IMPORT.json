@@ -1,0 +1,11 @@
+{
+  "skillId": "rfdiffusion",
+  "catalogNumber": "SOMA-SK-0623",
+  "sourceId": "rfdiffusion",
+  "sourcePackage": "12 结构生物学",
+  "group": "结构生物学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "12 结构生物学",
+  "sourceHash": "ddd059e9832e3c685ab02ffbb2561ce86db961e5c5a4d00a86aa15d2ac40b814"
+}

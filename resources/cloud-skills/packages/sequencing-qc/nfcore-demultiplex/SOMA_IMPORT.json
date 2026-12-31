@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-demultiplex",
+  "catalogNumber": "SOMA-SK-0146",
+  "sourceId": "nfcore-demultiplex",
+  "sourcePackage": "01 基因组学",
+  "group": "测序质控",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "01 基因组学",
+  "sourceHash": "b38b46476951379ef39ceda8946863c67a8fdd4757a094d1a5ce3ebefa47bc05"
+}

@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-drop",
+  "catalogNumber": "SOMA-SK-0939",
+  "sourceId": "nfcore-drop",
+  "sourcePackage": "13 临床基因组学",
+  "group": "临床基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "13 临床基因组学",
+  "sourceHash": "ba64dea3a7c8847ba5ba5e201b8f8723d38a338995a9c1f9af83f60bcf3fb9ca"
+}

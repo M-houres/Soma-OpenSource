@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "genomic-coordinates",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/genomic-coordinates",
+  "license": "MIT",
+  "sourceLicenseDeclared": "MIT",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "genomic-coordinates",
+    "descriptionSha256": "34c4728c9746e09a5da97ad3f01b8781d8c53f9a42508b5a86dc4f8a6157971b",
+    "descriptionLength": 924
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "3f1e5024e5971e1ba6db789ab261be3dabd9180473655564f285f333c1d2108e",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "3f1e5024e5971e1ba6db789ab261be3dabd9180473655564f285f333c1d2108e",
+        "bytes": 13476
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false
+}

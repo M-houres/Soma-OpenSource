@@ -1,0 +1,12 @@
+{
+  "skillId": "drug-toxicology-risk",
+  "catalogNumber": "SOMA-SK-0667",
+  "sourceId": "drug-toxicology-risk",
+  "legacyId": "codar-ai-drug-discovery-skill-453f712bccd5",
+  "sourcePackage": "22 AI药物发现",
+  "group": "AI 药物发现",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "22 AI药物发现",
+  "sourceHash": "8f9f405e131de8f1b3e555c6be1c26990206a50546783b1e17d100eba4536003"
+}

@@ -1,0 +1,12 @@
+{
+  "skillId": "proteomics-affinity-profiling",
+  "catalogNumber": "SOMA-SK-0555",
+  "sourceId": "proteomics-affinity-profiling",
+  "legacyId": "codar-proteomics-skill-7ae7402e3a27",
+  "sourcePackage": "07 蛋白质组学",
+  "group": "蛋白质组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "07 蛋白质组学",
+  "sourceHash": "2051d0061a0029c7c528b7a0e0769a25b51d3016d33da2758910934b70ac3f8c"
+}

@@ -1,0 +1,11 @@
+{
+  "skillId": "01-genome-wes",
+  "catalogNumber": "SOMA-SK-0203",
+  "sourceId": "01-genome-wes",
+  "sourcePackage": "01 基因组学",
+  "group": "基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "01 基因组学",
+  "sourceHash": "5eceeb31c3ca0444cdb3e46ef5e22f2aaa715cb429d9b5ab8010f8ed61d7da40"
+}

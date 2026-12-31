@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "slug": "bio-single-cell-doublet-detection",
+  "upstreamRepo": "GPTomics/bioSkills",
+  "upstreamRepoUrl": "https://github.com/GPTomics/bioSkills",
+  "upstreamCommit": "d91ed3d563019e649dc854c56ccd62551359488a",
+  "sourcePath": "bioSkills-d91ed3d563019e649dc854c56ccd62551359488a/single-cell/doublet-detection",
+  "license": "MIT",
+  "sourceLicenseDeclared": "",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": true,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T00:00:00.000Z",
+  "runtimeClass": "native-windows-gpu",
+  "windowsNativeAvailable": "conditional",
+  "sourceMetadata": {
+    "name": "bio-single-cell-doublet-detection",
+    "descriptionSha256": "8adb39deaa634965bc5495e94116bb0539326cbdf677a486e4855fb6ac49adc2",
+    "descriptionLength": 427
+  },
+  "dependencies": {
+    "files": [],
+    "requirements": [],
+    "pythonImports": [
+      "matplotlib",
+      "scanpy"
+    ]
+  },
+  "sourceArchive": {
+    "url": "https://codeload.github.com/GPTomics/bioSkills/zip/d91ed3d563019e649dc854c56ccd62551359488a",
+    "sha256": "e5bd378770f3738c12260a286a3474bd97c41e4dfab0790eee21631e7818016f",
+    "bytes": 7944515,
+    "repositoryLicenseFile": {
+      "path": "LICENSE",
+      "sha256": "b6438355ac356d6b2dad8a3a0fafa76d5b8d371ee5fb457d97811132899b986f",
+      "bytes": 1065
+    }
+  },
+  "g9": {
+    "focusGroup": "单细胞与空间组学",
+    "curation": "high-value medical/life-science workflow; writing, presentation, job-search, fake-data and generic-assistant skills excluded",
+    "fileCounts": {
+      "python": 1,
+      "r": 1,
+      "shell": 0
+    },
+    "totalBytes": 20566
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "4b1ee749c47dcce0062fd1cb3993aef8dddfabc02437edf87397971eb6b75112",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "4b1ee749c47dcce0062fd1cb3993aef8dddfabc02437edf87397971eb6b75112",
+        "bytes": 13704
+      }
+    ]
+  }
+}

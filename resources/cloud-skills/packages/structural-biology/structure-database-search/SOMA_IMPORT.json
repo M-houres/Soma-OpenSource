@@ -1,0 +1,12 @@
+{
+  "skillId": "structure-database-search",
+  "catalogNumber": "SOMA-SK-0610",
+  "sourceId": "structure-database-search",
+  "legacyId": "codar-structural-biology-skill-d66a62127abe",
+  "sourcePackage": "12 结构生物学",
+  "group": "结构生物学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "12 结构生物学",
+  "sourceHash": "d5ee4197ab1fe5e1334fda5e5a677bd3699c167fdc26b746b77175ea260958a8"
+}

@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-smartseq2",
+  "catalogNumber": "SOMA-SK-0429",
+  "sourceId": "nfcore-smartseq2",
+  "sourcePackage": "05 单细胞与虚拟细胞",
+  "group": "单细胞与虚拟细胞",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "05 单细胞与虚拟细胞",
+  "sourceHash": "1422b10b246b87f73f69ce6e907a698abf77d4ff3fa671a3b1d5207658c1f837"
+}

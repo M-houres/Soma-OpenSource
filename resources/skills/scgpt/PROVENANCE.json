@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "slug": "scgpt",
+  "provenanceKind": "bundled-inherited",
+  "upstreamRepo": "M-houres/Soma",
+  "upstreamRepoUrl": "https://github.com/M-houres/Soma",
+  "upstreamCommit": "36c92688066f695cc4b17a0e4b3934c25674fd14",
+  "sourcePath": "bundled/scgpt",
+  "license": "Apache-2.0",
+  "sourceLicenseDeclared": "Apache-2.0",
+  "rootRepositoryLicense": null,
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T09:40:00+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "scgpt",
+    "descriptionSha256": "ad3244d0d0f24d04bfacb6d4c358a0f0063796743c0bb8488546f026aed24b34",
+    "descriptionLength": 29
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "e7a9ebac5531977c08a7d1495c95bbc476ae5e145fa627bac375506da97f0af0",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "e7a9ebac5531977c08a7d1495c95bbc476ae5e145fa627bac375506da97f0af0",
+        "bytes": 6415
+      }
+    ]
+  },
+  "verification": {
+    "asOf": "2026-10-22",
+    "level": "reference-only",
+    "evidenceKind": "bundled-inherited",
+    "workflowPassed": false,
+    "note": "Inherited from the Soma/Open-Science bundled skill set. No upstream commit binding or end-to-end workflow was recorded in this workspace."
+  },
+  "originalUpstreamRepo": "aipoch/open-science",
+  "upstreamKind": "soma-bundled"
+}

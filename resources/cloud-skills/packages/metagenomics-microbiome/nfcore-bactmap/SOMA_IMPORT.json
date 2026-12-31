@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-bactmap",
+  "catalogNumber": "SOMA-SK-0716",
+  "sourceId": "nfcore-bactmap",
+  "sourcePackage": "09 宏基因组与微生物组",
+  "group": "宏基因组与微生物组",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "09 宏基因组与微生物组",
+  "sourceHash": "187fead2583e1e820677515f594e37833312d6db373e239701af44b206e47988"
+}

@@ -1,0 +1,18 @@
+# Normalize line endings to LF in the working tree on every platform. Without this, the Windows CI
+# runner (core.autocrlf=true) checks text files out as CRLF, and prettier then flags the trailing
+# CR ("Delete ␍") on files like build/*.cjs. text=auto lets git leave detected-binary files alone.
+* text=auto eol=lf
+
+# Evidence bundles are byte-addressed by SHA-256. Never normalize their line endings.
+docs/evidence/** -text
+
+# Ops migration checksums are SHA-256 of the exact UTF-8 bytes read by the runner.
+# Four already-applied production migrations were recorded from CRLF/mixed files.
+# Preserve their bytes so a clean checkout reproduces the production migration ledger.
+services/soma-ops/migrations/030_disable_case_store_public.sql -text
+services/soma-ops/migrations/042_account_deletion_safety.sql -text
+services/soma-ops/migrations/043_account_deletion_otp_purpose.sql -text
+services/soma-ops/migrations/044_refund_requests.sql -text
+
+# Case packages and their result manifests are byte-addressed and signed. Preserve exact bytes.
+resources/cases/** -text

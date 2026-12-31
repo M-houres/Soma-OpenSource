@@ -1,0 +1,11 @@
+{
+  "skillId": "scientific-visualization-reporting",
+  "catalogNumber": "SOMA-SK-0012",
+  "sourceId": "scientific-visualization-reporting",
+  "sourcePackage": "00 通用科研与数据服务",
+  "group": "计算环境与可复现",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "00 通用科研与数据服务",
+  "sourceHash": "eb0bb96ca99bbb7d9a8927cf47b7d7782c88a6a44c858b1300325fef36f0dc96"
+}

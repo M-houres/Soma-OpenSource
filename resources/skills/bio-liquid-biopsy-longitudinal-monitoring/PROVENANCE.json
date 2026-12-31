@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "slug": "bio-liquid-biopsy-longitudinal-monitoring",
+  "upstreamRepo": "GPTomics/bioSkills",
+  "upstreamRepoUrl": "https://github.com/GPTomics/bioSkills",
+  "upstreamCommit": "d91ed3d563019e649dc854c56ccd62551359488a",
+  "sourcePath": "bioSkills-d91ed3d563019e649dc854c56ccd62551359488a/liquid-biopsy/longitudinal-monitoring",
+  "license": "MIT",
+  "sourceLicenseDeclared": "",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": true,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T00:00:00.000Z",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "bio-longitudinal-monitoring",
+    "descriptionSha256": "32f12e10444aff08fa137356af4edfe7f2d69f9b87f7f7a329efd540819340bc",
+    "descriptionLength": 803
+  },
+  "dependencies": {
+    "files": [],
+    "requirements": [],
+    "pythonImports": [
+      "matplotlib",
+      "numpy",
+      "pandas",
+      "scipy"
+    ]
+  },
+  "sourceArchive": {
+    "url": "https://codeload.github.com/GPTomics/bioSkills/zip/d91ed3d563019e649dc854c56ccd62551359488a",
+    "sha256": "e5bd378770f3738c12260a286a3474bd97c41e4dfab0790eee21631e7818016f",
+    "bytes": 7944515,
+    "repositoryLicenseFile": {
+      "path": "LICENSE",
+      "sha256": "b6438355ac356d6b2dad8a3a0fafa76d5b8d371ee5fb457d97811132899b986f",
+      "bytes": 1065
+    }
+  },
+  "g9": {
+    "focusGroup": "肿瘤与精准医学",
+    "curation": "high-value medical/life-science workflow; writing, presentation, job-search, fake-data and generic-assistant skills excluded",
+    "fileCounts": {
+      "python": 1,
+      "r": 0,
+      "shell": 0
+    },
+    "totalBytes": 31201
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "a04d90d6a5084cf02bf67ffa611967b0df5b312879a1a04f6f5274d139c455ec",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "a04d90d6a5084cf02bf67ffa611967b0df5b312879a1a04f6f5274d139c455ec",
+        "bytes": 21069
+      }
+    ]
+  }
+}

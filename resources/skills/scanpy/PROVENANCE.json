@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "scanpy",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/scanpy",
+  "license": "BSD-3-Clause",
+  "sourceLicenseDeclared": "BSD-3-Clause",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "scanpy",
+    "descriptionSha256": "60543b63acb86a1f2674f48ffeef92dbf171c444b3d3941872f7366e668321d4",
+    "descriptionLength": 398
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "d1181b89e68da873a5e7b3a14a87ef0c297d445a1d238d3a2b6e3f9e537d9731",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "d1181b89e68da873a5e7b3a14a87ef0c297d445a1d238d3a2b6e3f9e537d9731",
+        "bytes": 21092
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false
+}

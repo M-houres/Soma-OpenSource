@@ -1,0 +1,12 @@
+{
+  "skillId": "data-clinical-interoperability",
+  "catalogNumber": "SOMA-SK-0894",
+  "sourceId": "data-clinical-interoperability",
+  "legacyId": "codar-precision-medicine-skill-a6316cbec4a6",
+  "sourcePackage": "18 精准医学",
+  "group": "真实世界证据与临床统计",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "18 精准医学",
+  "sourceHash": "86cf853e25176cdb1c4d84ba8c38fbeba2f48bc33526f39240dcf1bac5fd5666"
+}

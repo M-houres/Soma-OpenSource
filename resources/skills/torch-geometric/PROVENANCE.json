@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "torch-geometric",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/torch-geometric",
+  "license": "MIT",
+  "sourceLicenseDeclared": "MIT license",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "native-windows-gpu",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "torch-geometric",
+    "descriptionSha256": "7db6050a4cdd25893f4d1032cab29424084f50e0747e944a2614d26039f954a3",
+    "descriptionLength": 297
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "af301693ebb7e4c618ead1e4b241b42de647a4356ea64c089fd4abe658dcb7f3",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "af301693ebb7e4c618ead1e4b241b42de647a4356ea64c089fd4abe658dcb7f3",
+        "bytes": 23426
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false
+}

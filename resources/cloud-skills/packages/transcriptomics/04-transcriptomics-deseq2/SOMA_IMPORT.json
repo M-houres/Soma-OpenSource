@@ -1,0 +1,11 @@
+{
+  "skillId": "04-transcriptomics-deseq2",
+  "catalogNumber": "SOMA-SK-0368",
+  "sourceId": "04-transcriptomics-deseq2",
+  "sourcePackage": "04 转录组学",
+  "group": "转录组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "04 转录组学",
+  "sourceHash": "2d1b29f2e6bf27a3ae5038762dec6037f843e6fda99c5c30342f0da7c991d543"
+}

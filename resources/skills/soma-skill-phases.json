@@ -1,0 +1,2770 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-28",
+  "phases": {
+    "alphafold2": {
+      "phase": "analyze",
+      "package": "unassigned"
+    },
+    "boltz": {
+      "phase": "analyze",
+      "package": "unassigned"
+    },
+    "borzoi": {
+      "phase": "analyze",
+      "package": "unassigned"
+    },
+    "chai1": {
+      "phase": "analyze",
+      "package": "unassigned"
+    },
+    "diffdock": {
+      "phase": "analyze",
+      "package": "unassigned"
+    },
+    "esmfold2": {
+      "phase": "analyze",
+      "package": "unassigned"
+    },
+    "evo2": {
+      "phase": "analyze",
+      "package": "unassigned"
+    },
+    "fair-esm2": {
+      "phase": "analyze",
+      "package": "unassigned"
+    },
+    "ligandmpnn": {
+      "phase": "analyze",
+      "package": "unassigned"
+    },
+    "openfold3": {
+      "phase": "analyze",
+      "package": "unassigned"
+    },
+    "proteinmpnn": {
+      "phase": "analyze",
+      "package": "unassigned"
+    },
+    "scgpt": {
+      "phase": "analyze",
+      "package": "unassigned"
+    },
+    "scvi-tools": {
+      "phase": "analyze",
+      "package": "unassigned"
+    },
+    "solublempnn": {
+      "phase": "analyze",
+      "package": "unassigned"
+    },
+    "indication-dossier": {
+      "phase": "analyze",
+      "package": "unassigned"
+    },
+    "literature-review": {
+      "phase": "analyze",
+      "package": "unassigned"
+    },
+    "env-management": {
+      "phase": "analyze",
+      "package": "unassigned"
+    },
+    "compute-env-setup": {
+      "phase": "analyze",
+      "package": "unassigned"
+    },
+    "remote-compute-ssh": {
+      "phase": "analyze",
+      "package": "unassigned"
+    },
+    "customize": {
+      "phase": "analyze",
+      "package": "unassigned"
+    },
+    "figure-composer": {
+      "phase": "report",
+      "package": "unassigned"
+    },
+    "figure-style": {
+      "phase": "report",
+      "package": "unassigned"
+    },
+    "paper-narrative": {
+      "phase": "analyze",
+      "package": "unassigned"
+    },
+    "self-awareness": {
+      "phase": "analyze",
+      "package": "unassigned"
+    },
+    "skill-creator": {
+      "phase": "analyze",
+      "package": "unassigned"
+    },
+    "13c-metabolic-flux": {
+      "phase": "analyze",
+      "package": "proteomics-metabolomics"
+    },
+    "aeon": {
+      "phase": "analyze",
+      "package": "data-science-machine-learning"
+    },
+    "alphagenome": {
+      "phase": "analyze",
+      "package": "genome-assembly-annotation"
+    },
+    "analytical-method-validation": {
+      "phase": "validate",
+      "package": "experimental-methods"
+    },
+    "anndata": {
+      "phase": "analyze",
+      "package": "single-cell-spatial-omics"
+    },
+    "arboreto": {
+      "phase": "analyze",
+      "package": "epigenomics"
+    },
+    "bids": {
+      "phase": "acquire",
+      "package": "precision-medicine"
+    },
+    "biopython": {
+      "phase": "analyze",
+      "package": "genome-assembly-annotation"
+    },
+    "bioservices": {
+      "phase": "analyze",
+      "package": "systems-biology-multiomics"
+    },
+    "bulk-rnaseq": {
+      "phase": "qc",
+      "package": "transcriptomics"
+    },
+    "cellprofiler": {
+      "phase": "analyze",
+      "package": "medical-imaging-pathology"
+    },
+    "cellxgene-census": {
+      "phase": "acquire",
+      "package": "single-cell-spatial-omics"
+    },
+    "citation-management": {
+      "phase": "report",
+      "package": "literature-research"
+    },
+    "clinical-decision-support": {
+      "phase": "interpret",
+      "package": "precision-medicine"
+    },
+    "clinical-reports": {
+      "phase": "report",
+      "package": "precision-medicine"
+    },
+    "cobrapy": {
+      "phase": "analyze",
+      "package": "systems-biology-multiomics"
+    },
+    "dask": {
+      "phase": "analyze",
+      "package": "data-science-machine-learning"
+    },
+    "database-lookup": {
+      "phase": "acquire",
+      "package": "systems-biology-multiomics"
+    },
+    "datalad": {
+      "phase": "analyze",
+      "package": "data-science-machine-learning"
+    },
+    "datamol": {
+      "phase": "analyze",
+      "package": "drug-discovery"
+    },
+    "deepchem": {
+      "phase": "analyze",
+      "package": "drug-discovery"
+    },
+    "deeptools": {
+      "phase": "report",
+      "package": "epigenomics"
+    },
+    "depmap": {
+      "phase": "analyze",
+      "package": "synthetic-biology-gene-editing"
+    },
+    "dnanexus-integration": {
+      "phase": "analyze",
+      "package": "data-science-machine-learning"
+    },
+    "etetoolkit": {
+      "phase": "acquire",
+      "package": "comparative-phylogenetics"
+    },
+    "experimental-design": {
+      "phase": "acquire",
+      "package": "study-design"
+    },
+    "flowkit": {
+      "phase": "analyze",
+      "package": "experimental-methods"
+    },
+    "folklore-variant-evidence": {
+      "phase": "interpret",
+      "package": "evidence-guidelines-public-health"
+    },
+    "geniml": {
+      "phase": "analyze",
+      "package": "data-science-machine-learning"
+    },
+    "genomic-coordinates": {
+      "phase": "analyze",
+      "package": "genome-assembly-annotation"
+    },
+    "genomic-intelligence": {
+      "phase": "analyze",
+      "package": "epigenomics"
+    },
+    "gtars": {
+      "phase": "analyze",
+      "package": "genome-assembly-annotation"
+    },
+    "hypothesis-generation": {
+      "phase": "analyze",
+      "package": "literature-research"
+    },
+    "imaging-data-commons": {
+      "phase": "acquire",
+      "package": "medical-imaging-pathology"
+    },
+    "iso-standards-readiness": {
+      "phase": "analyze",
+      "package": "experimental-methods"
+    },
+    "lab-hardware-cad": {
+      "phase": "report",
+      "package": "experimental-methods"
+    },
+    "labarchive-integration": {
+      "phase": "acquire",
+      "package": "data-science-machine-learning"
+    },
+    "latchbio-integration": {
+      "phase": "analyze",
+      "package": "data-science-machine-learning"
+    },
+    "liteparse": {
+      "phase": "analyze",
+      "package": "data-science-machine-learning"
+    },
+    "mageck": {
+      "phase": "qc",
+      "package": "synthetic-biology-gene-editing"
+    },
+    "matlab": {
+      "phase": "analyze",
+      "package": "data-science-machine-learning"
+    },
+    "medchem": {
+      "phase": "analyze",
+      "package": "drug-discovery"
+    },
+    "molecular-dynamics": {
+      "phase": "analyze",
+      "package": "structural-biology"
+    },
+    "molfeat": {
+      "phase": "analyze",
+      "package": "drug-discovery"
+    },
+    "ncats-arax": {
+      "phase": "analyze",
+      "package": "data-science-machine-learning"
+    },
+    "networkx": {
+      "phase": "analyze",
+      "package": "data-science-machine-learning"
+    },
+    "neurokit2": {
+      "phase": "qc",
+      "package": "precision-medicine"
+    },
+    "nextflow": {
+      "phase": "analyze",
+      "package": "systems-biology-multiomics"
+    },
+    "nmrglue": {
+      "phase": "qc",
+      "package": "proteomics-metabolomics"
+    },
+    "nwb-conversion": {
+      "phase": "acquire",
+      "package": "precision-medicine"
+    },
+    "omero-integration": {
+      "phase": "acquire",
+      "package": "medical-imaging-pathology"
+    },
+    "onekgpd": {
+      "phase": "analyze",
+      "package": "population-genomics"
+    },
+    "ontology-term-resolution": {
+      "phase": "analyze",
+      "package": "systems-biology-multiomics"
+    },
+    "open-notebook": {
+      "phase": "analyze",
+      "package": "literature-research"
+    },
+    "opentrons-integration": {
+      "phase": "analyze",
+      "package": "experimental-methods"
+    },
+    "pacsomatic": {
+      "phase": "acquire",
+      "package": "variant-clinical-genomics"
+    },
+    "paper-lookup": {
+      "phase": "acquire",
+      "package": "literature-research"
+    },
+    "pathml": {
+      "phase": "analyze",
+      "package": "medical-imaging-pathology"
+    },
+    "pathogen-variant-surveillance": {
+      "phase": "acquire",
+      "package": "evidence-guidelines-public-health"
+    },
+    "pathway-enrichment": {
+      "phase": "interpret",
+      "package": "epigenomics"
+    },
+    "peer-review": {
+      "phase": "analyze",
+      "package": "literature-research"
+    },
+    "pkpd-modeling": {
+      "phase": "analyze",
+      "package": "clinical-pharmacology-pv"
+    },
+    "polars": {
+      "phase": "analyze",
+      "package": "data-science-machine-learning"
+    },
+    "polars-bio": {
+      "phase": "analyze",
+      "package": "genome-assembly-annotation"
+    },
+    "primer-design": {
+      "phase": "acquire",
+      "package": "genome-assembly-annotation"
+    },
+    "protocolsio-integration": {
+      "phase": "acquire",
+      "package": "experimental-methods"
+    },
+    "pydeseq2": {
+      "phase": "analyze",
+      "package": "transcriptomics"
+    },
+    "pydicom": {
+      "phase": "acquire",
+      "package": "medical-imaging-pathology"
+    },
+    "pyhealth": {
+      "phase": "analyze",
+      "package": "clinical-statistics"
+    },
+    "pylabrobot": {
+      "phase": "analyze",
+      "package": "experimental-methods"
+    },
+    "pymc": {
+      "phase": "analyze",
+      "package": "biostatistics"
+    },
+    "pymoo": {
+      "phase": "analyze",
+      "package": "data-science-machine-learning"
+    },
+    "pysam": {
+      "phase": "analyze",
+      "package": "genome-assembly-annotation"
+    },
+    "pytdc": {
+      "phase": "analyze",
+      "package": "drug-discovery"
+    },
+    "pytorch-lightning": {
+      "phase": "analyze",
+      "package": "data-science-machine-learning"
+    },
+    "pyzotero": {
+      "phase": "acquire",
+      "package": "literature-research"
+    },
+    "qiime2-amplicon": {
+      "phase": "analyze",
+      "package": "metagenomics-microbiome"
+    },
+    "rdkit": {
+      "phase": "analyze",
+      "package": "drug-discovery"
+    },
+    "relion": {
+      "phase": "analyze",
+      "package": "structural-biology"
+    },
+    "relsa-severity-assessment": {
+      "phase": "analyze",
+      "package": "experimental-methods"
+    },
+    "scanpy": {
+      "phase": "analyze",
+      "package": "single-cell-spatial-omics"
+    },
+    "scholar-evaluation": {
+      "phase": "validate",
+      "package": "literature-research"
+    },
+    "scientific-brainstorming": {
+      "phase": "analyze",
+      "package": "literature-research"
+    },
+    "scientific-critical-thinking": {
+      "phase": "interpret",
+      "package": "literature-research"
+    },
+    "scientific-visualization": {
+      "phase": "report",
+      "package": "academic-writing-output"
+    },
+    "scientific-writing": {
+      "phase": "report",
+      "package": "academic-writing-output"
+    },
+    "scikit-learn": {
+      "phase": "analyze",
+      "package": "data-science-machine-learning"
+    },
+    "scvelo": {
+      "phase": "analyze",
+      "package": "single-cell-spatial-omics"
+    },
+    "statistical-power": {
+      "phase": "analyze",
+      "package": "study-design"
+    },
+    "statsmodels": {
+      "phase": "analyze",
+      "package": "biostatistics"
+    },
+    "tamarind": {
+      "phase": "acquire",
+      "package": "structural-biology"
+    },
+    "tellurium": {
+      "phase": "analyze",
+      "package": "experimental-methods"
+    },
+    "tiledbvcf": {
+      "phase": "analyze",
+      "package": "variant-clinical-genomics"
+    },
+    "torch-geometric": {
+      "phase": "analyze",
+      "package": "data-science-machine-learning"
+    },
+    "torchdrug": {
+      "phase": "analyze",
+      "package": "drug-discovery"
+    },
+    "transformers": {
+      "phase": "analyze",
+      "package": "data-science-machine-learning"
+    },
+    "treatment-plans": {
+      "phase": "analyze",
+      "package": "precision-medicine"
+    },
+    "uncertainty-and-units": {
+      "phase": "analyze",
+      "package": "biostatistics"
+    },
+    "waypoint-bio": {
+      "phase": "analyze",
+      "package": "data-science-machine-learning"
+    },
+    "zarr-python": {
+      "phase": "analyze",
+      "package": "data-science-machine-learning"
+    },
+    "adaptive-trial-simulator": {
+      "phase": "analyze",
+      "package": "clinical-trials-regulatory"
+    },
+    "inclusion-criteria-gen": {
+      "phase": "analyze",
+      "package": "clinical-trials-regulatory"
+    },
+    "randomization-gen": {
+      "phase": "analyze",
+      "package": "clinical-trials-regulatory"
+    },
+    "univariate-multivariable-cox-regression": {
+      "phase": "analyze",
+      "package": "clinical-statistics"
+    },
+    "time-dependent-roc": {
+      "phase": "analyze",
+      "package": "clinical-statistics"
+    },
+    "nomogram-construction": {
+      "phase": "report",
+      "package": "clinical-statistics"
+    },
+    "model-calibration-curve": {
+      "phase": "validate",
+      "package": "clinical-statistics"
+    },
+    "decision-curve-analysis": {
+      "phase": "interpret",
+      "package": "clinical-statistics"
+    },
+    "external-model-validation": {
+      "phase": "validate",
+      "package": "clinical-statistics"
+    },
+    "clinical-data-cleaner": {
+      "phase": "qc",
+      "package": "clinical-data-rwe"
+    },
+    "table-1-generator": {
+      "phase": "report",
+      "package": "clinical-data-rwe"
+    },
+    "clinical-trial-protocol-skill": {
+      "phase": "acquire",
+      "package": "clinical-trials-regulatory"
+    },
+    "meta-protocol-writer": {
+      "phase": "report",
+      "package": "evidence-guidelines-public-health"
+    },
+    "meta-sensitivity-plot": {
+      "phase": "qc",
+      "package": "evidence-guidelines-public-health"
+    },
+    "meta-funnel-plot": {
+      "phase": "report",
+      "package": "evidence-guidelines-public-health"
+    },
+    "meta-baujat-plot": {
+      "phase": "report",
+      "package": "evidence-guidelines-public-health"
+    },
+    "systematic-review-screener": {
+      "phase": "analyze",
+      "package": "evidence-guidelines-public-health"
+    },
+    "biomedical-search-strategy-builder": {
+      "phase": "acquire",
+      "package": "literature-research"
+    },
+    "retraction-watcher": {
+      "phase": "qc",
+      "package": "literature-research"
+    },
+    "decision-tree-analysis": {
+      "phase": "interpret",
+      "package": "data-science-machine-learning"
+    },
+    "mendelian-randomisation": {
+      "phase": "analyze",
+      "package": "biostatistics"
+    },
+    "bio-causal-genomics-mediation-analysis": {
+      "phase": "interpret",
+      "package": "biostatistics"
+    },
+    "bio-causal-genomics-pleiotropy-detection": {
+      "phase": "interpret",
+      "package": "biostatistics"
+    },
+    "knn-imputation": {
+      "phase": "qc",
+      "package": "biostatistics"
+    },
+    "dicom-anonymizer": {
+      "phase": "qc",
+      "package": "medical-imaging-pathology"
+    },
+    "cibersort-immune-infiltration-analysis": {
+      "phase": "analyze",
+      "package": "immunology"
+    },
+    "estimate-immune-score-analysis": {
+      "phase": "analyze",
+      "package": "immunology"
+    },
+    "tumor-immune-infiltration-diagnostic-ml-research-planner": {
+      "phase": "interpret",
+      "package": "clinical-statistics"
+    },
+    "single-cell-research-planner": {
+      "phase": "acquire",
+      "package": "single-cell-spatial-omics"
+    },
+    "spatial-transcriptomics-mapper": {
+      "phase": "analyze",
+      "package": "single-cell-spatial-omics"
+    },
+    "pseudotime-trajectory-viz": {
+      "phase": "analyze",
+      "package": "systems-biology-multiomics"
+    },
+    "batch-effect-correction": {
+      "phase": "validate",
+      "package": "single-cell-spatial-omics"
+    },
+    "consensus-clustering-analysis": {
+      "phase": "analyze",
+      "package": "single-cell-spatial-omics"
+    },
+    "umap-tsne-analysis": {
+      "phase": "analyze",
+      "package": "data-science-machine-learning"
+    },
+    "gene-protein-expression-matrix-normalization": {
+      "phase": "qc",
+      "package": "transcriptomics"
+    },
+    "wgcna-analysis": {
+      "phase": "analyze",
+      "package": "systems-biology-multiomics"
+    },
+    "gsea": {
+      "phase": "analyze",
+      "package": "transcriptomics"
+    },
+    "gokegg": {
+      "phase": "analyze",
+      "package": "transcriptomics"
+    },
+    "immune-pathway-analysis": {
+      "phase": "interpret",
+      "package": "immunology"
+    },
+    "variant-annotation": {
+      "phase": "interpret",
+      "package": "variant-clinical-genomics"
+    },
+    "metagenomic-krona-chart": {
+      "phase": "analyze",
+      "package": "metagenomics-microbiome"
+    },
+    "microbiome-diversity-reporter": {
+      "phase": "report",
+      "package": "metagenomics-microbiome"
+    },
+    "sequence-alignment": {
+      "phase": "analyze",
+      "package": "genome-assembly-annotation"
+    },
+    "circos-plot-generator": {
+      "phase": "report",
+      "package": "genome-assembly-annotation"
+    },
+    "phylogenetic-tree-styler": {
+      "phase": "report",
+      "package": "comparative-phylogenetics"
+    },
+    "clinical-study-info-extractor": {
+      "phase": "analyze",
+      "package": "literature-research"
+    },
+    "unstructured-medical-text-miner": {
+      "phase": "analyze",
+      "package": "precision-medicine"
+    },
+    "drug-target-evidence-landscape": {
+      "phase": "interpret",
+      "package": "drug-discovery"
+    },
+    "bulk-omics-integrative-planner": {
+      "phase": "analyze",
+      "package": "systems-biology-multiomics"
+    },
+    "statistical-analysis-advisor": {
+      "phase": "analyze",
+      "package": "biostatistics"
+    },
+    "multi-omics-clinical-integration-planner": {
+      "phase": "analyze",
+      "package": "systems-biology-multiomics"
+    },
+    "clinical-cohort-protocol-designer": {
+      "phase": "report",
+      "package": "study-design"
+    },
+    "pyopenms": {
+      "phase": "analyze",
+      "package": "proteomics-metabolomics"
+    },
+    "matchms": {
+      "phase": "analyze",
+      "package": "proteomics-metabolomics"
+    },
+    "flowio": {
+      "phase": "analyze",
+      "package": "experimental-methods"
+    },
+    "scikit-survival": {
+      "phase": "analyze",
+      "package": "clinical-statistics"
+    },
+    "scikit-bio": {
+      "phase": "analyze",
+      "package": "metagenomics-microbiome"
+    },
+    "gget": {
+      "phase": "analyze",
+      "package": "genome-assembly-annotation"
+    },
+    "neuropixels-analysis": {
+      "phase": "acquire",
+      "package": "precision-medicine"
+    },
+    "esm": {
+      "phase": "analyze",
+      "package": "structural-biology"
+    },
+    "shap": {
+      "phase": "analyze",
+      "package": "data-science-machine-learning"
+    },
+    "exploratory-data-analysis": {
+      "phase": "analyze",
+      "package": "data-science-machine-learning"
+    },
+    "seaborn": {
+      "phase": "analyze",
+      "package": "academic-writing-output"
+    },
+    "lamindb": {
+      "phase": "analyze",
+      "package": "data-science-machine-learning"
+    },
+    "matplotlib": {
+      "phase": "report",
+      "package": "academic-writing-output"
+    },
+    "ssgsea-immune-infiltration-analysis": {
+      "phase": "analyze",
+      "package": "immunology"
+    },
+    "bio-atac-seq-footprinting": {
+      "phase": "analyze",
+      "package": "epigenomics"
+    },
+    "bio-atac-seq-motif-deviation": {
+      "phase": "validate",
+      "package": "epigenomics"
+    },
+    "bio-atac-seq-single-cell-atac": {
+      "phase": "analyze",
+      "package": "epigenomics"
+    },
+    "bio-chip-seq-cut-and-run-tag": {
+      "phase": "analyze",
+      "package": "epigenomics"
+    },
+    "bio-chip-seq-super-enhancers": {
+      "phase": "analyze",
+      "package": "epigenomics"
+    },
+    "bio-chip-seq-chromatin-state-segmentation": {
+      "phase": "analyze",
+      "package": "epigenomics"
+    },
+    "bio-methylation-analysis-cell-type-deconvolution": {
+      "phase": "analyze",
+      "package": "epigenomics"
+    },
+    "bio-methylation-analysis-dmr-detection": {
+      "phase": "analyze",
+      "package": "epigenomics"
+    },
+    "bio-methylation-analysis-epigenetic-clocks": {
+      "phase": "analyze",
+      "package": "epigenomics"
+    },
+    "bio-hi-c-analysis-compartment-analysis": {
+      "phase": "analyze",
+      "package": "epigenomics"
+    },
+    "bio-hi-c-analysis-loop-calling": {
+      "phase": "analyze",
+      "package": "epigenomics"
+    },
+    "bio-hi-c-analysis-tad-detection": {
+      "phase": "analyze",
+      "package": "epigenomics"
+    },
+    "bio-crispr-screens-base-editing-analysis": {
+      "phase": "analyze",
+      "package": "synthetic-biology-gene-editing"
+    },
+    "bio-crispr-screens-combinatorial-screens": {
+      "phase": "analyze",
+      "package": "synthetic-biology-gene-editing"
+    },
+    "bio-crispr-screens-perturb-seq-analysis": {
+      "phase": "analyze",
+      "package": "synthetic-biology-gene-editing"
+    },
+    "bio-crispr-screens-prime-editing-screens": {
+      "phase": "analyze",
+      "package": "synthetic-biology-gene-editing"
+    },
+    "bio-alternative-splicing-differential-splicing": {
+      "phase": "analyze",
+      "package": "transcriptomics"
+    },
+    "bio-alternative-splicing-isoform-switching": {
+      "phase": "analyze",
+      "package": "transcriptomics"
+    },
+    "bio-alternative-splicing-outlier-splicing-detection": {
+      "phase": "qc",
+      "package": "transcriptomics"
+    },
+    "bio-ribo-seq-orf-detection": {
+      "phase": "analyze",
+      "package": "transcriptomics"
+    },
+    "bio-ribo-seq-ribosome-stalling": {
+      "phase": "analyze",
+      "package": "transcriptomics"
+    },
+    "bio-ribo-seq-translation-efficiency": {
+      "phase": "analyze",
+      "package": "transcriptomics"
+    },
+    "bio-small-rna-seq-target-prediction": {
+      "phase": "interpret",
+      "package": "transcriptomics"
+    },
+    "bio-small-rna-seq-trf-pirna-profiling": {
+      "phase": "analyze",
+      "package": "transcriptomics"
+    },
+    "bio-rna-structure-secondary-structure-prediction": {
+      "phase": "analyze",
+      "package": "genome-assembly-annotation"
+    },
+    "bio-rna-structure-structure-probing": {
+      "phase": "analyze",
+      "package": "genome-assembly-annotation"
+    },
+    "bio-genome-engineering-hdr-template-design": {
+      "phase": "acquire",
+      "package": "synthetic-biology-gene-editing"
+    },
+    "bio-genome-engineering-off-target-prediction": {
+      "phase": "interpret",
+      "package": "synthetic-biology-gene-editing"
+    },
+    "bio-genome-engineering-prime-editing-design": {
+      "phase": "acquire",
+      "package": "synthetic-biology-gene-editing"
+    },
+    "bio-liquid-biopsy-ctdna-mutation-detection": {
+      "phase": "analyze",
+      "package": "variant-clinical-genomics"
+    },
+    "bio-liquid-biopsy-fragment-analysis": {
+      "phase": "analyze",
+      "package": "variant-clinical-genomics"
+    },
+    "bio-liquid-biopsy-longitudinal-monitoring": {
+      "phase": "analyze",
+      "package": "variant-clinical-genomics"
+    },
+    "bio-imaging-mass-cytometry-cell-segmentation": {
+      "phase": "analyze",
+      "package": "medical-imaging-pathology"
+    },
+    "bio-imaging-mass-cytometry-phenotyping": {
+      "phase": "analyze",
+      "package": "medical-imaging-pathology"
+    },
+    "bio-imaging-mass-cytometry-spatial-analysis": {
+      "phase": "analyze",
+      "package": "medical-imaging-pathology"
+    },
+    "bio-immunoinformatics-epitope-prediction": {
+      "phase": "report",
+      "package": "immunology"
+    },
+    "bio-immunoinformatics-immunogenicity-scoring": {
+      "phase": "validate",
+      "package": "immunology"
+    },
+    "bio-immunoinformatics-neoantigen-prediction": {
+      "phase": "report",
+      "package": "immunology"
+    },
+    "bio-spatial-transcriptomics-high-resolution-binning": {
+      "phase": "analyze",
+      "package": "single-cell-spatial-omics"
+    },
+    "bio-spatial-transcriptomics-spatial-communication": {
+      "phase": "analyze",
+      "package": "single-cell-spatial-omics"
+    },
+    "bio-spatial-transcriptomics-spatial-deconvolution": {
+      "phase": "analyze",
+      "package": "single-cell-spatial-omics"
+    },
+    "bio-spatial-transcriptomics-spatial-domains": {
+      "phase": "analyze",
+      "package": "single-cell-spatial-omics"
+    },
+    "bio-tcr-bcr-analysis-immcantation-analysis": {
+      "phase": "qc",
+      "package": "immunology"
+    },
+    "bio-tcr-bcr-analysis-scirpy-analysis": {
+      "phase": "analyze",
+      "package": "immunology"
+    },
+    "bio-tcr-bcr-analysis-specificity-annotation": {
+      "phase": "interpret",
+      "package": "immunology"
+    },
+    "bio-metagenomics-amr-detection": {
+      "phase": "analyze",
+      "package": "metagenomics-microbiome"
+    },
+    "bio-metagenomics-strain-tracking": {
+      "phase": "validate",
+      "package": "metagenomics-microbiome"
+    },
+    "bio-metagenomics-functional-profiling": {
+      "phase": "interpret",
+      "package": "metagenomics-microbiome"
+    },
+    "bio-microbiome-differential-abundance": {
+      "phase": "analyze",
+      "package": "metagenomics-microbiome"
+    },
+    "bio-microbiome-functional-prediction": {
+      "phase": "interpret",
+      "package": "metagenomics-microbiome"
+    },
+    "bio-proteomics-dia-analysis": {
+      "phase": "analyze",
+      "package": "proteomics-metabolomics"
+    },
+    "bio-proteomics-ptm-analysis": {
+      "phase": "analyze",
+      "package": "proteomics-metabolomics"
+    },
+    "bio-proteomics-protein-inference": {
+      "phase": "analyze",
+      "package": "proteomics-metabolomics"
+    },
+    "bio-proteomics-proteomics-qc": {
+      "phase": "validate",
+      "package": "proteomics-metabolomics"
+    },
+    "bio-metabolomics-targeted-analysis": {
+      "phase": "interpret",
+      "package": "proteomics-metabolomics"
+    },
+    "bio-metabolomics-lipidomics": {
+      "phase": "analyze",
+      "package": "proteomics-metabolomics"
+    },
+    "bio-metabolomics-metabolite-annotation": {
+      "phase": "interpret",
+      "package": "proteomics-metabolomics"
+    },
+    "bio-genome-assembly-hifi-assembly": {
+      "phase": "analyze",
+      "package": "genome-assembly-annotation"
+    },
+    "bio-genome-assembly-metagenome-assembly": {
+      "phase": "analyze",
+      "package": "genome-assembly-annotation"
+    },
+    "bio-genome-assembly-scaffolding": {
+      "phase": "analyze",
+      "package": "genome-assembly-annotation"
+    },
+    "bio-genome-annotation-eukaryotic-gene-prediction": {
+      "phase": "interpret",
+      "package": "genome-assembly-annotation"
+    },
+    "bio-genome-annotation-annotation-transfer": {
+      "phase": "interpret",
+      "package": "genome-assembly-annotation"
+    },
+    "bio-genome-annotation-ncrna-annotation": {
+      "phase": "interpret",
+      "package": "genome-assembly-annotation"
+    },
+    "bio-long-read-sequencing-clair3-variants": {
+      "phase": "analyze",
+      "package": "variant-clinical-genomics"
+    },
+    "bio-long-read-sequencing-nanopore-methylation": {
+      "phase": "analyze",
+      "package": "epigenomics"
+    },
+    "bio-long-read-sequencing-structural-variants": {
+      "phase": "analyze",
+      "package": "variant-clinical-genomics"
+    },
+    "bio-structural-biology-interface-analysis": {
+      "phase": "report",
+      "package": "structural-biology"
+    },
+    "bio-structural-biology-binding-site-detection": {
+      "phase": "interpret",
+      "package": "structural-biology"
+    },
+    "bio-structural-biology-structure-validation": {
+      "phase": "validate",
+      "package": "structural-biology"
+    },
+    "bio-comparative-genomics-positive-selection": {
+      "phase": "interpret",
+      "package": "comparative-phylogenetics"
+    },
+    "bio-comparative-genomics-pangenome-analysis": {
+      "phase": "analyze",
+      "package": "comparative-phylogenetics"
+    },
+    "bio-comparative-genomics-synteny-analysis": {
+      "phase": "analyze",
+      "package": "comparative-phylogenetics"
+    },
+    "bio-population-genetics-selection-statistics": {
+      "phase": "analyze",
+      "package": "population-genomics"
+    },
+    "bio-population-genetics-rare-variant-association": {
+      "phase": "analyze",
+      "package": "population-genomics"
+    },
+    "bio-causal-genomics-colocalization-analysis": {
+      "phase": "validate",
+      "package": "population-genomics"
+    },
+    "bio-causal-genomics-fine-mapping": {
+      "phase": "interpret",
+      "package": "population-genomics"
+    },
+    "bio-causal-genomics-proteome-mr-drug-target": {
+      "phase": "interpret",
+      "package": "population-genomics"
+    },
+    "bio-phylogenetics-divergence-dating": {
+      "phase": "analyze",
+      "package": "comparative-phylogenetics"
+    },
+    "bio-phylogenetics-modern-tree-inference": {
+      "phase": "validate",
+      "package": "comparative-phylogenetics"
+    },
+    "bio-gene-regulatory-networks-differential-networks": {
+      "phase": "analyze",
+      "package": "systems-biology-multiomics"
+    },
+    "bio-gene-regulatory-networks-perturbation-simulation": {
+      "phase": "validate",
+      "package": "systems-biology-multiomics"
+    },
+    "bio-multi-omics-integration-mofa-integration": {
+      "phase": "analyze",
+      "package": "systems-biology-multiomics"
+    },
+    "bio-multi-omics-integration-similarity-network": {
+      "phase": "analyze",
+      "package": "systems-biology-multiomics"
+    },
+    "bio-systems-biology-context-specific-models": {
+      "phase": "analyze",
+      "package": "systems-biology-multiomics"
+    },
+    "bio-systems-biology-strain-design": {
+      "phase": "acquire",
+      "package": "systems-biology-multiomics"
+    },
+    "bio-temporal-genomics-circadian-rhythms": {
+      "phase": "analyze",
+      "package": "biostatistics"
+    },
+    "bio-temporal-genomics-differential-rhythmicity": {
+      "phase": "analyze",
+      "package": "biostatistics"
+    },
+    "bio-clinical-biostatistics-adaptive-designs": {
+      "phase": "acquire",
+      "package": "biostatistics"
+    },
+    "bio-clinical-biostatistics-missing-data-sensitivity": {
+      "phase": "validate",
+      "package": "biostatistics"
+    },
+    "bio-clinical-biostatistics-subgroup-analysis": {
+      "phase": "analyze",
+      "package": "biostatistics"
+    },
+    "bio-clinical-biostatistics-multiplicity-graphical": {
+      "phase": "analyze",
+      "package": "biostatistics"
+    },
+    "bio-single-cell-cnv-inference": {
+      "phase": "analyze",
+      "package": "single-cell-spatial-omics"
+    },
+    "bio-single-cell-doublet-detection": {
+      "phase": "qc",
+      "package": "single-cell-spatial-omics"
+    },
+    "bio-single-cell-cell-communication": {
+      "phase": "analyze",
+      "package": "single-cell-spatial-omics"
+    },
+    "bio-chemoinformatics-protac-degraders": {
+      "phase": "report",
+      "package": "drug-discovery"
+    },
+    "bio-chemoinformatics-free-energy-calculations": {
+      "phase": "report",
+      "package": "drug-discovery"
+    },
+    "bio-workflows-somatic-variant-pipeline": {
+      "phase": "analyze",
+      "package": "variant-clinical-genomics"
+    },
+    "bio-workflows-multiome-pipeline": {
+      "phase": "analyze",
+      "package": "epigenomics"
+    },
+    "bio-workflows-liquid-biopsy-pipeline": {
+      "phase": "analyze",
+      "package": "variant-clinical-genomics"
+    },
+    "bio-workflows-tcr-pipeline": {
+      "phase": "acquire",
+      "package": "immunology"
+    },
+    "bio-clinical-bayesian-trials": {
+      "phase": "analyze",
+      "package": "biostatistics"
+    },
+    "bio-clinical-categorical-tests": {
+      "phase": "analyze",
+      "package": "biostatistics"
+    },
+    "bio-clinical-cdisc-data-handling": {
+      "phase": "analyze",
+      "package": "biostatistics"
+    },
+    "bio-clinical-effect-measures": {
+      "phase": "analyze",
+      "package": "biostatistics"
+    },
+    "bio-clinical-logistic-regression": {
+      "phase": "analyze",
+      "package": "biostatistics"
+    },
+    "bio-clinical-power-sample-size": {
+      "phase": "analyze",
+      "package": "study-design"
+    },
+    "bio-clinical-survival-analysis": {
+      "phase": "analyze",
+      "package": "clinical-statistics"
+    },
+    "bio-experimental-batch-design": {
+      "phase": "qc",
+      "package": "study-design"
+    },
+    "bio-experimental-multiple-testing": {
+      "phase": "analyze",
+      "package": "biostatistics"
+    },
+    "bio-ml-biomarker-discovery": {
+      "phase": "interpret",
+      "package": "clinical-statistics"
+    },
+    "bio-ml-model-validation": {
+      "phase": "validate",
+      "package": "clinical-statistics"
+    },
+    "bio-ml-omics-classifiers": {
+      "phase": "qc",
+      "package": "clinical-statistics"
+    },
+    "bio-ml-prediction-explanation": {
+      "phase": "analyze",
+      "package": "clinical-statistics"
+    },
+    "bio-ml-predictive-survival": {
+      "phase": "analyze",
+      "package": "clinical-statistics"
+    },
+    "bio-workflow-clinical-trial": {
+      "phase": "analyze",
+      "package": "study-design"
+    },
+    "bio-workflow-gwas": {
+      "phase": "acquire",
+      "package": "population-genomics"
+    },
+    "bio-acmg-variant-classification": {
+      "phase": "interpret",
+      "package": "precision-medicine"
+    },
+    "bio-clinical-hla-typing": {
+      "phase": "interpret",
+      "package": "precision-medicine"
+    },
+    "bio-clinical-msi-detection": {
+      "phase": "analyze",
+      "package": "precision-medicine"
+    },
+    "bio-clinical-pharmacogenomics": {
+      "phase": "interpret",
+      "package": "clinical-pharmacology-pv"
+    },
+    "bio-clinical-polygenic-risk": {
+      "phase": "analyze",
+      "package": "population-genomics"
+    },
+    "bio-clinical-somatic-signatures": {
+      "phase": "interpret",
+      "package": "tumor-genomics"
+    },
+    "bio-clinical-tumor-mutational-burden": {
+      "phase": "validate",
+      "package": "tumor-genomics"
+    },
+    "bio-clinical-variant-prioritization": {
+      "phase": "interpret",
+      "package": "variant-clinical-genomics"
+    },
+    "bio-epi-amr-surveillance": {
+      "phase": "analyze",
+      "package": "evidence-guidelines-public-health"
+    },
+    "bio-epi-pathogen-typing": {
+      "phase": "analyze",
+      "package": "evidence-guidelines-public-health"
+    },
+    "bio-epi-phylodynamics": {
+      "phase": "analyze",
+      "package": "evidence-guidelines-public-health"
+    },
+    "bio-epi-transmission-inference": {
+      "phase": "analyze",
+      "package": "evidence-guidelines-public-health"
+    },
+    "bio-variant-clinical-interpretation": {
+      "phase": "interpret",
+      "package": "variant-clinical-genomics"
+    },
+    "bio-variant-filtering-best-practices": {
+      "phase": "validate",
+      "package": "variant-clinical-genomics"
+    },
+    "bio-variant-gatk-calling": {
+      "phase": "report",
+      "package": "variant-clinical-genomics"
+    },
+    "bio-variant-deepvariant": {
+      "phase": "analyze",
+      "package": "variant-clinical-genomics"
+    },
+    "bio-variant-joint-calling": {
+      "phase": "analyze",
+      "package": "variant-clinical-genomics"
+    },
+    "bio-variant-structural-calling": {
+      "phase": "analyze",
+      "package": "variant-clinical-genomics"
+    },
+    "bio-variant-normalization": {
+      "phase": "qc",
+      "package": "variant-clinical-genomics"
+    },
+    "bio-variant-vcf-statistics": {
+      "phase": "analyze",
+      "package": "variant-clinical-genomics"
+    },
+    "bio-variant-consensus-sequences": {
+      "phase": "analyze",
+      "package": "variant-clinical-genomics"
+    },
+    "bio-cnv-cnvkit": {
+      "phase": "analyze",
+      "package": "tumor-genomics"
+    },
+    "bio-cnv-allele-specific": {
+      "phase": "analyze",
+      "package": "tumor-genomics"
+    },
+    "bio-cnv-focal-ecdna": {
+      "phase": "analyze",
+      "package": "tumor-genomics"
+    },
+    "bio-cnv-hrd-scoring": {
+      "phase": "analyze",
+      "package": "tumor-genomics"
+    },
+    "bio-cnv-germline-interpretation": {
+      "phase": "interpret",
+      "package": "tumor-genomics"
+    },
+    "bio-cnv-subclonal": {
+      "phase": "analyze",
+      "package": "tumor-genomics"
+    },
+    "bio-cnv-recurrent-drivers": {
+      "phase": "report",
+      "package": "tumor-genomics"
+    },
+    "bio-assembly-short-read": {
+      "phase": "analyze",
+      "package": "genome-assembly-annotation"
+    },
+    "bio-assembly-long-read": {
+      "phase": "analyze",
+      "package": "genome-assembly-annotation"
+    },
+    "bio-assembly-polishing": {
+      "phase": "analyze",
+      "package": "genome-assembly-annotation"
+    },
+    "bio-annotation-repeat": {
+      "phase": "interpret",
+      "package": "genome-assembly-annotation"
+    },
+    "bio-annotation-functional": {
+      "phase": "interpret",
+      "package": "genome-assembly-annotation"
+    },
+    "bio-imputation-genotype": {
+      "phase": "qc",
+      "package": "population-genomics"
+    },
+    "bio-imputation-qc": {
+      "phase": "qc",
+      "package": "population-genomics"
+    },
+    "bio-phasing-haplotype": {
+      "phase": "report",
+      "package": "population-genomics"
+    },
+    "bio-expression-count-qc": {
+      "phase": "qc",
+      "package": "transcriptomics"
+    },
+    "bio-expression-tximport": {
+      "phase": "acquire",
+      "package": "transcriptomics"
+    },
+    "bio-expression-featurecounts": {
+      "phase": "analyze",
+      "package": "transcriptomics"
+    },
+    "bio-single-cell-differential-abundance": {
+      "phase": "analyze",
+      "package": "single-cell-spatial-omics"
+    },
+    "bio-single-cell-hashing": {
+      "phase": "analyze",
+      "package": "single-cell-spatial-omics"
+    },
+    "bio-single-cell-lineage-tracing": {
+      "phase": "analyze",
+      "package": "single-cell-spatial-omics"
+    },
+    "bio-single-cell-multimodal": {
+      "phase": "analyze",
+      "package": "single-cell-spatial-omics"
+    },
+    "bio-single-cell-reference-annotation": {
+      "phase": "interpret",
+      "package": "single-cell-spatial-omics"
+    },
+    "bio-spatial-neighborhoods": {
+      "phase": "analyze",
+      "package": "single-cell-spatial-omics"
+    },
+    "bio-spatial-image-analysis": {
+      "phase": "analyze",
+      "package": "single-cell-spatial-omics"
+    },
+    "bio-spatial-statistics": {
+      "phase": "report",
+      "package": "single-cell-spatial-omics"
+    },
+    "bio-spatial-proteomics": {
+      "phase": "analyze",
+      "package": "proteomics-metabolomics"
+    },
+    "bio-spatial-multiomics": {
+      "phase": "analyze",
+      "package": "single-cell-spatial-omics"
+    },
+    "bio-multiomics-harmonization": {
+      "phase": "qc",
+      "package": "systems-biology-multiomics"
+    },
+    "bio-multiomics-mixomics": {
+      "phase": "analyze",
+      "package": "systems-biology-multiomics"
+    },
+    "bio-proteomics-differential-abundance": {
+      "phase": "analyze",
+      "package": "proteomics-metabolomics"
+    },
+    "bio-proteomics-spectral-libraries": {
+      "phase": "analyze",
+      "package": "proteomics-metabolomics"
+    },
+    "bio-metabolomics-normalization-qc": {
+      "phase": "qc",
+      "package": "proteomics-metabolomics"
+    },
+    "bio-metabolomics-pathway": {
+      "phase": "report",
+      "package": "proteomics-metabolomics"
+    },
+    "bio-metabolomics-statistical": {
+      "phase": "analyze",
+      "package": "proteomics-metabolomics"
+    },
+    "bio-metabolomics-xcms": {
+      "phase": "analyze",
+      "package": "proteomics-metabolomics"
+    },
+    "bio-metagenomics-contamination-controls": {
+      "phase": "qc",
+      "package": "metagenomics-microbiome"
+    },
+    "bio-metagenomics-kraken": {
+      "phase": "analyze",
+      "package": "metagenomics-microbiome"
+    },
+    "bio-metagenomics-metaphlan": {
+      "phase": "interpret",
+      "package": "metagenomics-microbiome"
+    },
+    "bio-microbiome-amplicon-processing": {
+      "phase": "analyze",
+      "package": "metagenomics-microbiome"
+    },
+    "bio-flow-compensation": {
+      "phase": "analyze",
+      "package": "experimental-methods"
+    },
+    "bio-flow-gating": {
+      "phase": "analyze",
+      "package": "experimental-methods"
+    },
+    "bio-flow-differential": {
+      "phase": "validate",
+      "package": "experimental-methods"
+    },
+    "bio-flow-qc": {
+      "phase": "qc",
+      "package": "experimental-methods"
+    },
+    "bio-immuno-mhc-binding": {
+      "phase": "interpret",
+      "package": "immunology"
+    },
+    "bio-immuno-mhc-class-ii": {
+      "phase": "interpret",
+      "package": "immunology"
+    },
+    "bio-systems-flux-balance": {
+      "phase": "analyze",
+      "package": "systems-biology-multiomics"
+    },
+    "bio-structural-preparation": {
+      "phase": "qc",
+      "package": "structural-biology"
+    },
+    "bio-structural-geometry": {
+      "phase": "analyze",
+      "package": "structural-biology"
+    },
+    "bio-structural-alignment": {
+      "phase": "analyze",
+      "package": "structural-biology"
+    },
+    "bio-structural-modification": {
+      "phase": "analyze",
+      "package": "structural-biology"
+    },
+    "bio-chemo-admet": {
+      "phase": "analyze",
+      "package": "drug-discovery"
+    },
+    "bio-chemo-covalent-design": {
+      "phase": "acquire",
+      "package": "drug-discovery"
+    },
+    "bio-chemo-pharmacophore": {
+      "phase": "analyze",
+      "package": "drug-discovery"
+    },
+    "bio-chemo-pose-validation": {
+      "phase": "validate",
+      "package": "drug-discovery"
+    },
+    "bio-chemo-retrosynthesis": {
+      "phase": "analyze",
+      "package": "drug-discovery"
+    },
+    "bio-chemo-scaffold-analysis": {
+      "phase": "analyze",
+      "package": "drug-discovery"
+    },
+    "bio-chemo-virtual-screening": {
+      "phase": "qc",
+      "package": "drug-discovery"
+    },
+    "bio-chemo-standardization": {
+      "phase": "analyze",
+      "package": "drug-discovery"
+    },
+    "bio-imc-preprocessing": {
+      "phase": "qc",
+      "package": "medical-imaging-pathology"
+    },
+    "bio-imc-differential": {
+      "phase": "analyze",
+      "package": "medical-imaging-pathology"
+    },
+    "bio-imc-quality-metrics": {
+      "phase": "qc",
+      "package": "medical-imaging-pathology"
+    },
+    "bio-imc-neighborhood-analysis": {
+      "phase": "analyze",
+      "package": "medical-imaging-pathology"
+    },
+    "bio-clinical-biostatistics-trial-reporting": {
+      "phase": "report",
+      "package": "biostatistics"
+    },
+    "bio-causal-genomics-effector-gene-prioritization": {
+      "phase": "interpret",
+      "package": "population-genomics"
+    },
+    "bio-causal-genomics-genetic-correlation": {
+      "phase": "interpret",
+      "package": "population-genomics"
+    },
+    "bio-causal-genomics-genomic-sem": {
+      "phase": "interpret",
+      "package": "population-genomics"
+    },
+    "bio-causal-genomics-heritability-partitioning": {
+      "phase": "interpret",
+      "package": "population-genomics"
+    },
+    "bio-causal-genomics-transcriptome-wide-association": {
+      "phase": "interpret",
+      "package": "population-genomics"
+    },
+    "bio-experimental-design-randomization-blocking": {
+      "phase": "acquire",
+      "package": "study-design"
+    },
+    "bio-population-genetics-linkage-disequilibrium": {
+      "phase": "analyze",
+      "package": "population-genomics"
+    },
+    "bio-population-genetics-population-structure": {
+      "phase": "analyze",
+      "package": "population-genomics"
+    },
+    "bio-population-genetics-scikit-allel-analysis": {
+      "phase": "analyze",
+      "package": "population-genomics"
+    },
+    "bio-phylo-bayesian-inference": {
+      "phase": "analyze",
+      "package": "comparative-phylogenetics"
+    },
+    "bio-phylo-species-trees": {
+      "phase": "analyze",
+      "package": "comparative-phylogenetics"
+    },
+    "bio-variant-annotation": {
+      "phase": "interpret",
+      "package": "variant-clinical-genomics"
+    },
+    "bio-copy-number-copy-ratio-segmentation": {
+      "phase": "analyze",
+      "package": "tumor-genomics"
+    },
+    "bio-copy-number-gatk-cnv": {
+      "phase": "qc",
+      "package": "tumor-genomics"
+    },
+    "bio-copy-number-cnv-annotation": {
+      "phase": "interpret",
+      "package": "tumor-genomics"
+    },
+    "bio-comparative-genomics-hgt-detection": {
+      "phase": "analyze",
+      "package": "comparative-phylogenetics"
+    },
+    "bio-crispr-screens-library-design": {
+      "phase": "interpret",
+      "package": "synthetic-biology-gene-editing"
+    },
+    "bio-comparative-genomics-gene-family-evolution": {
+      "phase": "analyze",
+      "package": "comparative-phylogenetics"
+    },
+    "bio-long-read-sequencing-long-read-qc": {
+      "phase": "qc",
+      "package": "genome-assembly-annotation"
+    },
+    "bio-methylation-calling": {
+      "phase": "analyze",
+      "package": "epigenomics"
+    },
+    "bio-genome-assembly-assembly-qc": {
+      "phase": "qc",
+      "package": "genome-assembly-annotation"
+    },
+    "bio-genome-assembly-contamination-detection": {
+      "phase": "qc",
+      "package": "genome-assembly-annotation"
+    },
+    "bio-genome-assembly-genome-profiling": {
+      "phase": "report",
+      "package": "genome-assembly-annotation"
+    },
+    "bio-genome-annotation-annotation-qc": {
+      "phase": "qc",
+      "package": "genome-assembly-annotation"
+    },
+    "bio-genome-annotation-prokaryotic-annotation": {
+      "phase": "interpret",
+      "package": "genome-assembly-annotation"
+    },
+    "bio-long-read-sequencing-haplotype-phasing": {
+      "phase": "report",
+      "package": "population-genomics"
+    },
+    "bio-long-read-sequencing-isoseq-analysis": {
+      "phase": "analyze",
+      "package": "transcriptomics"
+    },
+    "bio-comparative-genomics-whole-genome-alignment": {
+      "phase": "qc",
+      "package": "comparative-phylogenetics"
+    },
+    "bio-comparative-genomics-ortholog-inference": {
+      "phase": "analyze",
+      "package": "comparative-phylogenetics"
+    },
+    "bio-comparative-genomics-introgression-detection": {
+      "phase": "analyze",
+      "package": "comparative-phylogenetics"
+    },
+    "bio-comparative-genomics-genome-distance-and-species-delineation": {
+      "phase": "analyze",
+      "package": "comparative-phylogenetics"
+    },
+    "bio-analytical-validation": {
+      "phase": "validate",
+      "package": "experimental-methods"
+    },
+    "bio-cfdna-preprocessing": {
+      "phase": "qc",
+      "package": "variant-clinical-genomics"
+    },
+    "bio-methylation-based-detection": {
+      "phase": "analyze",
+      "package": "epigenomics"
+    },
+    "bio-tumor-fraction-estimation": {
+      "phase": "analyze",
+      "package": "tumor-genomics"
+    },
+    "bio-methylation-array-preprocessing": {
+      "phase": "qc",
+      "package": "epigenomics"
+    },
+    "bio-methylation-differential-cpg": {
+      "phase": "analyze",
+      "package": "epigenomics"
+    },
+    "bio-methylation-ewas-design": {
+      "phase": "acquire",
+      "package": "epigenomics"
+    },
+    "bio-atac-seq-atac-peak-calling": {
+      "phase": "qc",
+      "package": "epigenomics"
+    },
+    "bio-atac-seq-differential-accessibility": {
+      "phase": "analyze",
+      "package": "epigenomics"
+    },
+    "bio-atac-seq-enhancer-gene-linking": {
+      "phase": "analyze",
+      "package": "epigenomics"
+    },
+    "bio-chipseq-differential-binding": {
+      "phase": "analyze",
+      "package": "epigenomics"
+    },
+    "bio-chipseq-spike-in-normalization": {
+      "phase": "qc",
+      "package": "epigenomics"
+    },
+    "bio-hi-c-analysis-hic-differential": {
+      "phase": "analyze",
+      "package": "epigenomics"
+    },
+    "bio-hi-c-analysis-hichip-plac-loops": {
+      "phase": "analyze",
+      "package": "epigenomics"
+    },
+    "bio-clip-seq-clip-peak-calling": {
+      "phase": "analyze",
+      "package": "transcriptomics"
+    },
+    "bio-clip-seq-differential-clip": {
+      "phase": "analyze",
+      "package": "transcriptomics"
+    },
+    "bio-clip-seq-m6a-clip": {
+      "phase": "analyze",
+      "package": "transcriptomics"
+    },
+    "bio-differential-expression-de-results": {
+      "phase": "validate",
+      "package": "transcriptomics"
+    },
+    "bio-differential-expression-timeseries-de": {
+      "phase": "analyze",
+      "package": "transcriptomics"
+    },
+    "bio-splice-variant-prediction": {
+      "phase": "interpret",
+      "package": "variant-clinical-genomics"
+    },
+    "bio-splicing-quantification": {
+      "phase": "analyze",
+      "package": "transcriptomics"
+    },
+    "bio-ribo-seq-initiation-site-mapping": {
+      "phase": "analyze",
+      "package": "transcriptomics"
+    },
+    "bio-ribo-seq-ribosome-periodicity": {
+      "phase": "analyze",
+      "package": "transcriptomics"
+    },
+    "bio-small-rna-seq-differential-mirna": {
+      "phase": "analyze",
+      "package": "transcriptomics"
+    },
+    "bio-small-rna-seq-mirge3-analysis": {
+      "phase": "analyze",
+      "package": "transcriptomics"
+    },
+    "bio-rna-structure-ncrna-search": {
+      "phase": "validate",
+      "package": "genome-assembly-annotation"
+    },
+    "bio-epitranscriptomics-m6a-differential": {
+      "phase": "analyze",
+      "package": "transcriptomics"
+    },
+    "bio-single-cell-preprocessing": {
+      "phase": "qc",
+      "package": "single-cell-spatial-omics"
+    },
+    "bio-single-cell-batch-integration": {
+      "phase": "qc",
+      "package": "single-cell-spatial-omics"
+    },
+    "bio-single-cell-clustering": {
+      "phase": "analyze",
+      "package": "single-cell-spatial-omics"
+    },
+    "bio-single-cell-markers-annotation": {
+      "phase": "interpret",
+      "package": "single-cell-spatial-omics"
+    },
+    "bio-single-cell-trajectory-inference": {
+      "phase": "analyze",
+      "package": "single-cell-spatial-omics"
+    },
+    "bio-genome-intervals-overlap-significance": {
+      "phase": "analyze",
+      "package": "synthetic-biology-gene-editing"
+    },
+    "bio-genome-intervals-coverage-analysis": {
+      "phase": "analyze",
+      "package": "synthetic-biology-gene-editing"
+    },
+    "bio-single-cell-metabolite-communication": {
+      "phase": "analyze",
+      "package": "single-cell-spatial-omics"
+    },
+    "bio-spatial-transcriptomics-spatial-preprocessing": {
+      "phase": "qc",
+      "package": "single-cell-spatial-omics"
+    },
+    "bio-multi-omics-integration-design": {
+      "phase": "acquire",
+      "package": "systems-biology-multiomics"
+    },
+    "bio-machine-learning-atlas-mapping": {
+      "phase": "analyze",
+      "package": "single-cell-spatial-omics"
+    },
+    "bio-gene-regulatory-networks-scenic-regulons": {
+      "phase": "interpret",
+      "package": "systems-biology-multiomics"
+    },
+    "bio-temporal-genomics-periodicity-detection": {
+      "phase": "analyze",
+      "package": "biostatistics"
+    },
+    "bio-proteomics-peptide-identification": {
+      "phase": "analyze",
+      "package": "proteomics-metabolomics"
+    },
+    "bio-proteomics-quantification": {
+      "phase": "analyze",
+      "package": "proteomics-metabolomics"
+    },
+    "bio-metabolomics-isotope-tracing": {
+      "phase": "analyze",
+      "package": "proteomics-metabolomics"
+    },
+    "bio-metabolomics-msdial-preprocessing": {
+      "phase": "qc",
+      "package": "proteomics-metabolomics"
+    },
+    "bio-comparative-genomics-ancestral-reconstruction": {
+      "phase": "analyze",
+      "package": "comparative-phylogenetics"
+    },
+    "bio-microbiome-taxonomy-assignment": {
+      "phase": "analyze",
+      "package": "metagenomics-microbiome"
+    },
+    "bio-metagenomics-abundance": {
+      "phase": "analyze",
+      "package": "metagenomics-microbiome"
+    },
+    "bio-systems-biology-gene-essentiality": {
+      "phase": "analyze",
+      "package": "systems-biology-multiomics"
+    },
+    "bio-systems-biology-metabolic-reconstruction": {
+      "phase": "analyze",
+      "package": "systems-biology-multiomics"
+    },
+    "bio-systems-biology-community-metabolic-modeling": {
+      "phase": "analyze",
+      "package": "systems-biology-multiomics"
+    },
+    "bio-crispr-screens-screen-qc": {
+      "phase": "validate",
+      "package": "synthetic-biology-gene-editing"
+    },
+    "bio-tcr-bcr-analysis-mixcr-analysis": {
+      "phase": "analyze",
+      "package": "immunology"
+    },
+    "bio-tcr-bcr-analysis-vdjtools-analysis": {
+      "phase": "analyze",
+      "package": "immunology"
+    },
+    "bio-flow-cytometry-clustering-phenotyping": {
+      "phase": "analyze",
+      "package": "experimental-methods"
+    },
+    "bio-flow-cytometry-doublet-detection": {
+      "phase": "qc",
+      "package": "experimental-methods"
+    },
+    "bio-flow-cytometry-bead-normalization": {
+      "phase": "qc",
+      "package": "experimental-methods"
+    },
+    "bio-structural-biology-structure-navigation": {
+      "phase": "analyze",
+      "package": "structural-biology"
+    },
+    "bio-conformer-generation": {
+      "phase": "analyze",
+      "package": "drug-discovery"
+    },
+    "bio-molecular-descriptors": {
+      "phase": "analyze",
+      "package": "drug-discovery"
+    },
+    "bio-qsar-modeling": {
+      "phase": "analyze",
+      "package": "drug-discovery"
+    },
+    "bio-reaction-enumeration": {
+      "phase": "analyze",
+      "package": "drug-discovery"
+    },
+    "bio-similarity-searching": {
+      "phase": "acquire",
+      "package": "drug-discovery"
+    },
+    "bio-shape-similarity": {
+      "phase": "analyze",
+      "package": "drug-discovery"
+    },
+    "bio-genome-engineering-grna-design": {
+      "phase": "interpret",
+      "package": "synthetic-biology-gene-editing"
+    },
+    "bio-genome-engineering-base-editing-design": {
+      "phase": "acquire",
+      "package": "synthetic-biology-gene-editing"
+    },
+    "bio-crispr-screens-bagel-essentiality": {
+      "phase": "report",
+      "package": "synthetic-biology-gene-editing"
+    },
+    "bio-crispr-screens-copy-number-correction": {
+      "phase": "qc",
+      "package": "synthetic-biology-gene-editing"
+    },
+    "bio-crispr-screens-drugz-chemogenomic": {
+      "phase": "analyze",
+      "package": "synthetic-biology-gene-editing"
+    },
+    "omop-cdm-etl": {
+      "phase": "acquire",
+      "package": "clinical-data-rwe"
+    },
+    "ohdsi-cohort-phenotyping": {
+      "phase": "analyze",
+      "package": "clinical-data-rwe"
+    },
+    "ohdsi-data-quality": {
+      "phase": "qc",
+      "package": "clinical-data-rwe"
+    },
+    "propensity-score-iptw": {
+      "phase": "analyze",
+      "package": "clinical-data-rwe"
+    },
+    "target-trial-emulation": {
+      "phase": "analyze",
+      "package": "clinical-data-rwe"
+    },
+    "difference-in-differences": {
+      "phase": "analyze",
+      "package": "clinical-data-rwe"
+    },
+    "interrupted-time-series": {
+      "phase": "analyze",
+      "package": "clinical-data-rwe"
+    },
+    "competing-risks": {
+      "phase": "analyze",
+      "package": "clinical-data-rwe"
+    },
+    "multiple-imputation": {
+      "phase": "qc",
+      "package": "clinical-data-rwe"
+    },
+    "cdisc-sdtm-adam": {
+      "phase": "acquire",
+      "package": "clinical-data-rwe"
+    },
+    "define-xml": {
+      "phase": "report",
+      "package": "clinical-data-rwe"
+    },
+    "fhir-smart": {
+      "phase": "acquire",
+      "package": "clinical-data-rwe"
+    },
+    "redcap-api": {
+      "phase": "acquire",
+      "package": "clinical-data-rwe"
+    },
+    "clinical-deidentification": {
+      "phase": "qc",
+      "package": "clinical-data-rwe"
+    },
+    "record-statement": {
+      "phase": "interpret",
+      "package": "clinical-data-rwe"
+    },
+    "external-control-arm": {
+      "phase": "validate",
+      "package": "clinical-data-rwe"
+    },
+    "rwe-protocol": {
+      "phase": "acquire",
+      "package": "clinical-data-rwe"
+    },
+    "table1-baseline": {
+      "phase": "report",
+      "package": "clinical-data-rwe"
+    },
+    "immortal-time-bias": {
+      "phase": "validate",
+      "package": "clinical-data-rwe"
+    },
+    "estimand-sensitivity-rwe": {
+      "phase": "validate",
+      "package": "clinical-data-rwe"
+    },
+    "cpic-guideline-application": {
+      "phase": "interpret",
+      "package": "clinical-pharmacology-pv"
+    },
+    "pharmcat-annotation": {
+      "phase": "qc",
+      "package": "clinical-pharmacology-pv"
+    },
+    "cyp2d6-phenoconversion": {
+      "phase": "interpret",
+      "package": "clinical-pharmacology-pv"
+    },
+    "hla-adr-risk": {
+      "phase": "interpret",
+      "package": "clinical-pharmacology-pv"
+    },
+    "pharmgkb-clinpgx-evidence": {
+      "phase": "acquire",
+      "package": "clinical-pharmacology-pv"
+    },
+    "warfarin-dosing": {
+      "phase": "analyze",
+      "package": "clinical-pharmacology-pv"
+    },
+    "clopidogrel-cyp2c19": {
+      "phase": "analyze",
+      "package": "clinical-pharmacology-pv"
+    },
+    "tacrolimus-cyp3a5": {
+      "phase": "analyze",
+      "package": "clinical-pharmacology-pv"
+    },
+    "allopurinol-hla-b-58-01": {
+      "phase": "analyze",
+      "package": "clinical-pharmacology-pv"
+    },
+    "vancomycin-auc-tdm": {
+      "phase": "analyze",
+      "package": "clinical-pharmacology-pv"
+    },
+    "organ-impairment-dosing": {
+      "phase": "analyze",
+      "package": "clinical-pharmacology-pv"
+    },
+    "drug-drug-interaction": {
+      "phase": "interpret",
+      "package": "clinical-pharmacology-pv"
+    },
+    "faers-disproportionality": {
+      "phase": "analyze",
+      "package": "clinical-pharmacology-pv"
+    },
+    "livertox-rucam": {
+      "phase": "validate",
+      "package": "clinical-pharmacology-pv"
+    },
+    "population-pk-pd": {
+      "phase": "analyze",
+      "package": "clinical-pharmacology-pv"
+    },
+    "pgx-report": {
+      "phase": "report",
+      "package": "clinical-pharmacology-pv"
+    },
+    "pharmacogenomic-cds": {
+      "phase": "report",
+      "package": "clinical-pharmacology-pv"
+    },
+    "medication-safety-signal": {
+      "phase": "validate",
+      "package": "clinical-pharmacology-pv"
+    },
+    "ich-e9r1-estimand": {
+      "phase": "acquire",
+      "package": "clinical-trials-regulatory"
+    },
+    "pico-endpoint-definition": {
+      "phase": "acquire",
+      "package": "clinical-trials-regulatory"
+    },
+    "randomization-blinding": {
+      "phase": "qc",
+      "package": "clinical-trials-regulatory"
+    },
+    "sample-size-trial": {
+      "phase": "analyze",
+      "package": "clinical-trials-regulatory"
+    },
+    "interim-analysis-alpha-spending": {
+      "phase": "analyze",
+      "package": "clinical-trials-regulatory"
+    },
+    "dsmb-charter": {
+      "phase": "validate",
+      "package": "clinical-trials-regulatory"
+    },
+    "adaptive-design-trial": {
+      "phase": "analyze",
+      "package": "clinical-trials-regulatory"
+    },
+    "platform-trial": {
+      "phase": "analyze",
+      "package": "clinical-trials-regulatory"
+    },
+    "consort-spirit-reporting": {
+      "phase": "report",
+      "package": "clinical-trials-regulatory"
+    },
+    "trial-registration-disclosure": {
+      "phase": "report",
+      "package": "clinical-trials-regulatory"
+    },
+    "cdisc-submission-package": {
+      "phase": "report",
+      "package": "clinical-trials-regulatory"
+    },
+    "external-control-regulatory": {
+      "phase": "interpret",
+      "package": "clinical-trials-regulatory"
+    },
+    "rob2-assessment": {
+      "phase": "validate",
+      "package": "evidence-guidelines-public-health"
+    },
+    "robins-i-assessment": {
+      "phase": "validate",
+      "package": "evidence-guidelines-public-health"
+    },
+    "grade-evidence-profile": {
+      "phase": "interpret",
+      "package": "evidence-guidelines-public-health"
+    },
+    "network-meta-analysis": {
+      "phase": "analyze",
+      "package": "evidence-guidelines-public-health"
+    },
+    "publication-bias-assessment": {
+      "phase": "validate",
+      "package": "evidence-guidelines-public-health"
+    },
+    "dose-response-meta": {
+      "phase": "analyze",
+      "package": "evidence-guidelines-public-health"
+    },
+    "quadas-2-assessment": {
+      "phase": "validate",
+      "package": "evidence-guidelines-public-health"
+    },
+    "grade-adolopment-living-review": {
+      "phase": "report",
+      "package": "evidence-guidelines-public-health"
+    },
+    "dicom-nifti-bids-conversion": {
+      "phase": "acquire",
+      "package": "medical-imaging-pathology"
+    },
+    "monai-medical-imaging": {
+      "phase": "analyze",
+      "package": "medical-imaging-pathology"
+    },
+    "nnunet-segmentation": {
+      "phase": "analyze",
+      "package": "medical-imaging-pathology"
+    },
+    "pyradiomics-feature-extraction": {
+      "phase": "interpret",
+      "package": "medical-imaging-pathology"
+    },
+    "totalsegmentator-organ-segmentation": {
+      "phase": "analyze",
+      "package": "medical-imaging-pathology"
+    },
+    "ibsi-claim-reporting": {
+      "phase": "report",
+      "package": "medical-imaging-pathology"
+    },
+    "wsi-tile-qc": {
+      "phase": "qc",
+      "package": "medical-imaging-pathology"
+    },
+    "stain-normalization": {
+      "phase": "qc",
+      "package": "medical-imaging-pathology"
+    },
+    "tiatoolbox-pathology": {
+      "phase": "analyze",
+      "package": "medical-imaging-pathology"
+    },
+    "clam-wsi-classification": {
+      "phase": "analyze",
+      "package": "medical-imaging-pathology"
+    },
+    "imaging-model-external-validation": {
+      "phase": "validate",
+      "package": "medical-imaging-pathology"
+    },
+    "nfcore-rnaseq": {
+      "phase": "acquire",
+      "package": "transcriptomics"
+    },
+    "nfcore-sarek": {
+      "phase": "acquire",
+      "package": "variant-clinical-genomics"
+    },
+    "nfcore-scrnaseq": {
+      "phase": "acquire",
+      "package": "single-cell-spatial-omics"
+    },
+    "nfcore-spatialvi": {
+      "phase": "acquire",
+      "package": "single-cell-spatial-omics"
+    },
+    "nfcore-quantms": {
+      "phase": "acquire",
+      "package": "proteomics-metabolomics"
+    },
+    "nfcore-mag": {
+      "phase": "acquire",
+      "package": "metagenomics-microbiome"
+    },
+    "nfcore-raredisease": {
+      "phase": "acquire",
+      "package": "variant-clinical-genomics"
+    },
+    "nfcore-oncoanalyser": {
+      "phase": "acquire",
+      "package": "tumor-genomics"
+    },
+    "maftools-cohort": {
+      "phase": "analyze",
+      "package": "tumor-genomics"
+    },
+    "protein-complex-prediction": {
+      "phase": "analyze",
+      "package": "structural-biology"
+    },
+    "deseq2-r": {
+      "phase": "analyze",
+      "package": "transcriptomics"
+    },
+    "edger-limma-r": {
+      "phase": "analyze",
+      "package": "transcriptomics"
+    },
+    "complexheatmap-r": {
+      "phase": "report",
+      "package": "transcriptomics"
+    },
+    "clusterprofiler-r": {
+      "phase": "interpret",
+      "package": "transcriptomics"
+    },
+    "msstats-r": {
+      "phase": "analyze",
+      "package": "proteomics-metabolomics"
+    },
+    "survival-r": {
+      "phase": "analyze",
+      "package": "biostatistics"
+    },
+    "metafor-r": {
+      "phase": "analyze",
+      "package": "evidence-guidelines-public-health"
+    },
+    "academic-abstract-refiner": {
+      "phase": "report",
+      "package": "academic-writing-output"
+    },
+    "acronym-unpacker": {
+      "phase": "report",
+      "package": "academic-writing-output"
+    },
+    "active-comparator-single-soc-faers-safety-comparison": {
+      "phase": "acquire",
+      "package": "evidence-guidelines-public-health"
+    },
+    "adaptyv": {
+      "phase": "validate",
+      "package": "structural-biology"
+    },
+    "adme-property-predictor": {
+      "phase": "validate",
+      "package": "drug-discovery"
+    },
+    "animal-and-cell-validation-planner": {
+      "phase": "report",
+      "package": "experimental-methods"
+    },
+    "article-format-adjustment": {
+      "phase": "report",
+      "package": "academic-writing-output"
+    },
+    "arxiv-preflight": {
+      "phase": "report",
+      "package": "academic-writing-output"
+    },
+    "automated-soap-note-generator": {
+      "phase": "report",
+      "package": "precision-medicine"
+    },
+    "benchling-integration": {
+      "phase": "acquire",
+      "package": "synthetic-biology-gene-editing"
+    },
+    "bianque": {
+      "phase": "interpret",
+      "package": "evidence-guidelines-public-health"
+    },
+    "biopython-alignment": {
+      "phase": "report",
+      "package": "genome-assembly-annotation"
+    },
+    "biopython-structure": {
+      "phase": "report",
+      "package": "structural-biology"
+    },
+    "blind-review-sanitizer": {
+      "phase": "validate",
+      "package": "academic-writing-output"
+    },
+    "buffer-calculator": {
+      "phase": "analyze",
+      "package": "experimental-methods"
+    },
+    "case-control-study-planner": {
+      "phase": "validate",
+      "package": "study-design"
+    },
+    "cellosaurus-api": {
+      "phase": "report",
+      "package": "experimental-methods"
+    },
+    "chart-style-unifier": {
+      "phase": "report",
+      "package": "academic-writing-output"
+    },
+    "chemical-storage-sorter": {
+      "phase": "interpret",
+      "package": "experimental-methods"
+    },
+    "clinic-sample-size": {
+      "phase": "interpret",
+      "package": "study-design"
+    },
+    "clinical-diagnostic-reasoning": {
+      "phase": "validate",
+      "package": "precision-medicine"
+    },
+    "clinical-question-clarifier": {
+      "phase": "interpret",
+      "package": "study-design"
+    },
+    "clinicaltrials-gov-parser": {
+      "phase": "acquire",
+      "package": "evidence-guidelines-public-health"
+    },
+    "conference-abstract-adaptor": {
+      "phase": "report",
+      "package": "academic-writing-output"
+    },
+    "crossref-database": {
+      "phase": "report",
+      "package": "literature-research"
+    },
+    "ctd-api": {
+      "phase": "interpret",
+      "package": "drug-discovery"
+    },
+    "data-transform": {
+      "phase": "qc",
+      "package": "data-science-machine-learning"
+    },
+    "date-calculator": {
+      "phase": "acquire",
+      "package": "clinical-statistics"
+    },
+    "ebm-calculator": {
+      "phase": "interpret",
+      "package": "evidence-guidelines-public-health"
+    },
+    "encode-api": {
+      "phase": "acquire",
+      "package": "epigenomics"
+    },
+    "encori-api": {
+      "phase": "interpret",
+      "package": "transcriptomics"
+    },
+    "endpoint-definition-designer": {
+      "phase": "acquire",
+      "package": "clinical-statistics"
+    },
+    "epidemiology": {
+      "phase": "interpret",
+      "package": "evidence-guidelines-public-health"
+    },
+    "equipment-maintenance-log": {
+      "phase": "validate",
+      "package": "experimental-methods"
+    },
+    "experimental-data-analysis": {
+      "phase": "report",
+      "package": "biostatistics"
+    },
+    "figure-legend-gen": {
+      "phase": "report",
+      "package": "academic-writing-output"
+    },
+    "figure-reference-checker": {
+      "phase": "qc",
+      "package": "academic-writing-output"
+    },
+    "fulltext-fetcher": {
+      "phase": "acquire",
+      "package": "literature-research"
+    },
+    "gene-info": {
+      "phase": "report",
+      "package": "genome-assembly-annotation"
+    },
+    "geo-search-api": {
+      "phase": "acquire",
+      "package": "transcriptomics"
+    },
+    "grant-budget-justification": {
+      "phase": "report",
+      "package": "academic-writing-output"
+    },
+    "grant-proposal-assistant": {
+      "phase": "report",
+      "package": "academic-writing-output"
+    },
+    "hippocrates": {
+      "phase": "interpret",
+      "package": "evidence-guidelines-public-health"
+    },
+    "hypogenic": {
+      "phase": "analyze",
+      "package": "data-science-machine-learning"
+    },
+    "iacuc-protocol-drafter": {
+      "phase": "acquire",
+      "package": "experimental-methods"
+    },
+    "image-ocr": {
+      "phase": "interpret",
+      "package": "data-science-machine-learning"
+    },
+    "jaspar-api": {
+      "phase": "acquire",
+      "package": "epigenomics"
+    },
+    "journal-skills": {
+      "phase": "interpret",
+      "package": "academic-writing-output"
+    },
+    "literature-close-read": {
+      "phase": "report",
+      "package": "literature-research"
+    },
+    "literatureimages-interpretation": {
+      "phase": "report",
+      "package": "literature-research"
+    },
+    "markitdown": {
+      "phase": "report",
+      "package": "data-science-machine-learning"
+    },
+    "mechanism-flowchart": {
+      "phase": "report",
+      "package": "systems-biology-multiomics"
+    },
+    "mechanism-to-validation-planner": {
+      "phase": "interpret",
+      "package": "experimental-methods"
+    },
+    "medical-english-precision-editor": {
+      "phase": "interpret",
+      "package": "academic-writing-output"
+    },
+    "medical-research-gap-to-study-planner": {
+      "phase": "validate",
+      "package": "study-design"
+    },
+    "medical-research-literature-reader-pro": {
+      "phase": "report",
+      "package": "literature-research"
+    },
+    "medical-vector-search": {
+      "phase": "interpret",
+      "package": "literature-research"
+    },
+    "medication-adherence-message-gen": {
+      "phase": "report",
+      "package": "evidence-guidelines-public-health"
+    },
+    "medication-reconciliation": {
+      "phase": "analyze",
+      "package": "precision-medicine"
+    },
+    "mendelian-randomization-protocol-designer": {
+      "phase": "acquire",
+      "package": "population-genomics"
+    },
+    "meta-analysis-methods-generator": {
+      "phase": "report",
+      "package": "biostatistics"
+    },
+    "meta-baseline-generator": {
+      "phase": "report",
+      "package": "biostatistics"
+    },
+    "meta-forest-binary-plot": {
+      "phase": "report",
+      "package": "biostatistics"
+    },
+    "meta-picos-generator": {
+      "phase": "acquire",
+      "package": "biostatistics"
+    },
+    "microscopy-scale-bar-adder": {
+      "phase": "validate",
+      "package": "medical-imaging-pathology"
+    },
+    "nsfc-grant-writer": {
+      "phase": "report",
+      "package": "academic-writing-output"
+    },
+    "openalex-db": {
+      "phase": "report",
+      "package": "literature-research"
+    },
+    "outlier-detection-handler": {
+      "phase": "qc",
+      "package": "data-science-machine-learning"
+    },
+    "paper-sprint-review": {
+      "phase": "analyze",
+      "package": "literature-research"
+    },
+    "patent-assistant": {
+      "phase": "acquire",
+      "package": "academic-writing-output"
+    },
+    "pathway-introduction-expert": {
+      "phase": "interpret",
+      "package": "systems-biology-multiomics"
+    },
+    "pdf-extract": {
+      "phase": "report",
+      "package": "data-science-machine-learning"
+    },
+    "pdf-extract-experimental-materials": {
+      "phase": "report",
+      "package": "experimental-methods"
+    },
+    "phenotype-introduction": {
+      "phase": "analyze",
+      "package": "literature-research"
+    },
+    "phi-prompt-guard": {
+      "phase": "analyze",
+      "package": "data-science-machine-learning"
+    },
+    "plotly": {
+      "phase": "report",
+      "package": "data-science-machine-learning"
+    },
+    "prognostic-biomarker-protocol-designer": {
+      "phase": "validate",
+      "package": "precision-medicine"
+    },
+    "protocol-deviation-classifier": {
+      "phase": "validate",
+      "package": "study-design"
+    },
+    "pubchem-database-skill": {
+      "phase": "acquire",
+      "package": "drug-discovery"
+    },
+    "pyopenms-skill": {
+      "phase": "report",
+      "package": "proteomics-metabolomics"
+    },
+    "qtl-colocalization-study-planner": {
+      "phase": "acquire",
+      "package": "systems-biology-multiomics"
+    },
+    "reagent-expiry-alert": {
+      "phase": "analyze",
+      "package": "experimental-methods"
+    },
+    "real-world-evidence-study-designer": {
+      "phase": "interpret",
+      "package": "study-design"
+    },
+    "reference-finder": {
+      "phase": "acquire",
+      "package": "literature-research"
+    },
+    "regulatory-submission": {
+      "phase": "report",
+      "package": "academic-writing-output"
+    },
+    "reporting-guideline-compliance-checker": {
+      "phase": "report",
+      "package": "evidence-guidelines-public-health"
+    },
+    "reproducibility-check": {
+      "phase": "validate",
+      "package": "data-science-machine-learning"
+    },
+    "research-grants": {
+      "phase": "acquire",
+      "package": "academic-writing-output"
+    },
+    "research-hotspot-analysis": {
+      "phase": "acquire",
+      "package": "literature-research"
+    },
+    "results-section-structurer": {
+      "phase": "report",
+      "package": "academic-writing-output"
+    },
+    "results-section-writer": {
+      "phase": "report",
+      "package": "academic-writing-output"
+    },
+    "sample-group-sankey-plot": {
+      "phase": "report",
+      "package": "data-science-machine-learning"
+    },
+    "sds-msds-risk-scanner": {
+      "phase": "analyze",
+      "package": "experimental-methods"
+    },
+    "shift-handover-summarizer": {
+      "phase": "analyze",
+      "package": "precision-medicine"
+    },
+    "single-drug-adverse-effect-hub-first-network-pharmacology": {
+      "phase": "interpret",
+      "package": "drug-discovery"
+    },
+    "single-drug-adverse-effect-pathway-anchored-network-pharmacology": {
+      "phase": "interpret",
+      "package": "drug-discovery"
+    },
+    "singlecell-portal": {
+      "phase": "qc",
+      "package": "single-cell-spatial-omics"
+    },
+    "spreadsheet-ops": {
+      "phase": "report",
+      "package": "data-science-machine-learning"
+    },
+    "study-design-scale-selector": {
+      "phase": "validate",
+      "package": "study-design"
+    },
+    "study-objective-refiner": {
+      "phase": "report",
+      "package": "study-design"
+    },
+    "table-1-generator-advanced": {
+      "phase": "report",
+      "package": "clinical-statistics"
+    },
+    "visual-content-desc": {
+      "phase": "report",
+      "package": "medical-imaging-pathology"
+    },
+    "geng-academic-fraud-detector": {
+      "phase": "qc",
+      "package": "academic-fraud-review"
+    },
+    "academic-integrity-self-audit": {
+      "phase": "qc",
+      "package": "academic-fraud-review"
+    },
+    "bio-fraud-forensics": {
+      "phase": "analyze",
+      "package": "academic-fraud-review"
+    },
+    "ethical-research": {
+      "phase": "validate",
+      "package": "academic-fraud-review"
+    },
+    "research-integrity-citation": {
+      "phase": "validate",
+      "package": "academic-fraud-review"
+    },
+    "manuscript-integrity-check": {
+      "phase": "report",
+      "package": "academic-fraud-review"
+    },
+    "paperconan": {
+      "phase": "analyze",
+      "package": "academic-fraud-review"
+    },
+    "geng-pre-submission-integrity": {
+      "phase": "qc",
+      "package": "academic-fraud-review"
+    },
+    "research-integrity-evidence": {
+      "phase": "validate",
+      "package": "academic-fraud-review"
+    },
+    "paper-fraud-auditor": {
+      "phase": "analyze",
+      "package": "academic-fraud-review"
+    },
+    "statistical-consistency-check": {
+      "phase": "validate",
+      "package": "academic-fraud-review"
+    },
+    "citation-verification": {
+      "phase": "validate",
+      "package": "academic-fraud-review"
+    }
+  }
+}

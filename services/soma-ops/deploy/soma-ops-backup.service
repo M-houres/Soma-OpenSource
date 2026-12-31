@@ -1,0 +1,26 @@
+[Unit]
+Description=Soma Ops encrypted PostgreSQL backup
+Documentation=file:/opt/soma-ops-backup/deploy/README.md
+After=network-online.target docker.service
+Wants=network-online.target
+Requires=docker.service
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/soma-ops-backup
+Environment=SOMA_BACKUP_ENV_FILE=/etc/soma/soma-backup.env
+Environment=SOMA_BACKUP_PASSPHRASE_FILE=/etc/soma/soma-backup-passphrase
+Environment=SOMA_OPS_NETWORK=soma-ops_default
+Environment=SOMA_BACKUP_RETENTION_COUNT=168
+Environment=SOMA_BACKUP_RETENTION_DAYS=30
+UMask=0077
+Nice=10
+IOSchedulingClass=best-effort
+IOSchedulingPriority=7
+TimeoutStartSec=2h
+ExecStartPre=/usr/bin/docker volume create soma_ops_backups
+ExecStart=/usr/bin/docker compose -f deploy/docker-compose.backup.yml --profile backup run --rm backup
+ExecStartPost=/usr/bin/docker compose -f deploy/docker-compose.backup.yml --profile backup run --rm backup node dist/scripts/postgres-backup.js --action check --output /var/backups/soma --max-age-hours 36
+ExecStartPost=/usr/local/sbin/soma-ops-backup-offsite
+StandardOutput=journal
+StandardError=journal

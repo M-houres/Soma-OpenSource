@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-cageseq",
+  "catalogNumber": "SOMA-SK-0352",
+  "sourceId": "nfcore-cageseq",
+  "sourcePackage": "04 转录组学",
+  "group": "转录组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "04 转录组学",
+  "sourceHash": "0ded9f9d49b087b91843bf04d0b03cb505c081600491a4cd06cc3638f163a055"
+}

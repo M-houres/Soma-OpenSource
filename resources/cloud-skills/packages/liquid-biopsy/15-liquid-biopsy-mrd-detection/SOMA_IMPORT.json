@@ -1,0 +1,11 @@
+{
+  "skillId": "15-liquid-biopsy-mrd-detection",
+  "catalogNumber": "SOMA-SK-0964",
+  "sourceId": "15-liquid-biopsy-mrd-detection",
+  "sourcePackage": "15 液体活检",
+  "group": "液体活检",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "15 液体活检",
+  "sourceHash": "f9d26b855ec394bf4d933e7db41edfbf6ba4ff245a0b1a1ae3664bafe5c159df"
+}

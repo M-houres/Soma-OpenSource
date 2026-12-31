@@ -1,0 +1,12 @@
+{
+  "skillId": "microbiology-strain-tracking",
+  "catalogNumber": "SOMA-SK-0729",
+  "sourceId": "microbiology-strain-tracking",
+  "legacyId": "codar-metagenomics-microbiome-skill-74ef037207b6",
+  "sourcePackage": "09 宏基因组与微生物组",
+  "group": "宏基因组与微生物组",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "09 宏基因组与微生物组",
+  "sourceHash": "b354bcc941811f493e570c57b5c5846def661b0774449d025b4e209fb22775cf"
+}

@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "slug": "consort-spirit-reporting",
+  "provenanceKind": "soma-original",
+  "upstreamRepo": "M-houres/Soma",
+  "upstreamRepoUrl": "https://github.com/M-houres/Soma",
+  "upstreamCommit": "36c92688066f695cc4b17a0e4b3934c25674fd14",
+  "sourcePath": "resources/skills/consort-spirit-reporting",
+  "license": "Apache-2.0",
+  "sourceLicenseDeclared": "Apache-2.0",
+  "rootRepositoryLicense": "Apache-2.0",
+  "licenseFallback": false,
+  "licenseFiles": [
+    "LICENSE"
+  ],
+  "importedAt": "2026-11-14T00:00:00+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "consort-spirit-reporting",
+    "descriptionSha256": "0abfe0cc3d0054e899e7b808012d58fbd10d4299e6b46a2ce3b61dbd300f643c",
+    "descriptionLength": 58
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "65a2d3718fc292ed54e6a2fc1feaafbae236ffcbac05adc715e853081f5dfc49",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "65a2d3718fc292ed54e6a2fc1feaafbae236ffcbac05adc715e853081f5dfc49",
+        "bytes": 2545
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false,
+  "references": [
+    {
+      "name": "CONSORT",
+      "url": "https://www.consort-statement.org/",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "name": "SPIRIT",
+      "url": "https://www.spirit-statement.org/",
+      "license": "CC-BY-4.0"
+    }
+  ],
+  "verification": {
+    "asOf": "2026-11-14",
+    "level": "syntax-ok",
+    "evidenceKind": "soma-original",
+    "workflowPassed": false,
+    "note": "Soma-authored first-batch Skill. Structure and frontmatter validated; end-to-end workflow not yet executed."
+  }
+}

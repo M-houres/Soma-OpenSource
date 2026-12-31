@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "clinical-decision-support",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/clinical-decision-support",
+  "license": "MIT",
+  "sourceLicenseDeclared": "MIT",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "clinical-decision-support",
+    "descriptionSha256": "977a473756f75e9a015d827e2b925acf268ee7b5e9759b91dbcd99170aaaa6da",
+    "descriptionLength": 287
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "64f1460f1866a4c1127322d5be6fd965d75723c8724954618d0bc3dee0ea76f7",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "64f1460f1866a4c1127322d5be6fd965d75723c8724954618d0bc3dee0ea76f7",
+        "bytes": 14918
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false
+}

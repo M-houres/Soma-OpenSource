@@ -1,0 +1,18 @@
+export { LiteratureReferenceResolver } from './reference-resolver.js'
+export { LiteratureMetadataEnricher } from './metadata-enricher.js'
+export {
+  LiteratureFullTextFinder,
+  type LiteratureFullTextFinderOptions
+} from './full-text-finder.js'
+export { LiteratureBatchJobs } from './batch-jobs.js'
+export { LiteraturePublicationChecker } from './publication-check.js'
+export { LiteratureRelatedFinder } from './related.js'
+export type { LiteratureRelatedDiagnostic } from './related.js'
+export { LiteratureProviderError, literatureFailure } from './provider-error.js'
+export type {
+  MetadataCatalog,
+  FullTextCatalog,
+  FullTextContent,
+  CheckpointStorage,
+  WriteAdmission
+} from './ports.js'

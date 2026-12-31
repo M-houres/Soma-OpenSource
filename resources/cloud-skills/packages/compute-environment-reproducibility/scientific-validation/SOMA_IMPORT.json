@@ -1,0 +1,11 @@
+{
+  "skillId": "scientific-validation",
+  "catalogNumber": "SOMA-SK-1060",
+  "sourceId": "scientific-validation",
+  "sourcePackage": "OpenScience",
+  "group": "计算环境与可复现",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "OpenScience",
+  "sourceHash": "74182823516a237e2f039a8cf6521207df10e06de7a991b8713b60f42e991946"
+}

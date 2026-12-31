@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-proteinfamilies",
+  "catalogNumber": "SOMA-SK-0562",
+  "sourceId": "nfcore-proteinfamilies",
+  "sourcePackage": "07 蛋白质组学",
+  "group": "蛋白质组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "07 蛋白质组学",
+  "sourceHash": "1e6983ba8510d63730902be0ecafd9a0af51fafe4ffc5ffe3cb95e69a194acdc"
+}

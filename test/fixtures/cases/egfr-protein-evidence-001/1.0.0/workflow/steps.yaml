@@ -1,0 +1,70 @@
+case_id: egfr-protein-evidence-001
+steps:
+  - id: fetch-sources
+    run: data/fetch.mjs
+    needs: []
+    outputs:
+      - data/cache/P00533.json
+      - data/cache/1IVO.pdb
+      - data/cache/1M14.pdb
+      - data/cache/3GOP.pdb
+      - data/cache/alphafold-P00533.json
+      - data/cache/AF-P00533-F1-model_v6.pdb
+    estimated_minutes: 8
+  - id: annotate-domains
+    run: workflow/annotate-domains.mjs
+    needs: [fetch-sources]
+    outputs:
+      - results/annotation/egfr-domain-map.json
+      - results/annotation/egfr-domain-structure-map.csv
+      - results/annotation/egfr-pdb-coverage.csv
+    estimated_minutes: 5
+  - id: score-structures
+    run: workflow/score-structures.mjs
+    needs: [annotate-domains]
+    outputs:
+      - results/structure/egfr-plddt-residues.csv
+      - results/structure/egfr-plddt-residues.json
+      - results/structure/egfr-domain-confidence.csv
+      - results/structure/egfr-domain-confidence.json
+    estimated_minutes: 4
+  - id: map-variants
+    run: workflow/map-variants.mjs
+    needs: [annotate-domains, score-structures]
+    outputs:
+      - results/variants/egfr-variant-context.csv
+      - results/variants/egfr-variant-context.json
+      - results/variants/egfr-variant-summary.json
+    estimated_minutes: 3
+  - id: grade-evidence
+    run: workflow/grade-evidence.mjs
+    needs: [map-variants]
+    outputs:
+      - results/evidence/egfr-domain-grades.csv
+      - results/evidence/egfr-domain-grades.json
+      - results/evidence/egfr-variant-tiers.csv
+    uses_variables: [plddt-threshold, min-resolved-fraction]
+    estimated_minutes: 3
+  - id: sensitivity-analysis
+    run: workflow/sensitivity-analysis.mjs
+    needs: [grade-evidence]
+    outputs:
+      - results/validation/egfr-sensitivity.csv
+      - results/validation/egfr-sensitivity-summary.json
+    uses_variables: [plddt-threshold, min-resolved-fraction]
+    estimated_minutes: 3
+  - id: research-report
+    run: workflow/report.mjs
+    needs: [sensitivity-analysis]
+    outputs:
+      - results/summary.md
+      - results/figures/egfr-domain-evidence-map.svg
+      - results/manifest.json
+    uses_variables: [plddt-threshold, min-resolved-fraction]
+    estimated_minutes: 5
+  - id: validate-results
+    run: workflow/validate-results.mjs
+    needs: [research-report]
+    outputs: [results/validation.json]
+    uses_variables: [plddt-threshold, min-resolved-fraction]
+    estimated_minutes: 3

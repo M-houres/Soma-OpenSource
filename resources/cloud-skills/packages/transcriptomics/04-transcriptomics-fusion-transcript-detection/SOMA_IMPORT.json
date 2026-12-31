@@ -1,0 +1,11 @@
+{
+  "skillId": "04-transcriptomics-fusion-transcript-detection",
+  "catalogNumber": "SOMA-SK-0378",
+  "sourceId": "04-transcriptomics-fusion-transcript-detection",
+  "sourcePackage": "04 转录组学",
+  "group": "转录组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "04 转录组学",
+  "sourceHash": "2c5eb6784b501a55663641e3be6b5ac718c4f1ff818241585d8717cfff1a803f"
+}

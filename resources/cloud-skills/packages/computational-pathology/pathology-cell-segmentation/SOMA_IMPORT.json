@@ -1,0 +1,12 @@
+{
+  "skillId": "pathology-cell-segmentation",
+  "catalogNumber": "SOMA-SK-1004",
+  "sourceId": "pathology-cell-segmentation",
+  "legacyId": "codar-ai-medical-imaging-skill-1434076691ef",
+  "sourcePackage": "20 AI医学影像",
+  "group": "计算病理",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "20 AI医学影像",
+  "sourceHash": "ec21a5095e9c47e83035201104f6f5fcbe73d57902d0ca23cb4be52043359218"
+}

@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-scdownstream",
+  "catalogNumber": "SOMA-SK-0445",
+  "sourceId": "nfcore-scdownstream",
+  "sourcePackage": "05 单细胞与虚拟细胞",
+  "group": "单细胞与虚拟细胞",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "05 单细胞与虚拟细胞",
+  "sourceHash": "a16987641f99aed79da882aa81d5d3ba382714f4ea77b7bce9c2dcd844f1e25e"
+}

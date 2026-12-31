@@ -1,0 +1,11 @@
+{
+  "skillId": "image-painter",
+  "catalogNumber": "SOMA-SK-0092",
+  "sourceId": "image-painter",
+  "sourcePackage": "00 通用科研与数据服务",
+  "group": "可视化与报告",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "00 通用科研与数据服务",
+  "sourceHash": "69c4336f1eee00613bb7f3fab88a8ed9323ba8ee28eb4b5e0e263a78978eaa43"
+}

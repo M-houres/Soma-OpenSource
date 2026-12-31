@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "slug": "bio-structural-biology-binding-site-detection",
+  "upstreamRepo": "GPTomics/bioSkills",
+  "upstreamRepoUrl": "https://github.com/GPTomics/bioSkills",
+  "upstreamCommit": "d91ed3d563019e649dc854c56ccd62551359488a",
+  "sourcePath": "bioSkills-d91ed3d563019e649dc854c56ccd62551359488a/structural-biology/binding-site-detection",
+  "license": "MIT",
+  "sourceLicenseDeclared": "",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": true,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T00:00:00.000Z",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "bio-structural-biology-binding-site-detection",
+    "descriptionSha256": "cc0a5d173ffe0a7dc5853e307ed42c6c73c18d6b5c17625e51a28ce7590221c0",
+    "descriptionLength": 984
+  },
+  "dependencies": {
+    "files": [],
+    "requirements": [],
+    "pythonImports": []
+  },
+  "sourceArchive": {
+    "url": "https://codeload.github.com/GPTomics/bioSkills/zip/d91ed3d563019e649dc854c56ccd62551359488a",
+    "sha256": "e5bd378770f3738c12260a286a3474bd97c41e4dfab0790eee21631e7818016f",
+    "bytes": 7944515,
+    "repositoryLicenseFile": {
+      "path": "LICENSE",
+      "sha256": "b6438355ac356d6b2dad8a3a0fafa76d5b8d371ee5fb457d97811132899b986f",
+      "bytes": 1065
+    }
+  },
+  "g9": {
+    "focusGroup": "药理与毒理",
+    "curation": "high-value medical/life-science workflow; writing, presentation, job-search, fake-data and generic-assistant skills excluded",
+    "fileCounts": {
+      "python": 1,
+      "r": 0,
+      "shell": 0
+    },
+    "totalBytes": 28828
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "68af6067dd2d6f01d7d9c0cb7c973e2d521b932ee92706debc2171bcb07f8e52",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "68af6067dd2d6f01d7d9c0cb7c973e2d521b932ee92706debc2171bcb07f8e52",
+        "bytes": 19717
+      }
+    ]
+  }
+}

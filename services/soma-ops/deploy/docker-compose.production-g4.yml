@@ -1,0 +1,64 @@
+name: soma-ops
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: soma_ops
+      POSTGRES_USER: soma
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?POSTGRES_PASSWORD is required}
+    ports:
+      - '127.0.0.1:${POSTGRES_PORT:-55432}:5432'
+    volumes:
+      - soma_ops_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U soma -d soma_ops']
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  soma-ops:
+    image: soma-ops-app:${SOMA_OPS_IMAGE_TAG:?SOMA_OPS_IMAGE_TAG is required}
+    restart: unless-stopped
+    user: node
+    read_only: true
+    tmpfs:
+      - /tmp:size=64m,mode=1777
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    depends_on:
+      postgres:
+        condition: service_healthy
+    env_file:
+      - /etc/soma/soma-ops-next.env
+    environment:
+      NODE_ENV: production
+      HOST: 0.0.0.0
+      PORT: 8088
+      DATABASE_URL: postgres://soma:${POSTGRES_PASSWORD}@postgres:5432/soma_ops
+    volumes:
+      - soma_ops_case_packages:/data/case-packages
+      - /etc/soma/soma-skills-prod-2.pem:/run/secrets/soma_marketplace_signing_key:ro
+      - /etc/soma/soma-skills-prod-2.pem:/run/secrets/soma_connector_signing_key:ro
+    ports:
+      - '127.0.0.1:${SOMA_OPS_PORT:-8088}:8088'
+    healthcheck:
+      test:
+        [
+          'CMD',
+          'node',
+          '-e',
+          "fetch('http://127.0.0.1:8088/readyz').then((response) => process.exit(response.ok ? 0 : 1)).catch(() => process.exit(1))"
+        ]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 20s
+    stop_grace_period: 20s
+
+volumes:
+  soma_ops_pgdata:
+  soma_ops_case_packages:

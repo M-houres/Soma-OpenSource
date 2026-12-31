@@ -1,0 +1,11 @@
+{
+  "skillId": "output-fidelity-lock",
+  "catalogNumber": "SOMA-SK-0016",
+  "sourceId": "output-fidelity-lock",
+  "sourcePackage": "00 通用科研与数据服务",
+  "group": "计算环境与可复现",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "00 通用科研与数据服务",
+  "sourceHash": "975e84015efc197320b727d76d52dac658662f998ceda649e021f320312a85a3"
+}

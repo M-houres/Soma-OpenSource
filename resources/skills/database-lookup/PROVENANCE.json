@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "database-lookup",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/database-lookup",
+  "license": "MIT",
+  "sourceLicenseDeclared": "MIT",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "native-windows-service",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "database-lookup",
+    "descriptionSha256": "73bd7641886786926980d0df6a7dd80947e039a0ca28b34cd526b6b20efc9621",
+    "descriptionLength": 274
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "637e6c7bcd19b95281007ab411de3bc3597b3eb3a96321c88f328d115cf4de4c",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "637e6c7bcd19b95281007ab411de3bc3597b3eb3a96321c88f328d115cf4de4c",
+        "bytes": 28458
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false
+}

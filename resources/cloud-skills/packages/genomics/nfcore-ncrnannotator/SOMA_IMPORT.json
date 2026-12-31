@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-ncrnannotator",
+  "catalogNumber": "SOMA-SK-0185",
+  "sourceId": "nfcore-ncrnannotator",
+  "sourcePackage": "01 基因组学",
+  "group": "基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "01 基因组学",
+  "sourceHash": "be0ac648e4251c468f3fcc1ac92b1bb197d69ac23d0f592af6faee37d58b4862"
+}

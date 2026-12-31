@@ -1,0 +1,11 @@
+{
+  "skillId": "02-population-genetics-gwas-association-analysis",
+  "catalogNumber": "SOMA-SK-0225",
+  "sourceId": "02-population-genetics-gwas-association-analysis",
+  "sourcePackage": "02 群体遗传学",
+  "group": "群体遗传学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "02 群体遗传学",
+  "sourceHash": "ecc93b12db12f416d932c63bff0fbb68b6fdf2c4a5772f8d3e0a9c41e8c9d18a"
+}

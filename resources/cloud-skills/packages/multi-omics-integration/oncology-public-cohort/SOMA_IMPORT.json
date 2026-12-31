@@ -1,0 +1,12 @@
+{
+  "skillId": "oncology-public-cohort",
+  "catalogNumber": "SOMA-SK-0817",
+  "sourceId": "oncology-public-cohort",
+  "legacyId": "codar-cancer-genomics-skill-810674cdf14b",
+  "sourcePackage": "14 肿瘤基因组学",
+  "group": "多组学整合",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "14 肿瘤基因组学",
+  "sourceHash": "41087e68673c4f33b9c3ea18411a11b4d5b924327137b042e0610c7f0cec8190"
+}

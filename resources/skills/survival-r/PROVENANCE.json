@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "slug": "survival-r",
+  "provenanceKind": "soma-original",
+  "upstreamRepo": "M-houres/Soma",
+  "upstreamRepoUrl": "https://github.com/M-houres/Soma",
+  "upstreamCommit": "36c92688066f695cc4b17a0e4b3934c25674fd14",
+  "sourcePath": "resources/skills/survival-r",
+  "license": "Apache-2.0",
+  "sourceLicenseDeclared": "Apache-2.0",
+  "rootRepositoryLicense": "Apache-2.0",
+  "licenseFallback": false,
+  "licenseFiles": [
+    "LICENSE"
+  ],
+  "importedAt": "2026-11-14T00:00:00+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "survival-r",
+    "descriptionSha256": "bcaa8cd65115ae8b4b3668ec214640b083d5d976774f92fd747c20f0a4531990",
+    "descriptionLength": 45
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "1f1a77b650112261e72f419667e6679de48beefe798e88911a0f3ad08ef3262f",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "1f1a77b650112261e72f419667e6679de48beefe798e88911a0f3ad08ef3262f",
+        "bytes": 2429
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false,
+  "references": [
+    {
+      "name": "survival",
+      "url": "https://github.com/therneau/survival",
+      "license": "GPL-2.0"
+    }
+  ],
+  "verification": {
+    "asOf": "2026-11-14",
+    "level": "syntax-ok",
+    "evidenceKind": "soma-original",
+    "workflowPassed": false,
+    "note": "Soma-authored first-batch Skill. Structure and frontmatter validated; end-to-end workflow not yet executed."
+  }
+}

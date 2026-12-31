@@ -1,0 +1,11 @@
+{
+  "skillId": "20-ai-medical-imaging-ai-feature-extraction",
+  "catalogNumber": "SOMA-SK-0986",
+  "sourceId": "20-ai-medical-imaging-ai-feature-extraction",
+  "sourcePackage": "20 AI医学影像",
+  "group": "医学影像与智能",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "20 AI医学影像",
+  "sourceHash": "f82784374a2f98201dd128ac584f7ce0453622d071fdbf2ae04fdfc05300dd1c"
+}

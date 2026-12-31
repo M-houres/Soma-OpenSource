@@ -1,0 +1,21 @@
+extends: ./electron-builder.yml
+
+appxManifestCreated: build/patch-appx-manifest-version.cjs
+
+toolsets:
+  winCodeSign: '1.1.0'
+
+directories:
+  output: dist-store
+
+appx:
+  applicationId: Soma
+  languages:
+    - zh-CN
+    - en-US
+  capabilities:
+    - runFullTrust
+  minVersion: 10.0.19041.0
+  maxVersionTested: 10.0.26100.0
+  showNameOnTiles: true
+  artifactName: Soma-${version}-win-${arch}.appx

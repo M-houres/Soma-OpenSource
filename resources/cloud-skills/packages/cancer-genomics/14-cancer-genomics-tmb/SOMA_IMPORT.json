@@ -1,0 +1,11 @@
+{
+  "skillId": "14-cancer-genomics-tmb",
+  "catalogNumber": "SOMA-SK-0803",
+  "sourceId": "14-cancer-genomics-tmb",
+  "sourcePackage": "14 肿瘤基因组学",
+  "group": "肿瘤基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "14 肿瘤基因组学",
+  "sourceHash": "98fd513c00af90ef0a7aed54d0afe089da0458a52ea3393aa5013164bf19e0de"
+}

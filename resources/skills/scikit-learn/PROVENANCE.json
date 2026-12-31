@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "scikit-learn",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/scikit-learn",
+  "license": "BSD-3-Clause",
+  "sourceLicenseDeclared": "BSD-3-Clause license",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "scikit-learn",
+    "descriptionSha256": "88b86d3e321d9a758e0dc81aeefa7449f093e4a330ee81e17b7466458f94f494",
+    "descriptionLength": 394
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "5f35deb8f09b820b92af6ba38da3910988c3b5bfc9727a828c785c28cc34c650",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "5f35deb8f09b820b92af6ba38da3910988c3b5bfc9727a828c785c28cc34c650",
+        "bytes": 14062
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false
+}

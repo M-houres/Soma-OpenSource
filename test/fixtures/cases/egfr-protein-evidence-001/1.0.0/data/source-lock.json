@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "caseId": "egfr-protein-evidence-001",
+  "snapshotDate": "2026-10-22",
+  "datasets": [
+    {
+      "id": "uniprot-p00533",
+      "name": "UniProtKB P00533",
+      "url": "https://rest.uniprot.org/uniprotkb/P00533.json",
+      "path": "data/cache/P00533.json",
+      "sizeBytes": 418611,
+      "sha256": "90c459656751eac791efc2f369f49145d38cc949f5b41bf628180ac0a6874b02"
+    },
+    {
+      "id": "pdb-1ivo",
+      "name": "RCSB PDB entry 1IVO",
+      "url": "https://files.rcsb.org/download/1IVO.pdb",
+      "path": "data/cache/1IVO.pdb",
+      "sizeBytes": 815346,
+      "sha256": "379b94ebbbb3c0653c85edc13bd2d9dddda5c553e95e7558560f5153c89c6e2f"
+    },
+    {
+      "id": "pdb-1m14",
+      "name": "RCSB PDB entry 1M14",
+      "url": "https://files.rcsb.org/download/1M14.pdb",
+      "path": "data/cache/1M14.pdb",
+      "sizeBytes": 239031,
+      "sha256": "26e921115bb8a9c4b424388b92cbcbe0015abf7a10279c10ae0686e5e16d8f0a"
+    },
+    {
+      "id": "pdb-3gop",
+      "name": "RCSB PDB entry 3GOP",
+      "url": "https://files.rcsb.org/download/3GOP.pdb",
+      "path": "data/cache/3GOP.pdb",
+      "sizeBytes": 235467,
+      "sha256": "94453578f41826c190aa841dc2851679b354138e83369aa2924b55e5d714880d"
+    },
+    {
+      "id": "alphafold-p00533-api",
+      "name": "AlphaFold DB P00533 metadata",
+      "url": "https://alphafold.ebi.ac.uk/api/prediction/P00533",
+      "path": "data/cache/alphafold-P00533.json",
+      "sizeBytes": 12049,
+      "sha256": "6f0b5ba320021a23fe02e1f93bd92dfd4ce0871cdc91240fac8f5ce508ca8226"
+    },
+    {
+      "id": "alphafold-p00533-model",
+      "name": "AlphaFold DB AF-P00533-F1 model v6",
+      "url": "https://alphafold.ebi.ac.uk/files/AF-P00533-F1-model_v6.pdb",
+      "path": "data/cache/AF-P00533-F1-model_v6.pdb",
+      "sizeBytes": 772334,
+      "sha256": "8b381730ae157a75f2fbc78043aff7b9e605a30420dfe749a56cd61f12125cb9"
+    }
+  ]
+}

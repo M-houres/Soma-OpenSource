@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-proteogenomicsdb",
+  "catalogNumber": "SOMA-SK-0510",
+  "sourceId": "nfcore-proteogenomicsdb",
+  "sourcePackage": "10 多组学整合",
+  "group": "多组学整合",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "10 多组学整合",
+  "sourceHash": "2d3d268a423ca880b82ee3776fce909d250c724259db48f490abfecc0a65f3c5"
+}

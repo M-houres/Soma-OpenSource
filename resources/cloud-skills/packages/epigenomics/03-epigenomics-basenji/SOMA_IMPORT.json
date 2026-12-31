@@ -1,0 +1,11 @@
+{
+  "skillId": "03-epigenomics-basenji",
+  "catalogNumber": "SOMA-SK-0313",
+  "sourceId": "03-epigenomics-basenji",
+  "sourcePackage": "03 表观基因组学",
+  "group": "表观基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "03 表观基因组学",
+  "sourceHash": "a4c53dc52d8dc2c7eb2bae30f26bd907d0a2996a6c842a3093517c6a9596e23f"
+}

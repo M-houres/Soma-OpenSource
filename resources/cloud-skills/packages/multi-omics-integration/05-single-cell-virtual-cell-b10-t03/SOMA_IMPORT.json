@@ -1,0 +1,11 @@
+{
+  "skillId": "05-single-cell-virtual-cell-b10-t03",
+  "catalogNumber": "SOMA-SK-0503",
+  "sourceId": "05-single-cell-virtual-cell-b10-t03",
+  "sourcePackage": "10 多组学整合",
+  "group": "多组学整合",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "10 多组学整合",
+  "sourceHash": "b4f821c7c679c5083506898a5c19abe56059bc12294c512f8b45a281d194202f"
+}

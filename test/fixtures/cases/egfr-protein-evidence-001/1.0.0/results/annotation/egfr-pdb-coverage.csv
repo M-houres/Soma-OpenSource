@@ -1,0 +1,5 @@
+pdb_id,method,resolution,uniprot_crossref_chains,chain,pdb_start,pdb_end,uniprot_start,uniprot_end,observed_ca_residues,observed_fraction,sequence_mismatch_count
+1IVO,X-ray,3.30 A,A/B=25-646,A,1,622,25,646,511,0.8215,0
+1IVO,X-ray,3.30 A,A/B=25-646,B,1,622,25,646,511,0.8215,0
+1M14,X-ray,2.60 A,A=695-1022,A,671,998,695,1022,307,0.936,0
+3GOP,X-ray,2.80 A,A=669-1022,A,645,998,669,1022,299,0.8446,1

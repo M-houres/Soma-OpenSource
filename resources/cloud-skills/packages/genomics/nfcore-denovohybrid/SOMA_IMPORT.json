@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-denovohybrid",
+  "catalogNumber": "SOMA-SK-0164",
+  "sourceId": "nfcore-denovohybrid",
+  "sourcePackage": "01 基因组学",
+  "group": "基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "01 基因组学",
+  "sourceHash": "f788caa71e79bef85242f741932e213c53ea9bc7cb45f6999a035ddd884cbc02"
+}

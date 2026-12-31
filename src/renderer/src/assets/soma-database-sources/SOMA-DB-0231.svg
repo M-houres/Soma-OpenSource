@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="426px" height="426px" viewBox="0 0 426 426" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>PhosphoSitePlus</title>
+    <defs>
+        <circle id="path-1" cx="185" cy="185" r="185"></circle>
+        <filter x="-11.5%" y="-8.8%" width="123.0%" height="123.0%" filterUnits="objectBoundingBox" id="filter-3">
+            <feMorphology radius="7.5" operator="dilate" in="SourceAlpha" result="shadowSpreadOuter1"></feMorphology>
+            <feOffset dx="0" dy="10" in="shadowSpreadOuter1" result="shadowOffsetOuter1"></feOffset>
+            <feGaussianBlur stdDeviation="10" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
+            <feComposite in="shadowBlurOuter1" in2="SourceAlpha" operator="out" result="shadowBlurOuter1"></feComposite>
+            <feColorMatrix values="0 0 0 0 0   0 0 0 0 0   0 0 0 0 0  0 0 0 0.5 0" type="matrix" in="shadowBlurOuter1"></feColorMatrix>
+        </filter>
+    </defs>
+    <g id="Final-Designs" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Artboard" transform="translate(-228, -178)">
+            <g id="PhosphoSitePlus" transform="translate(256, 196)">
+                <mask id="mask-2" fill="white">
+                    <use xlink:href="#path-1"></use>
+                </mask>
+                <g id="Mask">
+                    <use fill="black" fill-opacity="1" filter="url(#filter-3)" xlink:href="#path-1"></use>
+                    <use stroke="#FFFFFF" stroke-width="15" fill="#003366" fill-rule="evenodd" xlink:href="#path-1"></use>
+                </g>
+                <g mask="url(#mask-2)" fill="#FFFFFF" fill-rule="nonzero" id="Shape">
+                    <g transform="translate(57.72, 56.7)">
+                        <path d="M130.56,0 C58.14,0 0,58.48 0,130.56 C0,202.64 58.48,261.12 130.56,261.12 C202.64,261.12 261.12,202.64 261.12,130.56 C260.78,58.48 202.64,0 130.56,0 Z M178.84,89.76 C170.34,101.66 150.28,122.74 116.28,145.18 C82.28,167.62 99.62,136 99.62,136 C99.62,136 114.92,110.5 128.18,87.04 C141.1,63.24 127.16,71.4 127.16,71.4 C41.48,117.3 99.28,195.84 99.28,195.84 C99.28,195.84 117.3,224.4 121.72,236.64 C126.14,248.88 116.28,239.36 116.28,239.36 C83.64,211.48 65.28,168.98 65.28,168.98 C23.12,68 116.28,18.7 164.56,24.82 C212.84,30.94 187,77.86 178.84,89.76 Z"></path>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,12 @@
+{
+  "skillId": "imaging-neuro-electrophysiology",
+  "catalogNumber": "SOMA-SK-0978",
+  "sourceId": "imaging-neuro-electrophysiology",
+  "legacyId": "codar-ai-medical-imaging-skill-01068e306471",
+  "sourcePackage": "20 AI医学影像",
+  "group": "医学影像与智能",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "20 AI医学影像",
+  "sourceHash": "bbb568337e473be5c941a4c7b08fb8e2e19c852f844f98372ffad200adfdf068"
+}

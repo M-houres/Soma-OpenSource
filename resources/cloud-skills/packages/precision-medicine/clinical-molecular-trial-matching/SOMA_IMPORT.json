@@ -1,0 +1,12 @@
+{
+  "skillId": "clinical-molecular-trial-matching",
+  "catalogNumber": "SOMA-SK-0943",
+  "sourceId": "clinical-molecular-trial-matching",
+  "legacyId": "codar-precision-medicine-skill-c3b2ae1b951e",
+  "sourcePackage": "18 精准医学",
+  "group": "精准医学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "18 精准医学",
+  "sourceHash": "960e2d6b478f38580812fe618b49a1e57fd4ffa486c4b9204e749a8ce65512b5"
+}

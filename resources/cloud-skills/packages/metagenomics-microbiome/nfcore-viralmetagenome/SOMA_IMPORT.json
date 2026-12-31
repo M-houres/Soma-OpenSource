@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-viralmetagenome",
+  "catalogNumber": "SOMA-SK-0786",
+  "sourceId": "nfcore-viralmetagenome",
+  "sourcePackage": "09 宏基因组与微生物组",
+  "group": "宏基因组与微生物组",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "09 宏基因组与微生物组",
+  "sourceHash": "e60d37ac055660c6c6e16b45a3a6c03f961eb4a6932904eebb31f0f3b3c58982"
+}

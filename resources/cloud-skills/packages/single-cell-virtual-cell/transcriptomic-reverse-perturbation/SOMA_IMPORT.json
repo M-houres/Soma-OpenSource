@@ -1,0 +1,11 @@
+{
+  "skillId": "transcriptomic-reverse-perturbation",
+  "catalogNumber": "SOMA-SK-0469",
+  "sourceId": "transcriptomic-reverse-perturbation",
+  "sourcePackage": "05 单细胞与虚拟细胞",
+  "group": "单细胞与虚拟细胞",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "05 单细胞与虚拟细胞",
+  "sourceHash": "0bf537b7105b9e65592ed932018e43ab28693dbf9777bf98c8adac0be481af4c"
+}

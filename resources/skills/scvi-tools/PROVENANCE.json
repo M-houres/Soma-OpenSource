@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "slug": "scvi-tools",
+  "provenanceKind": "bundled-inherited",
+  "upstreamRepo": "M-houres/Soma",
+  "upstreamRepoUrl": "https://github.com/M-houres/Soma",
+  "upstreamCommit": "36c92688066f695cc4b17a0e4b3934c25674fd14",
+  "sourcePath": "bundled/scvi-tools",
+  "license": "Apache-2.0",
+  "sourceLicenseDeclared": "Apache-2.0",
+  "rootRepositoryLicense": null,
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T09:40:00+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "scvi-tools",
+    "descriptionSha256": "fb1701fbb7f876e54f932e7ddaa660fe045fcb0f32f441280cf1b9571ade4e9c",
+    "descriptionLength": 23
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "529f18695d5eda1d1ce835181d3ac820510c92faadc2aa74036f12bd82450dbb",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "529f18695d5eda1d1ce835181d3ac820510c92faadc2aa74036f12bd82450dbb",
+        "bytes": 15096
+      }
+    ]
+  },
+  "verification": {
+    "asOf": "2026-10-22",
+    "level": "reference-only",
+    "evidenceKind": "bundled-inherited",
+    "workflowPassed": false,
+    "note": "Inherited from the Soma/Open-Science bundled skill set. No upstream commit binding or end-to-end workflow was recorded in this workspace."
+  },
+  "originalUpstreamRepo": "aipoch/open-science",
+  "upstreamKind": "soma-bundled"
+}

@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>显微图像里的细胞核计数 · 研究案例 · Soma</title>
+  <meta name="description" content="高斯平滑、Otsu 阈值、形态学去噪、距离变换分水岭，一套不依赖标注的流程。8 个视野数出 406 个核，单视野 28 到 85 个，中位面积 698 像素。" />
+  <meta name="author" content="Soma" />
+  <meta name="theme-color" content="#fbfbf9" />
+  <meta name="soma:catalog" content="canonical=1072;userSelectable=1068;preinstalled=25;local=590;cloud=482;installable=1047;groups=37" />
+  <link rel="canonical" href="https://soma.restin.top/research-case-microscopy-nuclei.html" />
+  <link rel="alternate" type="text/plain" href="https://soma.restin.top/llms.txt" title="Soma LLM index" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="assets/site.css?v=20261212al" />
+  <link rel="stylesheet" href="assets/site-v4.css?v=20261212al" />
+  <link rel="stylesheet" href="assets/site-v6.css?v=20261212al" />
+  <link rel="stylesheet" href="assets/research-cases.css?v=20261212al" />
+  <link rel="stylesheet" href="assets/site-v7.css?v=20261212al" />
+  <link rel="stylesheet" href="assets/aipoch-shared.css?v=20261212al" />
+  <link rel="stylesheet" href="assets/case-detail-aipoch.css?v=20261212al" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Soma" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:title" content="显微图像里的细胞核计数 · 研究案例 · Soma" />
+  <meta property="og:description" content="高斯平滑、Otsu 阈值、形态学去噪、距离变换分水岭，一套不依赖标注的流程。8 个视野数出 406 个核，单视野 28 到 85 个，中位面积 698 像素。" />
+  <meta property="og:url" content="https://soma.restin.top/research-case-microscopy-nuclei.html" />
+  <meta property="og:image" content="https://soma.restin.top/assets/research-cases/micro-cover.webp" />
+  <meta property="og:image:alt" content="显微图像中分割出的细胞核轮廓" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="显微图像里的细胞核计数 · 研究案例 · Soma" />
+  <meta name="twitter:description" content="高斯平滑、Otsu 阈值、形态学去噪、距离变换分水岭，一套不依赖标注的流程。8 个视野数出 406 个核，单视野 28 到 85 个，中位面积 698 像素。" />
+  <meta name="twitter:image" content="https://soma.restin.top/assets/research-cases/micro-cover.webp" />
+  <meta name="twitter:image:alt" content="显微图像中分割出的细胞核轮廓" />
+  <meta property="article:modified_time" content="2026-12-27T17:59:05.701Z" />
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://soma.restin.top/#organization",
+      "name": "Soma",
+      "legalName": "西安市高新区格物致知广告部（个体工商户）",
+      "url": "https://soma.restin.top/",
+      "logo": "https://soma.restin.top/assets/logo-mark.svg",
+      "email": "mailto:1036395054@qq.com",
+      "description": "Soma 是面向生命医学研究的本地 AI 科研工作台，帮助研究者从问题、文献和公共数据出发，完成分析、核对结果并保留可复现过程。",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "CN",
+        "addressRegion": "陕西省",
+        "addressLocality": "西安市",
+        "streetAddress": "高新区丈八街办枫林路2号创新数码时空A211室"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "mailto:1036395054@qq.com",
+        "availableLanguage": [
+          "zh-CN"
+        ]
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://soma.restin.top/#website",
+      "url": "https://soma.restin.top/",
+      "name": "Soma",
+      "inLanguage": "zh-CN",
+      "publisher": {
+        "@id": "https://soma.restin.top/#organization"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://soma.restin.top/#software",
+      "name": "Soma",
+      "alternateName": "Soma AI for Science Workbench",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "Biomedical research",
+      "operatingSystem": "Windows 10, Windows 11",
+      "softwareVersion": "4.6.20",
+      "url": "https://soma.restin.top/",
+      "downloadUrl": "https://soma.restin.top/app/stable/releases/4.6.20/90ae3c29592c6c65/Soma-4.6.20-win-x64-setup.exe",
+      "image": "https://soma.restin.top/assets/screenshots/new-research-1440.webp?v=20261119j",
+      "inLanguage": "zh-CN",
+      "description": "面向生物医学研究的本地科研工作台，支持文献与公共数据检索、研究设计、生信分析、结果核对和可复现记录。",
+      "featureList": [
+        "公共数据检索与版本核对",
+        "单细胞与空间转录组分析",
+        "生存分析与统计复核",
+        "文献综述与证据整理",
+        "本机执行与运行记录"
+      ],
+      "publisher": {
+        "@id": "https://soma.restin.top/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://soma.restin.top/research-case-microscopy-nuclei.html#webpage",
+      "url": "https://soma.restin.top/research-case-microscopy-nuclei.html",
+      "name": "显微图像里的细胞核计数 · 研究案例 · Soma",
+      "description": "高斯平滑、Otsu 阈值、形态学去噪、距离变换分水岭，一套不依赖标注的流程。8 个视野数出 406 个核，单视野 28 到 85 个，中位面积 698 像素。",
+      "inLanguage": "zh-CN",
+      "isPartOf": {
+        "@id": "https://soma.restin.top/#website"
+      },
+      "about": {
+        "@id": "https://soma.restin.top/#software"
+      },
+      "publisher": {
+        "@id": "https://soma.restin.top/#organization"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://soma.restin.top/assets/research-cases/micro-cover.webp",
+        "caption": "显微图像中分割出的细胞核轮廓"
+      },
+      "dateModified": "2026-12-27T17:59:05.701Z",
+      "mainEntity": {
+        "@id": "https://soma.restin.top/research-case-microscopy-nuclei.html#article"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://soma.restin.top/research-case-microscopy-nuclei.html#article",
+      "headline": "显微图像里的细胞核计数",
+      "description": "高斯平滑、Otsu 阈值、形态学去噪、距离变换分水岭，一套不依赖标注的流程。8 个视野数出 406 个核，单视野 28 到 85 个，中位面积 698 像素。",
+      "image": "https://soma.restin.top/assets/research-cases/micro-cover.webp",
+      "inLanguage": "zh-CN",
+      "isPartOf": {
+        "@id": "https://soma.restin.top/#website"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://soma.restin.top/research-case-microscopy-nuclei.html#webpage"
+      },
+      "author": {
+        "@id": "https://soma.restin.top/#organization"
+      },
+      "publisher": {
+        "@id": "https://soma.restin.top/#organization"
+      },
+      "dateModified": "2026-12-27T17:59:05.701Z"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://soma.restin.top/research-case-microscopy-nuclei.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首页",
+          "item": "https://soma.restin.top/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "研究案例",
+          "item": "https://soma.restin.top/research-cases.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "显微图像里的细胞核计数",
+          "item": "https://soma.restin.top/research-case-microscopy-nuclei.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://soma.restin.top/research-case-microscopy-nuclei.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "“显微图像里的细胞核计数”这个案例回答什么问题？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "一批荧光显微图像，能不能在不训练模型的情况下，稳定地数出细胞核？"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "这个案例用了哪些数据？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "8 个荧光显微视野（TIFF）。数据来自公开来源，使用时仍需核对来源许可、版本和访问条件。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "用了什么方法，主要结果是什么？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Otsu 阈值 + 距离变换分水岭。高斯平滑、Otsu 阈值、形态学去噪、距离变换分水岭，一套不依赖标注的流程。8 个视野数出 406 个核，单视野 28 到 85 个，中位面积 698 像素。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "这个结果能直接用于临床吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不能。案例用于展示研究方法和可复现流程，结果来自公开数据的单次运行，不构成临床诊断、用药、预后或治疗建议。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "可以换成自己的数据吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以先核对数据许可、字段和格式是否与案例一致，再按同一流程运行。不同队列、染色条件、缺失模式或随访定义都可能改变结果，不能把本案例的指标直接当作新数据的预期表现。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "怎样在 Soma 中复现这个案例？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "从官网下载 Soma，打开案例后按页面列出的数据来源、参数和步骤运行；先核对输入版本与权限，再检查结果文件、统计量和运行记录。"
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+</head>
+<body class="market-page rc-page case-detail-aipoch aipoch-site">
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="index.html" aria-label="Soma 首页">
+        <img src="assets/logo-mark.svg" alt="" width="30" height="30" />
+        <span>Soma</span>
+      </a>
+      <nav class="nav" aria-label="主导航"><a class="nav-link" href="index.html">产品</a><a class="nav-link is-active" href="research-cases.html" aria-current="page">案例</a><a class="nav-link" href="skills.html">技能库</a><a class="nav-link" href="databases.html">科研数据</a><a class="nav-link" href="docs.html">指南</a></nav>
+      <div class="topbar-actions">
+        <a class="btn btn-ink btn-sm nav-download" href="https://soma.restin.top/app/stable/releases/4.6.20/90ae3c29592c6c65/Soma-4.6.20-win-x64-setup.exe?src=website" data-soma-installer-link="win-x64">下载 Soma</a>
+        <button class="icon-btn menu-btn" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="打开菜单"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" data-menu-panel aria-label="移动端导航">
+      <a href="index.html">产品</a><a href="research-cases.html" class="is-active">案例</a><a href="skills.html">技能库</a><a href="databases.html">科研数据</a><a href="docs.html">指南</a>
+    </nav>
+  </header>
+  <main id="main">
+<section class="rcd-hero">
+  <div class="rcd-wrap">
+    <a class="rcd-back" href="research-cases.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg> 研究案例</a>
+    <h1>显微图像里的细胞核计数</h1>
+    <p class="rcd-summary">一批荧光显微图像，能不能在不训练模型的情况下，稳定地数出细胞核？</p>
+    <div class="rcd-actions">
+      <a class="rcd-button rcd-button-primary" href="soma://case/undefined?version=undefined">在 Soma 中打开 <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="rcd-button" href="https://soma.restin.top/app/stable/releases/4.6.20/90ae3c29592c6c65/Soma-4.6.20-win-x64-setup.exe?src=website" data-soma-installer-link="win-x64">下载 Soma</a>
+      <a class="rcd-button" href="#data-source">查看数据来源</a>
+    </div>
+    <figure class="rcd-cover">
+      <img src="assets/research-cases/micro-cover.webp" alt="显微图像中分割出的细胞核轮廓" width="696" height="520" loading="eager" decoding="async" fetchpriority="high" />
+      <figcaption><span>显微图像 · 定量 · Soma 运行记录</span><span>406 个细胞核</span></figcaption>
+    </figure>
+  </div>
+</section>
+<section class="rcd-facts"><div class="rcd-wrap rcd-fact-grid"><div><span>数据</span><b>8 个荧光显微视野（TIFF）</b></div><div><span>结果</span><b>406 个细胞核</b></div><div><span>方法</span><b>Otsu 阈值 + 距离变换分水岭</b></div><div><span>交付</span><b>计数、面积、密度、5 张图</b></div></div></section>
+<div class="rcd-wrap"><section class="rcd-key-finding"><span>关键发现</span><p>高斯平滑、Otsu 阈值、形态学去噪、距离变换分水岭，一套不依赖标注的流程。8 个视野数出 406 个核，单视野 28 到 85 个，中位面积 698 像素。</p></section></div>
+<div class="rcd-wrap rcd-body"><article class="rcd-article rc-article"><section id="question"><h2>案例目标</h2><p>细胞核计数是很多实验的第一步，但手工数既慢又不一致。深度学习方案需要标注，小实验室往往没有。这个案例用一套经典图像处理流程，先把可复现的基线立起来。</p></section><section id="method"><h2>研究方法</h2><ol class="rc-method"><li><b>平滑与阈值。</b>高斯滤波 σ=2，减去 5% 分位后做 Otsu 全局阈值，得到前景掩膜。</li><li><b>形态学清理。</b>开运算与闭运算各 2 次，再填洞，去掉孤立噪点和内部空洞。</li><li><b>分离粘连。</b>对掩膜做 3 次腐蚀得到核芯，标记连通域后用距离变换把核芯生长回原掩膜，避免相邻核被算成一个。</li><li><b>测量。</b>面积小于 80 像素的连通域丢弃；每个核计算面积、等效直径、伸长率和中心坐标。</li></ol></section><section id="objectives"><h2>研究目标</h2><div class="rc-goals"></div></section><section id="questions"><h2>拟解决的关键问题</h2><div class="rc-goals"></div></section><section id="data"><h2>数据准备</h2><h3 class="rc-subhead" id="data-source">数据来源</h3><p>图像来自同一批显微拍摄，文件名保留孔位与视野编号。8 个视野覆盖不同孔位，亮度与对比度有差异，正好用来检验参数是否稳。</p>
+<div class="rc-table-wrap"><table class="rc-table"><thead><tr><th>项目</th><th>数值</th><th>说明</th></tr></thead><tbody><tr><td class="rc-table-key">视野数</td><td>8</td><td>来自同一批拍摄</td></tr><tr><td class="rc-table-key">细胞核总数</td><td>406</td><td>面积 ≥80 像素才计入</td></tr><tr><td class="rc-table-key">单视野范围</td><td>28–85</td><td>最低 I23，最高 B12</td></tr><tr><td class="rc-table-key">中位面积</td><td>698 像素</td><td>等效直径约 30 像素</td></tr></tbody></table></div></section><section id="results"><h2>数据分析与结果</h2><p>8 个视野全部跑通，没有出现整视野失败。细胞核数量从 28 到 85，差异接近三倍，说明密度本身不均匀。</p>
+<figure class="rc-figure"><img src="assets/research-cases/micro-cover.webp" alt="单个视野的细胞核分割结果" width="696" height="520" loading="lazy" decoding="async" /><figcaption>绿色轮廓为分割边界，颜色用于区分相邻核。粘连区域被距离变换分开。</figcaption></figure>
+<figure class="rc-figure rc-figure-wide"><img src="assets/research-cases/micro-density.webp" alt="8 个视野的细胞核计数" width="1400" height="680" loading="lazy" decoding="async" /><figcaption>按数量排序。B12 最多（85），I23 最少（28）。</figcaption></figure>
+<p>面积分布右偏，中位 698 像素。C02 视野明显偏大，中位面积 1,251 像素、平均等效直径 38.8 像素，可能是细胞类型或焦平面不同，不能直接和其他视野合并成一个分布。</p>
+<figure class="rc-figure rc-figure-wide"><img src="assets/research-cases/micro-size.webp" alt="细胞核面积分布" width="1280" height="680" loading="lazy" decoding="async" /><figcaption>全部 406 个核的面积直方图。右尾较长，少量大核把均值拉高。</figcaption></figure>
+<figure class="rc-figure rc-figure-wide"><img src="assets/research-cases/micro-fields.webp" alt="8 个视野的分割结果" width="1800" height="972" loading="lazy" decoding="async" /><figcaption>每个视野的原图与轮廓缩略图。亮度差异没有导致整视野丢失。</figcaption></figure>
+<div class="rc-findings"><h3 class="rc-subhead">结果解读</h3><ul><li>同一套参数跨 8 个视野工作，说明流程对亮度差异有一定容忍度。</li><li>粘连分离依赖腐蚀核芯，核特别密集时仍可能合并，需要在更密的数据上复核。</li><li>C02 的核明显更大，跨视野比较面积前应先确认拍摄条件。</li></ul></div></section><section id="files"><h2>结果文件</h2><p>每个核的面积、直径、伸长率和坐标都在 CSV 里，图只是汇总视图。</p><ul class="rc-files"><li><code>out/nuclei_counts.csv</code><span>逐核面积、等效直径、伸长率与中心坐标</span></li><li><code>out/summary.json</code><span>逐视野计数、中位面积、平均直径</span></li><li><code>out/01_raw.png</code><span>原始图像（I01）</span></li><li><code>out/02_segmentation.png</code><span>分割轮廓叠加</span></li><li><code>out/03–05</code><span>面积分布、视野计数、8 视野总览</span></li></ul></section><section id="conclusion"><h2>结果总结</h2><p>这套流程没有用任何标注，适合作为计数基线：参数固定、结果可复现、失败模式清楚。真正的提升要靠人工标注的子集做验证，而不是继续调参数。</p></section><section id="limits"><h2>使用建议与局限</h2><h3 class="rc-subhead" id="usage">使用建议</h3><ul class="rc-goals"><li>用于同一批拍摄、同一染色条件下的相对计数和密度比较。</li><li>更换物镜、曝光或染色后，需要重新确认阈值。</li><li>要报告绝对细胞数时，先用人工计数的小样本估计偏差。</li></ul><h3 class="rc-subhead">局限</h3><ul class="rc-limits"><li>没有人工标注的金标准，计数误差没有被量化。</li><li>只处理二维图像，厚组织或重叠细胞会低估。</li><li>Otsu 是全局阈值，背景不均时可能整片丢失。</li><li>面积下限 80 像素会漏掉小核或碎片。</li><li>不同视野的拍摄条件未完全记录，C02 的尺寸差异原因不明。</li></ul></section><section id="faq"><h2>常见问题</h2><div class="rc-faq"><details open><summary>“显微图像里的细胞核计数”这个案例回答什么问题？</summary><p>一批荧光显微图像，能不能在不训练模型的情况下，稳定地数出细胞核？</p></details><details><summary>这个案例用了哪些数据？</summary><p>8 个荧光显微视野（TIFF）。数据来自公开来源，使用时仍需核对来源许可、版本和访问条件。</p></details><details><summary>用了什么方法，主要结果是什么？</summary><p>Otsu 阈值 + 距离变换分水岭。高斯平滑、Otsu 阈值、形态学去噪、距离变换分水岭，一套不依赖标注的流程。8 个视野数出 406 个核，单视野 28 到 85 个，中位面积 698 像素。</p></details><details><summary>这个结果能直接用于临床吗？</summary><p>不能。案例用于展示研究方法和可复现流程，结果来自公开数据的单次运行，不构成临床诊断、用药、预后或治疗建议。</p></details><details><summary>可以换成自己的数据吗？</summary><p>可以先核对数据许可、字段和格式是否与案例一致，再按同一流程运行。不同队列、染色条件、缺失模式或随访定义都可能改变结果，不能把本案例的指标直接当作新数据的预期表现。</p></details><details><summary>怎样在 Soma 中复现这个案例？</summary><p>从官网下载 Soma，打开案例后按页面列出的数据来源、参数和步骤运行；先核对输入版本与权限，再检查结果文件、统计量和运行记录。</p></details></div></section></article></div>
+<section class="rcd-related"><div class="rcd-wrap"><div class="rcd-related-head"><h2>相关研究</h2><a href="research-cases.html">查看全部案例 <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div><div class="rcd-related-grid"><a class="rc-related-card" href="research-case-protein-interface.html"><span>结构生物 · 蛋白设计</span><b>结合剂界面，稳不稳</b></a><a class="rc-related-card" href="research-case-pathology.html"><span>病理 · 空间组学</span><b>病理切片 AI 分区</b></a><a class="rc-related-card" href="research-case-geo-feasibility.html"><span>公共数据 · 质量控制</span><b>一个公共数据集，能不能用</b></a></div></div></section>
+<section class="rcd-final"><div class="rcd-wrap"><span class="rcd-final-kicker">RUN THIS RESEARCH IN SOMA</span><h2>把这个研究换成你的问题。</h2><div class="rcd-actions"><a class="rcd-button rcd-button-primary" href="https://soma.restin.top/app/stable/releases/4.6.20/90ae3c29592c6c65/Soma-4.6.20-win-x64-setup.exe?src=website" data-soma-installer-link="win-x64">下载 Soma <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 20h16"/></svg></a><a class="rcd-button" href="research-cases.html">浏览其他案例</a></div></div></section></main>
+  <footer class="footer aipoch-footer">
+  <div class="af-wrap">
+    <div class="af-main">
+      <div class="af-brand-column">
+        <a class="af-brand" href="index.html" aria-label="Soma 首页">
+          <img src="assets/logo-mark.svg" alt="" width="34" height="34" />
+          <span>Soma</span>
+        </a>
+        <p class="af-brand-copy">面向生命医学研究的本地 AI 科研工作台。研究问题、技能、数据与结果记录放在同一条可复核路径里。</p>
+        <a class="af-contact" href="mailto:1036395054@qq.com">支持与反馈 · 1036395054@qq.com</a>
+      </div>
+      <nav class="af-column" aria-label="产品">
+        <span class="af-column-label">产品</span>
+        <a href="index.html">Soma 工作台</a>
+        <a href="skills.html">科研技能</a>
+        <a href="databases.html">科研数据</a>
+      </nav>
+      <nav class="af-column" aria-label="资源">
+        <span class="af-column-label">资源</span>
+        <a href="research-cases.html">研究案例</a>
+        <a href="docs.html">使用指南</a>
+        <a href="tutorials.html">教程</a>
+      </nav>
+      <nav class="af-column" aria-label="支持">
+        <span class="af-column-label">支持</span>
+        <a href="docs-install.html">安装说明</a>
+        <a href="docs-troubleshooting.html">故障处理</a>
+        <a href="integrity.html">版本与校验</a>
+        <a href="about.html">关于 Soma</a>
+      </nav>
+      <nav class="af-column" aria-label="协议">
+        <span class="af-column-label">协议</span>
+        <a href="terms.html">使用条款</a>
+        <a href="privacy.html">隐私说明</a>
+        <a href="refund.html">退款与取消</a>
+        <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">备案信息</a>
+      </nav>
+    </div>
+    <div class="af-bottom">
+      <span>© 2026 Soma · 陕ICP备2026008254号-1</span>
+      <span class="af-bottom-meta"><span>AI FOR LIFE SCIENCE RESEARCH</span><span>BUILT FOR TRACEABLE WORK</span></span>
+    </div>
+  </div>
+</footer>
+  <dialog class="compatibility-dialog" data-soma-compatibility-dialog aria-labelledby="compatibility-dialog-title">
+    <form method="dialog" class="compatibility-dialog-card">
+      <span class="kicker">系统要求</span>
+      <h2 id="compatibility-dialog-title">这台电脑无法运行当前安装包。</h2>
+      <p data-soma-compatibility-detail>当前安装包需要 Windows 10 build 19041 或更高版本、Windows 11 x64，或 Windows 11 ARM64 的 x64 模拟环境。</p>
+      <div class="compatibility-dialog-requirement"><b>支持范围</b><span>Windows 10 19041+ / Windows 11 x64 / Windows 11 ARM64 模拟运行</span></div>
+      <p class="compatibility-dialog-help">可在 Windows 的“设置 > 系统 > 关于”中核对 Windows 版本、系统类型和处理器架构。安装尚未开始，不会留下未完成的 Soma 文件。</p>
+      <button class="btn btn-ink" type="submit" data-soma-compatibility-close>知道了</button>
+    </form>
+  </dialog>
+  <script src="assets/site.js?v=20261212al" defer></script>
+  <script type="module" src="assets/windows-compatibility.js?v=20261212al"></script>
+</body>
+</html>

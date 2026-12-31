@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "slug": "propensity-score-iptw",
+  "provenanceKind": "soma-original",
+  "upstreamRepo": "M-houres/Soma",
+  "upstreamRepoUrl": "https://github.com/M-houres/Soma",
+  "upstreamCommit": "36c92688066f695cc4b17a0e4b3934c25674fd14",
+  "sourcePath": "resources/skills/propensity-score-iptw",
+  "license": "Apache-2.0",
+  "sourceLicenseDeclared": "Apache-2.0",
+  "rootRepositoryLicense": "Apache-2.0",
+  "licenseFallback": false,
+  "licenseFiles": [
+    "LICENSE"
+  ],
+  "importedAt": "2026-11-14T00:00:00+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "propensity-score-iptw",
+    "descriptionSha256": "1db2e751fb3c1e0385d2cd3efc454a5a4fdb39bbd65688251ce84c38c2ba4809",
+    "descriptionLength": 48
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "53ae451db09403f02162a52cd738403289a5e788a717aaf3830197d28fdf6394",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "53ae451db09403f02162a52cd738403289a5e788a717aaf3830197d28fdf6394",
+        "bytes": 2962
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false,
+  "references": [
+    {
+      "name": "OHDSI CohortMethod",
+      "url": "https://github.com/OHDSI/CohortMethod",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "WeightIt",
+      "url": "https://cran.r-project.org/package=WeightIt",
+      "license": "GPL-2.0"
+    }
+  ],
+  "verification": {
+    "asOf": "2026-11-14",
+    "level": "syntax-ok",
+    "evidenceKind": "soma-original",
+    "workflowPassed": false,
+    "note": "Soma-authored first-batch Skill. Structure and frontmatter validated; end-to-end workflow not yet executed."
+  }
+}

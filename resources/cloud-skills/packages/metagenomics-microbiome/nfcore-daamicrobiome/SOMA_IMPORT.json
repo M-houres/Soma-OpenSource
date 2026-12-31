@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-daamicrobiome",
+  "catalogNumber": "SOMA-SK-0741",
+  "sourceId": "nfcore-daamicrobiome",
+  "sourcePackage": "09 宏基因组与微生物组",
+  "group": "宏基因组与微生物组",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "09 宏基因组与微生物组",
+  "sourceHash": "d24266918e8080b44e412f29b286f9974331f28666d014101d5fbc8e407c0834"
+}

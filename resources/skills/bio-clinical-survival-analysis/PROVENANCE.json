@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "slug": "bio-clinical-survival-analysis",
+  "upstreamRepo": "GPTomics/bioSkills",
+  "upstreamRepoUrl": "https://github.com/GPTomics/bioSkills",
+  "upstreamCommit": "d91ed3d563019e649dc854c56ccd62551359488a",
+  "sourcePath": "bioSkills-d91ed3d563019e649dc854c56ccd62551359488a/clinical-biostatistics/survival-analysis",
+  "license": "MIT",
+  "sourceLicenseDeclared": "",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": true,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T00:00:00.000Z",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "bio-clinical-biostatistics-survival-analysis",
+    "descriptionSha256": "ebc679d115bd361efaa07c9a43c8fa69e0fc5a847956f657b3af3a65598ac21f",
+    "descriptionLength": 462
+  },
+  "dependencies": {
+    "files": [],
+    "requirements": [],
+    "pythonImports": [
+      "lifelines",
+      "numpy",
+      "pandas"
+    ]
+  },
+  "sourceArchive": {
+    "url": "https://codeload.github.com/GPTomics/bioSkills/zip/d91ed3d563019e649dc854c56ccd62551359488a",
+    "sha256": "e5bd378770f3738c12260a286a3474bd97c41e4dfab0790eee21631e7818016f",
+    "bytes": 7944515,
+    "repositoryLicenseFile": {
+      "path": "LICENSE",
+      "sha256": "b6438355ac356d6b2dad8a3a0fafa76d5b8d371ee5fb457d97811132899b986f",
+      "bytes": 1065
+    }
+  },
+  "g9": {
+    "focusGroup": "临床统计与试验",
+    "curation": "high-value medical/life-science workflow; writing, presentation, job-search, fake-data and generic-assistant skills excluded",
+    "fileCounts": {
+      "python": 1,
+      "r": 0,
+      "shell": 0
+    },
+    "totalBytes": 53314
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "1277e49aa6b66f75e30f511a00d0ee45b59aea89e77421a0910f22bf4658c2f4",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "1277e49aa6b66f75e30f511a00d0ee45b59aea89e77421a0910f22bf4658c2f4",
+        "bytes": 38037
+      }
+    ]
+  },
+  "verification": {
+    "asOf": "2026-11-14",
+    "level": "workflow-verified",
+    "evidenceKind": "windows-real-workflow",
+    "workflowPassed": true,
+    "pythonFileCount": 1,
+    "compileFailureCount": 0,
+    "helpStatus": "help-ok",
+    "checksPassed": 7,
+    "checksFailed": 0,
+    "environment": "Windows 10.0.22631; Python 3.10.11; lifelines 0.30.0; pandas 2.3.3",
+    "evidencePath": "docs/evidence/G9_SKILL_WORKFLOW_20261022.md",
+    "machineReadableEvidencePath": "resources/skill-audit-evidence/workflows/2026-11-14/g9-skill-workflows.json",
+    "workflowSmoke": "python scripts/verify-g9-skill-workflows.py",
+    "dataset": "lifelines.datasets.load_gbsg2",
+    "note": "Cox PH, proportional-hazards diagnostics, RMST and weighted log-rank executed on real public GBSG2 data. This verifies software execution, not a new clinical finding."
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "skillId": "chemistry-scaffold-analysis",
+  "catalogNumber": "SOMA-SK-0636",
+  "sourceId": "chemistry-scaffold-analysis",
+  "legacyId": "codar-ai-drug-discovery-skill-7d4b069d201e",
+  "sourcePackage": "22 AI药物发现",
+  "group": "AI 药物发现",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "22 AI药物发现",
+  "sourceHash": "ca0e8dcb5f63dd774c248d9ab66017e827567b323e4f006aaf973d140f7f2ac9"
+}

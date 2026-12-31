@@ -1,0 +1,12 @@
+{
+  "skillId": "genomics-annotation-projection",
+  "catalogNumber": "SOMA-SK-0174",
+  "sourceId": "genomics-annotation-projection",
+  "legacyId": "codar-genomics-skill-6a22d56655e6",
+  "sourcePackage": "01 基因组学",
+  "group": "基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "01 基因组学",
+  "sourceHash": "1e40a2137256cd1fe950f78f87fb9f3cc608d18d897d632f1bd2f607770b90b1"
+}

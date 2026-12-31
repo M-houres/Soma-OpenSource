@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "slug": "nfcore-spatialvi",
+  "provenanceKind": "soma-original",
+  "upstreamRepo": "M-houres/Soma",
+  "upstreamRepoUrl": "https://github.com/M-houres/Soma",
+  "upstreamCommit": "36c92688066f695cc4b17a0e4b3934c25674fd14",
+  "sourcePath": "resources/skills/nfcore-spatialvi",
+  "license": "Apache-2.0",
+  "sourceLicenseDeclared": "Apache-2.0",
+  "rootRepositoryLicense": "Apache-2.0",
+  "licenseFallback": false,
+  "licenseFiles": [
+    "LICENSE"
+  ],
+  "importedAt": "2026-11-14T00:00:00+08:00",
+  "runtimeClass": "wsl-or-linux",
+  "windowsNativeAvailable": "no",
+  "sourceMetadata": {
+    "name": "nfcore-spatialvi",
+    "descriptionSha256": "1a92a23c2e9fee5b958515163f585e7f61128395d1b2a776b57a2ce92cf5ae55",
+    "descriptionLength": 62
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "d0a947186a866f410d4dac99f2cd26914528c83dcd2081d45895b7527b303197",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "d0a947186a866f410d4dac99f2cd26914528c83dcd2081d45895b7527b303197",
+        "bytes": 2590
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false,
+  "references": [
+    {
+      "name": "nf-core/spatialvi",
+      "url": "https://github.com/nf-core/spatialvi",
+      "license": "MIT"
+    }
+  ],
+  "verification": {
+    "asOf": "2026-11-14",
+    "level": "syntax-ok",
+    "evidenceKind": "soma-original",
+    "workflowPassed": false,
+    "note": "Soma-authored first-batch Skill. Structure and frontmatter validated; end-to-end workflow not yet executed."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "keys": [
+    {
+      "keyId": "soma-cases-production-2026-10",
+      "publicKey": "MCowBQYDK2VwAyEAo0Nl+sRAMOoMnFYGJ/XofSqD+NYvrY/LkNwPGbAICl0=",
+      "status": "active"
+    },
+    {
+      "keyId": "soma-cases-production-2026-10-r1",
+      "publicKey": "MCowBQYDK2VwAyEAm31f3ztoRdXqKMu7rjstRSsKlMAu0ISlh/gihoDw+Aw=",
+      "status": "active"
+    }
+  ]
+}

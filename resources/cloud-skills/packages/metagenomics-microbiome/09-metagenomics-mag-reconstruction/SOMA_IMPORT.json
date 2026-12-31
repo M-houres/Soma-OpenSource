@@ -1,0 +1,11 @@
+{
+  "skillId": "09-metagenomics-mag-reconstruction",
+  "catalogNumber": "SOMA-SK-0710",
+  "sourceId": "09-metagenomics-mag-reconstruction",
+  "sourcePackage": "09 宏基因组与微生物组",
+  "group": "宏基因组与微生物组",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "09 宏基因组与微生物组",
+  "sourceHash": "deca08b3edd5cb47c4b79777d443b1b040d74220f87cd60c582b99df15bf79d9"
+}

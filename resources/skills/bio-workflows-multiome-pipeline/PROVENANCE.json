@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "slug": "bio-workflows-multiome-pipeline",
+  "upstreamRepo": "GPTomics/bioSkills",
+  "upstreamRepoUrl": "https://github.com/GPTomics/bioSkills",
+  "upstreamCommit": "d91ed3d563019e649dc854c56ccd62551359488a",
+  "sourcePath": "bioSkills-d91ed3d563019e649dc854c56ccd62551359488a/workflows/multiome-pipeline",
+  "license": "MIT",
+  "sourceLicenseDeclared": "",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": true,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T00:00:00.000Z",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "bio-workflows-multiome-pipeline",
+    "descriptionSha256": "abf1f9bbd8b13365690de2b7f6b002c699fd6bc2e92dcc755b33aea4ca44a91d",
+    "descriptionLength": 856
+  },
+  "dependencies": {
+    "files": [],
+    "requirements": [],
+    "pythonImports": []
+  },
+  "sourceArchive": {
+    "url": "https://codeload.github.com/GPTomics/bioSkills/zip/d91ed3d563019e649dc854c56ccd62551359488a",
+    "sha256": "e5bd378770f3738c12260a286a3474bd97c41e4dfab0790eee21631e7818016f",
+    "bytes": 7944515,
+    "repositoryLicenseFile": {
+      "path": "LICENSE",
+      "sha256": "b6438355ac356d6b2dad8a3a0fafa76d5b8d371ee5fb457d97811132899b986f",
+      "bytes": 1065
+    }
+  },
+  "g9": {
+    "focusGroup": "单细胞与空间组学",
+    "curation": "high-value medical/life-science workflow; writing, presentation, job-search, fake-data and generic-assistant skills excluded",
+    "fileCounts": {
+      "python": 0,
+      "r": 1,
+      "shell": 0
+    },
+    "totalBytes": 27402
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "9584e5f7e2bd0dede1221129e8048b1820df83d1ea083418591306113ec12823",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "9584e5f7e2bd0dede1221129e8048b1820df83d1ea083418591306113ec12823",
+        "bytes": 18121
+      }
+    ]
+  }
+}

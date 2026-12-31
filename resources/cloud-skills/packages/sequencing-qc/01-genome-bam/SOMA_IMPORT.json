@@ -1,0 +1,11 @@
+{
+  "skillId": "01-genome-bam",
+  "catalogNumber": "SOMA-SK-0152",
+  "sourceId": "01-genome-bam",
+  "sourcePackage": "01 基因组学",
+  "group": "测序质控",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "01 基因组学",
+  "sourceHash": "99aa7fef8e293a06a1831bb6593ea5972ed440d44d7472250533c180522e1b27"
+}

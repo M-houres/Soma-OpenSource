@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-mnaseseq",
+  "catalogNumber": "SOMA-SK-0331",
+  "sourceId": "nfcore-mnaseseq",
+  "sourcePackage": "03 表观基因组学",
+  "group": "表观基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "03 表观基因组学",
+  "sourceHash": "1849efff367de187afa8ff0b501248287a9abf24642d7eb86ba6a3a72e079f27"
+}

@@ -1,0 +1,12 @@
+{
+  "skillId": "microbiology-biosynthetic-clusters",
+  "catalogNumber": "SOMA-SK-0733",
+  "sourceId": "microbiology-biosynthetic-clusters",
+  "legacyId": "codar-metagenomics-microbiome-skill-6d767f4123d7",
+  "sourcePackage": "09 宏基因组与微生物组",
+  "group": "宏基因组与微生物组",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "09 宏基因组与微生物组",
+  "sourceHash": "0c8ec0bb5341b9d75ae00285fcc7fdf4b3cb0f2939e809d17f98730a25b9bfa8"
+}

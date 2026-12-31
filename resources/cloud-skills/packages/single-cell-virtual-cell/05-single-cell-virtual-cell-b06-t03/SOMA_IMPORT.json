@@ -1,0 +1,11 @@
+{
+  "skillId": "05-single-cell-virtual-cell-b06-t03",
+  "catalogNumber": "SOMA-SK-0458",
+  "sourceId": "05-single-cell-virtual-cell-b06-t03",
+  "sourcePackage": "05 单细胞与虚拟细胞",
+  "group": "单细胞与虚拟细胞",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "05 单细胞与虚拟细胞",
+  "sourceHash": "2cd6394522c5de2d0e8b72d56362e053cb1d269aa1339c9d55cf68314e8c80ae"
+}

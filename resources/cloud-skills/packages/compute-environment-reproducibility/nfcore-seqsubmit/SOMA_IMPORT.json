@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-seqsubmit",
+  "catalogNumber": "SOMA-SK-0048",
+  "sourceId": "nfcore-seqsubmit",
+  "sourcePackage": "00 通用科研与数据服务",
+  "group": "计算环境与可复现",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "00 通用科研与数据服务",
+  "sourceHash": "d60476c75a0c05d0fe9eb4d8d0b88f4737661bd91e1882d88b33bf7a3fe9f09a"
+}

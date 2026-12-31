@@ -1,0 +1,11 @@
+{
+  "skillId": "12-structural-biology-b03-t05",
+  "catalogNumber": "SOMA-SK-0622",
+  "sourceId": "12-structural-biology-b03-t05",
+  "sourcePackage": "12 结构生物学",
+  "group": "结构生物学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "12 结构生物学",
+  "sourceHash": "a33b3cfdf7f487a7c48c343348f6505edfca2ee2a7e95dea7bac9c15e552bc94"
+}

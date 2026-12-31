@@ -1,0 +1,11 @@
+{
+  "skillId": "experiment-protocol-design",
+  "catalogNumber": "SOMA-SK-0100",
+  "sourceId": "experiment-protocol-design",
+  "sourcePackage": "00 通用科研与数据服务",
+  "group": "统计、设计与实验自动化",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "00 通用科研与数据服务",
+  "sourceHash": "d113f50d943e54ebded444c28fabd6bafe42b368cfcf0f5cc02e23b3341624e6"
+}

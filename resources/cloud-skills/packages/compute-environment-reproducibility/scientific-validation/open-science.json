@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "helpers": [
+    {
+      "id": "scientific-validation",
+      "language": "python",
+      "interfaceRevision": 1,
+      "implementation": "kernel.py",
+      "exports": [
+        "val_number",
+        "val_numbers",
+        "val_ci_symmetry",
+        "val_ci_excludes_null",
+        "val_p_vs_ci",
+        "val_percentage",
+        "val_percentage_sum",
+        "val_flow",
+        "val_summary",
+        "val_checklist"
+      ],
+      "dependencies": []
+    }
+  ]
+}

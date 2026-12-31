@@ -1,0 +1,12 @@
+{
+  "skillId": "single-cell-probabilistic-modeling",
+  "catalogNumber": "SOMA-SK-0448",
+  "sourceId": "single-cell-probabilistic-modeling",
+  "legacyId": "codar-single-cell-virtual-cell-skill-7910253608ac",
+  "sourcePackage": "05 单细胞与虚拟细胞",
+  "group": "单细胞与虚拟细胞",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "05 单细胞与虚拟细胞",
+  "sourceHash": "af3786bf5f7679d393ffe3fe98d6bd5e8927ba893c1edf93381e0142d27dc76c"
+}

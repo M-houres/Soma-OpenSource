@@ -1,0 +1,11 @@
+{
+  "skillId": "01-genome-long-read-sequencing",
+  "catalogNumber": "SOMA-SK-0140",
+  "sourceId": "01-genome-long-read-sequencing",
+  "sourcePackage": "01 基因组学",
+  "group": "测序质控",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "01 基因组学",
+  "sourceHash": "6bc9ffe747b77ddb1c5292e785cb3cf8ec04503ffc4752bf4fb94a9a0946bf21"
+}

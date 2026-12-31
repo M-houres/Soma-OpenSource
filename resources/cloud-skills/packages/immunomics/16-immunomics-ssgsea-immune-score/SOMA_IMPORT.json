@@ -1,0 +1,11 @@
+{
+  "skillId": "16-immunomics-ssgsea-immune-score",
+  "catalogNumber": "SOMA-SK-0770",
+  "sourceId": "16-immunomics-ssgsea-immune-score",
+  "sourcePackage": "16 免疫组学",
+  "group": "免疫组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "16 免疫组学",
+  "sourceHash": "6d236b8c4281d0183eef410315b0bdbc27dea19f8b53dc42d389d558e2b5b2c9"
+}

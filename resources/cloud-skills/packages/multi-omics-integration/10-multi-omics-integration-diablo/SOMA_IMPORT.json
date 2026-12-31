@@ -1,0 +1,11 @@
+{
+  "skillId": "10-multi-omics-integration-diablo",
+  "catalogNumber": "SOMA-SK-0502",
+  "sourceId": "10-multi-omics-integration-diablo",
+  "sourcePackage": "10 多组学整合",
+  "group": "多组学整合",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "10 多组学整合",
+  "sourceHash": "802ac11fa1997f1891b581e48b6244549e7c954167b52c6efd54ca587e5339a5"
+}

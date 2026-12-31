@@ -1,0 +1,11 @@
+{
+  "skillId": "12-structural-biology-alphafold2",
+  "catalogNumber": "SOMA-SK-0593",
+  "sourceId": "12-structural-biology-alphafold2",
+  "sourcePackage": "12 结构生物学",
+  "group": "结构生物学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "12 结构生物学",
+  "sourceHash": "23df795172bc0491217fcb2c74ce7d2b3e0082e41228bff93f369a3887bb30cb"
+}

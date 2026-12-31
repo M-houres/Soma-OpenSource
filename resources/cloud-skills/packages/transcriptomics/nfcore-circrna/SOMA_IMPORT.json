@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-circrna",
+  "catalogNumber": "SOMA-SK-0383",
+  "sourceId": "nfcore-circrna",
+  "sourcePackage": "04 转录组学",
+  "group": "转录组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "04 转录组学",
+  "sourceHash": "176247595f24d2a8b5021bb396784636e9d837fe40228b46fb9d7493617f8988"
+}

@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-circdna",
+  "catalogNumber": "SOMA-SK-0815",
+  "sourceId": "nfcore-circdna",
+  "sourcePackage": "14 肿瘤基因组学",
+  "group": "肿瘤基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "14 肿瘤基因组学",
+  "sourceHash": "7cdef10ad7604dc03bac552a53ca33a097d17dafc1bd3725678bc602082247c9"
+}

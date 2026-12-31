@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "slug": "ethical-research",
+  "upstreamRepo": "ji-hun-git/ethical-research",
+  "upstreamRepoUrl": "https://github.com/ji-hun-git/ethical-research",
+  "upstreamCommit": "d20d7abf061106f3280c0fad0df74ce4aebf61fa",
+  "sourcePath": "skills/ethical-research",
+  "sourceUrl": "https://github.com/ji-hun-git/ethical-research/tree/d20d7abf061106f3280c0fad0df74ce4aebf61fa/skills/ethical-research",
+  "license": "MIT",
+  "sourceLicenseDeclared": "MIT",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [
+    "LICENSE"
+  ],
+  "licenseSource": "upstream LICENSE",
+  "importedAt": "2026-12-28T00:00:00Z",
+  "runtimeClass": "python-scripts",
+  "windowsNativeAvailable": "yes",
+  "dependencies": {
+    "files": [],
+    "requirements": [
+      "Python>=3.10（标准库）",
+      "联网核查 Crossref/DataCite/arXiv/OpenAlex"
+    ],
+    "pythonImports": [
+      "__future__",
+      "argparse",
+      "dataclasses",
+      "datetime",
+      "decimal",
+      "difflib",
+      "html",
+      "http",
+      "json",
+      "math",
+      "mcp_server",
+      "os",
+      "pathlib",
+      "re",
+      "subprocess",
+      "sys",
+      "time",
+      "unicodedata",
+      "urllib",
+      "xml",
+      "zipfile",
+      "zlib"
+    ]
+  },
+  "sourceArchive": {
+    "url": "https://codeload.github.com/ji-hun-git/ethical-research/zip/d20d7abf061106f3280c0fad0df74ce4aebf61fa",
+    "sha256": "037ecf0402e5fb4e5f74745b0366c3682a790f8be577f6da1d25ebe3090393bd",
+    "bytes": 3826572
+  },
+  "g9": {
+    "focusGroup": "学术打假",
+    "curation": "Curated MIT-licensed research-integrity skills from the open-source community; evidence-boundary and Soma metadata adaptations applied.",
+    "fileCounts": {
+      "python": 6,
+      "r": 0,
+      "shell": 0,
+      "node": 0
+    },
+    "totalBytes": 218139,
+    "fileCount": 21
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "0ab8e42ee527a2b95791eb44a8e2ed61b1b3702d21ff5dd8663854767239948d",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "f8d5c2122a0229fe33f2cb7bd8cd896a8bcde18b4e441289221f309267837f93",
+        "bytes": 13187
+      }
+    ]
+  },
+  "verification": {
+    "recordedAt": "2026-12-28T00:00:00Z",
+    "workflowPassed": false,
+    "executionStatus": "syntax-ok",
+    "level": "syntax-ok",
+    "python": {
+      "fileCount": 6,
+      "runtimeAvailable": true,
+      "smokeStatus": "help-ok",
+      "note": "All bundled Python files compile; no end-to-end scientific workflow was executed for this import."
+    },
+    "note": "A syntax or help check is not a passed scientific/integrity workflow. Final misconduct determinations require human and institutional review."
+  },
+  "soma": {
+    "groupId": "academic-fraud-review",
+    "groupName": "学术打假",
+    "adaptations": [
+      "Frontmatter converted to Soma metadata schema; core references and scripts retained.",
+      "Removed one Claude-plugin-specific sibling-mode path note so the Soma skill is self-contained.",
+      "Upstream repository LICENSE copied into the skill folder."
+    ]
+  }
+}

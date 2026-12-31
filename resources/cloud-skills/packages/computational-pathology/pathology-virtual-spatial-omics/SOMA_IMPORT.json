@@ -1,0 +1,12 @@
+{
+  "skillId": "pathology-virtual-spatial-omics",
+  "catalogNumber": "SOMA-SK-1008",
+  "sourceId": "pathology-virtual-spatial-omics",
+  "legacyId": "codar-ai-medical-imaging-skill-42aa0f50c59e",
+  "sourcePackage": "20 AI医学影像",
+  "group": "计算病理",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "20 AI医学影像",
+  "sourceHash": "f53a1a1b0ac6f328e7c8681b7b16bcf96b39160f7cda21163f27bf8e1201dafb"
+}

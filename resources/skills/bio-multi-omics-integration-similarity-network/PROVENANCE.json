@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "slug": "bio-multi-omics-integration-similarity-network",
+  "upstreamRepo": "GPTomics/bioSkills",
+  "upstreamRepoUrl": "https://github.com/GPTomics/bioSkills",
+  "upstreamCommit": "d91ed3d563019e649dc854c56ccd62551359488a",
+  "sourcePath": "bioSkills-d91ed3d563019e649dc854c56ccd62551359488a/multi-omics-integration/similarity-network",
+  "license": "MIT",
+  "sourceLicenseDeclared": "",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": true,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T00:00:00.000Z",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "bio-multi-omics-similarity-network",
+    "descriptionSha256": "0ca1e6162a2e6d456e65533fc0b6a357f6b69b10d6cea2f9022647d0b09f0e78",
+    "descriptionLength": 1022
+  },
+  "dependencies": {
+    "files": [],
+    "requirements": [],
+    "pythonImports": []
+  },
+  "sourceArchive": {
+    "url": "https://codeload.github.com/GPTomics/bioSkills/zip/d91ed3d563019e649dc854c56ccd62551359488a",
+    "sha256": "e5bd378770f3738c12260a286a3474bd97c41e4dfab0790eee21631e7818016f",
+    "bytes": 7944515,
+    "repositoryLicenseFile": {
+      "path": "LICENSE",
+      "sha256": "b6438355ac356d6b2dad8a3a0fafa76d5b8d371ee5fb457d97811132899b986f",
+      "bytes": 1065
+    }
+  },
+  "g9": {
+    "focusGroup": "多组学",
+    "curation": "high-value medical/life-science workflow; writing, presentation, job-search, fake-data and generic-assistant skills excluded",
+    "fileCounts": {
+      "python": 0,
+      "r": 1,
+      "shell": 0
+    },
+    "totalBytes": 24966
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "d95e92733025db48aa0a0ae176882ab0f1bcb4eca1e31f74d3e12c4c81d54259",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "d95e92733025db48aa0a0ae176882ab0f1bcb4eca1e31f74d3e12c4c81d54259",
+        "bytes": 17590
+      }
+    ]
+  }
+}

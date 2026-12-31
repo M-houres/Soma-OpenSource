@@ -1,0 +1,12 @@
+{
+  "skillId": "single-cell-regulatory-network",
+  "catalogNumber": "SOMA-SK-0451",
+  "sourceId": "single-cell-regulatory-network",
+  "legacyId": "codar-single-cell-virtual-cell-skill-531981831e47",
+  "sourcePackage": "05 单细胞与虚拟细胞",
+  "group": "单细胞与虚拟细胞",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "05 单细胞与虚拟细胞",
+  "sourceHash": "e88a56207d44948eb38f2597ccd7e338e364882501e6cf1c55a5411bf72f9fa6"
+}

@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "pymc",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/pymc",
+  "license": "Apache-2.0",
+  "sourceLicenseDeclared": "Apache License, Version 2.0",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "pymc",
+    "descriptionSha256": "3a3c5c3f9bb829113c000a5c2748a983ac54666921eef3d1c19db2e382b8975c",
+    "descriptionLength": 274
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "b26efb440197a602da8c4bc86a0d1cc498285601b5e5c66ed8747b91c2383448",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "b26efb440197a602da8c4bc86a0d1cc498285601b5e5c66ed8747b91c2383448",
+        "bytes": 11366
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false
+}

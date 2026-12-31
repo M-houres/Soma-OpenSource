@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "tiledbvcf",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/tiledbvcf",
+  "license": "MIT",
+  "sourceLicenseDeclared": "MIT license",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "native-windows-conditional",
+  "windowsNativeAvailable": "conditional",
+  "sourceMetadata": {
+    "name": "tiledbvcf",
+    "descriptionSha256": "207c1d7e150637edab118df3272d60f398e96a81c3ff19e5c70ecdf3cdf5434f",
+    "descriptionLength": 250
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "33912e0a18516a5fdc37327ea9f045fa822bfc0089bc0c630abe9fa71a26c6fd",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "33912e0a18516a5fdc37327ea9f045fa822bfc0089bc0c630abe9fa71a26c6fd",
+        "bytes": 14690
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false
+}

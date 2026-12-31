@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "primer-design",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/primer-design",
+  "license": "MIT",
+  "sourceLicenseDeclared": "MIT",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "primer-design",
+    "descriptionSha256": "3c5a632ef11352031e055777bc34cb1db755dfa6a3bf8034544fdf39c6e663b5",
+    "descriptionLength": 510
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "b5e045812e137213374c1c665794b31bb08310d0295739988eb90b760ea46af7",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "b5e045812e137213374c1c665794b31bb08310d0295739988eb90b760ea46af7",
+        "bytes": 17103
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false
+}

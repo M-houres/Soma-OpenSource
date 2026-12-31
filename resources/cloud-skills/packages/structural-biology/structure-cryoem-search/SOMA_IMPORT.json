@@ -1,0 +1,12 @@
+{
+  "skillId": "structure-cryoem-search",
+  "catalogNumber": "SOMA-SK-0616",
+  "sourceId": "structure-cryoem-search",
+  "legacyId": "codar-structural-biology-skill-38610a393efc",
+  "sourcePackage": "12 结构生物学",
+  "group": "结构生物学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "12 结构生物学",
+  "sourceHash": "4ac6e8f75b5efd61c9f482d0c169d2aa7d983f8cf66b7f3b392c254f9c3f69c9"
+}

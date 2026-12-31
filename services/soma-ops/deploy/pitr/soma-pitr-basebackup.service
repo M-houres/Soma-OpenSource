@@ -1,0 +1,16 @@
+[Unit]
+Description=Soma PITR encrypted PostgreSQL base backup
+Documentation=file:/opt/soma-pitr/README.md
+After=network-online.target docker.service
+Wants=network-online.target
+Requires=docker.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/soma-pitr basebackup
+Nice=10
+IOSchedulingClass=best-effort
+IOSchedulingPriority=7
+TimeoutStartSec=2h
+StandardOutput=journal
+StandardError=journal

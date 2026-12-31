@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-pathogenepidemiology",
+  "catalogNumber": "SOMA-SK-0782",
+  "sourceId": "nfcore-pathogenepidemiology",
+  "sourcePackage": "09 宏基因组与微生物组",
+  "group": "宏基因组与微生物组",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "09 宏基因组与微生物组",
+  "sourceHash": "a2ef20251d168b1eb6ebb4106538fb8914de676978298fe23c36c264011f6584"
+}

@@ -1,0 +1,11 @@
+{
+  "skillId": "04-transcriptomics-rbp-regulation",
+  "catalogNumber": "SOMA-SK-0399",
+  "sourceId": "04-transcriptomics-rbp-regulation",
+  "sourcePackage": "04 转录组学",
+  "group": "转录组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "04 转录组学",
+  "sourceHash": "31b7ad653dccccf72fa5824b613b0bf28523460691a5d7437fe318b860c4ccdd"
+}

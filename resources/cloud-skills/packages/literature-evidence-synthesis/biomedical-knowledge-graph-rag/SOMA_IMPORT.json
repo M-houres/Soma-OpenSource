@@ -1,0 +1,11 @@
+{
+  "skillId": "biomedical-knowledge-graph-rag",
+  "catalogNumber": "SOMA-SK-1021",
+  "sourceId": "biomedical-knowledge-graph-rag",
+  "sourcePackage": "00 通用科研与数据服务",
+  "group": "文献与证据综合",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "00 通用科研与数据服务",
+  "sourceHash": "0dc20c56d8f85ee91224417c3025c01e8c3166cb151ab61ff293873d9b9dd51f"
+}

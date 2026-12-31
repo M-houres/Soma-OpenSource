@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-longraredisease",
+  "catalogNumber": "SOMA-SK-0940",
+  "sourceId": "nfcore-longraredisease",
+  "sourcePackage": "13 临床基因组学",
+  "group": "临床基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "13 临床基因组学",
+  "sourceHash": "7e8fa13ba76069be037521d324008487f2c7860e55c1deeca0f857bc2e15fdc5"
+}

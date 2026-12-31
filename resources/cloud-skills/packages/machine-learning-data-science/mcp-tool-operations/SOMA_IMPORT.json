@@ -1,0 +1,11 @@
+{
+  "skillId": "mcp-tool-operations",
+  "catalogNumber": "SOMA-SK-0026",
+  "sourceId": "mcp-tool-operations",
+  "sourcePackage": "00 通用科研与数据服务",
+  "group": "机器学习与数据科学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "00 通用科研与数据服务",
+  "sourceHash": "ea93dc33f09a3ecd85404c0b72aeef40e6eb8ae13ee730ff16fe9fbfa68e5c7a"
+}

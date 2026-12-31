@@ -1,0 +1,11 @@
+{
+  "skillId": "07-proteomics-dia-proteomics",
+  "catalogNumber": "SOMA-SK-0557",
+  "sourceId": "07-proteomics-dia-proteomics",
+  "sourcePackage": "07 蛋白质组学",
+  "group": "蛋白质组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "07 蛋白质组学",
+  "sourceHash": "caf5a1915d7490267ddd8a776a1c386ce383a555ccaa36952f5de95ab3be058d"
+}

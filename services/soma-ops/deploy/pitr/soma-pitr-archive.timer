@@ -1,0 +1,12 @@
+[Unit]
+Description=Upload completed Soma PITR WAL segments every five minutes
+
+[Timer]
+OnCalendar=*-*-* *:00/5:00
+Persistent=true
+AccuracySec=30s
+RandomizedDelaySec=20s
+Unit=soma-pitr-archive.service
+
+[Install]
+WantedBy=timers.target

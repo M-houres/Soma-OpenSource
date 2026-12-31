@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-createpanelrefs",
+  "catalogNumber": "SOMA-SK-0107",
+  "sourceId": "nfcore-createpanelrefs",
+  "sourcePackage": "01 基因组学",
+  "group": "基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "01 基因组学",
+  "sourceHash": "ba444ae100c550a1579af0ddc6d741162bb596191a2e92ce7937544b1ce79946"
+}

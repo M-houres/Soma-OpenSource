@@ -1,0 +1,12 @@
+{
+  "skillId": "drug-degrader-design",
+  "catalogNumber": "SOMA-SK-0665",
+  "sourceId": "drug-degrader-design",
+  "legacyId": "codar-ai-drug-discovery-skill-8c038dcfa7a1",
+  "sourcePackage": "22 AI药物发现",
+  "group": "AI 药物发现",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "22 AI药物发现",
+  "sourceHash": "8e07f11ebf72812293260a231db6c54a4471fceebf324f0d27dec5ef2d0243a5"
+}

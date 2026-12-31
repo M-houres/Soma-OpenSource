@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-evexplorer",
+  "catalogNumber": "SOMA-SK-0965",
+  "sourceId": "nfcore-evexplorer",
+  "sourcePackage": "15 液体活检",
+  "group": "液体活检",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "15 液体活检",
+  "sourceHash": "cbe55ee98cd3bdc6379a9d7f99dc00bfed59a4e5936bf11b007f79aa249a2481"
+}

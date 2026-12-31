@@ -1,0 +1,12 @@
+{
+  "skillId": "metabolomics-nmr-profiling",
+  "catalogNumber": "SOMA-SK-0583",
+  "sourceId": "metabolomics-nmr-profiling",
+  "legacyId": "codar-metabolomics-skill-db7f235f33c7",
+  "sourcePackage": "08 代谢组学",
+  "group": "代谢组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "08 代谢组学",
+  "sourceHash": "662c7fd91234acbe005b19d856cf716493f4d3e00c18bc3ff6f58d86ae40a694"
+}

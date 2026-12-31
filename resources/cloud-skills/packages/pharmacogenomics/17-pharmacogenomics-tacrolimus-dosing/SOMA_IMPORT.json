@@ -1,0 +1,11 @@
+{
+  "skillId": "17-pharmacogenomics-tacrolimus-dosing",
+  "catalogNumber": "SOMA-SK-0857",
+  "sourceId": "17-pharmacogenomics-tacrolimus-dosing",
+  "sourcePackage": "17 药物基因组学",
+  "group": "药物基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "17 药物基因组学",
+  "sourceHash": "bd9700ebedf62bffb0c189c99c361443601f13230ce6b65adf314d9a8984a403"
+}

@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "helpers": [
+    {
+      "id": "diagnostic-accuracy",
+      "language": "python",
+      "interfaceRevision": 1,
+      "implementation": "kernel.py",
+      "exports": ["dx_pair", "dx_pool", "dx_sroc_moses", "dx_roc_auc", "dx_stard_checklist"],
+      "dependencies": []
+    }
+  ]
+}

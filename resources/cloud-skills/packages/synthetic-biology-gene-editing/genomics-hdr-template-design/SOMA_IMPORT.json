@@ -1,0 +1,12 @@
+{
+  "skillId": "genomics-hdr-template-design",
+  "catalogNumber": "SOMA-SK-0686",
+  "sourceId": "genomics-hdr-template-design",
+  "legacyId": "codar-synthetic-biology-skill-9e2a7f80fa36",
+  "sourcePackage": "26 合成生物学",
+  "group": "合成生物学与基因编辑",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "26 合成生物学",
+  "sourceHash": "bc21c8363550b059cea5914fbf8cc49bf7375cfda626973b011a1b6ff0889eb6"
+}

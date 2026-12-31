@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-demo",
+  "catalogNumber": "SOMA-SK-0045",
+  "sourceId": "nfcore-demo",
+  "sourcePackage": "00 通用科研与数据服务",
+  "group": "计算环境与可复现",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "00 通用科研与数据服务",
+  "sourceHash": "3a3cdac447a09a671b6fe3aec768291d618d340d9fe4527c4e28a71db5288b84"
+}

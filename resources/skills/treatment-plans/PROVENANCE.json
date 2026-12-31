@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "treatment-plans",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/treatment-plans",
+  "license": "MIT",
+  "sourceLicenseDeclared": "MIT",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "treatment-plans",
+    "descriptionSha256": "00e279126233e85fc8c0504c5c48e7143f4a0d751e3c800af8fe9c37c63b7bfc",
+    "descriptionLength": 367
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "987d8456513f9cad592b76da6b9c5828a5f4185cf9130a62edd4a986ce7ed699",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "987d8456513f9cad592b76da6b9c5828a5f4185cf9130a62edd4a986ce7ed699",
+        "bytes": 13448
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false
+}

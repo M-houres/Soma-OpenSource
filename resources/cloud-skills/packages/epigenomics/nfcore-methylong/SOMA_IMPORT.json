@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-methylong",
+  "catalogNumber": "SOMA-SK-0307",
+  "sourceId": "nfcore-methylong",
+  "sourcePackage": "03 表观基因组学",
+  "group": "表观基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "03 表观基因组学",
+  "sourceHash": "66284c9ffd351b8299f153334617364f41bf48f3270bf1460304ba6a91eab667"
+}

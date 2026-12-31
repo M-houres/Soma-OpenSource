@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "cellxgene-census",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/cellxgene-census",
+  "license": "MIT",
+  "sourceLicenseDeclared": "MIT",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "wsl-or-linux",
+  "windowsNativeAvailable": "no",
+  "sourceMetadata": {
+    "name": "cellxgene-census",
+    "descriptionSha256": "439950a4fb018c33ab7f46a5c2d6a14c7b5e7d0c7a1af42cff4c3286a5b9f523",
+    "descriptionLength": 447
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "c520255832e67b85110cab05836862b7d3cabd197a8071e73e0fca98d005158d",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "c520255832e67b85110cab05836862b7d3cabd197a8071e73e0fca98d005158d",
+        "bytes": 14462
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": true
+}

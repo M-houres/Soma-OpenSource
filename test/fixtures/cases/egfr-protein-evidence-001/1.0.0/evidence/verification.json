@@ -1,0 +1,321 @@
+{
+  "schemaVersion": 2,
+  "verificationMode": "executed",
+  "runId": "efc94a92-e7a6-488a-b9ba-214ce29c4803",
+  "caseId": "egfr-protein-evidence-001",
+  "version": "1.0.0",
+  "caseDigest": "609d03b24ad52ab32181daf3028404f74deac7cfb9ba750a02e4363c1c2dcb57",
+  "status": "passed",
+  "startedAt": "2026-11-15T13:36:45.749Z",
+  "verifiedAt": "2026-11-15T13:36:46.405Z",
+  "summary": "Direct CLI full 8-stage workflow passed on v24.15.0/win32 x64. 17 result files were hash-verified. Raw cache was excluded.",
+  "sourceVerification": "full",
+  "outputs": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 987,
+      "sha256": "70be3c2c7e185ae00e707f26d46cb5d1a181b2af85a89de14f441d36f63770c4"
+    },
+    {
+      "path": "case.yaml",
+      "bytes": 10541,
+      "sha256": "654a2778567136b66b3a87a5c95ef01e4a6d38d2db7b871a2731ca4e676175a5"
+    },
+    {
+      "path": "data/DATA.md",
+      "bytes": 2022,
+      "sha256": "dcf3c397c641733ba8aae1180fb4b718b44b939901605388ba536226fb608b92"
+    },
+    {
+      "path": "data/fetch.mjs",
+      "bytes": 3296,
+      "sha256": "73ecb53fc47f032e041504e31ccbeb54c6587a87abfae79533e0ab9015b03bb2"
+    },
+    {
+      "path": "data/manifest.yaml",
+      "bytes": 5514,
+      "sha256": "adce1203f42f7b0338267f09c5dc2e50257513abcd484c5685a5805224564527"
+    },
+    {
+      "path": "data/source-lock.json",
+      "bytes": 1905,
+      "sha256": "38288f11f4dc4b0292db27188f80e7e5b5a6edef89190ebec47e91140603bc90"
+    },
+    {
+      "path": "evidence/key-results.json",
+      "bytes": 924,
+      "sha256": "c4dd1fe59bac621508068f81fe1985f5314373ce8ea700337e829c54319351c1"
+    },
+    {
+      "path": "evidence/run-summary.json",
+      "bytes": 8687,
+      "sha256": "4945f08e87efe0ebfff7795d8e70c040f0a395d8d933f32e1a49adb4f121f6f2"
+    },
+    {
+      "path": "exports/CODEX.md",
+      "bytes": 1132,
+      "sha256": "99d6a751745d21cd30c1b8e9bae42a57f4aee82a5055ca0f3eb4682da07511dc"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1416,
+      "sha256": "c5d44803d4683adf616f5cc111e574d51a052a72fe8e23c3a0fe53ba8d5167fe"
+    },
+    {
+      "path": "LICENSE_REVIEW.md",
+      "bytes": 1541,
+      "sha256": "988b9a9625421a686a840cfb9457465b19cbe4c2a975a09d93765165aa3c2302"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1832,
+      "sha256": "bc185516a2b7b92450c5b79aaa5cba1b0605b09b01e9a8348f6c9d390d1c907c"
+    },
+    {
+      "path": "research/protocol.md",
+      "bytes": 1897,
+      "sha256": "6fe03627d0f501d4b84cbc2c56b9d55b1fd7612d8f3a22e76a02d82ce2f63d61"
+    },
+    {
+      "path": "research/question.md",
+      "bytes": 1333,
+      "sha256": "ed1fbb72b2f23ef86abdeef331fe7e019e16ff82840e1d3f8bbc263418ae10bf"
+    },
+    {
+      "path": "resources.lock.yaml",
+      "bytes": 440,
+      "sha256": "b920767b9388f2c093c84462cc8b9c5894be30b4774526e6133c59b9d8e900d1"
+    },
+    {
+      "path": "results/annotation/egfr-domain-map.json",
+      "bytes": 39488,
+      "sha256": "c5d20d12604061cc4730e8c1ac571652ea628af9cdfdff1362ddee5dceecaf6d"
+    },
+    {
+      "path": "results/annotation/egfr-domain-structure-map.csv",
+      "bytes": 570,
+      "sha256": "bf9b93f9962baa7b28390112b0128a725e91966f314f87fd8bc0373b01fd972a"
+    },
+    {
+      "path": "results/annotation/egfr-pdb-coverage.csv",
+      "bytes": 397,
+      "sha256": "fdedb91f38a1e85fc0110fc8118c5c716fda9574a4b1780e06be6ce1e4bc532b"
+    },
+    {
+      "path": "results/evidence/egfr-domain-grades.csv",
+      "bytes": 794,
+      "sha256": "549eaaadd5980de5fc8085926e9628ba6dc2eb22701afcaaf83151f26a8dadde"
+    },
+    {
+      "path": "results/evidence/egfr-domain-grades.json",
+      "bytes": 4028,
+      "sha256": "2410f3ec601a5362a8833c7cdb69bd29d87628396ad0e1ee8659143f9b54e2e5"
+    },
+    {
+      "path": "results/evidence/egfr-variant-tiers.csv",
+      "bytes": 3223,
+      "sha256": "dde23a00fef61f3fcc242e47c33b1194a1ca3a4f4e36b1516c061fd405e6f423"
+    },
+    {
+      "path": "results/figures/egfr-domain-evidence-map.svg",
+      "bytes": 4840,
+      "sha256": "456f79e99a6f26eb9cf5dde62530cd7f38d01a9d92838a06f8bc94534d9d099b"
+    },
+    {
+      "path": "results/manifest.json",
+      "bytes": 4384,
+      "sha256": "4ebc56e71c2e3267f23fd71239209744417688fc088d66390b5f37d8f5e26974"
+    },
+    {
+      "path": "results/structure/egfr-domain-confidence.csv",
+      "bytes": 677,
+      "sha256": "be137615d7d803f831137edb83c6e1b56236cc6949959d9cc068620c104ec864"
+    },
+    {
+      "path": "results/structure/egfr-domain-confidence.json",
+      "bytes": 3231,
+      "sha256": "bb1a656ac3c9bc0b3ce5798fbd65e4d5d6158671a482621a2db7028ddebd293f"
+    },
+    {
+      "path": "results/structure/egfr-plddt-residues.csv",
+      "bytes": 30669,
+      "sha256": "994eb7cfe7ee930f3b20f2d405bd56eeadbd14a12eedc23ba354ea1994cb893c"
+    },
+    {
+      "path": "results/structure/egfr-plddt-residues.json",
+      "bytes": 179530,
+      "sha256": "68dac7a6a493446f9da8d0167f9f57488477245243117d0da3d46a037f4df310"
+    },
+    {
+      "path": "results/summary.md",
+      "bytes": 4586,
+      "sha256": "e0f651044008e81c988b9fa8ade43b64fd9c0e1a13f6a1d798c7de357eca7776"
+    },
+    {
+      "path": "results/validation.json",
+      "bytes": 2647,
+      "sha256": "27392307685a33f2dbe5ccb79e8dd1d79b6263b74c277f46f69f2e967a6fb5a3"
+    },
+    {
+      "path": "results/validation/egfr-sensitivity-summary.json",
+      "bytes": 1327,
+      "sha256": "304ff023e9a2e7ee4dcd38c6837ad5addd4638ada64b13fc1add1cc6bd99a343"
+    },
+    {
+      "path": "results/validation/egfr-sensitivity.csv",
+      "bytes": 1332,
+      "sha256": "233708fb85b2e2a2f3678ebf894a6bb7cc65fb927b1a9e858bde4769c029b2fb"
+    },
+    {
+      "path": "results/variants/egfr-variant-context.csv",
+      "bytes": 5859,
+      "sha256": "e2c76e3474fe5848955e8327758825297763494878eb40ddaf603800db991253"
+    },
+    {
+      "path": "results/variants/egfr-variant-context.json",
+      "bytes": 22645,
+      "sha256": "604e84f44f8044b1525aae3b39a36e6d500fceea34798c2d803e8c360b342b65"
+    },
+    {
+      "path": "results/variants/egfr-variant-summary.json",
+      "bytes": 1716,
+      "sha256": "a47446d01dbc61a2437d44d550228c9bece62f2e747970b78265746091ed5261"
+    },
+    {
+      "path": "workflow/annotate-domains.mjs",
+      "bytes": 11169,
+      "sha256": "4c241f9e38f575b25bb64795f2feed63343d3ac4bd612151024aa2adcd241dec"
+    },
+    {
+      "path": "workflow/grade-evidence.mjs",
+      "bytes": 5638,
+      "sha256": "96f14b97410a4a027596db4216a5e2bd3c93e644804b4131294f0de5f81dadec"
+    },
+    {
+      "path": "workflow/map-variants.mjs",
+      "bytes": 5767,
+      "sha256": "42ffc2d866670505b562b9ac58cee485f3c87fba180b8da3a0974260e5a9384c"
+    },
+    {
+      "path": "workflow/report.mjs",
+      "bytes": 12672,
+      "sha256": "01b705ec94aa07d0d374e2b83f2d299d3947ec9cbed7e100b5a9c4ff07e7cff3"
+    },
+    {
+      "path": "workflow/score-structures.mjs",
+      "bytes": 6281,
+      "sha256": "897ba534a3713bec8a42177efd0c1ad2610d3a1be0e2e500364fe5f696307196"
+    },
+    {
+      "path": "workflow/sensitivity-analysis.mjs",
+      "bytes": 4807,
+      "sha256": "7490d8610e496d90f0f002d0a74aa1fb8b08f9dd4059ad7ec3a09219b392b85a"
+    },
+    {
+      "path": "workflow/shared.mjs",
+      "bytes": 3527,
+      "sha256": "7c6c31c52baf306f0af618b2e017161da366e460227c346f5fa74eadd7d3e76e"
+    },
+    {
+      "path": "workflow/steps.yaml",
+      "bytes": 2406,
+      "sha256": "b460f37e745c701cb9a2ff0e328065bd2f166617b0e7d1e1ebb6a6104e83c1d8"
+    },
+    {
+      "path": "workflow/validate-results.mjs",
+      "bytes": 19402,
+      "sha256": "e094d08f58a32804e913fb9c6fbf509937e4ef6d53db606ea0d98c34a6c3645a"
+    },
+    {
+      "path": "workflow/validation.yaml",
+      "bytes": 2344,
+      "sha256": "9021fcfcc21dfb5e6a9c11f72aa32f8275918851ec7699e2bfcceff88052d863"
+    }
+  ],
+  "attestation": {
+    "kind": "soma-case-execution-attestation-v1",
+    "runId": "efc94a92-e7a6-488a-b9ba-214ce29c4803",
+    "verifier": {
+      "name": "soma-case-verifier",
+      "version": "1.6.0"
+    },
+    "environment": {
+      "node": "v24.15.0",
+      "platform": "win32",
+      "arch": "x64",
+      "osRelease": "10.0.22631"
+    },
+    "startedAt": "2026-11-15T13:36:45.749Z",
+    "completedAt": "2026-11-15T13:36:46.405Z",
+    "inputDigest": "0496ef1dd98ec7ce6ba489971e9d764cffef5e1e96e0d686c922830bf8bd8bf1",
+    "outputDigest": "3038eaee6a903057b14ff24dd3b3ecb7430464453e84c13c576d6f4bb4366da8",
+    "commandsDigest": "6f5d4a909bef973e1b2d3e3c93fe798440d75988e1a63d28c41eeff5a6079a93",
+    "commands": [
+      {
+        "step": "fetch-sources",
+        "command": "data/fetch.mjs (not executed; verified snapshots reused)",
+        "exitCode": 0,
+        "durationMs": 0,
+        "stdoutSha256": "16f8eb9d4aa0ab3ca47421acb3c015fa1c7ba8cf8256413716756e051cfc8cf6",
+        "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "reused": true
+      },
+      {
+        "step": "annotate-domains",
+        "command": "node workflow/annotate-domains.mjs",
+        "exitCode": 0,
+        "durationMs": 88,
+        "stdoutSha256": "8aadca58aaa51809862b1a0ba7d76caee807fe5ab004d8a1ddb359bbfaa9d35a",
+        "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "step": "score-structures",
+        "command": "node workflow/score-structures.mjs",
+        "exitCode": 0,
+        "durationMs": 87,
+        "stdoutSha256": "ac70da4cd1bbdcb6a90ebba0aa503112c527172c108e4b727b49dbc0096113ec",
+        "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "step": "map-variants",
+        "command": "node workflow/map-variants.mjs",
+        "exitCode": 0,
+        "durationMs": 79,
+        "stdoutSha256": "a7e8c641cb063a95abe38fe413ffccdc5e261d8b5dd85815b0a7c3dae7032e89",
+        "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "step": "grade-evidence",
+        "command": "node workflow/grade-evidence.mjs",
+        "exitCode": 0,
+        "durationMs": 66,
+        "stdoutSha256": "b57c6c4922eedf154912c0d10cbbbe37deff183d9ea6351ad8dd12547c61847d",
+        "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "step": "sensitivity-analysis",
+        "command": "node workflow/sensitivity-analysis.mjs",
+        "exitCode": 0,
+        "durationMs": 73,
+        "stdoutSha256": "91588401ad14afb9d9cec4f1486f445d46cf74ffc5dbbb2cced8c96953005855",
+        "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "step": "research-report",
+        "command": "node workflow/report.mjs",
+        "exitCode": 0,
+        "durationMs": 101,
+        "stdoutSha256": "bbc3c4f6b94bc774b6c6412f816fab2a889ebea16111aaa9a7273c2df2062aed",
+        "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "step": "validate-results",
+        "command": "node workflow/validate-results.mjs",
+        "exitCode": 0,
+        "durationMs": 118,
+        "stdoutSha256": "b5f1cc4e5387b5a27487de402548f6257839b06379ceff0af92d84ac99d97718",
+        "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ]
+  }
+}

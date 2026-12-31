@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "nwb-conversion",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/nwb-conversion",
+  "license": "MIT",
+  "sourceLicenseDeclared": "MIT",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "nwb-conversion",
+    "descriptionSha256": "6a391c23912a011665c049d5e33e5d1fc64909c3e19f589fd61ef068fba8e6e4",
+    "descriptionLength": 485
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "0bdf104b4987f6931351308d3854980ee36f9650168da48e5597aa5aa70cdb99",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "0bdf104b4987f6931351308d3854980ee36f9650168da48e5597aa5aa70cdb99",
+        "bytes": 8155
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false
+}

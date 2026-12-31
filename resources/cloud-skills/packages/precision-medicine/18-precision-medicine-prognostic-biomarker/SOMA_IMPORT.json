@@ -1,0 +1,11 @@
+{
+  "skillId": "18-precision-medicine-prognostic-biomarker",
+  "catalogNumber": "SOMA-SK-0942",
+  "sourceId": "18-precision-medicine-prognostic-biomarker",
+  "sourcePackage": "18 精准医学",
+  "group": "精准医学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "18 精准医学",
+  "sourceHash": "7aa35f1ee8d6bfc6b9c85287e2c75ecb88e94f073024c13aa7af03b0e42d8e8d"
+}

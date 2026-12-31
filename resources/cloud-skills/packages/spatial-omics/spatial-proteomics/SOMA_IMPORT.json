@@ -1,0 +1,11 @@
+{
+  "skillId": "spatial-proteomics",
+  "catalogNumber": "SOMA-SK-0484",
+  "sourceId": "spatial-proteomics",
+  "sourcePackage": "06 空间组学",
+  "group": "空间组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "06 空间组学",
+  "sourceHash": "573d9edead235958fe69d55c926e2b3a327a29b42dfb1920f3f51dc901bbb3b9"
+}

@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-epigenomesegmentation",
+  "catalogNumber": "SOMA-SK-0330",
+  "sourceId": "nfcore-epigenomesegmentation",
+  "sourcePackage": "03 表观基因组学",
+  "group": "表观基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "03 表观基因组学",
+  "sourceHash": "7fe60ed30bcc673a0ea5c2b1c404973a4a4774706717f84469222af021938ad4"
+}

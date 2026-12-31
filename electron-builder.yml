@@ -1,0 +1,450 @@
+appId: top.restin.soma
+productName: Soma
+copyright: Copyright © 2026 Soma
+protocols:
+  - name: Soma Research Case
+    schemes:
+      - soma
+directories:
+  buildResources: build
+# Soma ships Simplified Chinese and English only. Electron otherwise unpacks every locale
+# resource (55 packs, ~47 MiB) into the installed application.
+electronLanguages:
+  - zh-CN
+  - en-US
+# Maximum deflate on the outer installer. It changes packaging time, not runtime behavior.
+compression: maximum
+# Apply a valid deep ad-hoc signature on macOS (no Developer ID available). Without this,
+# electron-builder ships an incompletely-signed bundle that Gatekeeper flags as "damaged"
+# on downloaded/quarantined copies, so the app won't launch on other machines. See the hook.
+beforePack: build/prepare-desktop.cjs
+afterPack: build/adhoc-sign.cjs
+afterSign: build/sign-windows.cjs
+files:
+  - '**/*'
+  # Runtime code and resources are compiled/staged separately; repository tooling is not app data.
+  - '!{scripts,test,e2e,docs,release-notes,patches,prisma}{,/**/*}'
+  # Development, release and control-plane trees are never application runtime content. These
+  # directories can exist in a developer checkout after a local build or deployment and must not be
+  # swept into the installer by the default `**/*` traversal.
+  - '!{artifacts,release,services,website}{,/**/*}'
+  # Installer output (including older setups still on disk) is never application runtime content.
+  - '!dist{,/**/*}'
+  # A renamed build (e.g. `dist.prev-*`) is still installer output; without this a single local
+  # backup directory balloons app.asar by its full unpacked size.
+  - '!dist.*{,/**/*}'
+  # Local benchmark/candidate outputs use a hyphenated sibling name (for example `dist-bench-*`).
+  # They are installer artifacts too and must never become application content.
+  - '!dist-*{,/**/*}'
+  - '!**/*.tsbuildinfo'
+  # CLI release archives and staging files can remain after a prior packaging run.
+  # Only compiled application entry points belong in app.asar. A broad `**/*` traversal
+  # otherwise sweeps old standalone trees and browser-test output into the installer.
+  # The Web UI is a fourth application entry point: the local/remote browser surface serves
+  # this tree directly and the packaged backend's application path points at app.asar.
+  - '!out/**/*'
+  - 'out/main/**/*'
+  - 'out/preload/**/*'
+  - 'out/renderer/**/*'
+  - 'out/web/**/*'
+  - '!**/.vscode/*'
+  # Agent/AI tooling state lives in the project (.claude holds git worktrees — full nested repo
+  # copies, easily >1GB — plus memory/logs; .codex is similar). electron-builder sweeps in everything
+  # under the project root by default, so without this it bundles all of that into app.asar, bloating
+  # the app to multiple GB AND leaking local agent state into the shipped bundle.
+  - '!.claude{,/**/*}'
+  - '!.codex{,/**/*}'
+  - '!**/{.worktree,.worktrees,.codegraph,.agents}{,/**/*}'
+  # Runtime source builds, diagnostic traces and internal plans are local-only artifacts.
+  - '!tmp{,/**/*}'
+  # Local research/inheritance scratch (downloaded upstream sources, audits, screenshots).
+  # It can exceed 100 MB and must never be swept into app.asar by the `**/*` traversal.
+  - '!work{,/**/*}'
+  # electron-builder does not apply .gitignore: local papers, model spikes, screenshots and
+  # traces must never enter an installer built from a developer checkout.
+  - '!docs/{internal,superpowers}{,/**/*}'
+  - '!{test-results,playwright-report,blob-report,coverage,local,.dev-isolate,.hallmark,.scratch,.superpowers}{,/**/*}'
+  # Build logs and screenshots are written while electron-builder is reading the source tree.
+  # Packing a growing log changes the streamed byte count after ASAR offsets were computed and
+  # corrupts every following archive entry. Never traverse local build evidence.
+  - '!**/*.log'
+  - '!.artifacts{,/**/*}'
+  # Session snapshots and traces can sit next to a log without the leading dot. They are local
+  # evidence, not app content, and must not enter a reproducible package.
+  - '!.artifactssoma*'
+  - '!**/*.trace'
+  - '!.open-science-test-runtime{,/**/*}'
+  # NSIS extraction scratch produced inside the checkout must never become application content.
+  - '!$d{,/**/*}'
+  - '!src/*'
+  - '!electron.vite.config.{js,ts,mjs,cjs}'
+  - '!{.eslintcache,eslint.config.mjs,.prettierignore,.prettierrc.yaml,dev-app-update.yml,CHANGELOG.md,README.md,AGENTS.md,CONTRIBUTING.md,SECURITY.md}'
+  - '!{.env,.env.*,.npmrc,pnpm-lock.yaml}'
+  # Installed local packages are already copied through their node_modules runtime entry points.
+  - '!packages{,/**/*}'
+  - '!{tsconfig.json,tsconfig.node.json,tsconfig.web.json}'
+  # Business dependencies live in the ordinary Node backend. The Electron host only runs
+  # desktop integration; retaining these here duplicates the backend's native/PDF/AI payload.
+  - '!node_modules/{@prisma,.prisma,prisma,typescript}{,/**/*}'
+  - '!node_modules/{@huggingface,onnxruntime-*,pdfjs-dist,sharp,@img,@napi-rs,fontkit,pdf-lib,@embedpdf,@pdf-lib}{,/**/*}'
+  - '!node_modules/@aipoch/{pdf-structure,pdf-translation}{,/**/*}'
+  - '!node_modules/@anthropic-ai{,/**/*}'
+  # Dependency test suites are never executed at runtime. They were 595 of the files inside
+  # app.asar, inflating both the archive and the installer payload for no product value.
+  - '!node_modules/**/{test,tests,__tests__,__mocks__}/**'
+  - '!node_modules/**/*.{test,spec}.{js,cjs,mjs,ts,tsx,jsx}'
+  # Neither source maps nor type declarations nor package prose is loaded by the packaged app.
+  - '!node_modules/**/*.{map,md}'
+  - '!node_modules/**/*.{ts,tsx,mts,cts}'
+  - '!node_modules/@agentclientprotocol/claude-agent-acp{,/**/*}'
+  - '!node_modules/{tiktoken,js-tiktoken,web-tree-sitter,openchemlib,citeme-engine-wasm}{,/**/*}'
+  # The internal Notebook sandbox is bundled into the main process by electron-vite. Keep its
+  # vendored source/native trees out of app.asar; the executable resources are copied explicitly per
+  # platform below so path resolution and code signing remain deterministic.
+  - '!node_modules/@aipoch/notebook-network-sandbox{,/**/*}'
+  # Micromamba is copied from this staging tree to the resources root by the platform-specific
+  # extraResources entries below. Keep the staging copies out of app.asar and avoid shipping a
+  # second, unused copy under app.asar.unpacked/resources/bin.
+  - '!resources/bin{,/**/*}'
+  # Upload-only skill package variant; the runtime reads resources/skill-packages instead.
+  - '!resources/skill-packages-normalized{,/**/*}'
+  # On-demand Skill archives are published to the signed cloud marketplace. Only the 25 Skills in
+  # resources/skills are preinstalled; shipping the 565 upload archives would duplicate the cloud
+  # catalog and contradict the download-on-demand product model.
+  - '!resources/skill-packages{,/**/*}'
+  # Cloud skill staging is published to the signed marketplace; it is not desktop runtime content.
+  - '!resources/cloud-skills{,/**/*}'
+  # The legacy local marketplace snapshot was removed. Keep the path excluded so a reintroduced
+  # snapshot can never enter an installer: runtime discovery uses the signed live marketplace only.
+  - '!resources/marketplace{,/**/*}'
+  # Case acquisition caches and local interpreter state are generated after cases run. They are
+  # gitignored and must never enter the installed app or a distributable case package.
+  - '!resources/**/data/cache{,/**/*}'
+  # Runtime packs are staged here for CDN publication and local QA. Packaging builds fetch the
+  # matching pack on first managed-runtime use; sweeping this directory into the installer would add
+  # roughly 1.2 GB for every user. Offline QA can point OPEN_SCIENCE_ENV_BUNDLE_DIR at an external copy.
+  - '!resources/default-envs{,/**/*}'
+  # Legacy staging path for a Python pack that used to ship inside the Windows installer. The pack
+  # is now fetched from the CDN on first Notebook use (with progress, resume and retry), so neither
+  # the asar nor extraResources may carry it again.
+  - '!resources/default-envs-bundled{,/**/*}'
+  # Every research case is delivered through the Ops catalog/package path after the user
+  # explicitly selects it. Case source, workflows and results must never ship in an installer.
+  - '!resources/cases{,/**/*}'
+  - '!resources/**/{.git,.ipynb_checkpoints,.pytest_cache,.venv,__pycache__,node_modules,venv}{,/**/*}'
+  - '!resources/**/*.{pyc,pyo}'
+  # Build-time curation evidence and quarantined candidates are inputs to release checks, not runtime
+  # content. They must never be copied into app.asar.unpacked with the rest of resources.
+  - '!resources/skill-audit-evidence{,/**/*}'
+  - '!resources/skill-quarantine{,/**/*}'
+  # Only the three preinstalled Experts ship. Their self-contained archives carry the Skills they
+  # need, so a fresh install works offline. The other 35 Experts are published to the signed cloud
+  # marketplace and are never copied into an installer.
+  - '!resources/specialists/*/**'
+  - 'resources/specialists/builtin-registry.json'
+  - 'resources/specialists/seed-catalog.json'
+  - 'resources/specialists/seed-packages/*.zip'
+  - 'resources/specialists/seed-packages/*.release.json'
+  # The desktop ships a small always-on Skill core. Every other Skill is delivered by the signed
+  # cloud marketplace and installed on demand, so the installer carries no second copy.
+  - '!resources/skills/*'
+  - 'resources/skills/manifest.json'
+  - 'resources/skills/metadata-index.json'
+  - 'resources/skills/routing-index.json'
+  - 'resources/skills/alphafold2{,/**/*}'
+  - 'resources/skills/boltz{,/**/*}'
+  - 'resources/skills/borzoi{,/**/*}'
+  - 'resources/skills/chai1{,/**/*}'
+  - 'resources/skills/compute-env-setup{,/**/*}'
+  - 'resources/skills/customize{,/**/*}'
+  - 'resources/skills/diffdock{,/**/*}'
+  - 'resources/skills/env-management{,/**/*}'
+  - 'resources/skills/esmfold2{,/**/*}'
+  - 'resources/skills/evo2{,/**/*}'
+  - 'resources/skills/fair-esm2{,/**/*}'
+  - 'resources/skills/figure-composer{,/**/*}'
+  - 'resources/skills/figure-style{,/**/*}'
+  - 'resources/skills/indication-dossier{,/**/*}'
+  - 'resources/skills/ligandmpnn{,/**/*}'
+  - 'resources/skills/literature-review{,/**/*}'
+  - 'resources/skills/openfold3{,/**/*}'
+  - 'resources/skills/paper-narrative{,/**/*}'
+  - 'resources/skills/proteinmpnn{,/**/*}'
+  - 'resources/skills/remote-compute-ssh{,/**/*}'
+  - 'resources/skills/scgpt{,/**/*}'
+  - 'resources/skills/scvi-tools{,/**/*}'
+  - 'resources/skills/self-awareness{,/**/*}'
+  - 'resources/skills/skill-creator{,/**/*}'
+  - 'resources/skills/solublempnn{,/**/*}'
+asarUnpack:
+  - node_modules/@aipoch/notebook-syntax/assets/**
+  - node_modules/@aipoch/literature-citations/resources/**
+  - resources/**
+  - '!resources/bin{,/**/*}'
+  - '!resources/**/data/cache{,/**/*}'
+  - '!resources/**/{.git,.ipynb_checkpoints,.pytest_cache,.venv,__pycache__,node_modules,venv}{,/**/*}'
+  - '!resources/**/*.{pyc,pyo}'
+  - '!resources/skill-audit-evidence{,/**/*}'
+  - '!resources/skill-quarantine{,/**/*}'
+  # The desktop credential bridge still launches these helpers from the Electron host.
+  - node_modules/@aipoch/credential-identity-probe-native/build/Release/credential_*
+  - node_modules/@aipoch/process-tree-native/build/Release/*.node
+  - node_modules/@aipoch/safe-file-publisher-native/build/Release/*.node
+# The micromamba binary is added per-platform below (mac/win/linux extraResources), not here, so
+# the two extraResources lists don't collide.
+extraResources:
+  # Keep the project license readable outside app.asar on every platform.
+  - from: LICENSE
+    to: LICENSE.txt
+  - from: NOTICE
+    to: NOTICE.txt
+  - from: THIRD_PARTY_NOTICES.md
+    to: THIRD_PARTY_NOTICES.md
+  # Keep the copied third-party provider icon paths' MIT notice readable in every packaged app.
+  - from: src/renderer/src/assets/provider-icons/LobeHub-icons-LICENSE
+    to: LobeHub-icons-LICENSE
+# Windows: stable releases use Azure Artifact Signing; nightly and other builds remain unsigned.
+# The afterSign hook supplements missing bundled PE signatures for Store submissions after
+# electron-builder edits/signs the launcher. Existing helper/vendor signatures are preserved.
+win:
+  # Windows ProgID is a persisted association identity; other platforms use a display name.
+  fileAssociations:
+    - ext: science
+      name: Soma Research Session
+      description: Soma Research Session package
+      mimeType: application/x-open-science-session
+      role: Viewer
+      rank: Default
+  # Preserve the exact pre-signed component bytes. The afterPack hook verifies their pinned hashes.
+  signExts:
+    - '!credential_identity_probe.exe'
+    - '!credential_key_validator.exe'
+    - '!credential_secret.exe'
+  executableName: soma
+  icon: build/icon.ico
+  artifactName: ${productName}-${version}-win-${arch}.${ext}
+  # AppContainer profiles and firewall rules require a product uninstaller, so Windows ships only
+  # through NSIS. A portable ZIP could be deleted without releasing those durable resources.
+  target:
+    - nsis
+  extraResources:
+    # One archive replaces the backend's thousands of loose JavaScript files. Native helpers
+    # remain beside it so Windows can load and sign them without unpacking at install time.
+    - from: out/desktop-backend/backend.asar
+      to: backend.asar
+    - from: out/desktop-backend/backend.asar.unpacked
+      to: backend.asar.unpacked
+    # electron-builder omits a source root's node_modules even for extraResources. Copy the native
+    # dependency tree explicitly so sharp, canvas, Prisma and the signed helper executables resolve
+    # from backend.asar.unpacked instead of being absent at runtime.
+    - from: out/desktop-backend/backend.asar.unpacked/node_modules
+      to: backend.asar.unpacked/node_modules
+    # Staged per-arch micromamba binary, copied to the resources root (Task 2's resolveMicromamba
+    # looks for it there via process.resourcesPath).
+    - from: resources/bin/win/${arch}/micromamba.exe
+      to: micromamba.exe
+    # A separately pinned final-1.x build gives the app an independently built runner when the
+    # primary executable cannot even pass `--version` on a particular Windows machine.
+    - from: resources/bin/win/${arch}/micromamba-compat.exe
+      to: micromamba-compat.exe
+    - from: build/windows-update-handoff-uninstall.ps1
+      to: windows-update-handoff-uninstall.ps1
+    - from: build/windows-runtime-cache-uninstall.ps1
+      to: windows-runtime-cache-uninstall.ps1
+    - from: build/windows-notebook-sandbox-uninstall.ps1
+      to: windows-notebook-sandbox-uninstall.ps1
+    - from: build/windows-update-progress/build/Release/open-science-update-progress.exe
+      to: open-science-update-progress.exe
+    - from: packages/notebook-network-sandbox/vendor/windows/${arch}/notebook-appcontainer-host.exe
+      to: notebook-network-sandbox/windows/${arch}/notebook-appcontainer-host.exe
+    - from: packages/notebook-network-sandbox/vendor/wsl2/manifest.json
+      to: notebook-network-sandbox/wsl2/manifest.json
+    # Written by scripts/stage-build-provenance.mjs before electron-builder runs. The packaged
+    # copy is checked against the staged copy and the final installer by prepare-soma-candidate.
+    - from: out/soma-build-provenance.json
+      to: soma-build-provenance.json
+nsis:
+  artifactName: ${productName}-${version}-win-${arch}-setup.${ext}
+  # 0.37.3 shipped with this NSIS identity. Keep it for upgrades so Windows sees one
+  # uninstall entry and electron-builder can run the previous uninstaller before installing.
+  guid: 687a68f8-8cd6-554d-985c-409a375369d8
+  shortcutName: ${productName}
+  uninstallDisplayName: ${productName}
+  createDesktopShortcut: always
+  # First-run perception matters more than a configurable install path. The app is per-user and
+  # keeps user data outside the install directory, so one click can install and launch directly.
+  oneClick: true
+  # installer.nsh owns the launch. electron-builder's built-in launch is skipped so the app is
+  # started only after same-volume cleanup and the update receipt have completed, and so the
+  # update-only --updated/--open-science-update-operation arguments cannot be dropped.
+  runAfterFinish: false
+  # AppContainer profiles are per-user. The custom install-mode hook forces CurrentUser, while
+  # these options keep electron-builder from offering or internally preparing an elevation path.
+  perMachine: false
+  allowElevation: false
+  # LICENSE.txt already ships beside the app. A mandatory click-through page adds latency without
+  # changing the Apache-2.0 rights, so the installer no longer blocks on it.
+  include: build/installer.nsh
+mac:
+  # Windows ProgID is a persisted association identity; other platforms use a display name.
+  fileAssociations:
+    - ext: science
+      name: Soma Research Session
+      description: Soma Research Session package
+      mimeType: application/x-open-science-session
+      role: Viewer
+      rank: Default
+  # Compile the Icon Composer package into the app bundle (Assets.car + an ICNS fallback for
+  # pre-Tahoe macOS). This is intentionally separate from dmg.icon below: the mounted installer
+  # volume still uses the legacy, explicitly-designed ICNS artwork.
+  icon: build/icon.icon
+  darkModeSupport: true
+  artifactName: ${productName}-${version}-mac-${arch}.${ext}
+  # Minimum macOS to run the app (written to Info.plist LSMinimumSystemVersion). macOS 12 (Monterey)
+  # and up; below this the OS refuses to launch. Independent of the CI build runner's macOS version.
+  minimumSystemVersion: '12.0.0'
+  # Loose first-party components already have reviewed Developer ID signatures.
+  signIgnore:
+    - '/node_modules/@aipoch/(credential-identity-probe-native|process-tree-native|safe-file-publisher-native)/build/Release/'
+  entitlementsInherit: build/entitlements.mac.plist
+  extendInfo:
+    # Electron locates its Helper bundles using this internal name. Keep it aligned with productName.
+    CFBundleName: Soma
+    CFBundleDisplayName: Soma
+    NSCameraUsageDescription: Application requests access to the device's camera.
+    NSMicrophoneUsageDescription: Application requests access to the device's microphone.
+    NSDesktopFolderUsageDescription: Soma needs access to Desktop files to browse, open, and save your research files.
+    NSDocumentsFolderUsageDescription: Soma needs access to Documents files to browse, open, and save your research files.
+    NSDownloadsFolderUsageDescription: Soma needs access to Downloads files to browse, open, and save your research files.
+    NSNetworkVolumesUsageDescription: Soma needs access to network volumes to browse, open, and save your research files.
+    NSRemovableVolumesUsageDescription: Soma needs access to removable volumes to browse, open, and save your research files.
+    NSLocalNetworkUsageDescription: Soma needs local network access to connect to compute hosts and services you configure.
+  notarize: false
+  extraResources:
+    - from: out/standalone
+      to: backend
+    - from: out/standalone/node_modules
+      to: backend/node_modules
+    - from: out/node-runtime/${platform}-${arch}
+      to: node-runtime
+    - from: cli
+      to: cli
+      filter:
+        - '**/*.mjs'
+    - from: packages/open-science
+      to: packages/open-science
+      filter:
+        - '*.mjs'
+        - '*.cjs'
+        - '*.d.ts'
+        - '*.d.cts'
+        - 'LICENSE'
+        - 'package.json'
+    # Ship the ad-hoc-signed micromamba mach-O at Contents/Resources/micromamba, where
+    # resolveMicromamba() finds it via process.resourcesPath. Envs materialize in ~/.open-science
+    # (never in the signed .app), so only this one binary needs signing (spec §10).
+    - from: resources/bin/mac/${arch}/micromamba
+      to: micromamba
+dmg:
+  # Bzip2 reduces the full desktop payload without changing the installed application.
+  format: UDBZ
+  title: Soma
+  background: build/dmg-background.png
+  iconSize: 88
+  iconTextSize: 12
+  contents:
+    - x: 130
+      y: 286
+      name: Soma.app
+    - x: 530
+      y: 286
+      type: link
+      path: /Applications
+    - x: 530
+      y: 75
+      type: file
+      path: LICENSE
+      name: LICENSE.txt
+  # The DMG volume icon does not consume the app's Icon Composer asset catalog. Keep the existing
+  # ICNS dedicated to the mounted disk image instead of electron-builder's generated app fallback.
+  icon: build/icon.icns
+  # Stable macOS releases require a primary signature on the outer DMG in addition to the signed app
+  # and notarization ticket. Nightly and certificate-free builds override this to false in build.yml.
+  sign: true
+  artifactName: ${productName}-${version}-mac-${arch}.${ext}
+linux:
+  # Windows ProgID is a persisted association identity; other platforms use a display name.
+  fileAssociations:
+    - ext: science
+      name: Soma Research Session
+      description: Soma Research Session package
+      mimeType: application/x-open-science-session
+      role: Viewer
+      rank: Default
+  # Keep the installed launcher filename aligned with Electron's Linux app_id/WM_CLASS so desktop
+  # environments associate urgency requests with the existing dock/taskbar entry.
+  syncDesktopName: true
+  # snap is intentionally omitted: building it on a stock GitHub runner needs snapcraft + LXD and
+  # is flaky in CI. AppImage (portable, runs anywhere) + deb (Debian/Ubuntu) cover the common cases.
+  target:
+    - AppImage
+    - deb
+  maintainer: Soma
+  category: Utility
+  extraResources:
+    - from: out/standalone
+      to: backend
+    - from: out/standalone/node_modules
+      to: backend/node_modules
+    - from: out/node-runtime/${platform}-${arch}
+      to: node-runtime
+    - from: cli
+      to: cli
+      filter:
+        - '**/*.mjs'
+    - from: packages/open-science
+      to: packages/open-science
+      filter:
+        - '*.mjs'
+        - '*.cjs'
+        - '*.d.ts'
+        - '*.d.cts'
+        - 'LICENSE'
+        - 'package.json'
+    # Staged per-arch micromamba binary, copied to the resources root (Task 2's resolveMicromamba
+    # looks for it there via process.resourcesPath).
+    - from: resources/bin/linux/${arch}/micromamba
+      to: micromamba
+    # Debian registers this CLI entry; AppImage retains its explicit user launcher workflow.
+    - from: build/deb-cli-launcher
+      to: open-science-cli
+appImage:
+  artifactName: ${productName}-${version}-linux-${arch}.${ext}
+deb:
+  fpm:
+    - build/deb-copyright=/usr/share/doc/soma/copyright
+  afterInstall: build/deb-after-install.tpl
+  afterRemove: build/deb-after-remove.tpl
+  artifactName: ${productName}_${version}_${arch}.${ext}
+  depends:
+    - libgtk-3-0
+    - libnotify4
+    - libnss3
+    - libxss1
+    - libxtst6
+    - xdg-utils
+    - libatspi2.0-0
+    - libuuid1
+    - libsecret-1-0
+    - bubblewrap
+npmRebuild: false
+# electron-updater feed. Win/Linux/macOS auto-update reads app-update.yml (generated from this block)
+# and fetches its feed from <url>. Each installed app uses the default latest channel. macOS
+# builds preserve uniquely named per-arch feed artifacts; release.yml merges them into latest-mac.yml
+# after optional notarization. --publish never means this configuration does not upload anything.
+publish:
+  provider: generic
+  url: https://soma.restin.top/app/stable
+  channel: latest
+electronDownload:
+  mirror: https://npmmirror.com/mirrors/electron/

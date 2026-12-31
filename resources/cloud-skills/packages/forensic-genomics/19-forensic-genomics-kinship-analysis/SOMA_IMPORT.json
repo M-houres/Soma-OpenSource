@@ -1,0 +1,11 @@
+{
+  "skillId": "19-forensic-genomics-kinship-analysis",
+  "catalogNumber": "SOMA-SK-0967",
+  "sourceId": "19-forensic-genomics-kinship-analysis",
+  "sourcePackage": "19 法医基因组学",
+  "group": "法医基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "19 法医基因组学",
+  "sourceHash": "0c33748a9fabc53e142f7c1fe63e1aaa0cabd026a78bed96e6965c75db918786"
+}

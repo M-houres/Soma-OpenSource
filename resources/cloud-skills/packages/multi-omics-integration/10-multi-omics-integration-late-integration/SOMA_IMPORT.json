@@ -1,0 +1,11 @@
+{
+  "skillId": "10-multi-omics-integration-late-integration",
+  "catalogNumber": "SOMA-SK-0494",
+  "sourceId": "10-multi-omics-integration-late-integration",
+  "sourcePackage": "10 多组学整合",
+  "group": "多组学整合",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "10 多组学整合",
+  "sourceHash": "34199581706ac8e85b81646317d25032357a06b4c5ff45df51e2e3826db35af8"
+}

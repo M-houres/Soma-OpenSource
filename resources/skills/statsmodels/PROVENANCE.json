@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "statsmodels",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/statsmodels",
+  "license": "BSD-3-Clause",
+  "sourceLicenseDeclared": "BSD-3-Clause license",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "statsmodels",
+    "descriptionSha256": "34b121fb6234571025b6a80df63f1923d5ee1c441872e1e462016b4bc4d829d1",
+    "descriptionLength": 370
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "fa23ec3d5c79c047f1110af113a6123b3efa24e07385cfb1c3ee7a28abf46947",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "fa23ec3d5c79c047f1110af113a6123b3efa24e07385cfb1c3ee7a28abf46947",
+        "bytes": 13398
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false
+}

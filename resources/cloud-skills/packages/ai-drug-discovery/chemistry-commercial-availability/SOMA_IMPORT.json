@@ -1,0 +1,12 @@
+{
+  "skillId": "chemistry-commercial-availability",
+  "catalogNumber": "SOMA-SK-0644",
+  "sourceId": "chemistry-commercial-availability",
+  "legacyId": "codar-ai-drug-discovery-skill-2746f9c90ed8",
+  "sourcePackage": "22 AI药物发现",
+  "group": "AI 药物发现",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "22 AI药物发现",
+  "sourceHash": "ae768e010c51686715b516579000cc8c0a1882dad8154a33eb64c2c74498c712"
+}

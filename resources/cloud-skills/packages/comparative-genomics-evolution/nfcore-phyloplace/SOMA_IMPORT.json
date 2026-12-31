@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-phyloplace",
+  "catalogNumber": "SOMA-SK-0293",
+  "sourceId": "nfcore-phyloplace",
+  "sourcePackage": "02 群体遗传学",
+  "group": "比较基因组与进化",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "02 群体遗传学",
+  "sourceHash": "92cafdd58b145d8d2a3df3d842de7d53b29e57b2a1bfe0c9494403d4967a8c60"
+}

@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "slug": "manuscript-integrity-check",
+  "upstreamRepo": "dna-seq/manuscript-skills",
+  "upstreamRepoUrl": "https://github.com/dna-seq/manuscript-skills",
+  "upstreamCommit": "401111420519a81a0240c372537e5635f27e6464",
+  "sourcePath": "skills/manuscript-integrity-check",
+  "sourceUrl": "https://github.com/dna-seq/manuscript-skills/tree/401111420519a81a0240c372537e5635f27e6464/skills/manuscript-integrity-check",
+  "license": "MIT",
+  "sourceLicenseDeclared": "MIT",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [
+    "LICENSE"
+  ],
+  "licenseSource": "upstream LICENSE",
+  "importedAt": "2026-12-28T00:00:00Z",
+  "runtimeClass": "python-scripts",
+  "windowsNativeAvailable": "yes",
+  "dependencies": {
+    "files": [],
+    "requirements": [
+      "Python>=3.11",
+      "uv",
+      "typer>=0.12",
+      "httpx>=0.27",
+      "pydantic>=2.6",
+      "pyyaml>=6",
+      "filelock"
+    ],
+    "pythonImports": [
+      "PIL",
+      "__future__",
+      "a",
+      "ast",
+      "collections",
+      "concurrent",
+      "contextlib",
+      "csv",
+      "dataclasses",
+      "datetime",
+      "difflib",
+      "email",
+      "enum",
+      "filelock",
+      "fnmatch",
+      "functools",
+      "glob",
+      "hashlib",
+      "html",
+      "httpx",
+      "importlib",
+      "inspect",
+      "io",
+      "ipaddress",
+      "itertools",
+      "json",
+      "math",
+      "os",
+      "pathlib",
+      "posixpath",
+      "project",
+      "pydantic",
+      "re",
+      "settings",
+      "shutil",
+      "socket",
+      "subprocess",
+      "sys",
+      "tarfile",
+      "tempfile",
+      "threading",
+      "time",
+      "tomllib",
+      "typer",
+      "types",
+      "typing",
+      "unicodedata",
+      "urllib",
+      "uuid",
+      "xml",
+      "yaml",
+      "zipfile"
+    ]
+  },
+  "g9": {
+    "focusGroup": "学术打假",
+    "curation": "Curated MIT-licensed research-integrity skills from the open-source community; evidence-boundary and Soma metadata adaptations applied.",
+    "fileCounts": {
+      "python": 9,
+      "r": 0,
+      "shell": 0,
+      "node": 0
+    },
+    "totalBytes": 3749947,
+    "fileCount": 258
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "0a878215af69f4a6263bb04dd7a6e03532e8b305b74b862f98f3b01c916034f1",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "03b02b32ce9344537e02f891e71f88b56ef9da1497610a4943d3dd141ef994b4",
+        "bytes": 43286
+      }
+    ]
+  },
+  "verification": {
+    "recordedAt": "2026-12-28T00:00:00Z",
+    "workflowPassed": false,
+    "executionStatus": "syntax-ok",
+    "level": "syntax-ok",
+    "python": {
+      "fileCount": 9,
+      "runtimeAvailable": true,
+      "smokeStatus": "syntax-ok",
+      "note": "All bundled Python files compile; no end-to-end scientific workflow was executed for this import."
+    },
+    "note": "A syntax or help check is not a passed scientific/integrity workflow. Final misconduct determinations require human and institutional review."
+  },
+  "soma": {
+    "groupId": "academic-fraud-review",
+    "groupName": "学术打假",
+    "adaptations": [
+      "Frontmatter converted to Soma metadata schema; references and scripts retained.",
+      "One backslash-in-f-string expression rewritten to a temporary variable for Python 3.10 compatibility.",
+      "Only the integrity-check skill was imported; the sibling reference-check skill is not bundled."
+    ]
+  }
+}

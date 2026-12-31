@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "slug": "evo2",
+  "provenanceKind": "bundled-inherited",
+  "upstreamRepo": "M-houres/Soma",
+  "upstreamRepoUrl": "https://github.com/M-houres/Soma",
+  "upstreamCommit": "36c92688066f695cc4b17a0e4b3934c25674fd14",
+  "sourcePath": "bundled/evo2",
+  "license": "Apache-2.0",
+  "sourceLicenseDeclared": "Apache-2.0",
+  "rootRepositoryLicense": null,
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T09:40:00+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "evo2",
+    "descriptionSha256": "69c932852a1a5c8495e97561ffa313222b8ba7981de6f4c2db8529cabe384f32",
+    "descriptionLength": 26
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "111ae024398822d02e8a152c65402aff66170881a0f7174533f8fde03012e2f0",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "111ae024398822d02e8a152c65402aff66170881a0f7174533f8fde03012e2f0",
+        "bytes": 5898
+      }
+    ]
+  },
+  "verification": {
+    "asOf": "2026-10-22",
+    "level": "reference-only",
+    "evidenceKind": "bundled-inherited",
+    "workflowPassed": false,
+    "note": "Inherited from the Soma/Open-Science bundled skill set. No upstream commit binding or end-to-end workflow was recorded in this workspace."
+  },
+  "originalUpstreamRepo": "aipoch/open-science",
+  "upstreamKind": "soma-bundled"
+}

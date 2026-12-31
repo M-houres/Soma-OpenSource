@@ -1,0 +1,12 @@
+{
+  "skillId": "clinical-epigenetic-drug-response",
+  "catalogNumber": "SOMA-SK-0849",
+  "sourceId": "clinical-epigenetic-drug-response",
+  "legacyId": "codar-pharmacogenomics-skill-ce92a8e2cef3",
+  "sourcePackage": "17 药物基因组学",
+  "group": "药物基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "17 药物基因组学",
+  "sourceHash": "44c1f357e8cfec9858f9732133a7c95491db18919f22029918c3571cc6d25388"
+}

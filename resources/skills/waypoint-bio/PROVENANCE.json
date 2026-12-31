@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "waypoint-bio",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/waypoint-bio",
+  "license": "MIT",
+  "sourceLicenseDeclared": "MIT",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "native-windows-gpu",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "waypoint-bio",
+    "descriptionSha256": "ddd0c5f54b7e5530a27102388d65b11171db3c2af0a7b523db94f5e5a57314c9",
+    "descriptionLength": 524
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "20a67c3776df1142be5586d0716f9cc2641713bf541e6d44c695ad256b2bc277",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "20a67c3776df1142be5586d0716f9cc2641713bf541e6d44c695ad256b2bc277",
+        "bytes": 17440
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false
+}

@@ -1,0 +1,11 @@
+{
+  "skillId": "01-genome-alignment",
+  "catalogNumber": "SOMA-SK-0135",
+  "sourceId": "01-genome-alignment",
+  "sourcePackage": "01 基因组学",
+  "group": "测序质控",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "01 基因组学",
+  "sourceHash": "9d2834a92ee8464d7eb21d76a56f8b6976432fb96d302480f1196cd5bd9d56b0"
+}

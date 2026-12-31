@@ -1,0 +1,242 @@
+#!/usr/bin/env bash
+set -euo pipefail
+umask 077
+
+# shellcheck disable=SC1091
+source /usr/local/sbin/soma-pitr
+
+require_root
+ensure_layout
+
+readonly DRILL_DATABASE=soma_pitr_drill
+readonly DRILL_MARKER_TABLE=pitr_marker
+readonly DRILL_STAMP=$(stamp)
+readonly DRILL_CONTAINER="soma-pitr-drill-$DRILL_STAMP"
+readonly DRILL_DIR="$ROOT_DIR/restore/$DRILL_STAMP"
+readonly EVIDENCE_DIR="$ROOT_DIR/evidence"
+readonly EVIDENCE_FILE="$EVIDENCE_DIR/pitr-restore-drill-$DRILL_STAMP.json"
+readonly MARKER_VALUE="pitr-drill-$DRILL_STAMP-$$"
+readonly SENTINEL_VALUE="pitr-sentinel-$DRILL_STAMP-$$"
+
+DB_CREATED=false
+CONTAINER_CREATED=false
+RESTORE_CREATED=false
+TARGET_TIME=""
+TARGET_LSN=""
+WAL_SEGMENT=""
+BASE_STAMP=""
+BASE_SHA=""
+BASE_START_WAL=""
+WAL_FILES_RESTORED=0
+RECOVERY_LOG=""
+RESTORED_COUNTS='{}'
+PRODUCTION_COUNTS='{}'
+RESTORE_READY=false
+
+database_count() {
+  local database=$1
+  local table=$2
+  sql_database "$database" "SELECT count(*) FROM $table;"
+}
+
+drop_drill_database() {
+  docker exec "$PG_CONTAINER" psql -U "$PG_USER" -d postgres -v ON_ERROR_STOP=1 -Atc \
+    "SELECT pg_terminate_backend(pid) FROM pg_stat_activity WHERE datname = '$DRILL_DATABASE' AND pid <> pg_backend_pid();" >/dev/null 2>&1 || true
+  docker exec "$PG_CONTAINER" psql -U "$PG_USER" -d postgres -v ON_ERROR_STOP=1 -Atc \
+    "DROP DATABASE IF EXISTS $DRILL_DATABASE;" >/dev/null 2>&1 || true
+}
+
+cleanup() {
+  local exit_code=$?
+  set +e
+  if [[ "$CONTAINER_CREATED" == true ]]; then
+    docker rm -f "$DRILL_CONTAINER" >/dev/null 2>&1 || true
+  fi
+  if [[ "$DB_CREATED" == true ]]; then
+    drop_drill_database
+    DB_CREATED=false
+  fi
+  if [[ "$RESTORE_CREATED" == true ]]; then
+    rm -rf -- "$DRILL_DIR"
+    RESTORE_CREATED=false
+  fi
+  if [[ $exit_code -ne 0 ]]; then
+    log "restore drill failed stamp=$DRILL_STAMP"
+  fi
+  exit $exit_code
+}
+trap cleanup EXIT
+
+log "restore drill starting stamp=$DRILL_STAMP"
+install -d -m 0700 -o root -g root "$EVIDENCE_DIR" "$DRILL_DIR"
+RESTORE_CREATED=true
+
+drop_drill_database
+sql_database postgres "CREATE DATABASE $DRILL_DATABASE;" >/dev/null
+DB_CREATED=true
+sql_database "$DRILL_DATABASE" \
+  "CREATE TABLE $DRILL_MARKER_TABLE (created_at timestamptz NOT NULL DEFAULT now(), marker text NOT NULL);" >/dev/null
+
+PRODUCTION_COUNTS=$(jq -n \
+  --argjson publicTables "$(database_count "$PG_DB" "information_schema.tables WHERE table_schema = 'public' AND table_type = 'BASE TABLE'")" \
+  --argjson migrations "$(database_count "$PG_DB" "public.soma_schema_migrations")" \
+  --argjson users "$(database_count "$PG_DB" "users")" \
+  '{publicTables:$publicTables,migrations:$migrations,users:$users}')
+
+log "taking fresh base backup for drill"
+basebackup_command
+BASE_METADATA=$(latest_basebackup_metadata)
+[[ -n "$BASE_METADATA" ]] || die "base backup metadata is missing"
+BASE_STAMP=$(jq -r '.stamp' "$BASE_METADATA")
+BASE_SHA=$(sha256sum "$BASEBACKUP_DIR/$BASE_STAMP/basebackup.tar.gz.gpg" | awk '{print $1}')
+BASE_START_WAL=$(jq -r '.startWalSegment // empty' "$BASE_METADATA")
+[[ "$BASE_SHA" == "$(jq -r '.sha256' "$BASEBACKUP_STATUS")" ]] || die "local base-backup checksum mismatch"
+[[ -n "$BASE_START_WAL" ]] || die "base-backup metadata has no startWalSegment"
+
+sql_database "$DRILL_DATABASE" \
+  "INSERT INTO $DRILL_MARKER_TABLE (marker) VALUES ('$MARKER_VALUE');" >/dev/null
+sleep 2
+TARGET_TIME=$(date -u +'%Y-%m-%d %H:%M:%S+00')
+TARGET_LSN=$(sql "SELECT pg_current_wal_lsn();")
+sleep 1
+sql_database "$DRILL_DATABASE" \
+  "INSERT INTO $DRILL_MARKER_TABLE (marker) VALUES ('$SENTINEL_VALUE');" >/dev/null
+WAL_SEGMENT=$(sql "SELECT pg_walfile_name('$TARGET_LSN');")
+[[ -n "$TARGET_LSN" && -n "$TARGET_TIME" && -n "$WAL_SEGMENT" ]] || die "could not capture recovery target"
+log "drill target lsn=$TARGET_LSN time=$TARGET_TIME wal=$WAL_SEGMENT"
+
+sql "SELECT pg_switch_wal();" >/dev/null
+deadline=$(( $(epoch) + 90 ))
+while (( $(epoch) < deadline )); do
+  [[ -f "$WAL_DIR/$WAL_SEGMENT" ]] && break
+  sleep 1
+done
+[[ -f "$WAL_DIR/$WAL_SEGMENT" ]] || die "WAL segment did not arrive: $WAL_SEGMENT"
+archive_command
+
+remote_base_root=$(remote_path)
+REMOTE_BASE="$remote_base_root/basebackup/$BASE_STAMP"
+REMOTE_WAL="$remote_base_root/wal"
+download_dir="$DRILL_DIR/download"
+unpacked_dir="$DRILL_DIR/unpacked"
+pgdata="$DRILL_DIR/pgdata"
+restore_wal="$DRILL_DIR/restore_wal"
+install -d -m 0700 -o root -g root "$download_dir" "$unpacked_dir" "$pgdata" "$restore_wal"
+
+log "downloading latest base backup and WAL from COS"
+rclone_bin copyto --retries 3 --low-level-retries 10 \
+  "$REMOTE_BASE/basebackup.tar.gz.gpg" "$download_dir/basebackup.tar.gz.gpg"
+[[ "$(sha256sum "$download_dir/basebackup.tar.gz.gpg" | awk '{print $1}')" == "$BASE_SHA" ]] \
+  || die "downloaded base-backup checksum mismatch"
+gpg --batch --yes --no-symkey-cache --pinentry-mode loopback \
+  --passphrase-file "$BACKUP_PASSPHRASE_FILE" --decrypt \
+  "$download_dir/basebackup.tar.gz.gpg" >"$download_dir/basebackup.tar"
+tar -xf "$download_dir/basebackup.tar" -C "$unpacked_dir"
+tar -xzf "$unpacked_dir/base.tar.gz" -C "$pgdata"
+tar -xzf "$unpacked_dir/pg_wal.tar.gz" -C "$pgdata"
+[[ -d "$pgdata/pg_wal" ]] || die "pg_wal directory is missing after extraction"
+
+while IFS= read -r remote_wal; do
+  [[ -n "$remote_wal" ]] || continue
+  case "$remote_wal" in
+    *.gz.gpg) ;;
+    *) continue ;;
+  esac
+  logical_name=${remote_wal%.gz.gpg}
+  if [[ "$logical_name" != *.history ]]; then
+    [[ "$logical_name" < "$BASE_START_WAL" ]] && continue
+    [[ "$logical_name" > "$WAL_SEGMENT" ]] && continue
+  fi
+  rclone_bin copyto --retries 3 --low-level-retries 10 \
+    "$REMOTE_WAL/$remote_wal" "$download_dir/$remote_wal"
+  gpg --batch --yes --no-symkey-cache --pinentry-mode loopback \
+    --passphrase-file "$BACKUP_PASSPHRASE_FILE" --decrypt "$download_dir/$remote_wal" \
+    | gunzip -c >"$restore_wal/$logical_name"
+  WAL_FILES_RESTORED=$((WAL_FILES_RESTORED + 1))
+done < <(rclone_bin lsf --files-only --max-depth 1 "$REMOTE_WAL" 2>/dev/null || true)
+(( WAL_FILES_RESTORED > 0 )) || die "no WAL files were restored from COS"
+
+cat >>"$pgdata/postgresql.auto.conf" <<EOF
+restore_command = 'cp /var/lib/postgresql/restore_wal/%f %p'
+recovery_target_time = '$TARGET_TIME'
+recovery_target_action = 'promote'
+recovery_target_inclusive = on
+EOF
+touch "$pgdata/recovery.signal"
+rm -f "$pgdata/standby.signal"
+pg_uid=$(docker exec "$PG_CONTAINER" id -u postgres)
+pg_gid=$(docker exec "$PG_CONTAINER" id -g postgres)
+chown -R "$pg_uid:$pg_gid" "$pgdata" "$restore_wal"
+
+docker run -d --name "$DRILL_CONTAINER" --network none \
+  -v "$pgdata:/var/lib/postgresql/data" \
+  -v "$restore_wal:/var/lib/postgresql/restore_wal:ro" \
+  postgres:16-alpine >/dev/null
+CONTAINER_CREATED=true
+
+deadline=$(( $(epoch) + 180 ))
+while (( $(epoch) < deadline )); do
+  if [[ "$(docker inspect -f '{{.State.Running}}' "$DRILL_CONTAINER" 2>/dev/null || true)" != true ]]; then
+    docker logs --tail 120 "$DRILL_CONTAINER" >&2 || true
+    die "isolated restore container exited during recovery"
+  fi
+  in_recovery=$(docker exec "$DRILL_CONTAINER" psql -U "$PG_USER" -d "$PG_DB" -Atc \
+    "SELECT pg_is_in_recovery();" 2>/dev/null || true)
+  if [[ "$in_recovery" == "f" || "$in_recovery" == "false" ]]; then
+    RESTORE_READY=true
+    break
+  fi
+  sleep 2
+done
+[[ "$RESTORE_READY" == true ]] || die "restore did not reach a promoted state"
+
+restored_markers=$(docker exec "$DRILL_CONTAINER" psql -U "$PG_USER" -d "$DRILL_DATABASE" -Atc \
+  "SELECT string_agg(marker, ',' ORDER BY created_at) FROM $DRILL_MARKER_TABLE;" 2>/dev/null || true)
+[[ "$restored_markers" == "$MARKER_VALUE" ]] || die "PITR boundary was not reproduced: $restored_markers"
+RESTORED_COUNTS=$(jq -n \
+  --argjson publicTables "$(docker exec "$DRILL_CONTAINER" psql -U "$PG_USER" -d "$PG_DB" -Atc "SELECT count(*) FROM information_schema.tables WHERE table_schema = 'public' AND table_type = 'BASE TABLE';")" \
+  --argjson migrations "$(docker exec "$DRILL_CONTAINER" psql -U "$PG_USER" -d "$PG_DB" -Atc "SELECT count(*) FROM public.soma_schema_migrations;")" \
+  --argjson users "$(docker exec "$DRILL_CONTAINER" psql -U "$PG_USER" -d "$PG_DB" -Atc "SELECT count(*) FROM users;")" \
+  --arg markers "$restored_markers" \
+  --arg sentinel "$SENTINEL_VALUE" \
+  '{publicTables:$publicTables,migrations:$migrations,users:$users,markers:$markers,sentinelAbsent:($markers | contains($sentinel) | not)}')
+RECOVERY_LOG=$(docker logs "$DRILL_CONTAINER" 2>&1 | grep -E 'recovery stopping|selected new timeline|database system is ready|redo done|consistent recovery state' | tail -n 12 || true)
+
+cleanup_date=$(timestamp)
+docker rm -f "$DRILL_CONTAINER" >/dev/null
+CONTAINER_CREATED=false
+drop_drill_database
+DB_CREATED=false
+rm -rf -- "$DRILL_DIR"
+RESTORE_CREATED=false
+
+slot_active=$(sql "SELECT coalesce((SELECT active FROM pg_replication_slots WHERE slot_name = '$SLOT_NAME'), false);")
+[[ "$slot_active" == "t" || "$slot_active" == "true" ]] || die "production replication slot is inactive after drill"
+production_health=$(docker exec soma-ops-soma-ops-1 node -e \
+  "fetch('http://127.0.0.1:8088/readyz').then(async r=>{console.log(r.status);process.exit(r.ok?0:1)}).catch(()=>process.exit(1))" 2>/dev/null || true)
+[[ "$production_health" == "200" ]] || die "production readyz failed after drill"
+
+jq -n \
+  --arg schema 'soma-pitr-restore-drill/v1' \
+  --arg status 'passed' \
+  --arg generatedAt "$(timestamp)" \
+  --arg stamp "$DRILL_STAMP" \
+  --arg basebackupStamp "$BASE_STAMP" \
+  --arg basebackupSha256 "$BASE_SHA" \
+  --arg basebackupStartWal "$BASE_START_WAL" \
+  --arg targetTime "$TARGET_TIME" \
+  --arg targetLsn "$TARGET_LSN" \
+  --arg walSegment "$WAL_SEGMENT" \
+  --argjson walFilesRestored "$WAL_FILES_RESTORED" \
+  --argjson productionCountsBefore "$PRODUCTION_COUNTS" \
+  --argjson restoredCounts "$RESTORED_COUNTS" \
+  --arg recoveryLog "$RECOVERY_LOG" \
+  --arg cleanupAt "$cleanup_date" \
+  --arg productionReadyz "$production_health" \
+  '{schema:$schema,status:$status,generatedAt:$generatedAt,stamp:$stamp,method:"fresh pg_basebackup + selective WAL range from COS + isolated PostgreSQL 16 recovery_target_time promote",basebackup:{stamp:$basebackupStamp,sha256:$basebackupSha256,startWalSegment:$basebackupStartWal},target:{time:$targetTime,lsn:$targetLsn,walSegment:$walSegment},walFilesRestored:$walFilesRestored,productionCountsBefore:$productionCountsBefore,restoredCounts:$restoredCounts,recoveryLog:$recoveryLog,cleanup:{completed:true,at:$cleanupAt,isolatedContainerRemoved:true,drillDatabaseDropped:true,plaintextRestoreDirectoryRemoved:true},production:{readyz:$productionReadyz,replicationSlotActive:true}}' \
+  >"$EVIDENCE_FILE"
+chmod 0644 "$EVIDENCE_FILE"
+remote_evidence="$(remote_path)/evidence/$(basename "$EVIDENCE_FILE")"
+rclone_bin copyto --retries 3 --low-level-retries 10 "$EVIDENCE_FILE" "$remote_evidence"
+log "restore drill passed evidence=$EVIDENCE_FILE"
+cat "$EVIDENCE_FILE"

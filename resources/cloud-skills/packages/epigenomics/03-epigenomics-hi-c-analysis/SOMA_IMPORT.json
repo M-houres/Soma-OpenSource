@@ -1,0 +1,11 @@
+{
+  "skillId": "03-epigenomics-hi-c-analysis",
+  "catalogNumber": "SOMA-SK-0340",
+  "sourceId": "03-epigenomics-hi-c-analysis",
+  "sourcePackage": "03 表观基因组学",
+  "group": "表观基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "03 表观基因组学",
+  "sourceHash": "5f67b1f6a86d027a2a0a0ce4d1b07a65b5b08561e9b8d2e92ae2dc05c556b646"
+}

@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-funcscan",
+  "catalogNumber": "SOMA-SK-0719",
+  "sourceId": "nfcore-funcscan",
+  "sourcePackage": "09 宏基因组与微生物组",
+  "group": "宏基因组与微生物组",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "09 宏基因组与微生物组",
+  "sourceHash": "09754af90acc09152ae7128f0c3f29e47a5f310200c8f65746b74f93d5478912"
+}

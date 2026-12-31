@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-rnadnavar",
+  "catalogNumber": "SOMA-SK-0821",
+  "sourceId": "nfcore-rnadnavar",
+  "sourcePackage": "14 肿瘤基因组学",
+  "group": "多组学整合",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "14 肿瘤基因组学",
+  "sourceHash": "c33ad49441f41c9ccd656849b7774ca54978cc53ff3da13087c30b46d5677fe5"
+}

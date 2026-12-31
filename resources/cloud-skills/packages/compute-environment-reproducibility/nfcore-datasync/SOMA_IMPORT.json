@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-datasync",
+  "catalogNumber": "SOMA-SK-0044",
+  "sourceId": "nfcore-datasync",
+  "sourcePackage": "00 通用科研与数据服务",
+  "group": "计算环境与可复现",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "00 通用科研与数据服务",
+  "sourceHash": "21a0576609e724bc2a7b350ce6972af0c4130f611bad096da67601cfca6a00b2"
+}

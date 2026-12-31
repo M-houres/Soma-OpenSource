@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "rdkit",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/rdkit",
+  "license": "BSD-3-Clause",
+  "sourceLicenseDeclared": "BSD-3-Clause license",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "native-windows",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "rdkit",
+    "descriptionSha256": "f787bcabbfc381c630dd7ca1a763b074b34927135e2c6020ebf5c9f4094d525e",
+    "descriptionLength": 345
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "3a58c0d1a43bc5d7d884643cf74c9d17c4909519800ef896ca728d0a8426e249",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "3a58c0d1a43bc5d7d884643cf74c9d17c4909519800ef896ca728d0a8426e249",
+        "bytes": 9495
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false
+}

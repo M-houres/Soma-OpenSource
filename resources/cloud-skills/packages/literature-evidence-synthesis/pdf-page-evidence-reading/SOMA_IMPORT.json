@@ -1,0 +1,11 @@
+{
+  "skillId": "pdf-page-evidence-reading",
+  "catalogNumber": "SOMA-SK-1058",
+  "sourceId": "pdf-page-evidence-reading",
+  "sourcePackage": "codar-science-core",
+  "group": "文献与证据综合",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "codar-science-core",
+  "sourceHash": "51a97af026b4f1b37ae1ebab165e10174cb6d9989ef7bff9e0bb8e343849b18b"
+}

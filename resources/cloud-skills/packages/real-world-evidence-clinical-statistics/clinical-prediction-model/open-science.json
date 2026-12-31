@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "helpers": [
+    {
+      "id": "clinical-prediction-model",
+      "language": "python",
+      "interfaceRevision": 1,
+      "implementation": "kernel.py",
+      "exports": [
+        "pred_roc",
+        "pred_threshold_metrics",
+        "pred_calibration",
+        "pred_brier",
+        "pred_dca",
+        "pred_logistic",
+        "pred_nomogram",
+        "pred_bootstrap_auc",
+        "pred_risk_groups",
+        "pred_tripod_checklist"
+      ],
+      "dependencies": []
+    }
+  ]
+}

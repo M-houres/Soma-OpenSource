@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-drugresponseeval",
+  "catalogNumber": "SOMA-SK-0867",
+  "sourceId": "nfcore-drugresponseeval",
+  "sourcePackage": "17 药物基因组学",
+  "group": "药物基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "17 药物基因组学",
+  "sourceHash": "0fa68a9c8ab691c6bd4dcb65628e91f922d37bb77a1e199ce15c748b57585d6c"
+}

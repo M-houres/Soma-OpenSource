@@ -1,0 +1,11 @@
+{
+  "skillId": "bioinformatics-agent-reliability-evaluation",
+  "catalogNumber": "SOMA-SK-0015",
+  "sourceId": "bioinformatics-agent-reliability-evaluation",
+  "sourcePackage": "00 通用科研与数据服务",
+  "group": "计算环境与可复现",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "00 通用科研与数据服务",
+  "sourceHash": "f86a386553569c11ef84a1106b3e9dc9deac1fd822b8c630cf71a26f7090fd5b"
+}

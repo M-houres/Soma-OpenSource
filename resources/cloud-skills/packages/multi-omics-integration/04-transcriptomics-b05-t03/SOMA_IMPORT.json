@@ -1,0 +1,11 @@
+{
+  "skillId": "04-transcriptomics-b05-t03",
+  "catalogNumber": "SOMA-SK-0504",
+  "sourceId": "04-transcriptomics-b05-t03",
+  "sourcePackage": "11 网络与系统生物学",
+  "group": "多组学整合",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "11 网络与系统生物学",
+  "sourceHash": "5af814159d17416d0e2a7db21e70af1f6f01638ba2e74d1162d68ba68385c59b"
+}

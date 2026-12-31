@@ -1,0 +1,11 @@
+{
+  "skillId": "27-aging-longevity-dna-methylation-clock",
+  "catalogNumber": "SOMA-SK-0304",
+  "sourceId": "27-aging-longevity-dna-methylation-clock",
+  "sourcePackage": "27 衰老与长寿生物学",
+  "group": "衰老与长寿",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "27 衰老与长寿生物学",
+  "sourceHash": "6124c6fda724e1f02fbc8625310c01b69e84503d8807eb52a78f73eb52c9f7aa"
+}

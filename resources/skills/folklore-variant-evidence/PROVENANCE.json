@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "folklore-variant-evidence",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/folklore-variant-evidence",
+  "license": "MIT",
+  "sourceLicenseDeclared": "MIT",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "native-windows-service",
+  "windowsNativeAvailable": "yes",
+  "sourceMetadata": {
+    "name": "folklore-variant-evidence",
+    "descriptionSha256": "989337e17a80e948c8ded8c14b4e7794725cb602ab6cfdade4a3847ce2e27a94",
+    "descriptionLength": 595
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "8f3b5fa7b3181083e3f7489eba296bafa4fb4b26432a3fde196914a574480150",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "8f3b5fa7b3181083e3f7489eba296bafa4fb4b26432a3fde196914a574480150",
+        "bytes": 14297
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": true
+}

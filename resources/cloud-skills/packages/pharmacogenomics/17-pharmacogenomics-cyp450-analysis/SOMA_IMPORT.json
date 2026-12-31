@@ -1,0 +1,11 @@
+{
+  "skillId": "17-pharmacogenomics-cyp450-analysis",
+  "catalogNumber": "SOMA-SK-0866",
+  "sourceId": "17-pharmacogenomics-cyp450-analysis",
+  "sourcePackage": "17 药物基因组学",
+  "group": "药物基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "17 药物基因组学",
+  "sourceHash": "12e67082e3ef2ff2f4aec7a01e9aa2edd71cd31e17f4422fdbd0b20cc87dc1bf"
+}

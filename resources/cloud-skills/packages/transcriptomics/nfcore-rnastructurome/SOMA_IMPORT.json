@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-rnastructurome",
+  "catalogNumber": "SOMA-SK-0407",
+  "sourceId": "nfcore-rnastructurome",
+  "sourcePackage": "04 转录组学",
+  "group": "转录组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "04 转录组学",
+  "sourceHash": "2eab07e85bbbd3f0f0d9953e13e124689fb996521256323663af123a72585618"
+}

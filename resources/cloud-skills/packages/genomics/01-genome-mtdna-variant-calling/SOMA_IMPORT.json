@@ -1,0 +1,11 @@
+{
+  "skillId": "01-genome-mtdna-variant-calling",
+  "catalogNumber": "SOMA-SK-0193",
+  "sourceId": "01-genome-mtdna-variant-calling",
+  "sourcePackage": "01 基因组学",
+  "group": "基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "01 基因组学",
+  "sourceHash": "27bbce988f2368a266e53dc597dec0267316cdba74eda0ceef1f4f84577e6b34"
+}

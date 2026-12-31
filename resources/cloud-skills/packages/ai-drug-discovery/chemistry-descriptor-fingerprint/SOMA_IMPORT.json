@@ -1,0 +1,12 @@
+{
+  "skillId": "chemistry-descriptor-fingerprint",
+  "catalogNumber": "SOMA-SK-0631",
+  "sourceId": "chemistry-descriptor-fingerprint",
+  "legacyId": "codar-ai-drug-discovery-skill-ecdcb2e8729a",
+  "sourcePackage": "22 AI药物发现",
+  "group": "AI 药物发现",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "22 AI药物发现",
+  "sourceHash": "4f5fe09c2f501a25dbdc8f99da432e5abe72b92a8a4e8b7d4fdad2e6690a5045"
+}

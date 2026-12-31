@@ -1,0 +1,11 @@
+{
+  "skillId": "04-transcriptomics-rna-editing",
+  "catalogNumber": "SOMA-SK-0410",
+  "sourceId": "04-transcriptomics-rna-editing",
+  "sourcePackage": "04 转录组学",
+  "group": "转录组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "04 转录组学",
+  "sourceHash": "8539844bc914bfb3d77fa403a5046af206783f66d10c0c9293187cb7037d97a1"
+}

@@ -1,0 +1,12 @@
+[Unit]
+Description=Run the Soma Ops encrypted PostgreSQL backup every four hours
+
+[Timer]
+OnCalendar=*-*-* 00,04,08,12,16,20:15:00
+Persistent=true
+RandomizedDelaySec=10min
+AccuracySec=1min
+Unit=soma-ops-backup.service
+
+[Install]
+WantedBy=timers.target

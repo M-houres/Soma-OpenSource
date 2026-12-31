@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-mcmicro",
+  "catalogNumber": "SOMA-SK-0488",
+  "sourceId": "nfcore-mcmicro",
+  "sourcePackage": "06 空间组学",
+  "group": "空间组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "06 空间组学",
+  "sourceHash": "1425f3f7122bab7b950012be20cc4b49867e57e7f9494614065f8bcb31834d53"
+}

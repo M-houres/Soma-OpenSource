@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "slug": "gtars",
+  "upstreamRepo": "K-Dense-AI/scientific-agent-skills",
+  "upstreamRepoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "upstreamCommit": "593377bb048752abb0152deab9fbb1083a6087df",
+  "sourcePath": "skills/gtars",
+  "license": "MIT",
+  "sourceLicenseDeclared": "MIT",
+  "rootRepositoryLicense": "MIT",
+  "licenseFallback": false,
+  "licenseFiles": [],
+  "importedAt": "2026-10-22T04:19:43+08:00",
+  "runtimeClass": "native-windows-conditional",
+  "windowsNativeAvailable": "conditional",
+  "sourceMetadata": {
+    "name": "gtars",
+    "descriptionSha256": "6e8312b235f9ab32d107fdb6e2f07d1d3bf8807e561c23da9785bcd2f59cfd97",
+    "descriptionLength": 207
+  },
+  "sha256": {
+    "algorithm": "sha256",
+    "aggregate": "2671bb47c6ef50debe9d7aacbf2e6809cd5d8c27edd43bff54881e273c7c3485",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "sha256": "2671bb47c6ef50debe9d7aacbf2e6809cd5d8c27edd43bff54881e273c7c3485",
+        "bytes": 15887
+      }
+    ]
+  },
+  "skippedPaths": [],
+  "replacementForAuditGap": false
+}

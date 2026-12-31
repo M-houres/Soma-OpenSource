@@ -1,0 +1,12 @@
+{
+  "skillId": "workflow-multi-omics-design",
+  "catalogNumber": "SOMA-SK-0498",
+  "sourceId": "workflow-multi-omics-design",
+  "legacyId": "codar-multi-omics-integration-skill-f307fb75a99e",
+  "sourcePackage": "10 多组学整合",
+  "group": "多组学整合",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "10 多组学整合",
+  "sourceHash": "1d887c94d000ccf792c498826509e117325470278fb86b470f0cd29b8e84fd6e"
+}

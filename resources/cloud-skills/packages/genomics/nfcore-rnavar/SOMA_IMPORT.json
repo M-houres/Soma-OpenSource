@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-rnavar",
+  "catalogNumber": "SOMA-SK-0210",
+  "sourceId": "nfcore-rnavar",
+  "sourcePackage": "04 转录组学",
+  "group": "基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "04 转录组学",
+  "sourceHash": "86740ee4a3534e0435631e74ecfd247db259fc0c01d418a0587185e33700495d"
+}

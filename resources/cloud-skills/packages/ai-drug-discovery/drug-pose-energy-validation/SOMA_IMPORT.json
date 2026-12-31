@@ -1,0 +1,12 @@
+{
+  "skillId": "drug-pose-energy-validation",
+  "catalogNumber": "SOMA-SK-0656",
+  "sourceId": "drug-pose-energy-validation",
+  "legacyId": "codar-ai-drug-discovery-skill-ecd6a3a020ac",
+  "sourcePackage": "22 AI药物发现",
+  "group": "AI 药物发现",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "22 AI药物发现",
+  "sourceHash": "5f0a73d32e4ff13777a52ad068bc35ab8e78d2fa913cdd52bb399088e9d65d41"
+}

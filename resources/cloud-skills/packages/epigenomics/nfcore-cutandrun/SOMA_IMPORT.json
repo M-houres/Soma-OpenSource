@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-cutandrun",
+  "catalogNumber": "SOMA-SK-0329",
+  "sourceId": "nfcore-cutandrun",
+  "sourcePackage": "03 表观基因组学",
+  "group": "表观基因组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "MIT",
+  "sourcePath": "03 表观基因组学",
+  "sourceHash": "ca5304fd632f6f7e1a3b93d403a382c3cf550cf4b6516ebe44ef01ec00b24cb2"
+}

@@ -1,0 +1,11 @@
+{
+  "skillId": "admet-prediction-scaffold-replace",
+  "catalogNumber": "SOMA-SK-0671",
+  "sourceId": "admet-prediction-scaffold-replace",
+  "sourcePackage": "22 AI药物发现",
+  "group": "AI 药物发现",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "22 AI药物发现",
+  "sourceHash": "619fa497e4c119775bf517604e0e81bf587f6acbc9b570908a62068650eccabc"
+}

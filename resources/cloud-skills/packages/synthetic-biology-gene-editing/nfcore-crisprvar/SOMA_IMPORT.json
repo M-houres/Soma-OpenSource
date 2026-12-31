@@ -1,0 +1,11 @@
+{
+  "skillId": "nfcore-crisprvar",
+  "catalogNumber": "SOMA-SK-0701",
+  "sourceId": "nfcore-crisprvar",
+  "sourcePackage": "26 合成生物学",
+  "group": "合成生物学与基因编辑",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "26 合成生物学",
+  "sourceHash": "c9184048145a81ec93905a130a2a6aa4d249e52d5d69a21753bdbfc866f3302a"
+}

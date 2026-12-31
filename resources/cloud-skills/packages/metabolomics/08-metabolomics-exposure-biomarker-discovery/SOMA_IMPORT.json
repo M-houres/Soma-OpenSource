@@ -1,0 +1,11 @@
+{
+  "skillId": "08-metabolomics-exposure-biomarker-discovery",
+  "catalogNumber": "SOMA-SK-0587",
+  "sourceId": "08-metabolomics-exposure-biomarker-discovery",
+  "sourcePackage": "08 代谢组学",
+  "group": "代谢组学",
+  "rightsBasis": "soma-owned-or-authorized",
+  "upstreamLicense": "Apache-2.0",
+  "sourcePath": "08 代谢组学",
+  "sourceHash": "6e21d168b3fb8b9b3896636d46b2592f015e90a48a558eecb0f9cdcb7b510854"
+}
